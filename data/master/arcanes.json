@@ -1,0 +1,1034 @@
+[
+  {
+    "name": "Akimbo Slip Shot",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnSliding"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/ModularWeaponCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/OperatorAmpCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/OperatorCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeAbilitiesCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeArmorCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeCompanionCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeEnergyCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeHealthCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeMovementCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeResistanceCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeShieldsCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeSpecialCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeWeapDmgCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Types/Game/WarframeWeapStatsCosmeticEnhancer"
+  },
+  {
+    "name": "Arcane",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttackSub"
+  },
+  {
+    "name": "Arcane Acceleration",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunSpeedOnCrit"
+  },
+  {
+    "name": "Arcane Aegis",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GolemArcaneShieldRegenOnDamage"
+  },
+  {
+    "name": "Arcane Agility",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnDamage"
+  },
+  {
+    "name": "Arcane Arachne",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneBonusDamageOnWallLatch"
+  },
+  {
+    "name": "Arcane Avenger",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CritChanceOnDamage"
+  },
+  {
+    "name": "Arcane Awakening",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/PistolDamageOnReload"
+  },
+  {
+    "name": "Arcane Barrier",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InstantShieldOnDamage"
+  },
+  {
+    "name": "Arcane Battery",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor"
+  },
+  {
+    "name": "Arcane Bellicose",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthForMaxHealth"
+  },
+  {
+    "name": "Arcane Blade Charger",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDmgOnRifleKill"
+  },
+  {
+    "name": "Arcane Blessing",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/IncreaseMaxHealthOnHealthPickup"
+  },
+  {
+    "name": "Arcane Bodyguard",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealCompanionOnSixMeleeKills"
+  },
+  {
+    "name": "Arcane Camisado",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttack"
+  },
+  {
+    "name": "Arcane Consequence",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneAimGlideOnHeadshot"
+  },
+  {
+    "name": "Arcane Crepuscular",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStrengthAndCritDamageWhenInvisible"
+  },
+  {
+    "name": "Arcane Defense",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/PunctureProcResist"
+  },
+  {
+    "name": "Arcane Deflection",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SlashProcResist"
+  },
+  {
+    "name": "Arcane Detoxifier",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/PoisonProcResist"
+  },
+  {
+    "name": "Arcane Double Back",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime"
+  },
+  {
+    "name": "Arcane Energize",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup"
+  },
+  {
+    "name": "Arcane Eruption",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialKnockdownOnEnergyPickup"
+  },
+  {
+    "name": "Arcane Escapist",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InvulnerabilityOnDeathOnMercyKill"
+  },
+  {
+    "name": "Arcane Fury",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneMeleeDamageOnCrit"
+  },
+  {
+    "name": "Arcane Fury",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageOnCrit"
+  },
+  {
+    "name": "Arcane Grace",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/HealthRegenOnDamage"
+  },
+  {
+    "name": "Arcane Guardian",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ArmourOnDamage"
+  },
+  {
+    "name": "Arcane Healing",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadiationProcResist"
+  },
+  {
+    "name": "Arcane Hot Shot",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance"
+  },
+  {
+    "name": "Arcane Ice",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FireProcResist"
+  },
+  {
+    "name": "Arcane Ice Storm",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze"
+  },
+  {
+    "name": "Arcane Impetus",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStatusProcsGiveAbilityStrengthAndEfficiency"
+  },
+  {
+    "name": "Arcane Intention",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealthWhileUsingChanneledAbilities"
+  },
+  {
+    "name": "Arcane Liquid",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GasProcResist"
+  },
+  {
+    "name": "Arcane Momentum",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneSniperSpeedOnCrit"
+  },
+  {
+    "name": "Arcane Nullifier",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/MagneticProcResist"
+  },
+  {
+    "name": "Arcane Phantasm",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnParry"
+  },
+  {
+    "name": "Arcane Pistoleer",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnPistolHeadshot"
+  },
+  {
+    "name": "Arcane Power Ramp",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnCast"
+  },
+  {
+    "name": "Arcane Precision",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolDamageOnHeadshot"
+  },
+  {
+    "name": "Arcane Primary Charger",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDmgOnMeleeKill"
+  },
+  {
+    "name": "Arcane Protection",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CorrosiveProcResist"
+  },
+  {
+    "name": "Arcane Pulse",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup"
+  },
+  {
+    "name": "Arcane Rage",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot"
+  },
+  {
+    "name": "Arcane Reaper",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill"
+  },
+  {
+    "name": "Arcane Resistance",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist"
+  },
+  {
+    "name": "Arcane Rise",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload"
+  },
+  {
+    "name": "Arcane Shield",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ImpactProcResist"
+  },
+  {
+    "name": "Arcane Steadfast",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/NoCostCastChanceOnCast"
+  },
+  {
+    "name": "Arcane Strike",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeSpeedOnHit"
+  },
+  {
+    "name": "Arcane Survival",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/SlowerBleedOutOnPredeath"
+  },
+  {
+    "name": "Arcane Tanker",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnHeavyGunEquipped"
+  },
+  {
+    "name": "Arcane Temperance",
+    "type": "Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/DamageReductionDuringRevive"
+  },
+  {
+    "name": "Arcane Tempo",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneShotgunSpeedOnCrit"
+  },
+  {
+    "name": "Arcane Trickery",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/InvisibilityOnFinisher"
+  },
+  {
+    "name": "Arcane Truculence",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadialViralAttackOnOverguardGain"
+  },
+  {
+    "name": "Arcane Ultimatum",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneArmorOnFinisher"
+  },
+  {
+    "name": "Arcane Universal Fallout",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityRadiationProcsCreateUniversalOrbsOnKill"
+  },
+  {
+    "name": "Arcane Velocity",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolSpeedOnCrit"
+  },
+  {
+    "name": "Arcane Victory",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot"
+  },
+  {
+    "name": "Arcane Warmth",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FreezeProcResist"
+  },
+  {
+    "name": "Cascadia Accuracy",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnRollCritChanceOnHeadshot"
+  },
+  {
+    "name": "Cascadia Empowered",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnStatusProcBonusDamage"
+  },
+  {
+    "name": "Cascadia Flare",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnHeatProc"
+  },
+  {
+    "name": "Cascadia Overcharge",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnOvershieldCritChance"
+  },
+  {
+    "name": "Conjunction Voltage",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryReloadSpeedAndMultishotOnElectricProc"
+  },
+  {
+    "name": "Emergence Dissipate",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/EnergyOnGhostDissipate"
+  },
+  {
+    "name": "Emergence Renewed",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnEnergyDepletedRegenEnergy"
+  },
+  {
+    "name": "Emergence Savior",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnDeathInvulnerability"
+  },
+  {
+    "name": "Eternal Eradicate",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnOperatorAbilityIncreaseDamage"
+  },
+  {
+    "name": "Eternal Logistics",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnVoidSlingAmpAmmoEfficiency"
+  },
+  {
+    "name": "Eternal Onslaught",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnEnergyDepletedCritChance"
+  },
+  {
+    "name": "Exodia Brave",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ChannelKillEnergyRate"
+  },
+  {
+    "name": "Exodia Contagion",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneProjectileOnJump"
+  },
+  {
+    "name": "Exodia Epidemic",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump"
+  },
+  {
+    "name": "Exodia Force",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusTriggerRadialDamage"
+  },
+  {
+    "name": "Exodia Hunt",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GroundSlamPull"
+  },
+  {
+    "name": "Exodia Might",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/FinisherLifesteal"
+  },
+  {
+    "name": "Exodia Triumph",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusChannelingDamage"
+  },
+  {
+    "name": "Exodia Valor",
+    "type": "Zaw Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritChannelingDamage"
+  },
+  {
+    "name": "Fractalized Reset",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/PrimaryOnAbilityReloadSpeed"
+  },
+  {
+    "name": "Longbow Sharpshot",
+    "type": "Bow Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongbowDamageOnHeadshot"
+  },
+  {
+    "name": "Magus Accelerant",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast"
+  },
+  {
+    "name": "Magus Aggress",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OperatorHeavyMeleeDamageOnTransference"
+  },
+  {
+    "name": "Magus Anomaly",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn"
+  },
+  {
+    "name": "Magus Cadence",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash"
+  },
+  {
+    "name": "Magus Cloud",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ImmunityFallDamageOnVoidDash"
+  },
+  {
+    "name": "Magus Destruct",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ProcResistOnBlast"
+  },
+  {
+    "name": "Magus Drive",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HoverboardSpeedOnTransferenceIn"
+  },
+  {
+    "name": "Magus Elevate",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn"
+  },
+  {
+    "name": "Magus Firewall",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/DamageReductionOnVoidMode"
+  },
+  {
+    "name": "Magus Glitch",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath"
+  },
+  {
+    "name": "Magus Husk",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ArmourOnOperatorMode"
+  },
+  {
+    "name": "Magus Lockdown",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/TetherMineOnDash"
+  },
+  {
+    "name": "Magus Melt",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatDamageOnDash"
+  },
+  {
+    "name": "Magus Nourish",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceOut"
+  },
+  {
+    "name": "Magus Overload",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/RobotStunOnBlast"
+  },
+  {
+    "name": "Magus Repair",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidMode"
+  },
+  {
+    "name": "Magus Replenish",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash"
+  },
+  {
+    "name": "Magus Revert",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ReverseOnDash"
+  },
+  {
+    "name": "Magus Vigor",
+    "type": "Operator Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthOnOperatorMode"
+  },
+  {
+    "name": "Melee Afflictions",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock"
+  },
+  {
+    "name": "Melee Animosity",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyCritOnRegularMelee"
+  },
+  {
+    "name": "Melee Crescendo",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PermaComboOnFinisher"
+  },
+  {
+    "name": "Melee Doughty",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritDamageForPunctureStatus"
+  },
+  {
+    "name": "Melee Duplicate",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ReplayLightCritHits"
+  },
+  {
+    "name": "Melee Exposure",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CorrosiveMeleePerAbilityCast"
+  },
+  {
+    "name": "Melee Fortification",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill"
+  },
+  {
+    "name": "Melee Influence",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread"
+  },
+  {
+    "name": "Melee Retaliation",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields"
+  },
+  {
+    "name": "Melee Vortex",
+    "type": "Melee Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PullEnemiesOnMeleeKill"
+  },
+  {
+    "name": "Molt Augmented",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PowerStrengthOnKill"
+  },
+  {
+    "name": "Molt Efficiency",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnShieldUptimePowerDuration"
+  },
+  {
+    "name": "Molt Reconstruct",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealAlliesOnEnergySpent"
+  },
+  {
+    "name": "Molt Vigor",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnOperatorAbilityPowerStrength"
+  },
+  {
+    "name": "Pax Bolt",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyEfficiencyOnHeadshot"
+  },
+  {
+    "name": "Pax Charge",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/BulletToBattery"
+  },
+  {
+    "name": "Pax Seeker",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SeekerProjOnHeadshotKill"
+  },
+  {
+    "name": "Pax Soar",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/EyeInTheSky"
+  },
+  {
+    "name": "Primary Blight",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryHeadshotCritMultOnHeadshot"
+  },
+  {
+    "name": "Primary Crux",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusAndAmmoEfficiencyOnWeakpointHit"
+  },
+  {
+    "name": "Primary Deadhead",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnNoMelee"
+  },
+  {
+    "name": "Primary Dexterity",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnMeleeKill"
+  },
+  {
+    "name": "Primary Exhilarate",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryEnergyRegenOnImpactProc"
+  },
+  {
+    "name": "Primary Frostbite",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryCritDmgAndMultishotOnColdProc"
+  },
+  {
+    "name": "Primary Merciless",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnKill"
+  },
+  {
+    "name": "Primary Obstruct",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryJamEnemyWeaponsOnMagneticProc"
+  },
+  {
+    "name": "Primary Plated Round",
+    "type": "Primary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamagePerAmmoOnReload"
+  },
+  {
+    "name": "Residual Boils",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/BurningCystOnKill"
+  },
+  {
+    "name": "Residual Malodor",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/IceMistOnKill"
+  },
+  {
+    "name": "Residual Shock",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LightningStrikeOnKill"
+  },
+  {
+    "name": "Residual Viremia",
+    "type": "Kitgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ToxicBloodOnKill"
+  },
+  {
+    "name": "Secondary Deadhead",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnNoMelee"
+  },
+  {
+    "name": "Secondary Dexterity",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnMeleeKill"
+  },
+  {
+    "name": "Secondary Encumber",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc"
+  },
+  {
+    "name": "Secondary Enervate",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritOnHit"
+  },
+  {
+    "name": "Secondary Fortifier",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal"
+  },
+  {
+    "name": "Secondary Kinship",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritChancePerBuff"
+  },
+  {
+    "name": "Secondary Merciless",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnKill"
+  },
+  {
+    "name": "Secondary Outburst",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MultishotForCombo"
+  },
+  {
+    "name": "Secondary Shiver",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryExtraDamagePerFreezeStack"
+  },
+  {
+    "name": "Secondary Surge",
+    "type": "Secondary Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy"
+  },
+  {
+    "name": "Shotgun Vendetta",
+    "type": "Shotgun Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill"
+  },
+  {
+    "name": "Theorem Contagion",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OrbsOnResidualContact"
+  },
+  {
+    "name": "Theorem Demulcent",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/WeaponDamageOnResidualContact"
+  },
+  {
+    "name": "Theorem Infection",
+    "type": "Warframe Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact"
+  },
+  {
+    "name": "Virtuos Forge",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToHeatDamage"
+  },
+  {
+    "name": "Virtuos Fury",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedDamageOnStatusProc"
+  },
+  {
+    "name": "Virtuos Ghost",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/StatusChanceOnHeadshot"
+  },
+  {
+    "name": "Virtuos Null",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/OperatorAmmoRegenOnKill"
+  },
+  {
+    "name": "Virtuos Shadow",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/CriticalChanceOnHeadshot"
+  },
+  {
+    "name": "Virtuos Spike",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToPunctureDamage"
+  },
+  {
+    "name": "Virtuos Strike",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedCriticalDamageOnCriticalStrike"
+  },
+  {
+    "name": "Virtuos Surge",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToElectricDamage"
+  },
+  {
+    "name": "Virtuos Tempo",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/AttackSpeedOnKill"
+  },
+  {
+    "name": "Virtuos Trojan",
+    "type": "Amp Arcane",
+    "category": "Arcanes",
+    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToViralDamage"
+  }
+]

@@ -1,0 +1,662 @@
+[
+  {
+    "name": "Ash",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Ninja/Ninja"
+  },
+  {
+    "name": "Ash Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Ninja/AshPrime"
+  },
+  {
+    "name": "Atlas",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Brawler/Brawler"
+  },
+  {
+    "name": "Atlas Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Brawler/AtlasPrime"
+  },
+  {
+    "name": "Banshee",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Banshee/Banshee"
+  },
+  {
+    "name": "Banshee Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Banshee/BansheePrime"
+  },
+  {
+    "name": "Baruuk",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Pacifist/Pacifist"
+  },
+  {
+    "name": "Baruuk Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Pacifist/BaruukPrime"
+  },
+  {
+    "name": "Bonewidow",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/EntratiMech/ThanoTech"
+  },
+  {
+    "name": "Caliban",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Sentient/Sentient"
+  },
+  {
+    "name": "Chroma",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Dragon/Dragon"
+  },
+  {
+    "name": "Chroma Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Dragon/ChromaPrime"
+  },
+  {
+    "name": "Citrine",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Geode/Geode"
+  },
+  {
+    "name": "Cyte-09",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Frumentarius/Frumentarius"
+  },
+  {
+    "name": "Dagath",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Dagath/Dagath"
+  },
+  {
+    "name": "Dante",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Pagemaster/Pagemaster"
+  },
+  {
+    "name": "Ember",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Ember/Ember"
+  },
+  {
+    "name": "Ember Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Ember/EmberPrime"
+  },
+  {
+    "name": "Equinox",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/YinYang/YinYang"
+  },
+  {
+    "name": "Equinox Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/YinYang/EquinoxPrime"
+  },
+  {
+    "name": "Excalibur",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur"
+  },
+  {
+    "name": "Excalibur Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburPrime"
+  },
+  {
+    "name": "Excalibur Umbra",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbra"
+  },
+  {
+    "name": "Frost",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Frost/Frost"
+  },
+  {
+    "name": "Frost Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Frost/FrostPrime"
+  },
+  {
+    "name": "Gara",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Glass/Glass"
+  },
+  {
+    "name": "Gara Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Glass/GaraPrime"
+  },
+  {
+    "name": "Garuda",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Garuda/Garuda"
+  },
+  {
+    "name": "Garuda Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Garuda/GarudaPrime"
+  },
+  {
+    "name": "Gauss",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Runner/Runner"
+  },
+  {
+    "name": "Gauss Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Runner/GaussPrime"
+  },
+  {
+    "name": "Grendel",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Devourer/Devourer"
+  },
+  {
+    "name": "Grendel Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Devourer/GrendelPrime"
+  },
+  {
+    "name": "Gyre",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Gyre/Gyre"
+  },
+  {
+    "name": "Harrow",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Priest/Priest"
+  },
+  {
+    "name": "Harrow Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Priest/HarrowPrime"
+  },
+  {
+    "name": "Helminth",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/Helminth"
+  },
+  {
+    "name": "Hildryn",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/IronFrame/IronFrame"
+  },
+  {
+    "name": "Hildryn Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/IronFrame/IronFramePrime"
+  },
+  {
+    "name": "Hydroid",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Pirate/Pirate"
+  },
+  {
+    "name": "Hydroid Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Pirate/HydroidPrime"
+  },
+  {
+    "name": "Inaros",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Sandman/Sandman"
+  },
+  {
+    "name": "Inaros Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Sandman/InarosPrime"
+  },
+  {
+    "name": "Ivara",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Ranger/Ranger"
+  },
+  {
+    "name": "Ivara Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Ranger/IvaraPrime"
+  },
+  {
+    "name": "Jade",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Choir/Choir"
+  },
+  {
+    "name": "Khora",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Khora/Khora"
+  },
+  {
+    "name": "Khora Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Khora/KhoraPrime"
+  },
+  {
+    "name": "Koumei",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Koumei/Koumei"
+  },
+  {
+    "name": "Kullervo",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricus"
+  },
+  {
+    "name": "Lavos",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Alchemist/Alchemist"
+  },
+  {
+    "name": "Lavos Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Alchemist/LavosPrime"
+  },
+  {
+    "name": "Limbo",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Magician/Magician"
+  },
+  {
+    "name": "Limbo Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Magician/LimboPrime"
+  },
+  {
+    "name": "Loki",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Loki/Loki"
+  },
+  {
+    "name": "Loki Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Loki/LokiPrime"
+  },
+  {
+    "name": "Mag",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Mag/Mag"
+  },
+  {
+    "name": "Mag Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Mag/MagPrime"
+  },
+  {
+    "name": "Mesa",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Cowgirl/Cowgirl"
+  },
+  {
+    "name": "Mesa Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Cowgirl/MesaPrime"
+  },
+  {
+    "name": "Mirage",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Harlequin/Harlequin"
+  },
+  {
+    "name": "Mirage Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Harlequin/MiragePrime"
+  },
+  {
+    "name": "Nekros",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Necro/Necro"
+  },
+  {
+    "name": "Nekros Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Necro/NekrosPrime"
+  },
+  {
+    "name": "Nezha",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Nezha/Nezha"
+  },
+  {
+    "name": "Nezha Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Nezha/NezhaPrime"
+  },
+  {
+    "name": "Nidus",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Infestation/Infestation"
+  },
+  {
+    "name": "Nidus Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Infestation/InfestationPrime"
+  },
+  {
+    "name": "Nova",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/AntiMatter/Anti"
+  },
+  {
+    "name": "Nova Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/AntiMatter/NovaPrime"
+  },
+  {
+    "name": "Nyx",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Jade/Jade"
+  },
+  {
+    "name": "Nyx Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Jade/NyxPrime"
+  },
+  {
+    "name": "Oberon",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Paladin/Paladin"
+  },
+  {
+    "name": "Oberon Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Paladin/PaladinPrime"
+  },
+  {
+    "name": "Octavia",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Bard/Bard"
+  },
+  {
+    "name": "Octavia Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Bard/OctaviaPrime"
+  },
+  {
+    "name": "Protea",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Odalisk/Odalisk"
+  },
+  {
+    "name": "Protea Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Odalisk/ProteaPrime"
+  },
+  {
+    "name": "Qorvex",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/ConcreteFrame/ConcreteFrame"
+  },
+  {
+    "name": "Revenant",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Revenant/Revenant"
+  },
+  {
+    "name": "Revenant Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Revenant/RevenantPrime"
+  },
+  {
+    "name": "Rhino",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Rhino/Rhino"
+  },
+  {
+    "name": "Rhino Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Rhino/RhinoPrime"
+  },
+  {
+    "name": "Saryn",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Saryn/Saryn"
+  },
+  {
+    "name": "Saryn Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime"
+  },
+  {
+    "name": "Sevagoth",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Wraith/Wraith"
+  },
+  {
+    "name": "Sevagoth Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Wraith/SevagothPrime"
+  },
+  {
+    "name": "Styanax",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Hoplite/Hoplite"
+  },
+  {
+    "name": "Temple",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Temple/Temple"
+  },
+  {
+    "name": "Titania",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Fairy/Fairy"
+  },
+  {
+    "name": "Titania Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Fairy/TitaniaPrime"
+  },
+  {
+    "name": "Trinity",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Trinity/Trinity"
+  },
+  {
+    "name": "Trinity Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Trinity/TrinityPrime"
+  },
+  {
+    "name": "Valkyr",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Berserker/Berserker"
+  },
+  {
+    "name": "Valkyr Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Berserker/ValkyrPrime"
+  },
+  {
+    "name": "Vauban",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Trapper/Trapper"
+  },
+  {
+    "name": "Vauban Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Trapper/TrapperPrime"
+  },
+  {
+    "name": "Voidrig",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/EntratiMech/NechroTech"
+  },
+  {
+    "name": "Volt",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Volt/Volt"
+  },
+  {
+    "name": "Volt Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Volt/VoltPrime"
+  },
+  {
+    "name": "Voruna",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Werewolf/Werewolf"
+  },
+  {
+    "name": "Wisp",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Wisp/Wisp"
+  },
+  {
+    "name": "Wisp Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Wisp/WispPrime"
+  },
+  {
+    "name": "Wukong",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/MonkeyKing/MonkeyKing"
+  },
+  {
+    "name": "Wukong Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/MonkeyKing/WukongPrime"
+  },
+  {
+    "name": "Xaku",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/BrokenFrame/BrokenFrame"
+  },
+  {
+    "name": "Xaku Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/BrokenFrame/XakuPrime"
+  },
+  {
+    "name": "Yareli",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Yareli/Yareli"
+  },
+  {
+    "name": "Zephyr",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Tengu/Tengu"
+  },
+  {
+    "name": "Zephyr Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Tengu/ZephyrPrime"
+  }
+]

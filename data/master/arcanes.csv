@@ -1,0 +1,173 @@
+name,type,category,uniqueName
+Akimbo Slip Shot,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnSliding
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/ModularWeaponCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/OperatorAmpCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/OperatorCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeAbilitiesCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeArmorCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeCompanionCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeEnergyCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeHealthCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeMovementCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeResistanceCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeShieldsCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeSpecialCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeWeapDmgCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Types/Game/WarframeWeapStatsCosmeticEnhancer
+Arcane,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttackSub
+Arcane Acceleration,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunSpeedOnCrit
+Arcane Aegis,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/GolemArcaneShieldRegenOnDamage
+Arcane Agility,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnDamage
+Arcane Arachne,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneBonusDamageOnWallLatch
+Arcane Avenger,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/CritChanceOnDamage
+Arcane Awakening,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/PistolDamageOnReload
+Arcane Barrier,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/InstantShieldOnDamage
+Arcane Battery,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor
+Arcane Bellicose,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthForMaxHealth
+Arcane Blade Charger,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDmgOnRifleKill
+Arcane Blessing,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/IncreaseMaxHealthOnHealthPickup
+Arcane Bodyguard,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealCompanionOnSixMeleeKills
+Arcane Camisado,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttack
+Arcane Consequence,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneAimGlideOnHeadshot
+Arcane Crepuscular,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStrengthAndCritDamageWhenInvisible
+Arcane Defense,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/PunctureProcResist
+Arcane Deflection,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/SlashProcResist
+Arcane Detoxifier,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/PoisonProcResist
+Arcane Double Back,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime
+Arcane Energize,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup
+Arcane Eruption,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialKnockdownOnEnergyPickup
+Arcane Escapist,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/InvulnerabilityOnDeathOnMercyKill
+Arcane Fury,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneMeleeDamageOnCrit
+Arcane Fury,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageOnCrit
+Arcane Grace,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/HealthRegenOnDamage
+Arcane Guardian,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/ArmourOnDamage
+Arcane Healing,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadiationProcResist
+Arcane Hot Shot,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance
+Arcane Ice,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/FireProcResist
+Arcane Ice Storm,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze
+Arcane Impetus,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStatusProcsGiveAbilityStrengthAndEfficiency
+Arcane Intention,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/HealthWhileUsingChanneledAbilities
+Arcane Liquid,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/GasProcResist
+Arcane Momentum,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneSniperSpeedOnCrit
+Arcane Nullifier,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/MagneticProcResist
+Arcane Phantasm,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnParry
+Arcane Pistoleer,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnPistolHeadshot
+Arcane Power Ramp,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnCast
+Arcane Precision,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolDamageOnHeadshot
+Arcane Primary Charger,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDmgOnMeleeKill
+Arcane Protection,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/CorrosiveProcResist
+Arcane Pulse,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup
+Arcane Rage,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot
+Arcane Reaper,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill
+Arcane Resistance,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist
+Arcane Rise,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload
+Arcane Shield,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/ImpactProcResist
+Arcane Steadfast,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/NoCostCastChanceOnCast
+Arcane Strike,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeSpeedOnHit
+Arcane Survival,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/SlowerBleedOutOnPredeath
+Arcane Tanker,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnHeavyGunEquipped
+Arcane Temperance,Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/DamageReductionDuringRevive
+Arcane Tempo,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneShotgunSpeedOnCrit
+Arcane Trickery,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/InvisibilityOnFinisher
+Arcane Truculence,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadialViralAttackOnOverguardGain
+Arcane Ultimatum,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneArmorOnFinisher
+Arcane Universal Fallout,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityRadiationProcsCreateUniversalOrbsOnKill
+Arcane Velocity,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolSpeedOnCrit
+Arcane Victory,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot
+Arcane Warmth,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Defensive/FreezeProcResist
+Cascadia Accuracy,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnRollCritChanceOnHeadshot
+Cascadia Empowered,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnStatusProcBonusDamage
+Cascadia Flare,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnHeatProc
+Cascadia Overcharge,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnOvershieldCritChance
+Conjunction Voltage,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryReloadSpeedAndMultishotOnElectricProc
+Emergence Dissipate,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/EnergyOnGhostDissipate
+Emergence Renewed,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnEnergyDepletedRegenEnergy
+Emergence Savior,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnDeathInvulnerability
+Eternal Eradicate,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnOperatorAbilityIncreaseDamage
+Eternal Logistics,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnVoidSlingAmpAmmoEfficiency
+Eternal Onslaught,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnEnergyDepletedCritChance
+Exodia Brave,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/ChannelKillEnergyRate
+Exodia Contagion,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneProjectileOnJump
+Exodia Epidemic,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump
+Exodia Force,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusTriggerRadialDamage
+Exodia Hunt,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/GroundSlamPull
+Exodia Might,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/FinisherLifesteal
+Exodia Triumph,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusChannelingDamage
+Exodia Valor,Zaw Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritChannelingDamage
+Fractalized Reset,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/PrimaryOnAbilityReloadSpeed
+Longbow Sharpshot,Bow Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongbowDamageOnHeadshot
+Magus Accelerant,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast
+Magus Aggress,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/OperatorHeavyMeleeDamageOnTransference
+Magus Anomaly,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn
+Magus Cadence,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash
+Magus Cloud,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ImmunityFallDamageOnVoidDash
+Magus Destruct,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ProcResistOnBlast
+Magus Drive,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HoverboardSpeedOnTransferenceIn
+Magus Elevate,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn
+Magus Firewall,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/DamageReductionOnVoidMode
+Magus Glitch,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath
+Magus Husk,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ArmourOnOperatorMode
+Magus Lockdown,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/TetherMineOnDash
+Magus Melt,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatDamageOnDash
+Magus Nourish,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceOut
+Magus Overload,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/RobotStunOnBlast
+Magus Repair,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidMode
+Magus Replenish,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash
+Magus Revert,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ReverseOnDash
+Magus Vigor,Operator Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthOnOperatorMode
+Melee Afflictions,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock
+Melee Animosity,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyCritOnRegularMelee
+Melee Crescendo,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PermaComboOnFinisher
+Melee Doughty,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritDamageForPunctureStatus
+Melee Duplicate,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/ReplayLightCritHits
+Melee Exposure,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/CorrosiveMeleePerAbilityCast
+Melee Fortification,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill
+Melee Influence,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread
+Melee Retaliation,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields
+Melee Vortex,Melee Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PullEnemiesOnMeleeKill
+Molt Augmented,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PowerStrengthOnKill
+Molt Efficiency,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnShieldUptimePowerDuration
+Molt Reconstruct,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/HealAlliesOnEnergySpent
+Molt Vigor,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnOperatorAbilityPowerStrength
+Pax Bolt,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyEfficiencyOnHeadshot
+Pax Charge,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/BulletToBattery
+Pax Seeker,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SeekerProjOnHeadshotKill
+Pax Soar,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/EyeInTheSky
+Primary Blight,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryHeadshotCritMultOnHeadshot
+Primary Crux,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusAndAmmoEfficiencyOnWeakpointHit
+Primary Deadhead,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnNoMelee
+Primary Dexterity,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnMeleeKill
+Primary Exhilarate,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryEnergyRegenOnImpactProc
+Primary Frostbite,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryCritDmgAndMultishotOnColdProc
+Primary Merciless,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnKill
+Primary Obstruct,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryJamEnemyWeaponsOnMagneticProc
+Primary Plated Round,Primary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamagePerAmmoOnReload
+Residual Boils,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/BurningCystOnKill
+Residual Malodor,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/IceMistOnKill
+Residual Shock,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/LightningStrikeOnKill
+Residual Viremia,Kitgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/ToxicBloodOnKill
+Secondary Deadhead,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnNoMelee
+Secondary Dexterity,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnMeleeKill
+Secondary Encumber,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc
+Secondary Enervate,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritOnHit
+Secondary Fortifier,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal
+Secondary Kinship,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritChancePerBuff
+Secondary Merciless,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnKill
+Secondary Outburst,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/MultishotForCombo
+Secondary Shiver,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryExtraDamagePerFreezeStack
+Secondary Surge,Secondary Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy
+Shotgun Vendetta,Shotgun Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill
+Theorem Contagion,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/OrbsOnResidualContact
+Theorem Demulcent,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/WeaponDamageOnResidualContact
+Theorem Infection,Warframe Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact
+Virtuos Forge,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToHeatDamage
+Virtuos Fury,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedDamageOnStatusProc
+Virtuos Ghost,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/StatusChanceOnHeadshot
+Virtuos Null,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/OperatorAmmoRegenOnKill
+Virtuos Shadow,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/CriticalChanceOnHeadshot
+Virtuos Spike,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToPunctureDamage
+Virtuos Strike,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedCriticalDamageOnCriticalStrike
+Virtuos Surge,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToElectricDamage
+Virtuos Tempo,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/AttackSpeedOnKill
+Virtuos Trojan,Amp Arcane,Arcanes,/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToViralDamage

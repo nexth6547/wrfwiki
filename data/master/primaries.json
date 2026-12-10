@@ -1,0 +1,1106 @@
+[
+  {
+    "name": "Acceltra",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/SapientPrimary/SapientPrimaryWeapon"
+  },
+  {
+    "name": "Acceltra Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeAcceltra/PrimeAcceltraWeapon"
+  },
+  {
+    "name": "Aeolak",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnRifleErsatz/TnRifleErsatzWeapon"
+  },
+  {
+    "name": "Afentis",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnHopliteSpear/TnHopliteSpearGunWeapon"
+  },
+  {
+    "name": "Alternox",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/GyreRifle/GyreRifleWeapon"
+  },
+  {
+    "name": "Ambassador",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpArSniper/CrpArSniperRifle"
+  },
+  {
+    "name": "Amprex",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/ChainLightningGun/ChainLightningRifle"
+  },
+  {
+    "name": "Arca Plasmor",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShotgun/CrpShotgun"
+  },
+  {
+    "name": "Argonak",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/LaserAimRifle/LaserAimRifle"
+  },
+  {
+    "name": "Astilla",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnGlassShotgun/TnGlassShotgunGun"
+  },
+  {
+    "name": "Astilla Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeAstilla/AstillaPrimeWeapon"
+  },
+  {
+    "name": "Attica",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnoPrmryXbow/TnoPrmryXbowWeapon"
+  },
+  {
+    "name": "Ax-52",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Lasria/AK47/TC2024AK47Weapon"
+  },
+  {
+    "name": "Basmu",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Sentients/SentRifleNewWar/SentRifleNewWarGun"
+  },
+  {
+    "name": "Battacor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpSentExperimentRifle/CrpSentExperimentRifle"
+  },
+  {
+    "name": "Baza",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnSMG/TnSMGWeapon"
+  },
+  {
+    "name": "Baza Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeBaza/PrimeBazaGun"
+  },
+  {
+    "name": "Boar",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/FullAutoShotgun"
+  },
+  {
+    "name": "Boar Prime",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/PrimeBoar"
+  },
+  {
+    "name": "Boltor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BoltoRifle"
+  },
+  {
+    "name": "Boltor Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor"
+  },
+  {
+    "name": "Braton",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Rifle"
+  },
+  {
+    "name": "Braton Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrime"
+  },
+  {
+    "name": "Braton Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VIPRifle"
+  },
+  {
+    "name": "Bubonico",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon"
+  },
+  {
+    "name": "Burston",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BurstRifle"
+  },
+  {
+    "name": "Burston Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeBurston/PrimeBurston"
+  },
+  {
+    "name": "Buzlok",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnGorgSniperRifle/GrnGorgSniperRifle"
+  },
+  {
+    "name": "Carmine Penta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/CarminePenta"
+  },
+  {
+    "name": "Cedo",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnAlchemistShotgun/TnAlchemistShotgun"
+  },
+  {
+    "name": "Cedo Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeCedo/PrimeCedoWeapon"
+  },
+  {
+    "name": "Cernos",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/AntlerBow/AntlerBow"
+  },
+  {
+    "name": "Cernos Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/PrimeCernos/PrimeCernos"
+  },
+  {
+    "name": "Cinta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/DaxDuviriAsymetricalBow/DaxDuviriAsymmetricalLongBowPlayerWeapon"
+  },
+  {
+    "name": "Coda Bassocyst",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/1999InfShotgun/1999InfShotgunWeapon"
+  },
+  {
+    "name": "Coda Hema",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaHema"
+  },
+  {
+    "name": "Coda Sporothrix",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSporothrix"
+  },
+  {
+    "name": "Coda Synapse",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSynapse"
+  },
+  {
+    "name": "Convectrix",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpSplitLaser/CrpSplitLaser"
+  },
+  {
+    "name": "Corinth",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnHeavyShotgun/TnHeavyShotgunGun"
+  },
+  {
+    "name": "Corinth Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeCorinth/PrimeCorinth"
+  },
+  {
+    "name": "Daikyu",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/AsymetricalBow/AsymetricalBow"
+  },
+  {
+    "name": "Dera",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/EnergyRifle"
+  },
+  {
+    "name": "Dera Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/DeraVandal"
+  },
+  {
+    "name": "Dex Sybaris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/DexTheThird/DexTheThird"
+  },
+  {
+    "name": "Drakgoon",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerFlakCannon/FlakCannon"
+  },
+  {
+    "name": "Dread",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/StalkerBow"
+  },
+  {
+    "name": "Efv-5 Jupiter",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Lasria/LasGooAK/LasGooAKPlayerWeapon"
+  },
+  {
+    "name": "Evensong",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/TnChoirBow/TnChoirBow"
+  },
+  {
+    "name": "Exergis",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShapeBlast/CrpShapeBlastShotgun"
+  },
+  {
+    "name": "Felarx",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/LongGuns/PumpShotgun/ZarimanPumpShotgun"
+  },
+  {
+    "name": "Ferrox",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/Spears/Railgun/CorpusRailgun"
+  },
+  {
+    "name": "Flux Rifle",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/CrpLaserRifle"
+  },
+  {
+    "name": "Fulmin",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnWispRifle/TnWispRifle"
+  },
+  {
+    "name": "Fulmin Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeFulmin/PrimeFulmin"
+  },
+  {
+    "name": "Glaxion",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/CrpFreezeRayRifle"
+  },
+  {
+    "name": "Glaxion Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/Vandal/CrpFreezeRayVandalRifle"
+  },
+  {
+    "name": "Gorgon",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/HeavyRifle"
+  },
+  {
+    "name": "Gorgon Wraith",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/WraithGorgon/WraithGorgon"
+  },
+  {
+    "name": "Gotva Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnOrokinRifle/GrnOrokinRifleWeapon"
+  },
+  {
+    "name": "Grakata",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/GrnAssaultRifle"
+  },
+  {
+    "name": "Grinlok",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/GLARifle"
+  },
+  {
+    "name": "Harpak",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnHarpoonGun/GrnHarpoonGun"
+  },
+  {
+    "name": "Hek",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/QuadShotgun"
+  },
+  {
+    "name": "Hema",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfWFAccompanyingPri/InfestedBurstRifle"
+  },
+  {
+    "name": "Higasa",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon"
+  },
+  {
+    "name": "Hind",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/BurstRifle/GrnBurstRifle"
+  },
+  {
+    "name": "Ignis",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Chemical/FlameThrower"
+  },
+  {
+    "name": "Ignis Wraith",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Chemical/FlameThrowerWraith"
+  },
+  {
+    "name": "Javlok",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnFlameSpear/GrnFlameSpear"
+  },
+  {
+    "name": "Karak",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/GrineerM16Rifle"
+  },
+  {
+    "name": "Karak Wraith",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/KarakWraith"
+  },
+  {
+    "name": "Kohm",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnSpark/GrnSparkRifle"
+  },
+  {
+    "name": "Komorex",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpSentAmlgSniper/CrpSentAmlgSniper"
+  },
+  {
+    "name": "Kuva Bramma",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Bows/GrnBow/GrnBowWeapon"
+  },
+  {
+    "name": "Kuva Chakkhurr",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnKuvaLichRifle/GrnKuvaLichRifleWeapon"
+  },
+  {
+    "name": "Kuva Drakgoon",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Drakgoon/KuvaDrakgoon"
+  },
+  {
+    "name": "Kuva Hek",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hek/KuvaHekWeapon"
+  },
+  {
+    "name": "Kuva Hind",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hind/KuvaHind"
+  },
+  {
+    "name": "Kuva Karak",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Karak/KuvaKarak"
+  },
+  {
+    "name": "Kuva Kohm",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm"
+  },
+  {
+    "name": "Kuva Ogris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Ogris/KuvaOgris"
+  },
+  {
+    "name": "Kuva Quartakk",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Quartakk/KuvaQuartakk"
+  },
+  {
+    "name": "Kuva Sobek",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Sobek/KuvaSobek"
+  },
+  {
+    "name": "Kuva Tonkor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Tonkor/KuvaTonkor"
+  },
+  {
+    "name": "Kuva Zarr",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Zarr/KuvaZarr"
+  },
+  {
+    "name": "Lanka",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/Railgun"
+  },
+  {
+    "name": "Latron",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SemiAutoRifle"
+  },
+  {
+    "name": "Latron Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/LatronPrime"
+  },
+  {
+    "name": "Latron Wraith",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/WraithLatron/WraithLatron"
+  },
+  {
+    "name": "Lenz",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Bow/Longbow/CrpBow"
+  },
+  {
+    "name": "Miter",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSawbladeGun/SawBladeGun"
+  },
+  {
+    "name": "Mk1-Braton",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/StartingRifle"
+  },
+  {
+    "name": "Mk1-Paris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Paris"
+  },
+  {
+    "name": "Mk1-Strun",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Strun"
+  },
+  {
+    "name": "Mutalist Cernos",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos"
+  },
+  {
+    "name": "Mutalist Quanta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfCrpShockSwarm/InfCrpShockSwarmRifle"
+  },
+  {
+    "name": "Nagantaka",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/GarudaCrossbow/GarudaCrossbow"
+  },
+  {
+    "name": "Nagantaka Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeNagantaka/PrimeNagantakaWeapon"
+  },
+  {
+    "name": "Nataruk",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/Omicrus/OmicrusPlayerWep"
+  },
+  {
+    "name": "Ogris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Chemical/RocketLauncher"
+  },
+  {
+    "name": "Opticor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpBFG/CrpBFG"
+  },
+  {
+    "name": "Opticor Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpBFG/Vandal/VandalCrpBFG"
+  },
+  {
+    "name": "Panthera",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/Miter/TnoMiter"
+  },
+  {
+    "name": "Panthera Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimePanthera/PrimePanthera"
+  },
+  {
+    "name": "Paracyst",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/QuantaFullyInfested/InfQuantaRifle"
+  },
+  {
+    "name": "Paris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/HuntingBow"
+  },
+  {
+    "name": "Paris Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/PrimeHuntingBow"
+  },
+  {
+    "name": "Penta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/GrenadeLauncher"
+  },
+  {
+    "name": "Perigale",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnQuadSniper/TnQuadSniper"
+  },
+  {
+    "name": "Phage",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/Tentacluster/InfestedShotgun"
+  },
+  {
+    "name": "Phantasma",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/RevenantShotgun/RevenantShotgun"
+  },
+  {
+    "name": "Phantasma Prime",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimePhantasma/PhantasmaPrimeShotgun"
+  },
+  {
+    "name": "Phenmor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/LongGuns/SemiAutoRifle/ZarimanSemiAutoRifle"
+  },
+  {
+    "name": "Prisma Gorgon",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/VoidTraderGorgon/VTGorgon"
+  },
+  {
+    "name": "Prisma Grakata",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/VoidTrader/PrismaGrakata"
+  },
+  {
+    "name": "Prisma Grinlok",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/PrismaGrinlokWeapon"
+  },
+  {
+    "name": "Prisma Lenz",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Bow/Longbow/PrismaLenz/PrismaLenzWeapon"
+  },
+  {
+    "name": "Prisma Tetra",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/PrismaCorpusUMP"
+  },
+  {
+    "name": "Proboscis Cernos",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Bows/PrimeDerelictCernos/DerelictCernos"
+  },
+  {
+    "name": "Purgator 1",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Lasria/LasGrenadeLauncher/LasrianNoxPlayerWeapon"
+  },
+  {
+    "name": "Quanta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/CrpShockRifle"
+  },
+  {
+    "name": "Quanta Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/QuantaVandal"
+  },
+  {
+    "name": "Quartakk",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnFourBarrelRifle/GrnFourBarrelRifleWeapon"
+  },
+  {
+    "name": "Quellor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnRailjackRifle/RailjackRifleGun"
+  },
+  {
+    "name": "Rakta Cernos",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/RedVeil/Bows/RVCernos"
+  },
+  {
+    "name": "Rauta",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PaxDuviricusShotgun/PaxDuviricusShotgun"
+  },
+  {
+    "name": "Reconifex",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnBeltFedRifle/TnBeltFedRifleWeapon"
+  },
+  {
+    "name": "Rubico",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/FiveShotSniper/FiveShotSniper"
+  },
+  {
+    "name": "Rubico Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/RubicoPrime/RubicoPrimeWeapon"
+  },
+  {
+    "name": "Sancti Tigris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/NewLoka/LongGuns/NLTigris"
+  },
+  {
+    "name": "Scourge",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnPriestSpear/TnPriestSpearGun"
+  },
+  {
+    "name": "Scourge Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeScourge/PrimeScourgeWeapon"
+  },
+  {
+    "name": "Secura Penta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/PerrinSequence/LongGuns/PSPenta"
+  },
+  {
+    "name": "Shedu",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Sentients/Shedu/SheduHeavyWeapon"
+  },
+  {
+    "name": "Simulor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Cephalon/Primary/CephPrimary/CephPrimary"
+  },
+  {
+    "name": "Sirocco",
+    "type": "Pistol",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon"
+  },
+  {
+    "name": "Snipetron",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SniperRifle"
+  },
+  {
+    "name": "Snipetron Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VandalSniperRifle"
+  },
+  {
+    "name": "Sobek",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/DoubleBarrelShotgun"
+  },
+  {
+    "name": "Soma",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/TennoAR"
+  },
+  {
+    "name": "Soma Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle"
+  },
+  {
+    "name": "Sporothrix",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfSniperRifle/InfSniperRifle"
+  },
+  {
+    "name": "Stahlta",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpRubanRifle/CrpRubanRifle"
+  },
+  {
+    "name": "Steflos",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnoLotusPodShotgun/TnoLotusPodShotgun"
+  },
+  {
+    "name": "Stradavar",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TennoTommyGun/TennoTommyGunRifle"
+  },
+  {
+    "name": "Stradavar Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeStradavar/PrimeStradavarGun"
+  },
+  {
+    "name": "Strun",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/Shotgun"
+  },
+  {
+    "name": "Strun Prime",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeStrun/PrimeStrunWeapon"
+  },
+  {
+    "name": "Strun Wraith",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/ShotgunVandal"
+  },
+  {
+    "name": "Supra",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/CrpHeavyRifle"
+  },
+  {
+    "name": "Supra Vandal",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal"
+  },
+  {
+    "name": "Sybaris",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnoLeverAction/TnoLeverActionRifle"
+  },
+  {
+    "name": "Sybaris Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeSybaris/PrimeSybarisRifle"
+  },
+  {
+    "name": "Synapse",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfestedRifle"
+  },
+  {
+    "name": "Synoid Simulor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/LongGuns/CSSimulor"
+  },
+  {
+    "name": "Telos Boltor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/LongGuns/AHBoltor"
+  },
+  {
+    "name": "Tenet Arca Plasmor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEArcaPlasmor/CrpBEArcaPlasmor"
+  },
+  {
+    "name": "Tenet Envoy",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher"
+  },
+  {
+    "name": "Tenet Ferrox",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFerrox/CrpBEFerrox"
+  },
+  {
+    "name": "Tenet Flux Rifle",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFluxRifle/CrpBEFluxRifle"
+  },
+  {
+    "name": "Tenet Glaxion",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion"
+  },
+  {
+    "name": "Tenet Tetra",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBETetra/CrpBETetra"
+  },
+  {
+    "name": "Tenora",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnBardRifle/TnBardRifle"
+  },
+  {
+    "name": "Tenora Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTenora/TenoraPrimeWeapon"
+  },
+  {
+    "name": "Tetra",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/CorpusUMP"
+  },
+  {
+    "name": "Tiberon",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/DrakeRifle/DrakeRifle"
+  },
+  {
+    "name": "Tiberon Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTiberon/PrimeTiberonRifle"
+  },
+  {
+    "name": "Tigris",
+    "type": "Shotgun",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun"
+  },
+  {
+    "name": "Tigris Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTigris/PrimeTigris"
+  },
+  {
+    "name": "Tonkor",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnGrenadeLauncher/GrnGrenadeLauncher"
+  },
+  {
+    "name": "Torid",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Bio/BioWeapon"
+  },
+  {
+    "name": "Trumna",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle"
+  },
+  {
+    "name": "Trumna Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTrumna/PrimeTrumnaWeapon"
+  },
+  {
+    "name": "Vaykor Hek",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/SteelMeridian/LongGuns/SMHek"
+  },
+  {
+    "name": "Vectis",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Rifle/TennoSniperRifle"
+  },
+  {
+    "name": "Vectis Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle"
+  },
+  {
+    "name": "Veldt",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun"
+  },
+  {
+    "name": "Vulkar",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle"
+  },
+  {
+    "name": "Vulkar Wraith",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/VulkarWraith"
+  },
+  {
+    "name": "Zarr",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonWeapon"
+  },
+  {
+    "name": "Zenith",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle"
+  },
+  {
+    "name": "Zhuge",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/RepeatingCrossbow/RepeatingCrossbow"
+  },
+  {
+    "name": "Zhuge Prime",
+    "type": "Rifle",
+    "category": "Primary",
+    "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow"
+  }
+]

@@ -1,0 +1,866 @@
+[
+  {
+    "name": "Acrid",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Bio/AcidDartPistol"
+  },
+  {
+    "name": "Aegrit",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/ThrowingWeapons/GrnVorStickyBomb/GrnVorStickyBomb"
+  },
+  {
+    "name": "Afuris",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkimboAutoPistols"
+  },
+  {
+    "name": "Afuris Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeAfuris/PrimeAFurisWeapon"
+  },
+  {
+    "name": "Akarius",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/SapientPistol/SapientPistol"
+  },
+  {
+    "name": "Akarius Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeAkarius/PrimeAkariusWeapon"
+  },
+  {
+    "name": "Akbolto",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkimboBolto"
+  },
+  {
+    "name": "Akbolto Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeAkbolto/PrimeAkBoltoWeapon"
+  },
+  {
+    "name": "Akbronco",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkimboShotGun"
+  },
+  {
+    "name": "Akbronco Prime",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/PrimeAkimboShotGun"
+  },
+  {
+    "name": "Akjagara",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TigrisRedeemerSetPistol/TnoBladedPistols"
+  },
+  {
+    "name": "Akjagara Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeAkjagara/AkJagaraPrime"
+  },
+  {
+    "name": "Aklato",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkimboPistol"
+  },
+  {
+    "name": "Aklex",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkLexPistols"
+  },
+  {
+    "name": "Aklex Prime",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkLexPrimePistols"
+  },
+  {
+    "name": "Akmagnus",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/DualMagnus"
+  },
+  {
+    "name": "Akmagnus Prime",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/DualMagnusPrime"
+  },
+  {
+    "name": "Aksomati",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/SomaSidearm/AkimboSomaPistols"
+  },
+  {
+    "name": "Aksomati Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeAksomati/PrimeAksomati"
+  },
+  {
+    "name": "Akstiletto",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TennoUzi/TennoUzi"
+  },
+  {
+    "name": "Akstiletto Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeAkstiletto/PrimeAkstiletto"
+  },
+  {
+    "name": "Akvasto",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/DualVastos"
+  },
+  {
+    "name": "Akvasto Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeVasto/AkPrimeVasto/AkPrimeVastoPistol"
+  },
+  {
+    "name": "Akzani",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/HarlequinGun/HarlequinPistols"
+  },
+  {
+    "name": "Angstrum",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpHandRL/CorpusHandRocketLauncher"
+  },
+  {
+    "name": "Arca Scisco",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/SniperPistol/CrpScopeGun"
+  },
+  {
+    "name": "Athodai",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnJetTurbine/TnJetTurbinePistolWeapon"
+  },
+  {
+    "name": "Atomos",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/HeatGun/GrnHeatGun"
+  },
+  {
+    "name": "Azima",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/SundialGun/SundialPistol"
+  },
+  {
+    "name": "Ballistica",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/AutomaticHandCrossbow/AutoCrossBow"
+  },
+  {
+    "name": "Ballistica Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeBallistica/PrimeBallistica"
+  },
+  {
+    "name": "Bolto",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/CrossBow"
+  },
+  {
+    "name": "Brakk",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrineerHandShotgun/GrineerHandCannon"
+  },
+  {
+    "name": "Bronco",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/HandShotGun"
+  },
+  {
+    "name": "Bronco Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/BroncoPrime"
+  },
+  {
+    "name": "Cantare",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/TnChoirframeKunai/TnChoirframeKunai"
+  },
+  {
+    "name": "Castanas",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/StickyBomb/StickyBombs"
+  },
+  {
+    "name": "Catabolyst",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/Pistols/InfBeamPistol/InfBeamPistol"
+  },
+  {
+    "name": "Cestra",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/CorpusMinigun"
+  },
+  {
+    "name": "Coda Catabolyst",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaCatabolyst"
+  },
+  {
+    "name": "Coda Pox",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaPox"
+  },
+  {
+    "name": "Coda Tysis",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaTysis"
+  },
+  {
+    "name": "Cyanex",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpSentAmalgPistol/CrpSentAmalgPistol"
+  },
+  {
+    "name": "Cycron",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpChargeGun/CrpChargeGun"
+  },
+  {
+    "name": "Despair",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/StalkerKunai"
+  },
+  {
+    "name": "Detron",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CorpusHandShotgun/CorpusHandCannon"
+  },
+  {
+    "name": "Dex Furis",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/DexFuris/DexFuris"
+  },
+  {
+    "name": "Dual Cestra",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/DualCorpusMinigun"
+  },
+  {
+    "name": "Dual Coda Torxica",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Pistols/1999InfSporePistol/1999InfSporePistolWeapon"
+  },
+  {
+    "name": "Dual Toxocyst",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/Pistols/InfVomitGun/InfVomitGunWep"
+  },
+  {
+    "name": "Efv-8 Mars",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Lasria/LasGooPistol/LasGooPistolPlayerWeapon"
+  },
+  {
+    "name": "Embolist",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/Pistols/InfestedPistol"
+  },
+  {
+    "name": "Epitaph",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon"
+  },
+  {
+    "name": "Epitaph Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon"
+  },
+  {
+    "name": "Euphona Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/AllNew1hSG/AllNew1hSG"
+  },
+  {
+    "name": "Furis",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/AutoPistol"
+  },
+  {
+    "name": "Fusilai",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/GlassKunai/GlassKunaiWeapon"
+  },
+  {
+    "name": "Gammacor",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSDroidArray"
+  },
+  {
+    "name": "Grimoire",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Grimoire/TnDoppelgangerGrimoire"
+  },
+  {
+    "name": "Grimoire",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Grimoire/TnGrimoire"
+  },
+  {
+    "name": "Hikou",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/TennoStars"
+  },
+  {
+    "name": "Hikou Prime",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/PrimeThrowingStar/PrimeHikou"
+  },
+  {
+    "name": "Hystrix",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/QuillDartgun/QuillDartGunWeapon"
+  },
+  {
+    "name": "Hystrix Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeHystrix/PrimeHystrixWeapon"
+  },
+  {
+    "name": "Knell",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnPriestPistolScope/TnPriestPistolWeapon"
+  },
+  {
+    "name": "Knell Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeKnell/PrimeKnellWeapon"
+  },
+  {
+    "name": "Kohmak",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrnKohmPistol/GrnKohmPistol"
+  },
+  {
+    "name": "Kompressa",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnYareliPistol/TnYareliPistolWeapon"
+  },
+  {
+    "name": "Kraken",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/GrineerPistol/GrnHeavyPistol"
+  },
+  {
+    "name": "Kulstar",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrnTorpedoPistol/GrnTorpedoPistol"
+  },
+  {
+    "name": "Kunai",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/Kunai"
+  },
+  {
+    "name": "Kuva Brakk",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Brakk/KuvaBrakk"
+  },
+  {
+    "name": "Kuva Kraken",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Kraken/KuvaKraken"
+  },
+  {
+    "name": "Kuva Nukor",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Nukor/KuvaNukor"
+  },
+  {
+    "name": "Kuva Seer",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Seer/KuvaSeer"
+  },
+  {
+    "name": "Kuva Twin Stubbas",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Stubba/KuvaStubba"
+  },
+  {
+    "name": "Laetum",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Pistols/HeavyPistol/ZarimanHeavyPistol"
+  },
+  {
+    "name": "Lato",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/Pistol"
+  },
+  {
+    "name": "Lato Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/LatoPrime"
+  },
+  {
+    "name": "Lato Vandal",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/LatoVandal"
+  },
+  {
+    "name": "Lex",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/HeavyPistol"
+  },
+  {
+    "name": "Lex Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeLex/PrimeLex"
+  },
+  {
+    "name": "Magnus",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/Magnum/Magnum"
+  },
+  {
+    "name": "Magnus Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeMagnus/PrimeMagnusWeapon"
+  },
+  {
+    "name": "Mara Detron",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/VoidTrader/VTDetron"
+  },
+  {
+    "name": "Marelok",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrineerLeverActionPistol/GLAPistol"
+  },
+  {
+    "name": "Mk1-Furis",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Furis"
+  },
+  {
+    "name": "Mk1-Kunai",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Kunai"
+  },
+  {
+    "name": "Nukor",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrineerMicrowavegun/GrnMicrowavePistol"
+  },
+  {
+    "name": "Ocucor",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpSentExperimentPistol/CrpSentExperimentPistol"
+  },
+  {
+    "name": "Onos",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Thanotech/EntratiWristGun/EntratiWristGunWeapon"
+  },
+  {
+    "name": "Pandero",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnBardPistol/TnBardPistolGun"
+  },
+  {
+    "name": "Pandero Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimePandero/PanderoPrimeWeapon"
+  },
+  {
+    "name": "Plinx",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpSonificBlastor/CrpBlastorWeapon"
+  },
+  {
+    "name": "Pox",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/Pistols/InfProximityStars/InfProximityStars"
+  },
+  {
+    "name": "Prisma Angstrum",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpHandRL/PrismaAngstrum"
+  },
+  {
+    "name": "Prisma Twin Gremlins",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrineerBulbousSMG/Prisma/PrismaTwinGremlinsWeapon"
+  },
+  {
+    "name": "Pyrana",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/SawnOffShotgun/TennoHandShotgun"
+  },
+  {
+    "name": "Pyrana Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimePyrana/PrimePyranaPistol"
+  },
+  {
+    "name": "Quatz",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrnAmphisPistol/GrnAmphisPistol"
+  },
+  {
+    "name": "Rakta Ballistica",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/RedVeil/Pistols/RVBallistica"
+  },
+  {
+    "name": "Riot-848",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/1999EntHybridPistolWeapon/1999EntHybridPistolWeapon"
+  },
+  {
+    "name": "Sancti Castanas",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/NewLoka/Pistols/NLCastanas"
+  },
+  {
+    "name": "Secura Dual Cestra",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/PerrinSequence/Pistols/PSDualCestra"
+  },
+  {
+    "name": "Seer",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/GrineerPistol/GrnScopedPistolPlayer"
+  },
+  {
+    "name": "Sepulcrum",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Thanotech/ThanoPistol/ThanotechPistol"
+  },
+  {
+    "name": "Sicarus",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/BurstPistol"
+  },
+  {
+    "name": "Sicarus Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeSicarus/PrimeSicarusPistol"
+  },
+  {
+    "name": "Sonicor",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpAirPistol/CrpAirPistolArray"
+  },
+  {
+    "name": "Spectra",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/CrpLaserPistol"
+  },
+  {
+    "name": "Spectra Vandal",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CorpusModularPistol/Vandal/CrpLaserPistolVandal"
+  },
+  {
+    "name": "Spira",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/LiDagger/LiDagger"
+  },
+  {
+    "name": "Spira Prime",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/PrimeLiDagger/PrimeLiDagger"
+  },
+  {
+    "name": "Staticor",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpElectroMag/CrpElectroMag"
+  },
+  {
+    "name": "Stubba",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrnUzi/GrnUziWeapon"
+  },
+  {
+    "name": "Stug",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrineerCrossbow/GrineerGooGun"
+  },
+  {
+    "name": "Synoid Gammacor",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSSynoidGammacor"
+  },
+  {
+    "name": "Talons",
+    "type": "Throwing",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/ThrowingWeapons/U18ThrowingKnives/U18throwingknives"
+  },
+  {
+    "name": "Telos Akbolto",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Pistols/AHAkbolto"
+  },
+  {
+    "name": "Tenet Cycron",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBECycron/CrpBECycron"
+  },
+  {
+    "name": "Tenet Detron",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEDetron/CrpBEDetron"
+  },
+  {
+    "name": "Tenet Diplos",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpBriefcaseAkimbo/CrpBriefcaseAkimboPistol"
+  },
+  {
+    "name": "Tenet Plinx",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEPlinx/CrpBEPlinxWeapon"
+  },
+  {
+    "name": "Tenet Spirex",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Corpus/Pistols/CrpIgniterPistol/CrpIgniterPistol"
+  },
+  {
+    "name": "Twin Grakatas",
+    "type": "Rifle",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/TwinGrakatas"
+  },
+  {
+    "name": "Twin Gremlins",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/GrineerPistol/GrineerAkimboPistol"
+  },
+  {
+    "name": "Twin Kohmak",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrnDWUniques/GrnTwinKohmaks"
+  },
+  {
+    "name": "Twin Rogga",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/GrnQueenGuardDualPistol/GrnQueenGuardDualPistols"
+  },
+  {
+    "name": "Twin Vipers",
+    "type": "Dual Pistols",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Akimbo/AkimboViperPistols"
+  },
+  {
+    "name": "Twin Vipers Wraith",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/WraithTwinVipers/WraithTwinVipers"
+  },
+  {
+    "name": "Tysis",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/Pistols/InfestedDartPistol/InfestedDartPistol"
+  },
+  {
+    "name": "Vasto",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistol/RevolverPistol"
+  },
+  {
+    "name": "Vasto Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeVasto/PrimeVastoPistol"
+  },
+  {
+    "name": "Vaykor Marelok",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Syndicates/SteelMeridian/Pistols/SMMarelok"
+  },
+  {
+    "name": "Velox",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnOdaliskSmg/TnOdaliskSmgPistol"
+  },
+  {
+    "name": "Velox Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeVelox/PrimeVeloxPistol"
+  },
+  {
+    "name": "Vesper 77",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Lasria/LasSilencedPistol/LasSilencedPistolWeapon"
+  },
+  {
+    "name": "Viper",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol"
+  },
+  {
+    "name": "Viper Wraith",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Grineer/Pistols/WraithSingleViper/WraithSingleViper"
+  },
+  {
+    "name": "Zakti",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/TnGuandoPistol/TnGuandoPistolGun"
+  },
+  {
+    "name": "Zakti Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeZakti/PrimeZaktiPistol"
+  },
+  {
+    "name": "Zylok",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol"
+  },
+  {
+    "name": "Zylok Prime",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Tenno/Pistols/PrimeZylok/ZylokPrimePistol"
+  },
+  {
+    "name": "Zymos",
+    "type": "Pistol",
+    "category": "Secondary",
+    "uniqueName": "/Lotus/Weapons/Infested/Pistols/InfUzi/InfUziWeapon"
+  }
+]

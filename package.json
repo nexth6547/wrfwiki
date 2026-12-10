@@ -1,0 +1,25 @@
+{
+  "name": "wrfwiki",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "generate:masters": "node scripts/generate-master-lists.js",
+    "test": "npm run generate:masters"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nexth6547/wrfwiki.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nexth6547/wrfwiki/issues"
+  },
+  "homepage": "https://github.com/nexth6547/wrfwiki#readme",
+  "dependencies": {
+    "warframe-items": "^1.1269.87"
+  }
+}

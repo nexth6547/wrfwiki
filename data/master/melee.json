@@ -1,0 +1,1274 @@
+[
+  {
+    "name": "Ack & Brunt",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerTylAxeAndBoar/RegorAxeShield"
+  },
+  {
+    "name": "Amanata",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon"
+  },
+  {
+    "name": "Amphis",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/GrnStaff"
+  },
+  {
+    "name": "Anku",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/ParisScythe/ParisScythe"
+  },
+  {
+    "name": "Ankyros",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/Gauntlet"
+  },
+  {
+    "name": "Ankyros Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/PrimeAnkyros/PrimeAnkyros"
+  },
+  {
+    "name": "Arca Titron",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Hammer/CorpusHammerWeapon"
+  },
+  {
+    "name": "Argo & Vel",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/DaxDuviriMaceShieldWeapon"
+  },
+  {
+    "name": "Arum Spinosa",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfWarfan/InfWarfanWeapon"
+  },
+  {
+    "name": "Atterax",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerWhip/GrineerWhip"
+  },
+  {
+    "name": "Azothane",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriTwoHandedKatana/DaxDuviriTwoHandedKatanaWeapon"
+  },
+  {
+    "name": "Bo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/Staff"
+  },
+  {
+    "name": "Bo Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/PrimeBo/PrimeBoWeapon"
+  },
+  {
+    "name": "Boltace",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/Boltonfa/Boltonfa"
+  },
+  {
+    "name": "Broken Scepter",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnQueenSceptre/GrnQueenSceptreWeapon"
+  },
+  {
+    "name": "Broken War",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoSmallSword"
+  },
+  {
+    "name": "Cadus",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff"
+  },
+  {
+    "name": "Cassowar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/TnHalberdPolearm/TnHalberdPolearmWeapon"
+  },
+  {
+    "name": "Caustacyst",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfEmbolistScythe/InfestedScythe"
+  },
+  {
+    "name": "Ceramic Dagger",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/CeramicDagger"
+  },
+  {
+    "name": "Cerata",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Glaives/PunctureGlaive/PunctureGlaiveWeapon"
+  },
+  {
+    "name": "Ceti Lacera",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/OperationsLacera"
+  },
+  {
+    "name": "Cobra & Crane",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PacifistShieldAndSword/PacifistShieldSword"
+  },
+  {
+    "name": "Cobra & Crane Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PrimeCobraAndCrane/PrimeCobraAndCraneWeapon"
+  },
+  {
+    "name": "Coda Caustacyst",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst"
+  },
+  {
+    "name": "Coda Hirudo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaHirudo"
+  },
+  {
+    "name": "Coda Mire",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaMire"
+  },
+  {
+    "name": "Coda Motovore",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon"
+  },
+  {
+    "name": "Coda Pathocyst",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaPathocyst/CodaPathocyst"
+  },
+  {
+    "name": "Corufell",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Archwing/Melee/ExaltedArchScythe/ExaltedAWScytheWeapon"
+  },
+  {
+    "name": "Cronus",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/CronusSword/CronusLongSword"
+  },
+  {
+    "name": "Dakra Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/CronusSword/PrimeCronusLongSword"
+  },
+  {
+    "name": "Dark Dagger",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/DarkDagger"
+  },
+  {
+    "name": "Dark Split-Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkSwordDaggerHybridWeapon"
+  },
+  {
+    "name": "Dark Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkLongSword"
+  },
+  {
+    "name": "Destreza",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnoRapier/TnoRapier"
+  },
+  {
+    "name": "Destreza Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PRapier/DestrezaPrime"
+  },
+  {
+    "name": "Dex Dakra",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DexTheSecond/DexTheSecond"
+  },
+  {
+    "name": "Dex Nikana",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Dex2023Nikana/Dex2023Nikana"
+  },
+  {
+    "name": "Dorrclave",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnDagathBladeWhip/TnDagathBladeWhip"
+  },
+  {
+    "name": "Dragon Nikana",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/LowKatana"
+  },
+  {
+    "name": "Dual Cleavers",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/DualCleaverWeapon"
+  },
+  {
+    "name": "Dual Ether",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualEtherSword"
+  },
+  {
+    "name": "Dual Heat Swords",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualHeatSwords"
+  },
+  {
+    "name": "Dual Ichor",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/DualInfestedAxesWeapon"
+  },
+  {
+    "name": "Dual Kamas",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualKamas/DualKamas"
+  },
+  {
+    "name": "Dual Kamas Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeDualKamas/PrimeDualKamas"
+  },
+  {
+    "name": "Dual Keres",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/QuillSword/QuillDualSwords"
+  },
+  {
+    "name": "Dual Keres Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeDualKeres/PrimeDualKeresWeapon"
+  },
+  {
+    "name": "Dual Raza",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Soma/SomaDualKamas"
+  },
+  {
+    "name": "Dual Skana",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword"
+  },
+  {
+    "name": "Dual Viciss",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon"
+  },
+  {
+    "name": "Dual Zoren",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/DualAxeWeapon"
+  },
+  {
+    "name": "Dual Zoren Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeZoren/PrimeZorenAxeWeapon"
+  },
+  {
+    "name": "Edun",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/DaxDuviriPolearm/DaxDuviriPolearmWeapon"
+  },
+  {
+    "name": "Ekhein",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Thanotech/EntSphereHammer/EntSphereHammer"
+  },
+  {
+    "name": "Endura",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/ThreeLeaf/ThreeLeaf"
+  },
+  {
+    "name": "Ether Daggers",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualEtherDagger"
+  },
+  {
+    "name": "Ether Reaper",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/EtherScytheWeapon"
+  },
+  {
+    "name": "Ether Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/EtherSword"
+  },
+  {
+    "name": "Falcor",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGlaive/CrpGlaive"
+  },
+  {
+    "name": "Fang",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualDagger"
+  },
+  {
+    "name": "Fang Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/FangPrimeDagger"
+  },
+  {
+    "name": "Fragor",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/HammerWeapon"
+  },
+  {
+    "name": "Fragor Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor"
+  },
+  {
+    "name": "Furax",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Fist/Fist"
+  },
+  {
+    "name": "Furax Wraith",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith"
+  },
+  {
+    "name": "Galatine",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/GreatSword/TennoGreatSword"
+  },
+  {
+    "name": "Galatine Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGalatine/PrimeGalatine"
+  },
+  {
+    "name": "Galvacord",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Whips/CrpShockGrip/CrpShockGripWhipWeapon"
+  },
+  {
+    "name": "Gazal Machete",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PersianMachete/DjinnMachete"
+  },
+  {
+    "name": "Ghoulsaw",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnGhoulSaw/GrnGhoulSawPlayer"
+  },
+  {
+    "name": "Glaive",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/LightGlaive/LightGlaiveWeapon"
+  },
+  {
+    "name": "Glaive Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/PrimeGlaive/PrimeGlaiveWeapon"
+  },
+  {
+    "name": "Gram",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/GreatSword/GreatSword"
+  },
+  {
+    "name": "Gram Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGram/PrimeGram"
+  },
+  {
+    "name": "Guandao",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/TnGuandaoPolearm/TnGuandaoPolearmWeapon"
+  },
+  {
+    "name": "Guandao Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PrimeGuandao/PrimeGuandaoWeapon"
+  },
+  {
+    "name": "Gunsen",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/WarfanWeapon"
+  },
+  {
+    "name": "Gunsen Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeGunsen/PrimeGunsenWeapon"
+  },
+  {
+    "name": "Halikar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/GrnBoomerang"
+  },
+  {
+    "name": "Halikar Wraith",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/HalikarWraithWeapon"
+  },
+  {
+    "name": "Harmony",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/TnChoirScythe/TnChoirScythe"
+  },
+  {
+    "name": "Hate",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/StalkerScytheWeapon"
+  },
+  {
+    "name": "Heat Dagger",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/Dagger"
+  },
+  {
+    "name": "Heat Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/HeatSword/HeatLongSword"
+  },
+  {
+    "name": "Heliocor",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Cephalon/Melee/Hammer/CephHammerWeapon"
+  },
+  {
+    "name": "Hespar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/HeavyScythe/DuviriScythe/DuviriHeavyScytheWeapon"
+  },
+  {
+    "name": "Hirudo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogake"
+  },
+  {
+    "name": "Innodem",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon"
+  },
+  {
+    "name": "Jat Kittag",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerJetPoweredPolearm/GrineerJetPolearm"
+  },
+  {
+    "name": "Jat Kusar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnKusarigama/GrnKusarigamaWeapon"
+  },
+  {
+    "name": "Jaw Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/JawSword/JawLongSword"
+  },
+  {
+    "name": "Kama",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualKamas/SingleKama"
+  },
+  {
+    "name": "Karyst",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KrisDagger/KrisDagger"
+  },
+  {
+    "name": "Karyst Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKaryst/PrimeKrisDagger"
+  },
+  {
+    "name": "Keratinos",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfTransformClaw/InfTransformClawsWeapon"
+  },
+  {
+    "name": "Kesheg",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerHalberd/GrnHalberd"
+  },
+  {
+    "name": "Kestrel",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/Boomerang/BoomerangWeapon"
+  },
+  {
+    "name": "Kogake",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/BrassKnuckles/BrassKnuckles"
+  },
+  {
+    "name": "Kogake Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeKogake/KogakePrimeKnuckles"
+  },
+  {
+    "name": "Korrudo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnSparring/GrnSpiderSparring/GrnSpiderSparring"
+  },
+  {
+    "name": "Korumm",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Archon/Melee/Trident/ArchonTridentPlayerWep"
+  },
+  {
+    "name": "Kreska",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpVenusHatchet/CrpVenusHatchet"
+  },
+  {
+    "name": "Krohkur",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/GrnEgyptSwdWeapon"
+  },
+  {
+    "name": "Kronen",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinner/TennoTonfa"
+  },
+  {
+    "name": "Kronen Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinnerPrime/TonfaContestWinnerPrimeWeapon"
+  },
+  {
+    "name": "Kuva Shildeg",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnKuvaLichScythe/GrnKuvaLichScytheWeapon"
+  },
+  {
+    "name": "Lacera",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/StalkerMios"
+  },
+  {
+    "name": "Lecta",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Whip/CorpusWhipWeapon"
+  },
+  {
+    "name": "Lesion",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/TipedoStaff/InfTipedoStaff"
+  },
+  {
+    "name": "Machete",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/Machete"
+  },
+  {
+    "name": "Machete Wraith",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/WraithMacheteWeapon"
+  },
+  {
+    "name": "Magistar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Maces/PaladinMace/PaladinMaceWeapon"
+  },
+  {
+    "name": "Masseter",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnChiselKanabo/TnChiselKanabo"
+  },
+  {
+    "name": "Masseter Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeMasseter/PrimeMasseter"
+  },
+  {
+    "name": "Mios",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Swords/Mios/Mios"
+  },
+  {
+    "name": "Mire",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Swords/Mire/MireSword"
+  },
+  {
+    "name": "Mk1-Bo",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Bo"
+  },
+  {
+    "name": "Mk1-Furax",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Furax"
+  },
+  {
+    "name": "Nami Skyla",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/CutlassPoignardSwords"
+  },
+  {
+    "name": "Nami Skyla Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeNamiSkyla/PrimeNamiSkyla"
+  },
+  {
+    "name": "Nami Solo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/TennoCutlass"
+  },
+  {
+    "name": "Nepheri",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Archon/Melee/DualDaggers/ArchonDualDaggersPlayerWep"
+  },
+  {
+    "name": "Nikana",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana"
+  },
+  {
+    "name": "Nikana Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana"
+  },
+  {
+    "name": "Ninkondi",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Nunchaku/Nunchaku/Nunchaku"
+  },
+  {
+    "name": "Ninkondi Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeNinkondi/PrimeNikondi"
+  },
+  {
+    "name": "Obex",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/KickAndPunch/KickPunchWeapon"
+  },
+  {
+    "name": "Ohma",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpTonfa"
+  },
+  {
+    "name": "Okina",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TennoSai/TennoSais"
+  },
+  {
+    "name": "Okina Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeOkina/PrimeOkina"
+  },
+  {
+    "name": "Orthos",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PolearmWeapon"
+  },
+  {
+    "name": "Orthos Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PrimePolearmWeapon"
+  },
+  {
+    "name": "Orvius",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/TeshinGlaive/TnTeshinGlaiveWep"
+  },
+  {
+    "name": "Pangolin Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimePangolinSword/PrimePangolinSword"
+  },
+  {
+    "name": "Pangolin Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PangolinSword/PangolinLongSword"
+  },
+  {
+    "name": "Paracesis",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon"
+  },
+  {
+    "name": "Pathocyst",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfBoomerang/InfBoomerangWeapon"
+  },
+  {
+    "name": "Pennant",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnRailjackGreatKatana/TnRailJackGreatKatanaWeapon"
+  },
+  {
+    "name": "Plasma Sword",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PlasmaSword/PlasmaLongSword"
+  },
+  {
+    "name": "Praedos",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon"
+  },
+  {
+    "name": "Prisma Dual Cleavers",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaDualCleavers"
+  },
+  {
+    "name": "Prisma Machete",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaMachete"
+  },
+  {
+    "name": "Prisma Obex",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/KickAndPunch/PrismaObex"
+  },
+  {
+    "name": "Prisma Ohma",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpPrismaTonfa"
+  },
+  {
+    "name": "Prisma Skana",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/VoidTrader/PrismaSkana"
+  },
+  {
+    "name": "Prova",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/ElectroProd"
+  },
+  {
+    "name": "Prova Vandal",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/VandalElectroProd"
+  },
+  {
+    "name": "Pulmonars",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Nunchaku/InfNunchuck/InfNunchuck"
+  },
+  {
+    "name": "Pupacyst",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Staff/InfStaff/InfStaff"
+  },
+  {
+    "name": "Quassus",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnBrokenFrameWarfan/TnBrokenFrameWarfanWeapon"
+  },
+  {
+    "name": "Quassus Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeQuassus/PrimeQuassusWeapon"
+  },
+  {
+    "name": "Rakta Dark Dagger",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Syndicates/RedVeil/Melee/RVDarkDagger"
+  },
+  {
+    "name": "Reaper Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/ReaperWeapon"
+  },
+  {
+    "name": "Redeemer",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/TnoGunblade"
+  },
+  {
+    "name": "Redeemer Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/RedeemerPrime/RedeemerPrimeWep"
+  },
+  {
+    "name": "Ripkas",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerClaws/GrnClaws"
+  },
+  {
+    "name": "Rumblejack",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep"
+  },
+  {
+    "name": "Ruvox",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon"
+  },
+  {
+    "name": "Sampotes",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxDuviriHammer/DaxDuviriHammerWeapon"
+  },
+  {
+    "name": "Sancti Magistar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Syndicates/NewLoka/Melee/NLMagistar"
+  },
+  {
+    "name": "Sarofang",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/WolfFrameAxeWeapon"
+  },
+  {
+    "name": "Sarpa",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/GunbladeAutomatic/TnoGunbladeAutomatic"
+  },
+  {
+    "name": "Scindo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/AxeWeapon"
+  },
+  {
+    "name": "Scindo Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeScindo/PrimeScindoWeapon"
+  },
+  {
+    "name": "Scoliac",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Whip/InfestedWhip/InfestedWhipWeapon"
+  },
+  {
+    "name": "Secura Lecta",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Syndicates/PerrinSequence/Melee/PSLecta"
+  },
+  {
+    "name": "Serro",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Polearm/CorpusPolearm01/CorpusPolearmWeapon"
+  },
+  {
+    "name": "Shaku",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Nunchaku/TnoNunchaku/TnoNunchaku"
+  },
+  {
+    "name": "Sheev",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerCombatKnife/GrineerCombatKnife"
+  },
+  {
+    "name": "Sibear",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/IceHammer/IceHammer"
+  },
+  {
+    "name": "Sigma & Octantis",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword"
+  },
+  {
+    "name": "Silva & Aegis",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/MeleeContestWinnerOne/TennoSwordShield"
+  },
+  {
+    "name": "Silva & Aegis Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeSilvaAegis/PrimeSilvaAegis"
+  },
+  {
+    "name": "Skana",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/LongSword"
+  },
+  {
+    "name": "Skana Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/SkanaPrime"
+  },
+  {
+    "name": "Skiajati",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/UmbraKatana/UmbraKatana"
+  },
+  {
+    "name": "Slaytra",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnSharbola/GrnSharbolaWeapon"
+  },
+  {
+    "name": "Stropha",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Gunblade/CrpGunBlade/CrpGunbladeWeapon"
+  },
+  {
+    "name": "Sun & Moon",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Types/Friendly/PlayerControllable/Weapons/DuviriDualSwordsWeapon"
+  },
+  {
+    "name": "Syam",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriKatana/DaxDuviriKatanaWeapon"
+  },
+  {
+    "name": "Sydon",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnTrident/GrnTridentWeapon"
+  },
+  {
+    "name": "Synoid Heliocor",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor"
+  },
+  {
+    "name": "Tatsu",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnTwoHandedKatana/TnTwoHandedKatana"
+  },
+  {
+    "name": "Tatsu Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeTatsu/PrimeTatsuWeapon"
+  },
+  {
+    "name": "Tekko",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/BrawlerKnuckles/BrawlerKnuckles"
+  },
+  {
+    "name": "Tekko Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeTekko/PrimeTekko"
+  },
+  {
+    "name": "Telos Boltace",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Melee/AHBoltace"
+  },
+  {
+    "name": "Tenet Agendus",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/ShieldAndSword/CrpHammerShield/CrpHammerShield"
+  },
+  {
+    "name": "Tenet Exec",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CrpBigSlash/CrpBigSlash"
+  },
+  {
+    "name": "Tenet Grigori",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcaseScythe/CrpBriefcaseScythe"
+  },
+  {
+    "name": "Tenet Livia",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcase2HKatana/CrpBriefcase2HKatana"
+  },
+  {
+    "name": "Tipedo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/TnoMonkStaff"
+  },
+  {
+    "name": "Tipedo Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/TipedoPrime/TipedoPrimeWeapon"
+  },
+  {
+    "name": "Tonbo",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/FlowerPowerPolearm/FlowerPowerPolearmWep"
+  },
+  {
+    "name": "Twin Basolk",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnDualFireAxe/GrnDualFireAxe"
+  },
+  {
+    "name": "Twin Krohkur",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/DualGrnEgyptSwdWeapon"
+  },
+  {
+    "name": "Vastilok",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GunBlade/GrnGunBlade/GrnGunblade"
+  },
+  {
+    "name": "Vaykor Sydon",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Syndicates/SteelMeridian/Melee/SMSydon"
+  },
+  {
+    "name": "Venato",
+    "type": "Rifle",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon"
+  },
+  {
+    "name": "Venka",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Claws/TennoClaws"
+  },
+  {
+    "name": "Venka Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeVenKa/PrimeVenkaClaws"
+  },
+  {
+    "name": "Verdilac",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Archon/Melee/Whip/ArchonWhipPlayerWep"
+  },
+  {
+    "name": "Vericres",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnMoonWarfan/MoonWarfanWeapon"
+  },
+  {
+    "name": "Vitrica",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/NWIIIOrokinSword/NWOrokinSword"
+  },
+  {
+    "name": "Volnus",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/GlassHammer/GlassHammer"
+  },
+  {
+    "name": "Volnus Prime",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeVolnus/VolnusPrimeWeapon"
+  },
+  {
+    "name": "War",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword"
+  },
+  {
+    "name": "Wolf Sledge",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer"
+  },
+  {
+    "name": "Xoris",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGhostCatcherGlaive/CrpGhostCatcherGlaive"
+  },
+  {
+    "name": "Zenistar",
+    "type": "Melee",
+    "category": "Melee",
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon"
+  }
+]
