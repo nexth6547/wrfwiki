@@ -26,6 +26,15 @@ button { cursor: pointer; }
   font-size: 17px; letter-spacing: 0;
 }
 .brand-mark::first-letter { transform: rotate(-45deg); }
+.language-switch {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px;
+  margin: 0 8px 16px;
+}
+.language-switch button {
+  border: 1px solid #252b30; background: #101418; color: #747f84;
+  height: 28px; border-radius: 3px; font-size: 8px; letter-spacing: .06em;
+}
+.language-switch button.active { color: #dda06e; border-color: #765636; background: #171710; }
 .nav { display: grid; gap: 4px; }
 .nav button, .collection {
   width: 100%; border: 0; background: transparent; color: #7f898f;
@@ -125,6 +134,7 @@ main { grid-column: 2; min-width: 0; background: #0a0d0f; }
 .catalog-page { padding: 38px 42px 70px; }.catalog-heading { display: flex; justify-content: space-between; align-items: end; }.catalog-heading h1 { margin: 8px 0 22px; font-family: Georgia, serif; font-size: 38px; }
 .search { width: 260px; height: 40px; display: flex; align-items: center; gap: 8px; border: 1px solid #293138; border-radius: 3px; padding: 0 12px; color: #69747b; }.search input { width: 100%; border: 0; outline: 0; background: transparent; color: #edf0f2; }.search input::placeholder { color: #59646b; }
 .catalog-table { border: 1px solid #23292e; border-radius: 4px; overflow: hidden; }.table-head, .table-row { display: grid; grid-template-columns: 1fr 140px 260px; align-items: center; }.table-head { height: 38px; padding: 0 16px; color: #69747b; background: #101418; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }.table-row { position: relative; width: 100%; min-height: 50px; border: 0; border-top: 1px solid #1e2428; background: #0d1113; color: #cbd1d3; padding: 0 16px; text-align: left; }.table-row:hover { background: #121719; }.table-row strong { font-size: 12px; }.table-row span { color: #89939a; font-size: 11px; }.table-row code { color: #626e74; font-size: 9px; overflow: hidden; text-overflow: ellipsis; }.mesa-badge { position: absolute; right: 16px; color: #cb9668; border: 1px solid #65482f; border-radius: 12px; padding: 3px 7px; font-size: 8px; }
+.item-name-fr { display: block; margin-top: 3px; color: #9a704f; font-size: 9px; font-weight: 500; }
 
 .detail-hero { height: 230px; display: flex; align-items: center; justify-content: space-between; padding: 38px 6%; border-bottom: 1px solid #20262a; background: radial-gradient(circle at 82% 50%, rgba(164,98,48,.13), transparent 24%), #101418; }
 .detail-identity h1 { margin: 8px 0 10px; font-family: Georgia, serif; font-size: 58px; }.detail-identity p { max-width: 600px; margin: 0; color: #929da2; font-size: 12px; line-height: 1.7; }.role-tags { display: flex; gap: 6px; margin-top: 14px; }.role-tags span { color: #b0a08f; border: 1px solid #35312c; border-radius: 3px; padding: 5px 8px; font-size: 8px; text-transform: uppercase; letter-spacing: .08em; }

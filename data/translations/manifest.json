@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:58:38.341Z",
+  "source": "WFCD warframe-items i18n.json",
+  "language": "fr",
+  "localeCoverage": {
+    "names": 2536,
+    "descriptions": 790
+  }
+}

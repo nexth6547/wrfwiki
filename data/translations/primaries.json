@@ -1,0 +1,738 @@
+{
+  "/Lotus/Weapons/Tenno/LongGuns/SapientPrimary/SapientPrimaryWeapon": {
+    "name": "Acceltra",
+    "description": "Tirez une salve de roquettes au Plasma avec l'arme favorite de Gauss pour dégager la voie. Se recharge plus facilement en sprintant, surtout dans les mains de Gauss. Les roquettes s'arment après une distance de sécurité."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeAcceltra/PrimeAcceltraWeapon": {
+    "name": "Acceltra Prime",
+    "description": "Engagez vos ennemis avec une vitesse mortelle. Cette arme se recharge plus vite lorsque son utilisateur sprinte, et plus vite encore avec Gauss."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnRifleErsatz/TnRifleErsatzWeapon": {
+    "name": "Aeolak",
+    "description": "Ce Fusil automatique inhabituel semble étrangement familier et dispose de deux modes de tir. Le tir principal inflige des Dégâts de Radiations. Le tir alternatif envoie un projectile explosif."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnHopliteSpear/TnHopliteSpearGunWeapon": {
+    "name": "Afentis",
+    "description": "La Lance à Énergie de Styanax est à la hauteur de sa puissance. Lancez l'Afentis sur un ennemi et les ennemis proches seront également étourdis. Lancez l'Afentis au sol pour conférer Puissance Ballistarii aux alliés proches. Cela augmente la vitesse de rechargement, la cadence de tir, les réserves de munitions et réduit le recul. Les alliés qui éliminent des ennemis avec Puissance Ballistarii active conservent momentanément ses avantages quand ils s'éloignent de l'Afentis."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/GyreRifle/GyreRifleWeapon": {
+    "name": "Alternox",
+    "description": "L'arme emblématique de Gyre a deux modes de tir. Le Tir principal choque les ennemis avec des orbes électriques. Le Tir alternatif est une grosse boule d'électricité qui colle à n'importe quelle surface et envoie des décharges <DT_ELECTRICITY_COLOR>Électriques avant d'exploser. Dans les mains de Gyre, l'arme a un petit avantage de Tir Multiple."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpArSniper/CrpArSniperRifle": {
+    "name": "Ambassadeur",
+    "description": "Les réceptions de l'Ambassadeur sont toujours un succès grâce à ce fusil d'assaut Corpus. Passez sans efforts de tirs chargés explosifs de sniper à un mode d'assaut électrique à cadence rapide."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/ChainLightningGun/ChainLightningRifle": {
+    "name": "Amprex",
+    "description": "L'Amprex envoie un rayon continu d'électricité à haut voltage qui peut s'arquer vers les ennemis à proximité. Cette arme est excellente pour le contrôle des foules."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpShotgun/CrpShotgun": {
+    "name": "Arca Plasmor",
+    "description": "Étourdissez et mettez à terre vos cibles grâce aux tirs de plasma de ce Fusil à Pompe Corpus. Les ennemis y survivant seront consumés par les radiations."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/LaserAimRifle/LaserAimRifle": {
+    "name": "Argonak",
+    "description": "Décimez vos cibles une par une en les mettant en évidence avec le système de visée laser avancé de ce Fusil Grineer. Mortel à la fois en mode de tir simple et automatique."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnGlassShotgun/TnGlassShotgunGun": {
+    "name": "Astilla",
+    "description": "Pulvérisez les ennemis avec des débris de verre dévastant tout sur leur passage. Dans les mains de Gara, cette arme associée possède un maximum de Munitions plus élevé."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeAstilla/AstillaPrimeWeapon": {
+    "name": "Astilla Prime",
+    "description": "Tirez des éclats de verre explosifs qui déchirent les ennemis avec le Fusil à Pompe emblématique de Gara, présenté ici sous sa forme Prime spectaculaire."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnoPrmryXbow/TnoPrmryXbowWeapon": {
+    "name": "Attica",
+    "description": "Tirez rapidement une volée de carreaux mortels avec l'Arbalète à répétition Attica."
+  },
+  "/Lotus/Weapons/Lasria/AK47/TC2024AK47Weapon": {
+    "name": "AX-52",
+    "description": "Cette arme pré-Orokin est devenue populaire grâce à sa fiabilité dans les conditions difficiles. Lors du tir au jugé, son Efficacité des Munitions augmente. Lorsque vous visez, les Tirs à la Tête ont une Chance de Critique élevée."
+  },
+  "/Lotus/Weapons/Sentients/SentRifleNewWar/SentRifleNewWarGun": {
+    "name": "Basmu",
+    "description": "Cet instrument de guerre Sentient peut soit bombarder des cibles avec des éclairs explosifs, soit puiser dans sa batterie régénérative pour créer des faisceaux de plasma jumeaux qui pulvérisent les cibles. Une fois l'arme drainée, elle puise dans la Santé des ennemis proches pendant une courte période."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpSentExperimentRifle/CrpSentExperimentRifle": {
+    "name": "Battacor",
+    "description": "Une arme qui se charge avec les éliminations. Atteignez sa capacité maximale pour une puissante décharge annihilant tout sur son passage."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnSMG/TnSMGWeapon": {
+    "name": "Baza",
+    "description": "Rendez la chasse plus facile avec cette mitraillette Tenno silencieuse, agile et d'une précision redoutable."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeBaza/PrimeBazaGun": {
+    "name": "Baza Prime",
+    "description": "La version Orokin de cette arme classique incarne une mortalité des plus silencieuses."
+  },
+  "/Lotus/Weapons/Tenno/Shotgun/FullAutoShotgun": {
+    "name": "Boar",
+    "description": "Un Fusil à Pompe peu précis ayant un fort recul, mais capable de vider son chargeur en tir auto. Le Boar est plus efficace à courte portée."
+  },
+  "/Lotus/Weapons/Tenno/Shotgun/PrimeBoar": {
+    "name": "Boar Prime",
+    "description": "Véritable chef-d'œuvre de l'artisanat Tenno, le Boar Prime se caractérise par une cadence de tir plus élevée, un chargeur étendu et des Dégâts beaucoup plus importants."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/BoltoRifle": {
+    "name": "Boltor",
+    "description": "Le Boltor tire des carreaux lents et lourds capables de clouer les ennemis sur les murs."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor": {
+    "name": "Boltor Prime",
+    "description": "Tire des projectiles de conception Orokin, plus rapides et plus dangereux."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/Rifle": {
+    "name": "Braton",
+    "description": "La cadence de tir et la précision élevées du Braton en font une des armes favorites parmi les Tennos."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/BratonPrime": {
+    "name": "Braton Prime",
+    "description": "Une arme Orokin classique, le Braton Prime dispose de niveaux de dégâts modifiés et d'un chargeur plus grand par rapport au modèle standard."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/VIPRifle": {
+    "name": "Braton Vandal",
+    "description": "Une version spéciale du Fusil Braton standard disposant d'une Cadence de tir plus faible, mais offrant une précision et des Dégâts plus élevés. Le Braton Vandal a été personnalisé par les Tennos avec une finition métal bleu-vert et la marque du Lotus sur la crosse."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon": {
+    "name": "Bubonico",
+    "description": "Faites pleuvoir une triple volée de bubons explosifs remplis de maladies, puis passez à la mise à mort en déchargeant un barrage de dards toxiques avec le tir principal."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/BurstRifle": {
+    "name": "Burston",
+    "description": "Le Burston tire en courtes rafales de 3 balles, proposant un compromis entre la létalité d'une mitrailleuse et la précision d'un fusil semi-automatique."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeBurston/PrimeBurston": {
+    "name": "Burston Prime",
+    "description": "Ses derniers exemplaires ayant été perdus il y a longtemps, les tentatives pour reconstruire le Burston Prime n'ont jamais complètement reproduit sa puissance et sa maniabilité originelles."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnGorgSniperRifle/GrnGorgSniperRifle": {
+    "name": "Buzlok",
+    "description": "Marquez vos cibles et lâchez un barrage de balles, les munitions à tête chercheuse du Buzlok trouvent toujours l'ennemi. Les cibles marquées sont plus susceptibles de prendre des coups critiques."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/CarminePenta": {
+    "name": "Penta Carmine",
+    "description": "Recouvert d'un émail composite couleur bordeaux, cette variante du Penta possède une cadence de tir plus élevée et un chargeur à la capacité augmentée."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnAlchemistShotgun/TnAlchemistShotgun": {
+    "name": "Cedo",
+    "description": "Lancez un glaive qui ricoche sur les surfaces, infligeant des rafales de Dégâts élémentaires, puis perforez les ennemis avec le Tir Principal précis. Les Dégâts augmentent avec chaque Effet de Statut affectant une cible. Lavos convertit une petite partie de tout ramassage de munitions en munitions d'arme Principale lorsqu'il est équipé de son Cedo emblématique."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeCedo/PrimeCedoWeapon": {
+    "name": "Cedo Prime",
+    "description": "Un Fusil à Pompe en or, forgé pour ceux qui rendent le jugement."
+  },
+  "/Lotus/Weapons/Tenno/Bows/AntlerBow/AntlerBow": {
+    "name": "Cernos",
+    "description": "Évoquant le style des anciens arcs, l'impact puissant du Cernos est parfait pour chasser les ennemis lourdement blindés."
+  },
+  "/Lotus/Weapons/Tenno/Bows/PrimeCernos/PrimeCernos": {
+    "name": "Cernos Prime",
+    "description": "Un Arc noble pour chasser les bêtes infernales."
+  },
+  "/Lotus/Weapons/Tenno/Bows/DaxDuviriAsymetricalBow/DaxDuviriAsymmetricalLongBowPlayerWeapon": {
+    "name": "Cinta",
+    "description": "Le Cinta polyvalent peut tirer des flèches en succession rapide, charger rapidement une onde de choc ou charger complètement un puissant tir ciblé."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/LongGuns/1999InfShotgun/1999InfShotgunWeapon": {
+    "name": "Bassocyste Coda",
+    "description": "Amplifiez les ondes de choc dévastatrices de ce Fusil à Pompe Infesté du virus Technocyte, assoiffé de sang et désireux de se repaître de ses ennemis. Utiliser le tir Alternatif sur les ennemis non vulnérables aux Miséricordes les inondera de Mites Infestées, tandis qu'il effectuera une exécution à distance sur ceux qui y sont vulnérables. "
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaHema": {
+    "name": "Hema Coda",
+    "description": "Le virus Technocyte n'a fait qu'augmenter la soif de sang de l'Hema. Avec une augmentation de la Cadence de Tir, de la Taille du Chargeur, des Chances de Critique, du Multip. Critique, des Chances de Statut et des Dégâts."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSporothrix": {
+    "name": "Sporothrix Coda",
+    "description": "Envoie à sa victime une pointe imprégnée de virus qui continue de lui infliger des Dégâts avant d'exploser. Avec des statistiques de Dégâts, de Vitesse de Rechargement, de Taille de Chargeur et Explosives augmentées."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSynapse": {
+    "name": "Synapse Coda",
+    "description": "Tirant un rayon continu de suc gastrique corrosif, le Synapse Coda est doté d'une Taille de Chargeur, d'une Longueur de Rayon, de Chances de Statut, de Pénétration et de Dégâts accrus."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpSplitLaser/CrpSplitLaser": {
+    "name": "Convectrix",
+    "description": "Lorsque les lasers jumelés convergent sur une cible, un circuit est créé, faisant frire le sujet."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnHeavyShotgun/TnHeavyShotgunGun": {
+    "name": "Corinth",
+    "description": "Envoyez un coup massif avec chaque détonation de ce Fusil à Pompe, ou lancez une munition qui explosera en l'air pour renverser les ennemis proches."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeCorinth/PrimeCorinth": {
+    "name": "Corinth Prime",
+    "description": "Un allié de poids avec un recul non négligeable. La version Prime de ce Fusil à Pompe comporte une fonction de détonation à distance des projectiles explosifs."
+  },
+  "/Lotus/Weapons/Tenno/Bows/AsymetricalBow/AsymetricalBow": {
+    "name": "Daikyu",
+    "description": "Le Daikyu requiert beaucoup de force pour le bander, mais chaque flèche tirée voit sa puissance et sa portée améliorées."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/EnergyRifle": {
+    "name": "Dera",
+    "description": "Le Dera est une arme à répétition qui tire du plasma surchauffé."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/DeraVandal": {
+    "name": "Dera Vandal",
+    "description": "Une version personnalisée du Dera, présentant une finition métallique et l'emblème du Lotus."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/DexTheThird/DexTheThird": {
+    "name": "Dex Sybaris",
+    "description": "Un présent de la part du Lotus pour commémorer le troisième anniversaire du premier Tenno se réveillant de cryostase."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerFlakCannon/FlakCannon": {
+    "name": "Drakgoon",
+    "description": "Le Canon antiaérien Drakgoon tire des salves d'éclats chauffés à blanc qui ricochent partout. Peut tirer en rafales dispersantes ou concentrées."
+  },
+  "/Lotus/Weapons/Tenno/Bows/StalkerBow": {
+    "name": "Dread",
+    "description": "Le Dread est la marque de fabrique du Stalker. Il tire des flèches pouvant décapiter."
+  },
+  "/Lotus/Weapons/Lasria/LasGooAK/LasGooAKPlayerWeapon": {
+    "name": "EFV-5 Jupiter",
+    "description": "Perforez le Techrot et tous ceux qui se dressent sur votre chemin avec cette mitrailleuse Scaldra. Le tir Alternatif frappe les cibles avec des chevrotines imprégnées d'Efervon."
+  },
+  "/Lotus/Weapons/Tenno/Bows/TnChoirBow/TnChoirBow": {
+    "name": "Vêpres",
+    "description": "Contrez la peur de la bataille avec un chant de louange. Les ennemis ne peuvent pas blesser vos alliés s'ils sont touchés par les flèches de Vêpres. Les éliminations avec Vêpres renforcent les armes alliées avec Tir Multiple.\n\nDécouvrez la véritable puissance de l'Ensemble de Jade lorsque Vêpres, Cantare et Harmonie chantent ensemble."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpShapeBlast/CrpShapeBlastShotgun": {
+    "name": "Exergis",
+    "description": "Attention au recul de ce Fusil Corpus qui déverse une forte concentration de cristaux sur tout ce qui vous barre la route."
+  },
+  "/Lotus/Weapons/Tenno/Zariman/LongGuns/PumpShotgun/ZarimanPumpShotgun": {
+    "name": "Felarx",
+    "description": "Le Felarx évoque les temps anciens où les aristocrates chassaient le gibier. Pour les cérémonies, les élites Orokins élevaient des créatures rappelant le gibier à plumes pour entretenir les mythes culturels. Ils ont donné à l'équipage du Zariman un Felarx et un couple d'oiseaux en signe d'acceptation dans l'élite de la société. Le couple d'oiseaux est devenu une paire de pistolets par la grâce du Néant."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/Spears/Railgun/CorpusRailgun": {
+    "name": "Ferrox",
+    "description": "Libérez un rayon ionisé mortel ou projetez le Ferrox comme une lance et créez un champ d'attraction localisé dont aucun ennemi ne pourra s'échapper."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/CrpLaserRifle": {
+    "name": "Fusil à Flux",
+    "description": "Fusil laser Corpus dont la sécurité a été enlevée."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnWispRifle/TnWispRifle": {
+    "name": "Fulmin",
+    "description": "Foudroyez silencieusement ou assourdissez avec du tonnerre. Alternez entre des décharges électriques de courte portée furtives et un Fusil automatique envoyant des éclairs. Le passage d'un mode de tir à l'autre se fait plus rapidement si utilisé par Wisp."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeFulmin/PrimeFulmin": {
+    "name": "Fulmin Prime",
+    "description": "Contrôlez la tempête. Les cartouches électriques du Fulmin Prime alternent entre les rayons de foudre et les rafales à courte portée. Wisp passe rapidement d'un mode à l'autre grâce à ses prouesses élémentaires."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/CrpFreezeRayRifle": {
+    "name": "Glaxion",
+    "description": "Tire un rayon à photons qui arrête les vibrations moléculaires, causant une congélation instantanée et douloureuse."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/Vandal/CrpFreezeRayVandalRifle": {
+    "name": "Glaxion Vandal",
+    "description": "Un accélérateur d'électrons performant à refroidissement halogène capable de transformer une cible en glaçon en un instant."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/HeavyRifle": {
+    "name": "Gorgon",
+    "description": "Le Gorgon dispose d'un chargeur haute capacité permettant d'effectuer des tirs de suppression et de maintenir un taux élevé de Dégâts sur une longue période. Son impressionnante cadence de tir ne peut être atteinte qu'après un court cycle de tir initial."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/WraithGorgon/WraithGorgon": {
+    "name": "Gorgon Wraith",
+    "description": "Le Gorgon Wraith est une puissante variante de son précurseur qui se distingue par son style unique."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnOrokinRifle/GrnOrokinRifleWeapon": {
+    "name": "Gotva Prime",
+    "description": "Bien avant que la pourriture des clones ne s'installe, les commandants d'élite Grineers utilisaient ces fusils remarquables pour protéger les Orokins survivants lors de la rébellion Warframe. Quand le Gotva Prime inflige un Effet de Statut, ses tirs ont une chance d'infliger des Coups Super Critiques."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/GrnAssaultRifle": {
+    "name": "Grakata",
+    "description": "Équipé d'un chargeur énorme et disposant d'une cadence de tir impressionnante, le Grakata est l'arme de prédilection des lanciers Grineers."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/GLARifle": {
+    "name": "Grinlok",
+    "description": "D'une précision chirurgicale, le Fusil à levier Grinlok peut facilement trouver le point faible de n'importe quelle cible."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnHarpoonGun/GrnHarpoonGun": {
+    "name": "Harpak",
+    "description": "Épinglez vos ennemis aux murs ou ramenez-les vers vous avec ce Fusil Harpon à rafale."
+  },
+  "/Lotus/Weapons/Tenno/Shotgun/QuadShotgun": {
+    "name": "Hek",
+    "description": "Le Hek est un puissant Fusil à Pompe avec une faible dispersion, ce qui en fait une arme efficace à moyenne portée tant que son fort recul est géré."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/InfWFAccompanyingPri/InfestedBurstRifle": {
+    "name": "Hema",
+    "description": "Une sangsue. Ce Fusil à rafale symbiotique se nourrit de Santé comme munition puis la restaure à chaque tir à la tête."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon": {
+    "name": "Higasa",
+    "description": "Faites confiance à l'Higasa quand les balles pleuvent. Viser crée un bouclier qui bloque les tirs. Les éliminations et les tirs bloqués chargent un rayon émis par le tir alternatif."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/BurstRifle/GrnBurstRifle": {
+    "name": "Hind",
+    "description": "Puissant Fusil à moyenne portée utilisé par les troupes de choc Grineers, le Hind tire par rafales de cinq balles."
+  },
+  "/Lotus/Weapons/ClanTech/Chemical/FlameThrower": {
+    "name": "Ignis",
+    "description": "L’Ignis produit un intense flux de chaleur."
+  },
+  "/Lotus/Weapons/ClanTech/Chemical/FlameThrowerWraith": {
+    "name": "Ignis Wraith",
+    "description": "Une version rouge sang de ce lance-flamme destructeur."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnFlameSpear/GrnFlameSpear": {
+    "name": "Javlok",
+    "description": "Tirez des munitions surchauffées sur un ennemi, ou lancez l'arme entière pour mettre le feu à un groupe d'ennemis dans un enfer éclair."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/GrineerM16Rifle": {
+    "name": "Karak",
+    "description": "Solide, fiable et mortel. Le Karak est un Fusil standard dans de nombreux pelotons Grineers."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/KarakWraith": {
+    "name": "Karak Wraith",
+    "description": "Variante d'un Fusil d'assaut Grineer commun, le Karak Wraith possède un style unique."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnSpark/GrnSparkRifle": {
+    "name": "Kohm",
+    "description": "Pour chaque tir successif, le Kohm libère une balle supplémentaire et devient ainsi plus mortel."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpSentAmlgSniper/CrpSentAmlgSniper": {
+    "name": "Komorex",
+    "description": "Par leur ingéniosité, les Corpus sont parvenus à tirer parti des technologies provenant du système Tau pour mettre au point un Fusil de Sniper à double fonction de haute capacité. Monter le niveau de zoom réduit le recul et ajoute de la pénétration aux projectiles. Monter au maximum le niveau de zoom permet de tirer des munitions infligeant des Dégâts Viraux, mais avec une cadence de tir réduite. Le Komorex est aussi pourvu d'une conversion interne des munitions."
+  },
+  "/Lotus/Weapons/Grineer/Bows/GrnBow/GrnBowWeapon": {
+    "name": "Bramma Kuva",
+    "description": "Cet Arc Grineer est la vengeance incarnée sous la forme de flèches à pointe explosive pouvant détoner en l'air ou à l'impact. Faible capacité de carquois, mais les flèches sont récupérées."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnKuvaLichRifle/GrnKuvaLichRifleWeapon": {
+    "name": "Chakkhurr Kuva",
+    "description": "Faites sauter les têtes avec ce Fusil à tir lent qui récompense la précision."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Drakgoon/KuvaDrakgoon": {
+    "name": "Drakgoon Kuva",
+    "description": "Le Canon antiaérien Drakgoon Kuva envoie des salves d'éclats chauffés à blanc qui ricochent dans toute la salle et ne ralentissent pas. Comprend une capacité de chargeur plus importante et une vitesse de rechargement améliorée. Peut tirer en rafales dispersantes ou concentrées."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hek/KuvaHekWeapon": {
+    "name": "Hek Kuva",
+    "description": "Fabriqué à la demande de la Reine Grineer elle-même, ce fusil de chasse déjà puissant a désormais la capacité supplémentaire de tirer des quatre canons simultanément."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hind/KuvaHind": {
+    "name": "Hind Kuva",
+    "description": "Ce puissant Fusil a été modernisé pour ajouter les modes de tirs auto et semi-auto."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Karak/KuvaKarak": {
+    "name": "Karak Kuva",
+    "description": "Arme personnalisée d'une terrifiante Liche Kuva. Il a une plus grande Vitesse de Rechargement, un recul moindre et une meilleure précision que son modèle standard."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm": {
+    "name": "Kohm Kuva",
+    "description": "Cette variante Kohm Kuva a une plus grande Cadence de tir que le modèle original. Pour chaque tir en succession rapide, l'arme tire une balle supplémentaire et devient plus mortelle."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Ogris/KuvaOgris": {
+    "name": "Ogris Kuva",
+    "description": "Arme personnalisée d'une terrifiante Liche Kuva. Contrairement à sa version de base, l'Ogris Kuva tire de manière semi-auto des cartouches infusées d'un chargeur à taille réduite, tout en infligeant de plus grands dégâts par coup tiré."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Quartakk/KuvaQuartakk": {
+    "name": "Quartakk Kuva",
+    "description": "Contrairement au modèle standard, la variante Kuva tire à la hanche en mode auto mais garde sa fonctionnalité originale en visant: 4 tirs simultanés."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Sobek/KuvaSobek": {
+    "name": "Sobek Kuva",
+    "description": "La Vitesse de Rechargement, les Chances de Critique et les Chances de Statut exceptionnelles du Sobek Kuva en font un choix naturel pour l'esprit dominant de la Liche Kuva."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Tonkor/KuvaTonkor": {
+    "name": "Tonkor Kuva",
+    "description": "Cette variante Liche du lance-grenades sème la destruction et le carnage grâce à une meilleure Vitesse de Rechargement."
+  },
+  "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Zarr/KuvaZarr": {
+    "name": "Zarr Kuva",
+    "description": "Un canon Zarr encore plus puissant pour répondre aux exigences des Liches Kuva. Avec des barrages explosifs plus puissants et des tirs antiaériens à longue portée."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/Railgun": {
+    "name": "Lanka",
+    "description": "Le Lanka tire des projectiles à haute vélocité par induction magnétique."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/SemiAutoRifle": {
+    "name": "Latron",
+    "description": "Le Latron est un Fusil très performant à longue et moyenne portée. Sa précision en fait une arme mortelle dans les mains d'un tireur habile."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/LatronPrime": {
+    "name": "Latron Prime",
+    "description": "Le très ornementé Latron Prime exploite une antique technologie Orokin afin d'augmenter ses Dégâts par rapport au Latron standard."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/WraithLatron/WraithLatron": {
+    "name": "Latron Wraith",
+    "description": "Le Latron Wraith est une puissante variation du Fusil semi-automatique standard possédant un style unique."
+  },
+  "/Lotus/Weapons/Corpus/Bow/Longbow/CrpBow": {
+    "name": "Lenz",
+    "description": "Les carreaux tirés par cet arc Corpus infligent une pulsation glaciale suivie d'une explosion un peu plus conventionnelle. Les munitions ramassées en surplus pour d'autres armes seront converties en charges pour le Lenz. \n\nAttention: ll n'existe pas de protocole de sécurité pour ce prototype."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerSawbladeGun/SawBladeGun": {
+    "name": "Miter",
+    "description": "Le Miter propulse des lames de scie à grande vitesse, déchirant n'importe qui d'assez malheureux pour s'être retrouvé sur leur chemin."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/StartingRifle": {
+    "name": "MK1-Braton",
+    "description": "Le MK1-Braton est le Fusil standard en vigueur chez les Tennos. Une arme polyvalente pouvant être personnalisée pour convenir à votre style de jeu."
+  },
+  "/Lotus/Weapons/MK1Series/MK1Paris": {
+    "name": "MK1-Paris",
+    "description": "Le MK1-Paris est l'Arc standard de tous les Tennos."
+  },
+  "/Lotus/Weapons/MK1Series/MK1Strun": {
+    "name": "MK1-Strun",
+    "description": "Le Strun est un Fusil à Pompe standard. Fiable, polyvalent et mortel."
+  },
+  "/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos": {
+    "name": "Cernos Mutaliste",
+    "description": "Imprégnées de l'Infestation, les flèches de cet Arc diffusent une substance toxique sur toute surface qu'elles touchent."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/InfCrpShockSwarm/InfCrpShockSwarmRifle": {
+    "name": "Quanta Mutaliste",
+    "description": "Une combinaison étrange de la technologie Corpus et de la biologie Infestée. Ce Fusil automatique peut aussi déployer une masse Infestée irradiée qui reste en suspension dans les airs. Davantage de tests sont nécessaires pour comprendre le plein potentiel de cette arme."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/GarudaCrossbow/GarudaCrossbow": {
+    "name": "Nagantaka",
+    "description": "Tailladez vos cibles avec un carreau bien placé de l'Arbalète de prédilection de Garuda. Le tir alternatif relâche un barrage de carreaux. Tous les carreaux ont une chance de causer un Effet de Statut <DT_SLASH_COLOR>Tranchant, et les Tirs à la Tête augmentent la Vitesse de rechargement. Dans les mains de Garuda, le Nagantaka peut Pénétrer légèrement."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeNagantaka/PrimeNagantakaWeapon": {
+    "name": "Nagantaka Prime",
+    "description": "Une version dorée de l'Arbalète polyvalente de Garuda, créée par les meilleurs armuriers Orokins. Le tir alternatif envoie un barrage de carreaux. Tous les carreaux ont une chance de causer un Effet de Statut <DT_SLASH_COLOR>Tranchant, et les éliminations sur Tirs à la tête augmentent la Vitesse de rechargement. Dans les mains de Garuda, le Nagantaka peut avoir une légère Pénétration."
+  },
+  "/Lotus/Weapons/Tenno/Bows/Omicrus/OmicrusPlayerWep": {
+    "name": "Nataruk",
+    "description": "Le don de Hunhow, taillé dans les os des siens. Les tirs peuvent être chargés et maintenus; relâchez-les juste avant la charge complète pour un effet maximal."
+  },
+  "/Lotus/Weapons/ClanTech/Chemical/RocketLauncher": {
+    "name": "Ogris",
+    "description": "L'Ogris envoie des charges de Détonite."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpBFG/CrpBFG": {
+    "name": "Opticor",
+    "description": "Une fois chargé, ce Canon laser Corpus envoie une rafale dévastatrice d'énergie lumineuse."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpBFG/Vandal/VandalCrpBFG": {
+    "name": "Opticor Vandal",
+    "description": "Avec une lentille fabriquée avec minutie, cet Opticor personnalisé atteint un niveau de performance autrefois hors de portée."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/Miter/TnoMiter": {
+    "name": "Panthera",
+    "description": "Avec ses lames à haute vitesse, cette arme peut être utilisée comme scie de guerre, découpant tout sur son chemin."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimePanthera/PrimePanthera": {
+    "name": "Panthera Prime",
+    "description": "Le lanceur de scies à haute vitesse s'est perfectionné. Comprend un chargeur élargi, une cadence de tir plus élevée ainsi qu'un effet de ricochet tranchant radial."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/QuantaFullyInfested/InfQuantaRifle": {
+    "name": "Paracyste",
+    "description": "Complètement assimilé par les bio-organismes Infestés, cet ancien Quanta tire désormais des charges organiques et lance un harpon-appendice."
+  },
+  "/Lotus/Weapons/Tenno/Bows/HuntingBow": {
+    "name": "Paris",
+    "description": "S’appuyant sur l'un des designs les plus anciens du monde, cette arme Tenno peut être utilisée à la fois en toute discrétion et en plein combat. Le Paris utilise un champ magnétique rechargeable pour tirer des flèches capables de clouer les ennemis aux murs."
+  },
+  "/Lotus/Weapons/Tenno/Bows/PrimeHuntingBow": {
+    "name": "Paris Prime",
+    "description": "Découvert au fin fond d'un antique temple Orokin en ruines, le Paris Prime augmente l'énergie cinétique de chaque flèche qu'il tire, infligeant plus de Dégâts que son homologue plus commun."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/GrenadeLauncher": {
+    "name": "Penta",
+    "description": "Le Lanceur Penta tire jusqu'à cinq grenades qui peuvent être déclenchées à distance juste au bon moment."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnQuadSniper/TnQuadSniper": {
+    "name": "Perigale",
+    "description": "Les tirs de cette arme de précision à canons multiples sont ressentis mais jamais détectés par ses cibles. Les Tirs à la Tête en succession rapide augmentent l'efficacité des munitions du Perigale. Lorsque le Perigale est utilisé par Voruna, sa réserve de munitions augmente."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/Tentacluster/InfestedShotgun": {
+    "name": "Phage",
+    "description": "Tire sept rayons d'énergie biochimique continue qui anéantissent toute forme de vie des surfaces qu'ils touchent."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/RevenantShotgun/RevenantShotgun": {
+    "name": "Phantasma",
+    "description": "Irradiez vos ennemis avec un flot continu de plasma mortel. Charger le tir secondaire relâche un globe de plasma d'où jaillissent des petites bombes à tête chercheuse lors de l'impact. Dans les mains de Revenant, la Taille du Chargeur est augmentée."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimePhantasma/PhantasmaPrimeShotgun": {
+    "name": "Phantasma Prime",
+    "description": "Le Phantasma Prime renferme une force mortelle. Entre les mains de Revenant, il a une capacité de chargeur accrue. La puissance de son plasma irradié rappelle les redoutables Eidolons."
+  },
+  "/Lotus/Weapons/Tenno/Zariman/LongGuns/SemiAutoRifle/ZarimanSemiAutoRifle": {
+    "name": "Phenmor",
+    "description": "Les colons du Zariman avaient à l'origine l'intention d'utiliser le Phenmor dans les rites funéraires. Dans la société Orokin, plus le rang est élevé, plus le nombre de salves tirées en l'honneur du défunt est élevé. Sa crosse est taillée dans du pin Phenaureus, un arbre conçu pour libérer des semis sur la terre brûlée uniquement. En contact avec le Néant, le Phenmor devient beaucoup plus agressif."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/VoidTraderGorgon/VTGorgon": {
+    "name": "Gorgon Prisma",
+    "description": "Décorée de cristaux Prisma durcis par le Néant, cette variante du Gorgon est vantée pour son raffinement exceptionnel et sa mécanique améliorée."
+  },
+  "/Lotus/Weapons/VoidTrader/PrismaGrakata": {
+    "name": "Grakata Prisma",
+    "description": "Habillé de plaques raffinées à partir de cristaux Prisma, cet élément rare donne à ce Fusil d'assaut un lustre particulièrement rayonnant."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/PrismaGrinlokWeapon": {
+    "name": "Grinlok Prisma",
+    "description": "Cette amélioration aux cristaux prisma nous apporte ici un instrument prestigieux. Une arme capable d'abattre sa cible à une distance surprenante avec une seule pression sur cette détente de confection exquise."
+  },
+  "/Lotus/Weapons/Corpus/Bow/Longbow/PrismaLenz/PrismaLenzWeapon": {
+    "name": "Lenz Prisma",
+    "description": "Le potentiel explosif du Lenz, renforcé par des cristaux Prisma."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/PrismaCorpusUMP": {
+    "name": "Tetra Prisma",
+    "description": "Lorsque baigné dans de l'Énergie du Néant et imprégné de cristal prisma, le simple Tetra devient un signe ostentatoire de style et de puissance."
+  },
+  "/Lotus/Weapons/Tenno/Bows/PrimeDerelictCernos/DerelictCernos": {
+    "name": "Cernos Proboscis",
+    "description": "Chaque flèche engendre un essaim d'appendices collants à l'impact. Ces sondes en forme de langue s'accrochent aux malheureux à proximité et les attirent avant d'éclater et de répandre une substance gluante contaminée."
+  },
+  "/Lotus/Weapons/Lasria/LasGrenadeLauncher/LasrianNoxPlayerWeapon": {
+    "name": "Purgator 1",
+    "description": "Faites en sorte qu'ils restent à terre, avec cette arme Scaldra."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/CrpShockRifle": {
+    "name": "Quanta",
+    "description": "Cette arme a été conçue en tant qu'outil pour aider à l'excavation de gisements de minéraux d'astéroïdes. Elle a toutefois été adaptée pour une utilisation militaire."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/QuantaVandal": {
+    "name": "Quanta Vandal",
+    "description": "Une version personnalisée du Quanta, avec finition métallique estampillée de la marque du Lotus."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnFourBarrelRifle/GrnFourBarrelRifleWeapon": {
+    "name": "Quartakk",
+    "description": "Annihilez vos cibles avec quatre tirs simultanés provenant de ce Fusil Grineer de haute qualité."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnRailjackRifle/RailjackRifleGun": {
+    "name": "Quellor",
+    "description": "Le Quellor faisait partie de l'équipement standard pour les équipages Dax de Railjack de l'Ancienne Guerre, remontant au plus ancien modèle pré-Sigma. Fusil d'assaut à tir rapide avec un chargeur à haute capacité, le Quellor est une arme polyvalente. Également capable d'envoyer de grandes explosions cryogéniques à courte portée."
+  },
+  "/Lotus/Weapons/Syndicates/RedVeil/Bows/RVCernos": {
+    "name": "Cernos Rakta",
+    "description": "Un instrument d'assassinat finement réglé."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PaxDuviricusShotgun/PaxDuviricusShotgun": {
+    "name": "Rauta",
+    "description": "L'arme emblématique de Kullervo bénéficie d'une synergie de Mêlée. Chaque tir qui atteint son but augmente le nombre de combos de Mêlée. Lorsque Kullervo utilise le Rauta, cela augmente également la durée de son combo de Mêlée."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnBeltFedRifle/TnBeltFedRifleWeapon": {
+    "name": "Reconifex",
+    "description": "Le Fusil emblématique de Cyte-09 est idéal pour les tireurs énergiques. Un rechargement minuté avec précision augmente la Vitesse de rechargement et confère au nouveau Chargeur des Dégâts de Feu."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/FiveShotSniper/FiveShotSniper": {
+    "name": "Rubico",
+    "description": "Débusquez les ennemis à distance avec ce Fusil longue portée possédant un style de revolver."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/RubicoPrime/RubicoPrimeWeapon": {
+    "name": "Rubico Prime",
+    "description": "Pour les chasseurs, le summum au niveau de l'art des snipers. Pour les proies par contre, il est synonyme de passage vers l'au-delà."
+  },
+  "/Lotus/Weapons/Syndicates/NewLoka/LongGuns/NLTigris": {
+    "name": "Tigris Sancti",
+    "description": "Faites écho à la beauté violente de la nature avec ce Tigris spécial."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnPriestSpear/TnPriestSpearGun": {
+    "name": "Scourge",
+    "description": "Faites fondre vos ennemis avec ces projectiles corrosifs en plasma, ou lancez le Sceptre pour déployer un champ d'énergie amplifiant leurs ondes cérébrales afin qu'ils attirent les balles."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeScourge/PrimeScourgeWeapon": {
+    "name": "Scourge Prime",
+    "description": "Châtiez les impies avec la Lance à Énergie emblématique de Harrow Prime."
+  },
+  "/Lotus/Weapons/Syndicates/PerrinSequence/LongGuns/PSPenta": {
+    "name": "Penta Secura",
+    "description": "Impitoyable et efficient, tout comme le libre marché."
+  },
+  "/Lotus/Weapons/Sentients/Shedu/SheduHeavyWeapon": {
+    "name": "Shedu",
+    "description": "Ce Canon à bras, arraché à un Sentient, tire des impulsions thermiques rapides qui explosent en déflagrations électriques. Comprend un condensateur de charge rapide sans munitions qui émet une impulsion repoussant les ennemis et qui élimine la résistance aux Dégâts des Sentients une fois complètement chargé."
+  },
+  "/Lotus/Weapons/Cephalon/Primary/CephPrimary/CephPrimary": {
+    "name": "Simulor",
+    "description": "Génère des singularités gravitationnelles miniatures pouvant servir à des fins de recherches scientifiques ou à l'auto-défense."
+  },
+  "/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon": {
+    "name": "Sirocco",
+    "description": "Un Amplificateur silencieux de style pistolet pour le Voyageur. Génère ses propres munitions à partir de l'Énergie du Néant. Recharger au bon moment augmente la puissance du prochain coup."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/SniperRifle": {
+    "name": "Snipetron",
+    "description": "Fabriqué par les Corpus, le Snipetron est un Fusil puissant et précis équipé d’un zoom optique. Parfait pour les affrontements à longue distance."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/VandalSniperRifle": {
+    "name": "Snipetron Vandal",
+    "description": "Une version personnalisée de l'insaisissable Snipetron, avec finition métallique et l'emblème du Lotus."
+  },
+  "/Lotus/Weapons/Tenno/Shotgun/DoubleBarrelShotgun": {
+    "name": "Sobek",
+    "description": "Le Sobek est un Fusil à Pompe Grineer à cadence de tir élevée dont les tirs sont moins dévastateurs. Il possède par contre un chargeur à très grande capacité."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/TennoAR": {
+    "name": "Soma",
+    "description": "Une bonne précision et un grand chargeur font du fusil d'assaut Soma une arme formidable."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle": {
+    "name": "Soma Prime",
+    "description": "Connu pour sa capacité à descendre des escouades entières grâce à son gigantesque chargeur, peu d'armes sont aussi redoutées que le Soma Prime."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/InfSniperRifle/InfSniperRifle": {
+    "name": "Sporothrix",
+    "description": "Ce Fusil à longue portée tire un dard acéré comme un rasoir et imbibé de virus qui continue d'infliger des Dégâts à son hôte avant d'éclater violemment dans une brume chargée de spores. Les tirs à la tête avec le viseur augmentent la létalité."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpRubanRifle/CrpRubanRifle": {
+    "name": "Stahlta",
+    "description": "Clouez-les au mur! Le Fusil auto Stahlta propulse à grande vitesse des tiges d'acier trempé, tandis que son Tir chargé permet de fusionner un certain nombre de tiges volatiles pour déclencher ensuite une grande explosion radioactive."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnoLotusPodShotgun/TnoLotusPodShotgun": {
+    "name": "Steflos",
+    "description": "Un projectile d'énergie jaillit du Steflos et grandit en fonçant vers les ennemis. La durée du projectile augmente lorsqu'il touche un ennemi. Lorsque Citrine utilise le Steflos, sa vitesse de projectile augmente."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TennoTommyGun/TennoTommyGunRifle": {
+    "name": "Stradavar",
+    "description": "Exécutrice à haute capacité, infligeant de lourds dégâts, cette arme peut permuter entre les modes de tir semi-automatique et automatique."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeStradavar/PrimeStradavarGun": {
+    "name": "Stradavar Prime",
+    "description": "Entre les staccatos mesurés et les crescendos superposés, le Stradavar Prime mène toujours à un final dévastateur."
+  },
+  "/Lotus/Weapons/Tenno/Shotgun/Shotgun": {
+    "name": "Strun",
+    "description": "Le Strun est un Fusil à Pompe standard. Fiable, polyvalent et mortel."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeStrun/PrimeStrunWeapon": {
+    "name": "Strun Prime",
+    "description": "Un Fusil à Pompe classique, embelli pour l'élite comme seuls les Orokins pouvaient le faire."
+  },
+  "/Lotus/Weapons/Tenno/Shotgun/ShotgunVandal": {
+    "name": "Strun Wraith",
+    "description": "Variante d'un Fusil à Pompe commun, le Strun Wraith possède un style unique."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/CrpHeavyRifle": {
+    "name": "Supra",
+    "description": "Le SUPRA est une Mitrailleuse laser lourde avec un temps de charge court."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal": {
+    "name": "Supra Vandal",
+    "description": "Une version personnalisée du puissant Supra, présentant une finition métallique et l'emblème du Lotus."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnoLeverAction/TnoLeverActionRifle": {
+    "name": "Sybaris",
+    "description": "Ce Fusil à levier de conception Tenno est une arme aussi élégante que mortelle."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeSybaris/PrimeSybarisRifle": {
+    "name": "Sybaris Prime",
+    "description": "Élégant et fin, un symbole doré de la perfection Tenno."
+  },
+  "/Lotus/Weapons/Infested/LongGuns/InfestedRifle": {
+    "name": "Synapse",
+    "description": "Alimenté par une réaction biochimique, le Fusil Infesté Synapse fait frire ses cibles avec un flux continu d'énergie <DT_CORROSIVE_COLOR>Corrosive."
+  },
+  "/Lotus/Weapons/Syndicates/CephalonSuda/LongGuns/CSSimulor": {
+    "name": "Simulor Synoid",
+    "description": "La version personnalisée du Simulor a été conçue pour satisfaire la curiosité du Céphalon Suda"
+  },
+  "/Lotus/Weapons/Syndicates/ArbitersOfHexis/LongGuns/AHBoltor": {
+    "name": "Boltor Telos",
+    "description": "Apportez la justice, avec ce Boltor fabriqué par les Arbitres de Hexis."
+  },
+  "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEArcaPlasmor/CrpBEArcaPlasmor": {
+    "name": "Arca Plasmor - Principe",
+    "description": "Variante personnalisée d'un classique Corpus. Les tirs déstabilisants ricochent maintenant et ont une plus grande portée au prix d'une cadence de tir et d'une vitesse de rechargement réduites. Les ennemis y survivant seront consumés par les radiations."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher": {
+    "name": "Envoi - Principe",
+    "description": "Ce lance-roquettes discret passe aussi bien dans une réunion de direction que lors d'une sortie décontractée. Les roquettes visées sont filoguidées pour une plus grande précision, mais se déplacent plus lentement. Le système breveté 'Attaché Granum' recharge l'arme lorsqu'elle est dans son étui."
+  },
+  "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFerrox/CrpBEFerrox": {
+    "name": "Ferrox - Principe",
+    "description": "Les ingénieurs experts de Parvos Granum ont optimisé la puissance létale du Ferrox."
+  },
+  "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFluxRifle/CrpBEFluxRifle": {
+    "name": "Fusil à Flux - Principe",
+    "description": "Fusil à Flux modifié par les Sœurs avec une cadence de tir et une portée accrues. Le rechargement a été remplacé par des chargeurs pour répondre à des besoins plus importants en énergie."
+  },
+  "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion": {
+    "name": "Glaxion - Principe",
+    "description": "Les progrès de la microélectronique ont amélioré un classique Corpus. Le faisceau de photons du Glaxion - Principe frappe jusqu'à quatre ennemis à la fois. Il offre également des Dégâts, des Chances de Critique et des Chances de Statut supérieurs."
+  },
+  "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBETetra/CrpBETetra": {
+    "name": "Tetra - Principe",
+    "description": "Amélioration parvosienne du Tetra classique. Cadence de tir plus lente mais avec un chargeur élargi. Peut désormais vider le chargeur au complet via le tir alternatif en tant que lance-grenades à grand rayon d'explosion."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnBardRifle/TnBardRifle": {
+    "name": "Tenora",
+    "description": "Enchaînez un roulement percutant de tirs ou faites résonner la note finale avec un tir chargé. Dans les mains d'Octavia, les Tirs à la Tête fatals du tir alternatif de son Fusil emblématique ont une chance de renflouer instantanément le chargeur."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeTenora/TenoraPrimeWeapon": {
+    "name": "Tenora Prime",
+    "description": "Ajoutez des percussions piquées mortelles aux mélodies d'Octavia avec ce Fusil d'assaut magistral."
+  },
+  "/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/CorpusUMP": {
+    "name": "Tetra",
+    "description": "Grâce à son énorme chargeur et à ses quatre chambres, le Tetra est capable de tirer un barrage soutenu de carreaux d'énergie létaux."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/DrakeRifle/DrakeRifle": {
+    "name": "Tiberon",
+    "description": "Façonné par un maître armurier, ce Fusil à rafale Tenno abattra vos cibles avec précision et rapidité."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeTiberon/PrimeTiberonRifle": {
+    "name": "Tiberon Prime",
+    "description": "Art et ingéniosité se combinent avec ce Fusil aussi magnifique que mortel."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun": {
+    "name": "Tigris",
+    "description": "Le Fusil à Pompe à double canon Tigris tire deux rafales en succession rapide. Capable de mettre à terre la proie la plus coriace."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeTigris/PrimeTigris": {
+    "name": "Tigris Prime",
+    "description": "Un artefact d'une exquise beauté. Une arme au dessein meurtrier."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnGrenadeLauncher/GrnGrenadeLauncher": {
+    "name": "Tonkor",
+    "description": "Semez le chaos et la destruction avec ce lance-grenades Grineer."
+  },
+  "/Lotus/Weapons/ClanTech/Bio/BioWeapon": {
+    "name": "Torid",
+    "description": "Le Torid lance une charge toxique."
+  },
+  "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle": {
+    "name": "Trumna",
+    "description": "Une arme ancienne conçue par les Entrati pour être utilisée par leurs Necramechs. Le tir principal draine l'essence vitale de la cible pour alimenter un tir secondaire dévastateur. Il s'agit d'un Fusil lourd auto massif infligeant rapidement des Dégâts de Feu. Le tir secondaire envoie des projectiles pouvant ricocher des surfaces et des ennemis, explosant à chaque impact."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeTrumna/PrimeTrumnaWeapon": {
+    "name": "Trumna Prime",
+    "description": "Des lignes épurées et des accents dorés définissent ce chef-d'œuvre de l'illustre famille Entrati."
+  },
+  "/Lotus/Weapons/Syndicates/SteelMeridian/LongGuns/SMHek": {
+    "name": "Hek Vaykor",
+    "description": "Forgé dans les feux de la rébellion, ce Fusil à Pompe est une force de libération."
+  },
+  "/Lotus/Weapons/Tenno/Rifle/TennoSniperRifle": {
+    "name": "Vectis",
+    "description": "Fusil de Sniper Tenno classique, le Vectis est idéal pour les attaques à distance."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle": {
+    "name": "Vectis Prime",
+    "description": "Longtemps cru détruit, le Vectis Prime a été redécouvert et réanime maintenant d'anciennes traditions martiales Tennos."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun": {
+    "name": "Veldt",
+    "description": "Une arme qui réunit précision, stabilité et détente sensible. Bipèdes ou quadrupèdes, les cibles les plus robustes ne se relèveront pas."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle": {
+    "name": "Vulkar",
+    "description": "Construit par les Grineers pour leurs forces d'élite, le Vulkar est une arme à distance dévastatrice. Dans des mains expertes, il est capable de venir à bout des cibles bien longtemps avant qu'elles ne soient en mesure de riposter."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/VulkarWraith": {
+    "name": "Vulkar Wraith",
+    "description": "Une variante rouge sang de ce Fusil de Sniper dévastateur."
+  },
+  "/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonWeapon": {
+    "name": "Zarr",
+    "description": "Déchaînez un barrage d'explosifs ou un puissant tir antiaérien avec cet énorme canon."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle": {
+    "name": "Zénith",
+    "description": "Déployez le disque radar pour révéler les ennemis cachés puis frappez avec des tirs de précision qui traversent tous les obstacles sur le chemin."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/RepeatingCrossbow/RepeatingCrossbow": {
+    "name": "Zhuge",
+    "description": "Cette Arbalète automatique dévastatrice est le parfait mariage entre l'ancien armement Terrien et la technologie Tenno."
+  },
+  "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow": {
+    "name": "Zhuge Prime",
+    "description": "Art Tenno authentique, et ancien. Une arme de précision chirurgicale aux effets dévastateurs. Chaque carreau tiré par le Zhuge Prime explose peu après s'être encastré."
+  }
+}

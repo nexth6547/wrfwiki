@@ -9,6 +9,86 @@ import arcanes from "../data/master/arcanes.json";
 import enrichedMods from "../data/enriched/mods.json";
 import enrichedArcanes from "../data/enriched/arcanes.json";
 import mesa from "../data/warframes/mesa.json";
+import warframeTranslations from "../data/translations/warframes.json";
+import primaryTranslations from "../data/translations/primaries.json";
+import secondaryTranslations from "../data/translations/secondaries.json";
+import meleeTranslations from "../data/translations/melee.json";
+import modTranslations from "../data/translations/mods.json";
+import arcaneTranslations from "../data/translations/arcanes.json";
+
+const translationMaps = {
+  warframes: warframeTranslations,
+  primaries: primaryTranslations,
+  secondaries: secondaryTranslations,
+  melee: meleeTranslations,
+  mods: modTranslations,
+  arcanes: arcaneTranslations,
+};
+
+const uiFr = {
+  home: "Accueil",
+  detail: "Fiches détaillées",
+  catalog: "Catalogue",
+  collections: "Collections",
+  localData: "Données locales",
+  synced: "Synchronisé le",
+  terminal: "Terminal",
+  archives: "Archives",
+  encyclopedia: "ENCYCLOPÉDIE TENNO",
+  heroLine1: "La connaissance est",
+  heroLine2: "une arme.",
+  heroText: "Explorez les Warframes, les arsenaux et les optimisations vérifiées.",
+  collectionsTitle: "Archives principales",
+  explore: "Tout explorer",
+  verifiedTitle: "Dossiers vérifiés",
+  verified: "VÉRIFIÉ",
+  masterCatalog: "CATALOGUE MAÎTRE",
+  search: "Rechercher...",
+  name: "Nom",
+  type: "Type",
+  rarity: "Rareté",
+  uniqueId: "Identifiant unique",
+  acquisition: "Obtention",
+  sourceMissing: "Source non renseignée",
+  sourceCount: "sources",
+  phase: "Phase 2 · Fiches",
+  entryCount: "entrées",
+};
+
+function appText(language, key) {
+  if (language === "fr") return uiFr[key] || key;
+  if (language === "en") {
+    const en = {
+      home: "Home", detail: "Detailed records", catalog: "Catalog", collections: "Collections",
+      localData: "Local data", synced: "Synced", terminal: "Terminal", archives: "Archives",
+      encyclopedia: "TENNO ENCYCLOPEDIA", heroLine1: "Knowledge is", heroLine2: "a weapon.",
+      heroText: "Explore Warframes, arsenals and verified optimizations.", collectionsTitle: "Main archives",
+      explore: "Explore all", verifiedTitle: "Verified dossiers", verified: "VERIFIED",
+      masterCatalog: "MASTER CATALOG", search: "Search...", name: "Name", type: "Type",
+      rarity: "Rarity", uniqueId: "Unique identifier", acquisition: "Acquisition",
+      sourceMissing: "Source not reported", sourceCount: "sources", phase: "Phase 2 · Records",
+      entryCount: "entries",
+    };
+    return en[key] || key;
+  }
+  const textFr = uiFr[key] || key;
+  if (key === "heroLine1") return "La connaissance est / Knowledge is";
+  if (key === "heroLine2") return "une arme. / a weapon.";
+  return textFr;
+}
+
+function ItemName({ item, catalogId, language }) {
+  const translation = translationMaps[catalogId]?.[item.uniqueName];
+  const french = translation?.name;
+  if (!french || language === "en") return <>{item.name}</>;
+  if (language === "fr") return <>{french}</>;
+  return (
+    <>
+      <span>{item.name}</span>
+      <small className="item-name-fr">{french}</small>
+    </>
+  );
+}
 
 const catalogs = [
   { id: "warframes", label: "Warframes", items: warframes, count: manifest.counts.warframes },
@@ -37,13 +117,19 @@ function App() {
   const [section, setSection] = useState("home");
   const [query, setQuery] = useState("");
   const [catalogId, setCatalogId] = useState("warframes");
+  const [language, setLanguage] = useState("both");
 
   const activeCatalog = catalogs.find((catalog) => catalog.id === catalogId);
   const filteredItems = useMemo(() => {
     const normalized = query.trim().toLowerCase();
     if (!normalized) return activeCatalog.items.slice(0, 80);
+    const translations = translationMaps[activeCatalog.id] || {};
     return activeCatalog.items
-      .filter((item) => item.name.toLowerCase().includes(normalized))
+      .filter((item) => {
+        const french = translations[item.uniqueName]?.name || "";
+        return item.name.toLowerCase().includes(normalized)
+          || french.toLowerCase().includes(normalized);
+      })
       .slice(0, 80);
   }, [activeCatalog, query]);
 
@@ -61,21 +147,27 @@ function App() {
           <span>ORDIS</span>
         </button>
 
+        <div className="language-switch" aria-label="Language">
+          <button className={language === "fr" ? "active" : ""} onClick={() => setLanguage("fr")}>FR</button>
+          <button className={language === "both" ? "active" : ""} onClick={() => setLanguage("both")}>EN/FR</button>
+          <button className={language === "en" ? "active" : ""} onClick={() => setLanguage("en")}>EN</button>
+        </div>
+
         <nav className="nav">
           <button className={section === "home" ? "active" : ""} onClick={() => setSection("home")}>
-            <span className="nav-icon">⌂</span> Accueil
+            <span className="nav-icon">⌂</span> {appText(language, "home")}
           </button>
           <button className={section === "mesa" ? "active" : ""} onClick={() => setSection("mesa")}>
-            <span className="nav-icon">◇</span> Fiches détaillées
+            <span className="nav-icon">◇</span> {appText(language, "detail")}
             <span className="nav-count">1</span>
           </button>
           <button className={section === "catalog" ? "active" : ""} onClick={() => openCatalog("warframes")}>
-            <span className="nav-icon">▦</span> Catalogue
+            <span className="nav-icon">▦</span> {appText(language, "catalog")}
           </button>
         </nav>
 
         <div className="sidebar-section">
-          <p>Collections</p>
+          <p>{appText(language, "collections")}</p>
           {catalogs.map((catalog) => (
             <button
               className={section === "catalog" && catalogId === catalog.id ? "collection active" : "collection"}
@@ -91,8 +183,8 @@ function App() {
         <div className="sidebar-footer">
           <span className="status-dot" />
           <div>
-            <strong>Données locales</strong>
-            <small>Synchronisé le 12 déc. 2026</small>
+            <strong>{appText(language, "localData")}</strong>
+            <small>{appText(language, "synced")} 12 déc. 2026</small>
           </div>
         </div>
       </aside>
@@ -102,9 +194,10 @@ function App() {
           <Home
             onOpenMesa={() => setSection("mesa")}
             onOpenCatalog={openCatalog}
+            language={language}
           />
         )}
-        {section === "mesa" && <MesaDetail />}
+        {section === "mesa" && <MesaDetail language={language} />}
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
@@ -112,6 +205,7 @@ function App() {
             query={query}
             onQuery={setQuery}
             onOpenMesa={catalogId === "warframes" ? () => setSection("mesa") : null}
+            language={language}
           />
         )}
       </main>
@@ -119,20 +213,24 @@ function App() {
   );
 }
 
-function Home({ onOpenMesa, onOpenCatalog }) {
+function Home({ onOpenMesa, onOpenCatalog, language }) {
   return (
     <div className="page home-page">
       <header className="topbar">
-        <div className="crumb"><span>Terminal</span><b>/</b><strong>Accueil</strong></div>
-        <span className="phase">Phase 2 · Fiches</span>
+        <div className="crumb"><span>{appText(language, "terminal")}</span><b>/</b><strong>{appText(language, "home")}</strong></div>
+        <span className="phase">{appText(language, "phase")}</span>
       </header>
 
       <section className="hero">
         <div className="hero-grid" />
         <div className="hero-copy">
-          <span className="eyebrow">ENCYCLOPÉDIE TENNO</span>
-          <h1>La connaissance est<br /><em>une arme.</em></h1>
-          <p>Explorez les Warframes, les arsenaux et les optimisations vérifiées.</p>
+          <span className="eyebrow">{appText(language, "encyclopedia")}</span>
+          <h1>{language === "both" ? (
+            <>La connaissance est / Knowledge is<br /><em>une arme. / a weapon.</em></>
+          ) : (
+            <>{appText(language, "heroLine1")}<br /><em>{appText(language, "heroLine2")}</em></>
+          )}</h1>
+          <p>{appText(language, "heroText")}</p>
         </div>
         <div className="hero-orb">
           <div className="orb-ring ring-one" />
@@ -145,9 +243,9 @@ function Home({ onOpenMesa, onOpenCatalog }) {
         <div className="section-heading">
           <div>
             <span className="kicker">01 / COLLECTIONS</span>
-            <h2>Archives principales</h2>
+            <h2>{appText(language, "collectionsTitle")}</h2>
           </div>
-          <button onClick={() => onOpenCatalog("warframes")}>Tout explorer <span>↗</span></button>
+          <button onClick={() => onOpenCatalog("warframes")}>{appText(language, "explore")} <span>↗</span></button>
         </div>
 
         <div className="collection-grid">
@@ -169,7 +267,7 @@ function Home({ onOpenMesa, onOpenCatalog }) {
         <div className="section-heading">
           <div>
             <span className="kicker">02 / ENRICHIES</span>
-            <h2>Dossiers vérifiés</h2>
+            <h2>{appText(language, "verifiedTitle")}</h2>
           </div>
         </div>
         <button className="mesa-feature" onClick={onOpenMesa}>
@@ -179,7 +277,7 @@ function Home({ onOpenMesa, onOpenCatalog }) {
             <h3>Mesa <small>+ Mesa Prime</small></h3>
             <p>Gunslinger · Peacemaker · Stat priority · Acquisition</p>
           </div>
-          <span className="verified">✓ VÉRIFIÉ</span>
+          <span className="verified">✓ {appText(language, "verified")}</span>
           <span className="feature-arrow">↗</span>
         </button>
       </section>
@@ -187,7 +285,7 @@ function Home({ onOpenMesa, onOpenCatalog }) {
   );
 }
 
-function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
+function Catalog({ catalog, items, query, onQuery, onOpenMesa, language }) {
   const enriched = catalog.id === "mods"
     ? enrichedMods
     : catalog.id === "arcanes"
@@ -200,13 +298,13 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
   return (
     <div className="page">
       <header className="topbar">
-        <div className="crumb"><span>Archives</span><b>/</b><strong>{catalog.label}</strong></div>
-        <span className="phase">{catalog.count} entrées</span>
+        <div className="crumb"><span>{appText(language, "archives")}</span><b>/</b><strong>{catalog.label}</strong></div>
+        <span className="phase">{catalog.count} {appText(language, "entryCount")}</span>
       </header>
       <section className="catalog-page">
         <div className="catalog-heading">
           <div>
-            <span className="kicker">CATALOGUE MAÎTRE</span>
+            <span className="kicker">{appText(language, "masterCatalog")}</span>
             <h1>{catalog.label}</h1>
           </div>
           <label className="search">
@@ -214,16 +312,16 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
             <input
               value={query}
               onChange={(event) => onQuery(event.target.value)}
-              placeholder="Rechercher..."
+              placeholder={appText(language, "search")}
             />
           </label>
         </div>
 
         <div className="catalog-table">
           <div className="table-head">
-            <span>Nom</span>
-            <span>{enriched ? "Rareté" : "Type"}</span>
-            <span>{enriched ? "Obtention" : "Identifiant unique"}</span>
+            <span>{appText(language, "name")}</span>
+            <span>{enriched ? appText(language, "rarity") : appText(language, "type")}</span>
+            <span>{enriched ? appText(language, "acquisition") : appText(language, "uniqueId")}</span>
           </div>
           {items.map((item) => {
             const isMesa = catalog.id === "warframes" && item.name === "Mesa";
@@ -234,7 +332,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
                 key={item.uniqueName}
                 onClick={isMesa ? onOpenMesa : undefined}
               >
-                <strong>{item.name}</strong>
+                <strong><ItemName item={item} catalogId={catalog.id} language={language} /></strong>
                 {detail ? (
                   <>
                     <span>{detail.rarity || "—"}</span>
@@ -260,9 +358,13 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
   );
 }
 
-function MesaDetail() {
+function MesaDetail({ language }) {
   const base = mesa.variantsData[0];
   const prime = mesa.variantsData[1];
+  const mesaTranslation = warframeTranslations[
+    "/Lotus/Powersuits/Cowgirl/Cowgirl"
+  ];
+  const frenchDescription = mesaTranslation?.description;
   return (
     <div className="page detail-page">
       <header className="topbar">
@@ -273,8 +375,14 @@ function MesaDetail() {
       <section className="detail-hero">
         <div className="detail-identity">
           <span className="kicker">WARFRAME · DPS · CONTRÔLE</span>
-          <h1>Mesa</h1>
-          <p>{mesa.description}</p>
+          <h1>{language === "fr" ? "Mesa" : language === "both" ? "Mesa / Mesa" : "Mesa"}</h1>
+          {language === "en" ? (
+            <p>{mesa.description}</p>
+          ) : language === "fr" ? (
+            <p>{frenchDescription || mesa.description}</p>
+          ) : (
+            <p>{mesa.description}<br /><em>{frenchDescription}</em></p>
+          )}
           <div className="role-tags">
             {mesa.role.map((role) => <span key={role}>{role}</span>)}
           </div>

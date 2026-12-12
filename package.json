@@ -9,7 +9,8 @@
     "preview": "vite preview --host 0.0.0.0",
     "generate:masters": "node scripts/generate-master-lists.js",
     "generate:mod-arcanes": "node scripts/generate-mod-arcane-data.js",
-    "test": "npm run generate:masters && npm run generate:mod-arcanes"
+    "generate:translations": "node scripts/generate-translations.js",
+    "test": "npm run generate:masters && npm run generate:mod-arcanes && npm run generate:translations"
   },
   "repository": {
     "type": "git",

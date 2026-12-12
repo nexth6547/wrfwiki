@@ -1,0 +1,442 @@
+{
+  "/Lotus/Powersuits/Ninja/Ninja": {
+    "name": "Ash",
+    "description": "Admirez le saint patron de l'école d'assassinat politique Orokin. Ash est spécialisé dans la furtivité. Ses victimes sentent sa lame avant de la voir."
+  },
+  "/Lotus/Powersuits/Ninja/AshPrime": {
+    "name": "Ash Prime",
+    "description": "La distraction et les subterfuges deviennent des armes mortelles avec Ash Prime. Elle possède des polarités de mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Brawler/Brawler": {
+    "name": "Atlas",
+    "description": "Les ennemis tremblent devant le bagarreur aux poings aussi durs que la pierre. Atlas inflige des dégâts importants. Contrôlez les éléments terrestres qui constituent la base de tout champ de bataille."
+  },
+  "/Lotus/Powersuits/Brawler/AtlasPrime": {
+    "name": "Atlas Prime",
+    "description": "Au temps jadis, on disait que les montagnes abritaient des guerriers. Aujourd'hui, la montagne est devenue le guerrier."
+  },
+  "/Lotus/Powersuits/Banshee/Banshee": {
+    "name": "Banshee",
+    "description": "L'appel de Banshee annonce la mort. Elle maintient le contrôle des foules et identifie les points faibles de l'ennemi avec des attaques sonores. Peu d'adversaires peuvent tenir leur position lorsqu'ils sont frappés par sa force."
+  },
+  "/Lotus/Powersuits/Banshee/BansheePrime": {
+    "name": "Banshee Prime",
+    "description": "Banshee Prime assaille ses ennemis en manipulant les forces soniques à des fins meurtrières. Elle possède des polarités de mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Pacifist/Pacifist": {
+    "name": "Baruuk",
+    "description": "Méfiez-vous de la patience. Baruuk maîtrise la capacité de survie et le contrôle des foules. Poussé au-delà de ses limites, il déchaîne sa tempête intérieure."
+  },
+  "/Lotus/Powersuits/Pacifist/BaruukPrime": {
+    "name": "Baruuk Prime",
+    "description": "Condamnés sont les fous qui attaquent la paix et épuisent la retenue de ce guerrier réticent."
+  },
+  "/Lotus/Powersuits/EntratiMech/ThanoTech": {
+    "name": "Bonewidow",
+    "description": "Ce redoutable Necramech, conçu en l'honneur de la matriarche Entrati, est un solide combattant de première ligne. Privilégiant l'Armure et la Santé plutôt que la résistance du Bouclier, Bonewidow peut attraper et lancer des ennemis, déployer un bouclier lourd pour la défense personnelle et traverser les rangs adverses avec une lame de guerre massive."
+  },
+  "/Lotus/Powersuits/Sentient/Sentient": {
+    "name": "Caliban",
+    "description": "L'héritier des royaumes jumeaux. Les vies biologique et Sentient se rencontrent avec Caliban. Monarque habile, il offre à la fois un contrôle des foules et une bonne capacité de survie. Son créateur avait plus d'un monde en tête."
+  },
+  "/Lotus/Powersuits/Dragon/Dragon": {
+    "name": "Chroma",
+    "description": "Libérez le draconique. Chroma utilise le Feu, l'Électricité, le Poison et la Glace pour infliger des Dégâts importants tout en maintenant sa capacité de survie. Envolez-vous avec fureur."
+  },
+  "/Lotus/Powersuits/Dragon/ChromaPrime": {
+    "name": "Chroma Prime",
+    "description": "Maîtrisez les éléments et libérez une destruction sans précédent avec Chroma Prime. Possède des polarités de mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Geode/Geode": {
+    "name": "Citrine",
+    "description": "Contemplez le Bastion de Cristal. La puissance cristalline de Citrine soutient les alliés sur le champ de bataille. Le combat ne fait qu'améliorer sa beauté fractale."
+  },
+  "/Lotus/Powersuits/Frumentarius/Frumentarius": {
+    "name": "Cyte-09",
+    "description": "Bougez comme une ombre, frappez avec force. Les Orokins ont créé une Warframe qui allie Dégâts et furtivité pour éliminer les problèmes, mais elle a disparu dans le chaos de leur déclin. Il ne reste qu'un code de production: Cyte-09."
+  },
+  "/Lotus/Powersuits/Dagath/Dagath": {
+    "name": "Dagath",
+    "description": "Ne sous-estimez jamais le pouvoir et la colère d’une tristesse maussade. La malveillance de Dagath inflige des dégâts importants."
+  },
+  "/Lotus/Powersuits/Pagemaster/Pagemaster": {
+    "name": "Dante",
+    "description": "Protecteur des connaissances. Gardien du passé. Chercheur audacieux de la tradition du Cabinet de Curiosités. Dante compose des contes mystérieux pour soutenir ses alliés et dévaster ses ennemis."
+  },
+  "/Lotus/Powersuits/Ember/Ember": {
+    "name": "Ember",
+    "description": "Exploitez la puissance du feu. La chaleur d'Ember inflige des Dégâts importants. Elle garde la tête froide dans le feu de l'action."
+  },
+  "/Lotus/Powersuits/Ember/EmberPrime": {
+    "name": "Ember Prime",
+    "description": "Ember Prime offre le même potentiel de destruction qu'Ember mais dispose de polarités de mod uniques, permettant une plus grande personnalisation."
+  },
+  "/Lotus/Powersuits/YinYang/YinYang": {
+    "name": "Equinox",
+    "description": "Equinox émerge du jour et de la nuit. Sa forme Diurne offre un soutien offensif tandis que sa forme Nocturne fournit un soutien défensif. Elle prospère entre les royaumes."
+  },
+  "/Lotus/Powersuits/YinYang/EquinoxPrime": {
+    "name": "Equinox Prime",
+    "description": "Le Jour et la Nuit dans leur forme parfaitement équilibrée, la grâce parfaite de l'être parcourant les lisières."
+  },
+  "/Lotus/Powersuits/Excalibur/Excalibur": {
+    "name": "Excalibur",
+    "description": "Excalibur représente l'esprit guerrier. Son art de l'épée inflige des Dégâts importants. Il est l'incarnation de l'excellence martiale."
+  },
+  "/Lotus/Powersuits/Excalibur/ExcaliburPrime": {
+    "name": "Excalibur Prime",
+    "description": "Excalibur Prime est l'exemple même de la mobilité et de l'attaque, et offre les mêmes caractéristiques qu'Excalibur, mais dispose d'un unique emplacement polarisé préinstallé pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Excalibur/ExcaliburUmbra": {
+    "name": "Excalibur Umbra",
+    "description": "Des ombres d'une nuit immémoriale émerge un nouvel Excalibur."
+  },
+  "/Lotus/Powersuits/Frost/Frost": {
+    "name": "Frost",
+    "description": "Lorsque Frost arrive sur le champ de bataille, les ennemis ressentent un frisson. Les attaques de Frost contrôlent les foules, protègent les objectifs et augmentent la capacité de survie. Maîtrisez le froid mordant."
+  },
+  "/Lotus/Powersuits/Frost/FrostPrime": {
+    "name": "Frost Prime",
+    "description": "En plus des Pouvoirs polaires de Frost, Frost Prime dispose de polarités de Mods uniques lui permettant de gagner en puissance."
+  },
+  "/Lotus/Powersuits/Glass/Glass": {
+    "name": "Gara",
+    "description": "Les ennemis sont fragilisés par le toucher mortel de Gara. Les Pouvoirs vitriques de Gara lui offrent, à elle et à ses alliés, une capacité de survie et infligent des Dégâts importants. Brisez l'ennemi."
+  },
+  "/Lotus/Powersuits/Glass/GaraPrime": {
+    "name": "Gara Prime",
+    "description": "Continuez la légende du guerrier de verre, Gara. Dominez le champ de bataille avec la puissance et la pureté du cristal."
+  },
+  "/Lotus/Powersuits/Garuda/Garuda": {
+    "name": "Garuda",
+    "description": "La jeune envoyée de la mort aiguise ses serres. Garuda fait couler le sang de ses ennemis et inflige des Dégâts importants. La beauté sanguinaire de la puissance mortelle."
+  },
+  "/Lotus/Powersuits/Garuda/GarudaPrime": {
+    "name": "Garuda Prime",
+    "description": "Parée de blanc, d'or et d'un écarlate des plus profonds, la reine sanglante se présente dans toute sa gloire."
+  },
+  "/Lotus/Powersuits/Runner/Runner": {
+    "name": "Gauss",
+    "description": "Prenez les choses en main avec le Conquérant d'Altra. Gauss est rapide, inflige des Dégâts importants et a une forte capacité de survie. Le mouvement charge sa puissante batterie, alors n'arrêtez jamais de bouger."
+  },
+  "/Lotus/Powersuits/Runner/GaussPrime": {
+    "name": "Gauss Prime",
+    "description": "Le vif-argent prend forme. Gauss Prime ne tolère aucune allusion à la défaite."
+  },
+  "/Lotus/Powersuits/Devourer/Devourer": {
+    "name": "Grendel",
+    "description": "Grendel voit chaque champ de bataille comme un buffet. Son appétit insatiable le récompense avec une grande capacité de survie. Les ennemis seront mangés. Et régurgités."
+  },
+  "/Lotus/Powersuits/Devourer/GrendelPrime": {
+    "name": "Grendel Prime",
+    "description": "Primitif. Insatiable. Grendel Prime dévore tous ceux qui s'opposent à lui."
+  },
+  "/Lotus/Powersuits/Gyre/Gyre": {
+    "name": "Gyre",
+    "description": "Anéantissez les ennemis avec la conductivité des bobines et des émetteurs. Les attaques électriques de Gyre permettent de contrôler les foules. Elle est l'incarnation d'une théorie élégante."
+  },
+  "/Lotus/Powersuits/Priest/Priest": {
+    "name": "Harrow",
+    "description": "Atteignez la rédemption par la vengeance. Harrow augmente les Dégâts pour soutenir les alliés. Défiez les ennemis et élevez-vous."
+  },
+  "/Lotus/Powersuits/Priest/HarrowPrime": {
+    "name": "Harrow Prime",
+    "description": "L'Inquisiteur Éternel se lève, sanctifié par le Néant, prêchant un évangile de fer et de flamme."
+  },
+  "/Lotus/Powersuits/PowersuitAbilities/Helminth": {
+    "name": "Helminth",
+    "description": null
+  },
+  "/Lotus/Powersuits/IronFrame/IronFrame": {
+    "name": "Hildryn",
+    "description": "La force est la vertu d'Hildryn. Ses Pouvoirs uniques aux Dégâts élevés sont alimentés par ses Boucliers, qui peuvent être rechargés avec de l'Énergie. Hildryn prouve qu'une attaque puissante est une bonne défense."
+  },
+  "/Lotus/Powersuits/IronFrame/IronFramePrime": {
+    "name": "Hildryn Prime",
+    "description": "Hildryn Prime prouve que le succès récompense la discipline."
+  },
+  "/Lotus/Powersuits/Pirate/Pirate": {
+    "name": "Hydroid",
+    "description": "Hydroid invoque la puissance des profondeurs de l'océan. Il peut contrôler les foules avec ses attaques. Ses ennemis connaîtront une mort aquatique."
+  },
+  "/Lotus/Powersuits/Pirate/HydroidPrime": {
+    "name": "Hydroid Prime",
+    "description": "Maîtrisez la furie de l'océan avec ce souverain d'or et d'argent. Hydroid Prime possède des polarités de mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Sandman/Sandman": {
+    "name": "Inaros",
+    "description": "Inaros contrôle le redoutable désert. Il survit comme les sables trompeurs qui lui donnent son pouvoir. La légende se souvient d'Inaros comme du dévoreur de peur."
+  },
+  "/Lotus/Powersuits/Sandman/InarosPrime": {
+    "name": "Inaros Prime",
+    "description": "Lève-toi, immortel, pour leur insuffler la peur d'Inaros. Doté de polarités de Mod modifiées pour une personnalisation améliorée."
+  },
+  "/Lotus/Powersuits/Ranger/Ranger": {
+    "name": "Ivara",
+    "description": "La chasseresse bande son arc. Ivara est la furtivité incarnée. Ses ennemis vivent dans la crainte de ses attaques soudaines."
+  },
+  "/Lotus/Powersuits/Ranger/IvaraPrime": {
+    "name": "Ivara Prime",
+    "description": "Aussi majestueuse et fatale qu'une forêt lugubre, voici la reine de la chasse dans sa forme la plus exquise."
+  },
+  "/Lotus/Powersuits/Choir/Choir": {
+    "name": "Jade",
+    "description": "Laissez-vous captiver par le chant de la dévastation. À travers elle, la Lumière de Jade peut être une puissance de destruction ou une source de soutien."
+  },
+  "/Lotus/Powersuits/Khora/Khora": {
+    "name": "Khora",
+    "description": "Khora est toute en fouet et en griffe. Elle travaille avec son compagnon Kavat, Venari, pour infliger des Dégâts importants et assurer le contrôle des foules. Deux corps, une seule volonté."
+  },
+  "/Lotus/Powersuits/Khora/KhoraPrime": {
+    "name": "Khora Prime",
+    "description": "Maîtresse et monstre dans un ensemble harmonieux. Cette chasseresse parée d'or et son loyal Kavat, Venari, dominent le champ de bataille de leur volonté."
+  },
+  "/Lotus/Powersuits/Koumei/Koumei": {
+    "name": "Koumei",
+    "description": "Tentez votre chance avec la jeune fille aux dés. Koumei tisse le destin pour générer des Dégâts et assurer sa survie. Pour les vertueux, elle est un oracle. Pour les malfaisants, un jeu de hasard périlleux."
+  },
+  "/Lotus/Powersuits/PaxDuviricus/PaxDuviricus": {
+    "name": "Kullervo",
+    "description": "Kullervo répond de ses péchés et des péchés des autres. Ses poignards et ses prouesses au corps à corps infligent des Dégâts importants. Utilisez le pouvoir de la trahison pour étancher sa soif de vengeance."
+  },
+  "/Lotus/Powersuits/Alchemist/Alchemist": {
+    "name": "Lavos",
+    "description": "Les serpents de Lavos l'encouragent alors qu'il transmute le champ de bataille. Il utilise le Poison, la Glace, l'Électricité et le Feu pour infliger des Dégâts Élémentaires. Exploitez le pouvoir de ce sombre alchimiste."
+  },
+  "/Lotus/Powersuits/Alchemist/LavosPrime": {
+    "name": "Lavos Prime",
+    "description": "Certaines Warframes étaient Prime dès le départ. D'autres ont évolué. Lavos, le maître de la transmutation, ne s'est incliné devant personne alors qu'il forgeait son propre chemin vers la bravoure."
+  },
+  "/Lotus/Powersuits/Magician/Magician": {
+    "name": "Limbo",
+    "description": "Maîtrisez le fossé entre l'ombre et la substance. Limbo perturbe l'espace-temps pour contrôler les foules. Il est chez lui là où d'autres luttent avec ce qui est réel."
+  },
+  "/Lotus/Powersuits/Magician/LimboPrime": {
+    "name": "Limbo Prime",
+    "description": "Dansez entre les réalités avec ce voyageur dimensionnel doré. Possédant des polarités de mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Loki/Loki": {
+    "name": "Loki",
+    "description": "Loki connaît l'art de la tromperie. Il utilise la furtivité pour tromper les ennemis et répandre la confusion."
+  },
+  "/Lotus/Powersuits/Loki/LokiPrime": {
+    "name": "Loki Prime",
+    "description": "Semez la confusion, trompez et détruisez avec Loki Prime. Possède des polarités de mod altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Mag/Mag": {
+    "name": "Mag",
+    "description": "Abattez vos ennemis avec une force magnétique. Mag modifie les champs magnétiques pour contrôler les foules et dépouiller les défenses ennemies. Peu de gens peuvent résister à son attraction ou à sa répulsion."
+  },
+  "/Lotus/Powersuits/Mag/MagPrime": {
+    "name": "Mag Prime",
+    "description": "L'exquise Mag Prime offre les mêmes Pouvoirs que Mag, mais avec des polarités de Mods uniques pour une plus grande personnalisation."
+  },
+  "/Lotus/Powersuits/Cowgirl/Cowgirl": {
+    "name": "Mesa",
+    "description": "La flingueuse a des mains qui ne tremblent jamais. Chaque tir inflige des Dégâts importants. Mesa est la tireuse le plus rapide du royaume."
+  },
+  "/Lotus/Powersuits/Cowgirl/MesaPrime": {
+    "name": "Mesa Prime",
+    "description": "Cette exécutrice tire plus rapidement que son ombre. Possède des polarités de mods modifiées pour plus de personnalisation."
+  },
+  "/Lotus/Powersuits/Harlequin/Harlequin": {
+    "name": "Mirage",
+    "description": "Le Tour de Passe-Passe de Mirage complète sa puissance. Ses ennemis éblouis subissent de lourds Dégâts. Doubles, lasers et pièges font partie de la mise en scène."
+  },
+  "/Lotus/Powersuits/Harlequin/MiragePrime": {
+    "name": "Mirage Prime",
+    "description": "Jouez-vous de vos adversaires avec cette grande maîtresse de l'illusion et du chaos. Elle dispose de polarités de mod modifiées qui ouvrent de nouvelles perspectives en matière de personnalisation."
+  },
+  "/Lotus/Powersuits/Necro/Necro": {
+    "name": "Nekros",
+    "description": "Il y a un faucheur connu sous le nom de Nekros. Il assure un contrôle en tous points mortel des foules. Les anciens ennemis deviennent des alliés lorsque Nekros les rappelle d'entre les morts."
+  },
+  "/Lotus/Powersuits/Necro/NekrosPrime": {
+    "name": "Nekros Prime",
+    "description": "Le nouveau seigneur de la Mort, encore plus puissant grâce à ses polarités de mod modifiées."
+  },
+  "/Lotus/Powersuits/Nezha/Nezha": {
+    "name": "Nezha",
+    "description": "Ce guerrier polyvalent protège les innocents. Les tactiques à multiples facettes de Nezha lui confèrent une grande capacité de survie car il inflige des Dégâts et permet de contrôler les foules. Son feu est porteur d'espoir."
+  },
+  "/Lotus/Powersuits/Nezha/NezhaPrime": {
+    "name": "Nezha Prime",
+    "description": "Contemplez l'Héritier des Vents Ardents dans sa mise la plus raffinée. Comprend des Polarités de Mods modifiées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Infestation/Infestation": {
+    "name": "Nidus",
+    "description": "Nidus tire sa force de l'Infestation. Cela renforce sa capacité de survie car il inflige des Dégâts importants et il contrôle facilement les foules. Gangrenez vos ennemis."
+  },
+  "/Lotus/Powersuits/Infestation/InfestationPrime": {
+    "name": "Nidus Prime",
+    "description": "La mutation est infinie. Le porteur du mal dévorant revient sous une forme depuis longtemps oubliée, affecté par une souche primitive de l'Infestation."
+  },
+  "/Lotus/Powersuits/AntiMatter/Anti": {
+    "name": "Nova",
+    "description": "Maîtrisez l'antimatière. Nova utilise des antiparticules pour contrôler les foules et amplifier les Dégâts. Elle anéantit les ennemis en déstabilisant la matière elle-même."
+  },
+  "/Lotus/Powersuits/AntiMatter/NovaPrime": {
+    "name": "Nova Prime",
+    "description": "Nova Prime sème la dévastation sur ses ennemis à l'aide de l'antimatière volatile. Elle possède des polarités modifiées pour plus de personnalisation."
+  },
+  "/Lotus/Powersuits/Jade/Jade": {
+    "name": "Nyx",
+    "description": "Les attaques psychiques font de Nyx un adversaire dangereux. Elle atteint la conscience ennemie pour contrôler les foules et retourner leurs attaques contre eux. Une telle manipulation peut renverser le cours de la bataille."
+  },
+  "/Lotus/Powersuits/Jade/NyxPrime": {
+    "name": "Nyx Prime",
+    "description": "Infiltrez-vous dans les pensées de vos ennemis avec Nyx Prime. Comporte d'ailleurs des polarités de mod modifiées pour permettre plus de personnalisation."
+  },
+  "/Lotus/Powersuits/Paladin/Paladin": {
+    "name": "Oberon",
+    "description": "La guérison et la souffrance répondent aux ordres d'Oberon. Sa maîtrise du monde naturel soutient les alliés. Aubaine pour ses amis, fléau pour ses ennemis."
+  },
+  "/Lotus/Powersuits/Paladin/PaladinPrime": {
+    "name": "Oberon Prime",
+    "description": "Protégez l'équilibre avec ce majestueux gardien de la forêt. Il possède des polarités de mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Bard/Bard": {
+    "name": "Octavia",
+    "description": "Octavia transforme la basse, le rythme et la mélodie en une symphonie de dévastation. La musique de son Mandaccord lui donne une grande capacité de survie et soutient ses alliés. Sa composition entraîne la destruction de l'ennemi."
+  },
+  "/Lotus/Powersuits/Bard/OctaviaPrime": {
+    "name": "Octavia Prime",
+    "description": "Composez une symphonie de destruction avec la maîtresse de la musique, Octavia, dans sa forme la plus grandiose et la plus spectaculaire. Dotée de polarités de Mods modifiées pour plus de personnalisation."
+  },
+  "/Lotus/Powersuits/Odalisk/Odalisk": {
+    "name": "Protea",
+    "description": "Protea sait tout ce qu'il y a à savoir sur la protection. Son vaste arsenal inflige des Dégâts et fournit un soutien aux alliés. Elle peut même manipuler le temps."
+  },
+  "/Lotus/Powersuits/Odalisk/ProteaPrime": {
+    "name": "Protea Prime",
+    "description": "L'enfant née de deux pères. Protea Prime a autrefois réalisé la vision de Parvos Granum d'un gardien manipulant le temps. Maintenant, elle défend l'idéal Tenno de protéger les plus faibles."
+  },
+  "/Lotus/Powersuits/ConcreteFrame/ConcreteFrame": {
+    "name": "Qorvex",
+    "description": "Albrecht Entrati a conçu Qorvex pour protéger un Opérateur choisi des dangers uniques de son laboratoire. Un cœur de Creuset donne à Qorvex une grande capacité de survie via le contrôle des foules."
+  },
+  "/Lotus/Powersuits/Revenant/Revenant": {
+    "name": "Revenant",
+    "description": "La puissance spectrale macabre a augmenté. Imprégné de l'essence des Eidolons, Revenant a une forte capacité de survie et inflige des Dégâts importants. Les ennemis deviennent ses esclaves."
+  },
+  "/Lotus/Powersuits/Revenant/RevenantPrime": {
+    "name": "Revenant Prime",
+    "description": "L'égaré se lève. Réifiez l'essence Eidolon en utilisant la puissance de Revenant Prime."
+  },
+  "/Lotus/Powersuits/Rhino/Rhino": {
+    "name": "Rhino",
+    "description": "Rhino a du punch. Il bénéficie d'une grande capacité de survie et de contrôle des foules. Le sage ferait bien de se tenir à l'écart lorsqu'il charge."
+  },
+  "/Lotus/Powersuits/Rhino/RhinoPrime": {
+    "name": "Rhino Prime",
+    "description": "Propulsez les anciens Pouvoirs percutants de Rhino au niveau supérieur avec des polarités de mod altérées pour un contrôle encore plus aisé dans le feu de l'action."
+  },
+  "/Lotus/Powersuits/Saryn/Saryn": {
+    "name": "Saryn",
+    "description": "La toxicité est la force de Saryn. Ses pouvoirs serpentins infligent de lourds Dégâts. Pour Saryn, le venin est une vertu."
+  },
+  "/Lotus/Powersuits/Saryn/SarynPrime": {
+    "name": "Saryn Prime",
+    "description": "Une fleur dorée cache en elle un nectar des plus mortels. Possède des polarités de mod altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Wraith/Wraith": {
+    "name": "Sevagoth",
+    "description": "N'étant plus à la dérive dans le Néant, Sevagoth est de retour. Son Ombre et lui-même infligent de lourds Dégâts et ont une capacité de survie élevée. Ils sont soutenus par la récolte des âmes rétives."
+  },
+  "/Lotus/Powersuits/Wraith/SevagothPrime": {
+    "name": "Sevagoth Prime",
+    "description": "Le timonier doré émerge de la tempête, son ombre étant un appât pour les âmes damnées."
+  },
+  "/Lotus/Powersuits/Hoplite/Hoplite": {
+    "name": "Styanax",
+    "description": "Styanax ne se demande jamais combien d'ennemis il affrontera, seulement où il pourra les trouver. Le Hoplite inflige des Dégâts importants. Les ennemis tremblent devant sa lance et son bouclier."
+  },
+  "/Lotus/Powersuits/Temple/Temple": {
+    "name": "Temple",
+    "description": "Brûlant de glamour et armé d'une guitare Infestée, Lizzie, Temple et ses accords puissants allument les flammes de la révolution."
+  },
+  "/Lotus/Powersuits/Fairy/Fairy": {
+    "name": "Titania",
+    "description": "L'apparence féerique de Titania cache un formidable pouvoir. L'enchanteresse inflige des Dégâts importants et contrôle les foules. Elle oblige les ennemis à plier ou à périr."
+  },
+  "/Lotus/Powersuits/Fairy/TitaniaPrime": {
+    "name": "Titania Prime",
+    "description": "Envoûtante et terrifiante, voici Titania dans sa forme ultime."
+  },
+  "/Lotus/Powersuits/Trinity/Trinity": {
+    "name": "Trinity",
+    "description": "Trinity incarne la rédemption et la santé. Ses pouvoirs de guérison extraordinaires soutiennent les alliés. Là où d'autres détruisent, elle restaure."
+  },
+  "/Lotus/Powersuits/Trinity/TrinityPrime": {
+    "name": "Trinity Prime",
+    "description": "Devenez le bastion défendant ses alliés en utilisant de puissants Pouvoirs de soin avec Trinity Prime. Elle possède des polarités de Mods altérées pour une meilleure personnalisation."
+  },
+  "/Lotus/Powersuits/Berserker/Berserker": {
+    "name": "Valkyr",
+    "description": "Valkyr a été transformée en une tueuse très motivée et redoutable. Elle est apte à infliger des Dégâts et à survivre. Son cri de guerre sème la terreur chez tous ceux qui l'entendent."
+  },
+  "/Lotus/Powersuits/Berserker/ValkyrPrime": {
+    "name": "Valkyr Prime",
+    "description": "Une fière guerrière se dresse indemne, épargnée par les affres du temps et par les tourments. Elle dispose de polarités de mod uniques lui permettant de gagner en puissance."
+  },
+  "/Lotus/Powersuits/Trapper/Trapper": {
+    "name": "Vauban",
+    "description": "Vauban est un modèle de technologie innovante. Il déploie des inventions intelligentes pour assurer le contrôle des foules. Sa ténacité et sa concentration le rendent redoutable."
+  },
+  "/Lotus/Powersuits/Trapper/TrapperPrime": {
+    "name": "Vauban Prime",
+    "description": "Transformez le champ de bataille en arme avec ce tacticien hors pair. Cette Warframe possède des polarités de Mods uniques pour une personnalisation poussée."
+  },
+  "/Lotus/Powersuits/EntratiMech/NechroTech": {
+    "name": "Voidrig",
+    "description": "Rien d'extraordinaire, mais il fait bien son travail et plus encore. Avec son Armure électrifiée, ce mécha rugueux et prêt au combat peut rendre le champ de bataille dangereux pour l'ennemi grâce à son Arsenal d'explosifs."
+  },
+  "/Lotus/Powersuits/Volt/Volt": {
+    "name": "Volt",
+    "description": "L'électricité émane de Volt. Ses attaques infligent des Dégâts importants. Les ennemis seront choqués."
+  },
+  "/Lotus/Powersuits/Volt/VoltPrime": {
+    "name": "Volt Prime",
+    "description": "Un glorieux combattant du passé, Volt Prime offre les mêmes Pouvoirs que Volt, mais avec une configuration de polarités unique et plus riche."
+  },
+  "/Lotus/Powersuits/Werewolf/Werewolf": {
+    "name": "Voruna",
+    "description": "Quatre bêtes, un seul cœur. La fidèle meute de loups de Voruna est une combinaison mortelle de force et de furtivité. Méfiez-vous du hurlement monstrueux qui annonce les crocs de la vengeance."
+  },
+  "/Lotus/Powersuits/Wisp/Wisp": {
+    "name": "Wisp",
+    "description": "Wisp flotte entre la matière et l'éthéré. Elle accède à de multiples dimensions pour soutenir ses alliés. Son visage est mystérieux et énigmatique."
+  },
+  "/Lotus/Powersuits/Wisp/WispPrime": {
+    "name": "Wisp Prime",
+    "description": "La splendeur dorée de Wisp Prime hante le champ de bataille. Les alliés célèbrent sa beauté interdimensionnelle."
+  },
+  "/Lotus/Powersuits/MonkeyKing/MonkeyKing": {
+    "name": "Wukong",
+    "description": "Le guerrier simien est une montagne de force. Wukong inflige de lourds Dégâts et a une capacité de survie élevée. Ses tactiques rapides et rusées sont inoubliables."
+  },
+  "/Lotus/Powersuits/MonkeyKing/WukongPrime": {
+    "name": "Wukong Prime",
+    "description": "Le guerrier-farceur s'élève à une nouvelle incarnation."
+  },
+  "/Lotus/Powersuits/BrokenFrame/BrokenFrame": {
+    "name": "Xaku",
+    "description": "Les Warframes brisées à la dérive dans le Néant ont convergé pour créer Xaku. Ensemble, elles infligent de gros Dégâts. Xaku prouve que l'union fait la force."
+  },
+  "/Lotus/Powersuits/BrokenFrame/XakuPrime": {
+    "name": "Xaku Prime",
+    "description": "L'enfant de la guerre et du Néant renaît en or. Ce qui a été brisé un jour peut se relever plus fort que ce qui n'a jamais été endommagé."
+  },
+  "/Lotus/Powersuits/Yareli/Yareli": {
+    "name": "Yareli",
+    "description": "La waverider peut déclencher un déluge de destruction sur le champ de bataille. Les attaques aquatiques de Yareli infligent des Dégâts importants. Surfez et décimez."
+  },
+  "/Lotus/Powersuits/Tengu/Tengu": {
+    "name": "Zephyr",
+    "description": "Contrôlez la puissance du vent. Les Pouvoirs cycloniques de Zephyr la protègent, infligent des Dégâts importants et permettent de contrôler les foules. Elle attaque en piqué et ne laisse que la destruction derrière elle."
+  },
+  "/Lotus/Powersuits/Tengu/ZephyrPrime": {
+    "name": "Zephyr Prime",
+    "description": "Envolez-vous dans les cieux avec cet oiseau doré et destructeur."
+  }
+}

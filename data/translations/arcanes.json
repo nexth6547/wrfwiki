@@ -1,0 +1,690 @@
+{
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnSliding": {
+    "name": "Tir Glissé Akimbo",
+    "description": null
+  },
+  "/Lotus/Types/Game/ModularWeaponCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/OperatorAmpCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/OperatorCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeAbilitiesCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeArmorCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeCompanionCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeEnergyCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeHealthCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeMovementCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeResistanceCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeShieldsCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeSpecialCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeWeapDmgCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Types/Game/WarframeWeapStatsCosmeticEnhancer": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttackSub": {
+    "name": "Arcane",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunSpeedOnCrit": {
+    "name": "Arcane Accélération",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GolemArcaneShieldRegenOnDamage": {
+    "name": "Arcane Égide",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnDamage": {
+    "name": "Arcane Agilité",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneBonusDamageOnWallLatch": {
+    "name": "Arcane Arachné",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CritChanceOnDamage": {
+    "name": "Arcane Vengeance",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/PistolDamageOnReload": {
+    "name": "Arcane Éveil",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InstantShieldOnDamage": {
+    "name": "Arcane Barrière",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor": {
+    "name": "Arcane Batterie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthForMaxHealth": {
+    "name": "Arcane Belliqueux",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDmgOnRifleKill": {
+    "name": "Arcane Chargeur de Lame",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/IncreaseMaxHealthOnHealthPickup": {
+    "name": "Arcane Bénédiction",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealCompanionOnSixMeleeKills": {
+    "name": "Arcane Garde du Corps",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttack": {
+    "name": "Arcane Camisado",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneAimGlideOnHeadshot": {
+    "name": "Arcane Conséquence",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStrengthAndCritDamageWhenInvisible": {
+    "name": "Arcane Crépusculaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/PunctureProcResist": {
+    "name": "Arcane Défense",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SlashProcResist": {
+    "name": "Arcane Déviation",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/PoisonProcResist": {
+    "name": "Arcane Détoxifiant",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime": {
+    "name": "Arcane Repli",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup": {
+    "name": "Arcane Énergétique",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialKnockdownOnEnergyPickup": {
+    "name": "Arcane Éruption",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InvulnerabilityOnDeathOnMercyKill": {
+    "name": "Arcane Retour",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneMeleeDamageOnCrit": {
+    "name": "Arcane Furie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageOnCrit": {
+    "name": "Arcane Furie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/HealthRegenOnDamage": {
+    "name": "Arcane Grâce",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ArmourOnDamage": {
+    "name": "Arcane Gardien",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadiationProcResist": {
+    "name": "Arcane Guérison",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance": {
+    "name": "Arcane Tonnerre de Feu",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FireProcResist": {
+    "name": "Arcane Glace",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze": {
+    "name": "Arcane Tempête de Glace",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStatusProcsGiveAbilityStrengthAndEfficiency": {
+    "name": "Arcane Impetus",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealthWhileUsingChanneledAbilities": {
+    "name": "Arcane Intention",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GasProcResist": {
+    "name": "Arcane Liquide",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneSniperSpeedOnCrit": {
+    "name": "Arcane Élan",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/MagneticProcResist": {
+    "name": "Arcane Zéro",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnParry": {
+    "name": "Arcane Fantasme",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnPistolHeadshot": {
+    "name": "Arcane Pistolier",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnCast": {
+    "name": "Arcane Regain de Puissance",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolDamageOnHeadshot": {
+    "name": "Arcane Précision",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDmgOnMeleeKill": {
+    "name": "Arcane Chargeur Principal",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CorrosiveProcResist": {
+    "name": "Arcane Protection",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup": {
+    "name": "Arcane Impulsion",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot": {
+    "name": "Arcane Rage",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill": {
+    "name": "Arcane Faucheur",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist": {
+    "name": "Arcane Résistance",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload": {
+    "name": "Arcane Ascension",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ImpactProcResist": {
+    "name": "Arcane Bouclier",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/NoCostCastChanceOnCast": {
+    "name": "Arcane Inébranlable",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeSpeedOnHit": {
+    "name": "Arcane Attaque",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/SlowerBleedOutOnPredeath": {
+    "name": "Arcane Survie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnHeavyGunEquipped": {
+    "name": "Arcane Tankiste",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/DamageReductionDuringRevive": {
+    "name": "Arcane Modération",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneShotgunSpeedOnCrit": {
+    "name": "Arcane Tempo",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/InvisibilityOnFinisher": {
+    "name": "Arcane Tromperie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadialViralAttackOnOverguardGain": {
+    "name": "Arcane Truculence",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneArmorOnFinisher": {
+    "name": "Arcane Ultimatum",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityRadiationProcsCreateUniversalOrbsOnKill": {
+    "name": "Arcane Retombées Universelles",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolSpeedOnCrit": {
+    "name": "Arcane Vélocité",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot": {
+    "name": "Arcane Victoire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FreezeProcResist": {
+    "name": "Arcane Chaleur",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnRollCritChanceOnHeadshot": {
+    "name": "Précision Cascadia",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnStatusProcBonusDamage": {
+    "name": "Surcharge Cascadia",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnHeatProc": {
+    "name": "Flamme Cascadia",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnOvershieldCritChance": {
+    "name": "Exocharge Cascadia",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryReloadSpeedAndMultishotOnElectricProc": {
+    "name": "Tension de Conjonction",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/EnergyOnGhostDissipate": {
+    "name": "Dissipation d'Émergence",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnEnergyDepletedRegenEnergy": {
+    "name": "Renouveau d'Émergence",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnDeathInvulnerability": {
+    "name": "Sauveur d'Émergence",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnOperatorAbilityIncreaseDamage": {
+    "name": "Éradication Éternelle",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnVoidSlingAmpAmmoEfficiency": {
+    "name": "Logistique Éternelle",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnEnergyDepletedCritChance": {
+    "name": "Assaut Éternel",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ChannelKillEnergyRate": {
+    "name": "Exodia Brave",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneProjectileOnJump": {
+    "name": "Exodia Contagion",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump": {
+    "name": "Exodia Épidémie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusTriggerRadialDamage": {
+    "name": "Exodia Force",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GroundSlamPull": {
+    "name": "Exodia Chasse",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/FinisherLifesteal": {
+    "name": "Exodia Puissance",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusChannelingDamage": {
+    "name": "Exodia Triomphe",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritChannelingDamage": {
+    "name": "Exodia Bravoure",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/PrimaryOnAbilityReloadSpeed": {
+    "name": "Réinitialisation Fractalisée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongbowDamageOnHeadshot": {
+    "name": "Arc de précision",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast": {
+    "name": "Magus Accélérant",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OperatorHeavyMeleeDamageOnTransference": {
+    "name": "Magus Agression",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn": {
+    "name": "Magus Anomalie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash": {
+    "name": "Magus Cadence",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ImmunityFallDamageOnVoidDash": {
+    "name": "Magus Nuage",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ProcResistOnBlast": {
+    "name": "Magus Destruction",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HoverboardSpeedOnTransferenceIn": {
+    "name": "Magus Pilote",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn": {
+    "name": "Magus Magnification",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/DamageReductionOnVoidMode": {
+    "name": "Magus Pare-Feu",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath": {
+    "name": "Magus Irrégularité",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ArmourOnOperatorMode": {
+    "name": "Magus Coquille",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/TetherMineOnDash": {
+    "name": "Magus Confinement",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatDamageOnDash": {
+    "name": "Magus Fusion",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceOut": {
+    "name": "Magus Sustentation",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/RobotStunOnBlast": {
+    "name": "Magus Surcharge",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidMode": {
+    "name": "Magus Réparation",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash": {
+    "name": "Magus Alimentation",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ReverseOnDash": {
+    "name": "Magus Inverse",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthOnOperatorMode": {
+    "name": "Magus Vigueur",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock": {
+    "name": "Afflictions de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyCritOnRegularMelee": {
+    "name": "Animosité en Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PermaComboOnFinisher": {
+    "name": "Crescendo de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritDamageForPunctureStatus": {
+    "name": "Mêlée Téméraire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ReplayLightCritHits": {
+    "name": "Duplication de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CorrosiveMeleePerAbilityCast": {
+    "name": "Exposition de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill": {
+    "name": "Fortification de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread": {
+    "name": "Influence de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields": {
+    "name": "Représailles de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PullEnemiesOnMeleeKill": {
+    "name": "Vortex de Mêlée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PowerStrengthOnKill": {
+    "name": "Mue Augmentée",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnShieldUptimePowerDuration": {
+    "name": "Efficacité de Mue",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealAlliesOnEnergySpent": {
+    "name": "Mue Reconstruite",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnOperatorAbilityPowerStrength": {
+    "name": "Vigueur de Mue",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyEfficiencyOnHeadshot": {
+    "name": "Pax Borne",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/BulletToBattery": {
+    "name": "Pax Charge",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SeekerProjOnHeadshotKill": {
+    "name": "Pax Chercheur",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/EyeInTheSky": {
+    "name": "Pax Envol",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryHeadshotCritMultOnHeadshot": {
+    "name": "Dégradation Principale",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusAndAmmoEfficiencyOnWeakpointHit": {
+    "name": "Croix Primaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnNoMelee": {
+    "name": "Implacable - Principal",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnMeleeKill": {
+    "name": "Dextérité - Principal",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryEnergyRegenOnImpactProc": {
+    "name": "Euphorie - Principal",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryCritDmgAndMultishotOnColdProc": {
+    "name": "Engelure Principale",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnKill": {
+    "name": "Impitoyable - Principal",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryJamEnemyWeaponsOnMagneticProc": {
+    "name": "Obstruction - Principal",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamagePerAmmoOnReload": {
+    "name": "Balle Blindée - Principale",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/BurningCystOnKill": {
+    "name": "Furoncles Résiduels",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/IceMistOnKill": {
+    "name": "Brume Résiduelle",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/LightningStrikeOnKill": {
+    "name": "Choc Résiduel",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/ToxicBloodOnKill": {
+    "name": "Virémie Résiduelle",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnNoMelee": {
+    "name": "Implacable - Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnMeleeKill": {
+    "name": "Dextérité - Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc": {
+    "name": "Effet Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritOnHit": {
+    "name": "Énervement Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal": {
+    "name": "Fortifiant Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritChancePerBuff": {
+    "name": "Parenté Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnKill": {
+    "name": "Impitoyable - Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MultishotForCombo": {
+    "name": "Explosion Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryExtraDamagePerFreezeStack": {
+    "name": "Frisson - Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy": {
+    "name": "Surtension Secondaire",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill": {
+    "name": "Vendetta au Fusil",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OrbsOnResidualContact": {
+    "name": "Théorème De Contagion",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/WeaponDamageOnResidualContact": {
+    "name": "Théorème Émollient",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact": {
+    "name": "Théorème d'Infection",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToHeatDamage": {
+    "name": "Virtuos Forge",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedDamageOnStatusProc": {
+    "name": "Virtuos Furie",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/StatusChanceOnHeadshot": {
+    "name": "Virtuos Fantôme",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/OperatorAmmoRegenOnKill": {
+    "name": "Virtuos Zéro",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/CriticalChanceOnHeadshot": {
+    "name": "Virtuos Ombre",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToPunctureDamage": {
+    "name": "Virtuos Épines",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedCriticalDamageOnCriticalStrike": {
+    "name": "Virtuos Attaque",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToElectricDamage": {
+    "name": "Virtuos Surtension",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/AttackSpeedOnKill": {
+    "name": "Virtuos Tempo",
+    "description": null
+  },
+  "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToViralDamage": {
+    "name": "Virtuos Virus",
+    "description": null
+  }
+}

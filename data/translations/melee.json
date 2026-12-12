@@ -1,0 +1,850 @@
+{
+  "/Lotus/Weapons/Grineer/Melee/GrineerTylAxeAndBoar/RegorAxeShield": {
+    "name": "Ack & Brunt",
+    "description": "Ce Bouclier et cette Hache personnalisés sont les outils préférés de Tyl Regor quand vient le temps d'éliminer ses 'frustrations'."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon": {
+    "name": "Amanata",
+    "description": "Lancez le dé de Koumei tous les 30 coups d'Amanata pour vous donner 1 des 5 Bénédictions de Koumei. Obtenez un 6 pour recevoir toutes les Bénédictions en même temps."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/GrnStaff": {
+    "name": "Amphis",
+    "description": "Fabriqué avec des matériaux Grineers et équilibré pour une utilisation par l'infanterie de marine, le Bâton Lourd Amphis est un Bâton traditionnel ayant subi une refonte totale lui permettant d'infliger des Dégâts Électriques pendant une attaque sautée. Frappe plusieurs ennemis à la fois."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Scythe/ParisScythe/ParisScythe": {
+    "name": "Anku",
+    "description": "Récoltez la destruction avec cette Faux grandeur nature de conception Tenno."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gauntlet/Gauntlet": {
+    "name": "Ankyros",
+    "description": "Les Ankyros sont de puissants gantelets créés par les Tennos pour le combat en Mêlée. Ils compensent leur manque de portée par une vitesse accrue."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gauntlet/PrimeAnkyros/PrimeAnkyros": {
+    "name": "Ankyros Prime",
+    "description": "Cette variante Orokin de l'Ankyros est supérieure à son successeur en tous points."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Hammer/CorpusHammerWeapon": {
+    "name": "Arca Titron",
+    "description": "Chaque élimination successive effectuée grâce à ce Marteau à électrons massif génère une charge d'électrons, relâchée lors des Frappes au Sol."
+  },
+  "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/DaxDuviriMaceShieldWeapon": {
+    "name": "Argo & Vel",
+    "description": "L'Argo & Vel renforce le guerrier déterminé. Ses Attaques Lourdes envoient un glaive spectral qui ricoche sur les ennemis."
+  },
+  "/Lotus/Weapons/Infested/Melee/InfWarfan/InfWarfanWeapon": {
+    "name": "Arum Spinosa",
+    "description": "Tranchez les ennemis avec deux feuilles de la plante extrêmement rare Arum Spinosa. Une Attaque Lourde fouettera les ennemis à distance avec un déluge d'épines toxiques."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerWhip/GrineerWhip": {
+    "name": "Atterax",
+    "description": "Un fouet à lames multiples très pratique pour écorcher la peau jusqu'aux os. Dans certains cas extrêmes, les Grineers désobéissants sont condamnés à la mort par Atterax."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriTwoHandedKatana/DaxDuviriTwoHandedKatanaWeapon": {
+    "name": "Azothane",
+    "description": "L'Azothane appelle le guerrier visionnaire pour inverser le cours de la bataille. Bloquez et attaquez en Mêlée en même temps pour planter l'Azothane dans le sol, endommageant les ennemis proches d'une onde de choc et ajoutant au compteur de combo."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/Staff": {
+    "name": "Bo",
+    "description": "Un Bâton renforcé tenu à deux mains pouvant expédier de nombreux ennemis en l'air."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/PrimeBo/PrimeBoWeapon": {
+    "name": "Bo Prime",
+    "description": "Arme Orokin classique, le Bo Prime crée une élégante fureur sur le champ de bataille."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Tonfa/Boltonfa/Boltonfa": {
+    "name": "Boltace",
+    "description": "Un ensemble de Tonfas intimidant conçu pour s'appareiller au style épineux du Boltor."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnQueenSceptre/GrnQueenSceptreWeapon": {
+    "name": "Sceptre Brisé",
+    "description": "Un talisman brisé de la Reine Grineer Aînée. Il aspire des Orbes de Santé des ennemis morts et des Orbes d'Énergie des robots détruits."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoSmallSword": {
+    "name": "War Brisée",
+    "description": "Un fragment de l'Épée War du Stalker, symbole de sa défaite."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff": {
+    "name": "Cadus",
+    "description": "Un Tenno solitaire a utilisé naguère ce Bâton pour combattre une horde d'Infestés."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/TnHalberdPolearm/TnHalberdPolearmWeapon": {
+    "name": "Cassowar",
+    "description": "Légères et lestes, les lames jumelles de cette Arme d'Hast balaieront et trancheront au travers des masses d'ennemis endurcis."
+  },
+  "/Lotus/Weapons/Infested/Melee/InfEmbolistScythe/InfestedScythe": {
+    "name": "Caustacyste",
+    "description": "Les Attaques Lourdes de cette Faux projettent une vague d'acide qui mutile les ennemis et laisse une traînée de boue corrosive."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Dagger/CeramicDagger": {
+    "name": "Dague en Céramique",
+    "description": "Cette lame courte est fabriquée en céramique. Elle a une Portée limitée, mais se dégaine rapidement."
+  },
+  "/Lotus/Weapons/Infested/Melee/Glaives/PunctureGlaive/PunctureGlaiveWeapon": {
+    "name": "Cerata",
+    "description": "Déformé et torturé par son exposition à l'Infestation, ce glaive peut devenir un prédateur absolu entre les mains du bon Tenno."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/OperationsLacera": {
+    "name": "Lacera Ceti",
+    "description": "Forgé pour les vétérans du conflit Incursion Écarlate, ce Lacera a été modifié pour améliorer l'agilité et la létalité."
+  },
+  "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PacifistShieldAndSword/PacifistShieldSword": {
+    "name": "Cobra & Crane",
+    "description": "Les armes favorites de Baruuk: une Épée, symbole de châtiment, et un Bouclier, symbole de contrainte. Dans les mains de Baruuk, et de Baruuk uniquement, la première frappe d'un combo avec Cobra rend l'ennemi inconscient."
+  },
+  "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PrimeCobraAndCrane/PrimeCobraAndCraneWeapon": {
+    "name": "Cobra & Crane Prime",
+    "description": "Punissez ceux qui testent votre retenue. La première frappe d'un combo étourdit les ennemis lorsque Baruuk utilise l'arme."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst": {
+    "name": "Caustacyste Coda",
+    "description": "La Faux Caustacyste Coda est une force avec laquelle il faut compter, le virus Technocyte l'affutant avec des Dégâts, une Chance de Statut et des Dégâts Critiques améliorés, ainsi que des réserves d'acide avec une durée accrue."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaHirudo": {
+    "name": "Hirudo Coda",
+    "description": "Déchirez vos ennemis avec le Hirudo Coda. Dégâts, Chances de Statut, Chances de Critique et Multip. Critique améliorés."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaMire": {
+    "name": "Mire Coda",
+    "description": "L'année maudite de 1999 ne sera plus jamais la même. Grâce à un Multip. Critiques, des Chances de Critique et des Chances de Statut améliorés, le virus Technocyte a transformé le Mire Coda en une lame véritablement terrifiante."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon": {
+    "name": "Motovore Coda",
+    "description": "Faites disparaître la douleur avec ce marteau issu d'un assemblage de scooter. La forme de la roue change et gagne un bonus unique pour s'adapter au type de Dégâts physiques pour lequel elle a été Moddée."
+  },
+  "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaPathocyst/CodaPathocyst": {
+    "name": "Pathocyste Coda",
+    "description": "Amélioré par les mutations des Technocytes, le Pathocyste Coda bénéficie de Dégâts, de Chances de Critique, de Multip. Critique et de Chances de Statut accrus. En vol ou en contact avec l'ennemi, il fera occasionnellement apparaître des Miasmites améliorées qui recherchent les ennemis."
+  },
+  "/Lotus/Weapons/Tenno/Archwing/Melee/ExaltedArchScythe/ExaltedAWScytheWeapon": {
+    "name": "Corufell",
+    "description": "Les Attaques Lourdes transforment brièvement le Corufell en Pistolame. Après le tir du Pistolame, le Corufell revient à son état de Faux Lourde. Sa transformation est plus rapide entre les mains de Citrine."
+  },
+  "/Lotus/Weapons/Tenno/Melee/CronusSword/CronusLongSword": {
+    "name": "Cronus",
+    "description": "Une lame solide forgée dans la céramique."
+  },
+  "/Lotus/Weapons/Tenno/Melee/CronusSword/PrimeCronusLongSword": {
+    "name": "Dakra Prime",
+    "description": "La Dakra Prime est une arme Tenno, forgée à l'époque des Orokins. Elle est réputée pour sa vitesse, sa puissance et sa capacité à toucher plusieurs cibles à la fois."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Dagger/DarkDagger": {
+    "name": "Dague Sombre",
+    "description": "Cette petite lame forgée dans des métaux des ténèbres a une Portée limitée, mais se dégaine rapidement."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkSwordDaggerHybridWeapon": {
+    "name": "Épées Versatiles Sombres",
+    "description": "Utilisez-les comme une Épée Lourde dévastatrice ou équipez une Posture de Doubles Épées et séparez l'arme en deux lames féroces."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkLongSword": {
+    "name": "Épée Sombre",
+    "description": "Une lame forgée en utilisant des métaux sombres, capable d'infliger des Dégâts de <DT_RADIATION_COLOR>Radiations avec ses attaques."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/TnoRapier/TnoRapier": {
+    "name": "Destreza",
+    "description": "Élevez le combat martial en une forme d'art avec cette Rapière Tenno."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PRapier/DestrezaPrime": {
+    "name": "Destreza Prime",
+    "description": "Portez votre maîtrise à un nouveau degré avec cette Rapière Prime."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/DexTheSecond/DexTheSecond": {
+    "name": "Dex Dakra",
+    "description": "Un présent de la part du Lotus pour commémorer l'anniversaire du premier Tenno sorti de cryostase."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Dex2023Nikana/Dex2023Nikana": {
+    "name": "Dex Nikana",
+    "description": "Un présent du Lotus pour commémorer le onzième anniversaire du réveil du premier Tenno."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/TnDagathBladeWhip/TnDagathBladeWhip": {
+    "name": "Dorrclave",
+    "description": "Après 10 éliminations ou éliminations assistées, le Dorrclave entre dans un état spectral qui double l'Enchaînement de l'arme et garantit des Effets de Statut pour les 10 prochaines attaques. Entre les mains de Dagath, chaque Effet de Statut actif la soigne légèrement."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/LowKatana": {
+    "name": "Nikana Dragon",
+    "description": "Le Nikana Dragon est forgé à partir d'un ancien acier Tenno. C'est une arme de maître, seul le plus digne des Tennos peut la manier."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/DualCleaverWeapon": {
+    "name": "Doubles Hachoirs",
+    "description": "Massacrez vos ennemis avec une de ces lames puissantes dans chaque main."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualEtherSword": {
+    "name": "Doubles Ethers",
+    "description": "Vitesse et précision. Les Doubles Ethers sont si tranchantes que les Tennos les considèrent comme les armes les plus 'humaines' pour abréger les souffrances des alliés Infestés. Capables de toucher plusieurs cibles."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualHeatSwords": {
+    "name": "Doubles Épées de Chaleur",
+    "description": "Avec une Épée de Chaleur dans chaque main, les ennemis connaissent une fin deux fois plus rapide. Peuvent toucher plusieurs cibles à la fois."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Axe/DualInfestedAxesWeapon": {
+    "name": "Doubles Ichors",
+    "description": "Rapides et brutales, les Doubles Haches Ichors tranchent rapidement les ennemis avec une haute probabilité d'infliger des Dégâts Critiques."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualKamas/DualKamas": {
+    "name": "Doubles Kamas",
+    "description": "Manier un Kama dans chaque main apporte une quantité brutale de Dégâts <DT_SLASH_COLOR>Tranchants à porter contre vos ennemis."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeDualKamas/PrimeDualKamas": {
+    "name": "Doubles Kamas Prime",
+    "description": "Les courbures sensuelles de ces Kamas dorés ont longtemps été célébrées comme étant un chef-d'œuvre de la métallurgie Tenno."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/QuillSword/QuillDualSwords": {
+    "name": "Doubles Keres",
+    "description": "Déchirez n'importe quelle cible avec ces lames vicieuses en forme de griffes. Ce sont les Épées favorites de Khora."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeDualKeres/PrimeDualKeresWeapon": {
+    "name": "Doubles Keres Prime",
+    "description": "La proie connaîtra une fin rapide grâce aux Épées emblématiques de Khora Prime. L'Efficacité des Attaques Lourdes est améliorée lorsque ces armes sont utilisées par Khora."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Soma/SomaDualKamas": {
+    "name": "Doubles Razas",
+    "description": "Hachettes de combat aiguisées comme des rasoirs, conçues pour imiter le design du Soma."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword": {
+    "name": "Doubles Skanas",
+    "description": "Un Skana plus court dans chaque main. Peuvent toucher plusieurs cibles à la fois."
+  },
+  "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon": {
+    "name": "Doubles Viciss",
+    "description": "Récoltez ce que le Techrot a semé avec cette vicieuse paire de Faux à main Scaldra."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Axe/DualAxeWeapon": {
+    "name": "Doubles Zorens",
+    "description": "Une Hache courte dans chaque main. Vitesse d'attaque élevée et frappe simultanée de plusieurs cibles. Offre un pourcentage élevé de Coups Critiques."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Axe/PrimeZoren/PrimeZorenAxeWeapon": {
+    "name": "Doubles Zorens Prime",
+    "description": "Des haches dignes d'un bourreau, raffinées selon la perfection Orokin."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/DaxDuviriPolearm/DaxDuviriPolearmWeapon": {
+    "name": "Edun",
+    "description": "L'Edun convient à un guerrier adroit. Utilisez l'Attaque Lourde pour lancer l'Edun. Une fois planté dans un ennemi, l'Edun explose."
+  },
+  "/Lotus/Weapons/Thanotech/EntSphereHammer/EntSphereHammer": {
+    "name": "Ekhein",
+    "description": "Maniez le pouvoir intemporel de ce puissant marteau. Les Attaques Lourdes effectuées avec l'Ekhein augmentent temporairement ses Dégâts et sa Vitesse d'attaque."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/ThreeLeaf/ThreeLeaf": {
+    "name": "Endura",
+    "description": "L'apparence délicate de cette Rapière Tenno dissimule sa férocité et sa résistance."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualDagger/DualEtherDagger": {
+    "name": "Dagues Ether",
+    "description": "Une version plus courte de la Lame Ether qui permet des attaques plus concentrées sur une seule cible."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Scythe/EtherScytheWeapon": {
+    "name": "Reaper Ether",
+    "description": "Avec une lame faite des mêmes matériaux que l'Épée Ether, le Reaper Ether offre une mort rapide à ses victimes."
+  },
+  "/Lotus/Weapons/Tenno/Melee/LongSword/EtherSword": {
+    "name": "Épée Ether",
+    "description": "Une lame unique pour plus de précision. L'Épée Ether tranche si proprement qu'elle fut considérée par les Tennos comme une arme plus humaine pour 'purifier' les alliés infestés."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGlaive/CrpGlaive": {
+    "name": "Falcor",
+    "description": "Tailladez vos ennemis avec une précision chirurgicale en maniant ce glaive utilisant la technologie Corpus."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualDagger/DualDagger": {
+    "name": "Fang",
+    "description": "Cette paire de stylets a une vitesse d'attaque augmentée et peut porter une volée de frappes."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualDagger/FangPrimeDagger": {
+    "name": "Fang Prime",
+    "description": "Les Fang Prime sont un ensemble de Dagues cérémonielles de l'ère Orokin qui résonnent violemment quand elles frappent. Ceci leur permet de percer les matériaux renforcés des Armures avec aisance."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Hammer/HammerWeapon": {
+    "name": "Fragor",
+    "description": "Un grand Marteau à deux mains, le Fragor requiert une grande force pour être manié, mais les impacts sont suffisamment puissants pour renverser des groupes d'ennemis."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor": {
+    "name": "Fragor Prime",
+    "description": "Un instrument de dévastation merveilleusement forgé."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Fist/Fist": {
+    "name": "Furax",
+    "description": "Ces gantelets n'ont pas la portée de la plupart des autres armes de Mêlée, mais les Furax sont incroyablement dévastateurs en combat plus rapproché."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith": {
+    "name": "Furax Wraith",
+    "description": "Ces gantelets Wraith ont été augmentés pour être plus puissants."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/GreatSword/TennoGreatSword": {
+    "name": "Galatine",
+    "description": "Avec une immense puissance de charge et une capacité à frapper jusqu'à cinq ennemis en un seul coup, l'Épée Galatine est l'artillerie lourde des Armes de Mêlée."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGalatine/PrimeGalatine": {
+    "name": "Galatine Prime",
+    "description": "Seuls les Tennos étaient assez forts pour manier cette arme gigantesque."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Whips/CrpShockGrip/CrpShockGripWhipWeapon": {
+    "name": "Galvacord",
+    "description": "Électrocutez et mutilez avec ce fouet lourd rétractable."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PersianMachete/DjinnMachete": {
+    "name": "Machette Gazal",
+    "description": "Chaque élimination avec cette lame fendante ajoute des Dégâts supplémentaires au prochain lancement d'Attraction Fatale de la Sentinelle Djinn. En retour, chaque Attraction Fatale de la Sentinelle confère à l'arme une période de Dégâts <DT_CORROSIVE_COLOR>Corrosifs."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnGhoulSaw/GrnGhoulSawPlayer": {
+    "name": "Scie de Goule",
+    "description": "La plus cruelle des armes construites pour les plus grossiers des soldats Grineers. Déchire le métal comme la chair, et la chair comme du pudding."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Glaives/LightGlaive/LightGlaiveWeapon": {
+    "name": "Glaive",
+    "description": "Datant du temps des premiers Tennos, le Glaive est une arme d’une dangerosité unique. Ce disque à plusieurs lames n'est pas seulement efficace pour le combat en Mêlée, il peut également être lancé comme un boomerang afin de trancher les ennemis à distance."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Glaives/PrimeGlaive/PrimeGlaiveWeapon": {
+    "name": "Glaive Prime",
+    "description": "Le Glaive Prime est une belle et mortelle arme de l'ère Orokin. Ses lames sont aussi efficaces en combat rapproché qu'une fois lancées sur des ennemis éloignés."
+  },
+  "/Lotus/Weapons/Tenno/Melee/GreatSword/GreatSword": {
+    "name": "Gram",
+    "description": "L'Épée Lourde à deux mains nommée Gram requiert une grande force pour être maniée, mais elle est reconnue pour sa capacité à fendre les ennemis. Elle peut frapper plusieurs ennemis à chaque coup."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGram/PrimeGram": {
+    "name": "Gram Prime",
+    "description": "Renaissant une fois de plus, la lame originelle fait son retour."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/TnGuandaoPolearm/TnGuandaoPolearmWeapon": {
+    "name": "Guandao",
+    "description": "Fauchez vos ennemis avec cette Arme d'Hast imposante."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/PrimeGuandao/PrimeGuandaoWeapon": {
+    "name": "Guandao Prime",
+    "description": "Qu'un dieu puisse récolter une moisson de vies."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Warfan/WarfanWeapon": {
+    "name": "Gunsen",
+    "description": "Lacérez les attaquants avec deux éventails de guerre acérés."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeGunsen/PrimeGunsenWeapon": {
+    "name": "Gunsen Prime",
+    "description": "Profitez de la beauté et de la létalité de ces Éventails de guerre finement travaillés."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/GrnBoomerang": {
+    "name": "Halikar",
+    "description": "Cette masse de lancer Grineer, propulsée par un moteur à réaction, revient toujours à son maître et est même capable de désarmer des cibles."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/HalikarWraithWeapon": {
+    "name": "Halikar Wraith",
+    "description": "Variante d'une masse de lancer commune, l'Halikar Wraith possède un style unique."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Scythe/TnChoirScythe/TnChoirScythe": {
+    "name": "Harmonie",
+    "description": "L'Harmonie triomphe de la haine. Les Attaques Lourdes condensent les Dégâts des Effets de Statut en une seule instance. Les éliminations par Attaque Lourde renforcent les alliés avec une Durée de Statut accrue.\n\nDécouvrez la véritable puissance de l'Ensemble de Jade lorsque Vêpres, Cantare et Harmonie chantent ensemble."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Scythe/StalkerScytheWeapon": {
+    "name": "Hate",
+    "description": "La Hate est une lame cruelle maniée par le Stalker."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Dagger/Dagger": {
+    "name": "Dague de Chaleur",
+    "description": "Cette lame courte possède une Portée limitée, mais peut être dégainée rapidement et infliger des Dégâts de Feu."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/HeatSword/HeatLongSword": {
+    "name": "Épée de Chaleur",
+    "description": "Une lame solide capable d'infliger des Dégâts <DT_SLASH_COLOR>Tranchants à ses ennemis."
+  },
+  "/Lotus/Weapons/Cephalon/Melee/Hammer/CephHammerWeapon": {
+    "name": "Heliocor",
+    "description": "Soyez éclairés grâce à ce Marteau massif qui effectue un scan pour le Codex à chaque coup fatal. Les scans requièrent des Scanneurs du Codex équipés et disponibles dans votre Matériel."
+  },
+  "/Lotus/Weapons/Tenno/Melee/HeavyScythe/DuviriScythe/DuviriHeavyScytheWeapon": {
+    "name": "Hespar",
+    "description": "Cette Faux Lourde fait écho aux batailles d'un autre temps. C'est bien plus une arme de force pure qu'une arme de finesse."
+  },
+  "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogake": {
+    "name": "Hirudo",
+    "description": "Déchirez vos ennemis avec des poings de cartilage tranchants comme des rasoirs. Vole de la Santé à chaque coup critique."
+  },
+  "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon": {
+    "name": "Innodem",
+    "description": "Au début de l'Empire Orokin, les élites portaient l'Innodem comme un rappel symbolique de leur devoir de défendre les plus faibles. La tradition est tombée en désuétude, mais les élites nostalgiques ont ravivé ce sentiment en l'offrant en cadeau. Le Néant amplifie cet idéal. L'Énergie du Néant renforce les attaques aériennes planées et l'utilisateur devient de plus en plus résistant lorsqu'il effectue des Coups de Grâce avec la forme Incarnon."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerJetPoweredPolearm/GrineerJetPolearm": {
+    "name": "Jat Kittag",
+    "description": "Assénez des coups écrasants avec cette masse à propulsion de conception Grineer."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnKusarigama/GrnKusarigamaWeapon": {
+    "name": "Jat Kusar",
+    "description": "Dominez vos ennemis avec cette faucille et chaîne barbelée à propulsion. Les attaques chargées provoquent une explosion à distance."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/JawSword/JawLongSword": {
+    "name": "Épée Jaw",
+    "description": "Une lame au bord dentelé qui inflige des attaques puissantes et rapides."
+  },
+  "/Lotus/Weapons/Tenno/Melee/DualKamas/SingleKama": {
+    "name": "Kama",
+    "description": "Kama est une Hachette de style Tenno, capable de ne faire qu'une bouchée de n'importe quel ennemi."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/KrisDagger/KrisDagger": {
+    "name": "Karyst",
+    "description": "Autrefois lame de choix pour un ordre exclusif d'assassins Tennos, le poignard Karyst a évolué jusqu'à devenir un symbole de l'honneur et du devoir pour tous les Tennos."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKaryst/PrimeKrisDagger": {
+    "name": "Karyst Prime",
+    "description": "Cette lame magistrale est la version plus lourde, surdimensionnée et beaucoup plus meurtrière de l'arme emblématique d'un ancien ordre d'assassins Tennos."
+  },
+  "/Lotus/Weapons/Infested/Melee/InfTransformClaw/InfTransformClawsWeapon": {
+    "name": "Keratinos",
+    "description": "Laissez votre marque avec ces griffes infectées qui offrent une portée d'Attaque Lourde Accrue. Faites une Attaque Lourde au combo max pour garder la portée et le rayon de Frappe au Sol étendus pendant 3 minutes."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerHalberd/GrnHalberd": {
+    "name": "Kesheg",
+    "description": "Tranchez à travers les foules d'ennemis indisciplinés avec cette féroce hallebarde ; l'arme de prédilection des Gardiennes Kuva."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Glaives/Boomerang/BoomerangWeapon": {
+    "name": "Kestrel",
+    "description": "Le boomerang Kestrel est une arme de jet lourde qui peut renverser les ennemis à distance."
+  },
+  "/Lotus/Weapons/Tenno/Melee/BrassKnuckles/BrassKnuckles": {
+    "name": "Kogake",
+    "description": "Ces protections pour les mains et les pieds permettent des attaques de haute voltige dévastatrices sans risquer de blesser l'utilisateur."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeKogake/KogakePrimeKnuckles": {
+    "name": "Kogake Prime",
+    "description": "Frappez vos ennemis d'un bon coup doré avec ces Armes de Mêlée prime."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnSparring/GrnSpiderSparring/GrnSpiderSparring": {
+    "name": "Korrudo",
+    "description": "N'ayez pas les pieds et poings liés. Des couvre-poings et couvre-pieds pneumatiques qui amplifient chaque coup. Quatre vecteurs pour infliger deux fois plus de douleur."
+  },
+  "/Lotus/Weapons/Archon/Melee/Trident/ArchonTridentPlayerWep": {
+    "name": "Korumm",
+    "description": "Le Trident emblématique de l'Archonte Boréal. Enfoncez le Korumm dans le sol avec un Combo Tactique, puis arrachez-le pour générer une pluie électrique."
+  },
+  "/Lotus/Weapons/Corpus/Melee/CrpVenusHatchet/CrpVenusHatchet": {
+    "name": "Kreska",
+    "description": "Cet outil de survie rudimentaire Corpus fait exactement ce pour quoi il a été conçu: trancher et découper tout ce qui se tient sur sa route."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/GrnEgyptSwdWeapon": {
+    "name": "Krohkur",
+    "description": "Cette lame crochet récompense les coups critiques de ceux qui sont suffisamment habiles pour frapper avec finesse."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinner/TennoTonfa": {
+    "name": "Kronen",
+    "description": "Le Kronen ressuscite un style de combat mortel pensé perdu depuis des siècles."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinnerPrime/TonfaContestWinnerPrimeWeapon": {
+    "name": "Kronen Prime",
+    "description": "Des lames anciennes, perfectionnées pour le combat d'aujourd'hui."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnKuvaLichScythe/GrnKuvaLichScytheWeapon": {
+    "name": "Shildeg Kuva",
+    "description": "Un marteau-pilon écrasant, mortel et propulsé par une fusée. Grineer, naturellement."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/StalkerMios": {
+    "name": "Lacera",
+    "description": "Entre les mains d'un maître, cette Lame et Fouet devient une arme de destruction massive."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Whip/CorpusWhipWeapon": {
+    "name": "Lecta",
+    "description": "Moitié taser, moitié fouet. Le Lecta Corpus inflige un choc mortel à tout ce qu'il touche."
+  },
+  "/Lotus/Weapons/Infested/Melee/TipedoStaff/InfTipedoStaff": {
+    "name": "Lesion",
+    "description": "Un instrument de torture implacable. Si Lesion goûte le sang, elle se revigore avec une Vitesse d'Attaque plus élevée et des Dégâts de <DT_POISON_COLOR>Poison accrus."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/Machete": {
+    "name": "Machette",
+    "description": "Une arme de Mêlée féroce fabriquée par les Grineers et portée par leurs forces d'infanterie d'élite."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/WraithMacheteWeapon": {
+    "name": "Machette Wraith",
+    "description": "Variante d'un couteau de combat familier, la Machette Wraith a un style unique."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Maces/PaladinMace/PaladinMaceWeapon": {
+    "name": "Magistar",
+    "description": "La Masse Magistar exerce la justice et la vérité sous la forme de coups écrasant les os."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/TnChiselKanabo/TnChiselKanabo": {
+    "name": "Masseter",
+    "description": "Déchiquetez et mastiquez vos ennemis avec cette Épée à deux mains inspirée du vilebrequin. Quand portée par Grendel, il est immunisé aux étourdissements et aux renversements lors d'Attaques Lourdes."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeMasseter/PrimeMasseter": {
+    "name": "Masseter Prime",
+    "description": "Une épée à deux mains pour ceux qui ont une soif insatiable de victoire. Grendel est immunisé contre le contrôle des foules lorsqu'il effectue des Attaques Lourdes avec cette arme."
+  },
+  "/Lotus/Weapons/Infested/Melee/Swords/Mios/Mios": {
+    "name": "Mios",
+    "description": "Cette épée d'os forgé possède un fouet-tendon qui distrait et mutile l'ennemi."
+  },
+  "/Lotus/Weapons/Infested/Melee/Swords/Mire/MireSword": {
+    "name": "Mire",
+    "description": "Une relique de la Grande Peste, l'Épée Infestée Mire est une arme brutale. Elle découpe non seulement ses ennemis, mais elle infecte aussi leurs blessures avec une neurotoxine. Elle inflige des Dégâts de <DT_POISON_COLOR>Poison avec les Frappes au Sol."
+  },
+  "/Lotus/Weapons/MK1Series/MK1Bo": {
+    "name": "MK1-Bo",
+    "description": "Le MK1-Bo est le Bâton standard pour tous les Tennos."
+  },
+  "/Lotus/Weapons/MK1Series/MK1Furax": {
+    "name": "MK1-Furax",
+    "description": "Le MK1-Furax est l'arme de Poing standard pour tous les Tennos."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/CutlassPoignardSwords": {
+    "name": "Nami Skyla",
+    "description": "Comme le déferlement et la percussion des vagues orageuses, un maître du Coutelas Nami et de la Dague Skyla transforme ces deux armes séparées en une attaque fluide."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeNamiSkyla/PrimeNamiSkyla": {
+    "name": "Nami Skyla Prime",
+    "description": "Forgées par un maître artisan d'antan, ces lames magnifiques sont un trésor issu d'un âge d'or ayant pris fin il y a bien longtemps."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/TennoCutlass": {
+    "name": "Nami Solo",
+    "description": "Évoquant les océans de la Terre, ce coutelas exquis est une œuvre d'art des plus mortelles."
+  },
+  "/Lotus/Weapons/Archon/Melee/DualDaggers/ArchonDualDaggersPlayerWep": {
+    "name": "Nepheri",
+    "description": "Les doubles crocs enflammés de l'Archonte Amar. Ils possèdent un Combo Neutre unique qui projette quatre boules de feu à courte portée."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana": {
+    "name": "Nikana",
+    "description": "Le katana Nikana réintroduit une lame Tenno perdue et avec elle, un autre fragment des temps anciens."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana": {
+    "name": "Nikana Prime",
+    "description": "Une ancienne épée datant d'avant la chute de l'Empire Orokin ayant été forgée à l'aide de techniques perdues depuis des siècles. Son fil est beaucoup plus aiguisé qu'un Nikana moderne."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Nunchaku/Nunchaku/Nunchaku": {
+    "name": "Ninkondi",
+    "description": "Avec ses frappes aussi rapides que l'éclair, le Ninkondi rend hommage aux manières d'antan."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeNinkondi/PrimeNikondi": {
+    "name": "Ninkondi Prime",
+    "description": "Une arme ancienne imprégnée d'une vérité nouvelle."
+  },
+  "/Lotus/Weapons/Corpus/Melee/KickAndPunch/KickPunchWeapon": {
+    "name": "Obex",
+    "description": "Le système Obex multiplie l'énergie cinétique des coups de pied et de poing d'un Tenno, permettant de donner des coups dévastateurs à n'importe quelle cible."
+  },
+  "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpTonfa": {
+    "name": "Ohma",
+    "description": "Mettez l'ennemi à genoux avec cette paire de tonfas électriques."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/TennoSai/TennoSais": {
+    "name": "Okina",
+    "description": "Perforez vos ennemis avec ces deux saï pointus comme des aiguilles."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeOkina/PrimeOkina": {
+    "name": "Okina Prime",
+    "description": "Affirmez votre autorité avec ces lames effilées."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/PolearmWeapon": {
+    "name": "Orthos",
+    "description": "L'Orthos est une rare Arme d'Hast à deux lames de fabrication Tenno. Ceux qui prennent le temps de la maîtriser parlent de son impressionnante portée et de sa faculté à toucher plusieurs cibles à la fois."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/PrimePolearmWeapon": {
+    "name": "Orthos Prime",
+    "description": "L'Orthos Prime est une arme martiale Orokin forgée à partir du Rubedo le plus pur lui valant son poids extrêmement léger."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Glaives/TeshinGlaive/TnTeshinGlaiveWep": {
+    "name": "Orvius",
+    "description": "Tranformez vos adversaires en pantins avec ce disque de lancer polyvalent de Teshin."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimePangolinSword/PrimePangolinSword": {
+    "name": "Pangolin Prime",
+    "description": "Une lame Tenno classique, repensée de manière sublime."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PangolinSword/PangolinLongSword": {
+    "name": "Épée Pangolin",
+    "description": "Une lame sans égal utilisée par un Clan Tenno ancien."
+  },
+  "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon": {
+    "name": "Paracesis",
+    "description": "Le pourfendeur de Sentients, donné par Ballas."
+  },
+  "/Lotus/Weapons/Infested/Melee/InfBoomerang/InfBoomerangWeapon": {
+    "name": "Pathocyste",
+    "description": "Chaque frappe de ce glaive infesté contamine sa cible avec des agents pathogènes viraux. De temps en temps il relâche des spores d'asticots enragés à la recherche d'ennemis, que ce soit dans les airs ou au contact de l'ennemi."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/TnRailjackGreatKatana/TnRailJackGreatKatanaWeapon": {
+    "name": "Pennant",
+    "description": "Étendard de fer des équipages de Railjack de l'Ancienne Guerre, le Pennant n'avait aucun égal pour repousser les assaillants. Pour chaque élimination en Attaque Lourde, la vitesse d'attaque du Pennant augmente."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PlasmaSword/PlasmaLongSword": {
+    "name": "Épée à Plasma",
+    "description": "Une lame à la pointe de la technologie qui offre des attaques chargées aux Dégâts élevés. Offre un pourcentage élevé de Coups Critiques."
+  },
+  "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon": {
+    "name": "Praedos",
+    "description": "Les élites Orokins admiraient les agriculteurs des régions conquises, car ils avaient appris à se battre avec des outils agricoles modifiés malgré l'interdiction de posséder des armes. Pour leur voyage, les colons du Zariman ont reçu le Praedos en reconnaissance de la ténacité du Zariman. Le Néant augmente la force de l'individu intrépide en renforçant le Praedos."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaDualCleavers": {
+    "name": "Doubles Hachoirs Prisma",
+    "description": "Les lames imprégnées de cristal prisma rendent ces hachoirs ornementaux aussi tranchants qu'ils en ont l'air."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaMachete": {
+    "name": "Machette Prisma",
+    "description": "L'ajout d'un Cristal Prisma permet à cette arme normalement barbare de tailler élégamment en pièces tout ennemi."
+  },
+  "/Lotus/Weapons/Corpus/Melee/KickAndPunch/PrismaObex": {
+    "name": "Obex Prisma",
+    "description": "Éblouissez, surprenez et détruisez avec ces armes composées de pur cristal prisma."
+  },
+  "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpPrismaTonfa": {
+    "name": "Ohma Prisma",
+    "description": "Des cristaux Prisma scintillent dans ces tonfas électrifiés."
+  },
+  "/Lotus/Weapons/VoidTrader/PrismaSkana": {
+    "name": "Skana Prisma",
+    "description": "Forgé à partir de cristaux prisma bruts et imprégné d'Énergie du Néant, le fil cristallin de cette lame est affûté comme le tranchant d'un rasoir pour éventrer même les plus dangereux des adversaires."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/ElectroProd": {
+    "name": "Prova",
+    "description": "Le Prova est une arme de Mêlée qui inflige un choc intense à sa victime."
+  },
+  "/Lotus/Weapons/ClanTech/Energy/VandalElectroProd": {
+    "name": "Prova Vandal",
+    "description": "Une version personnalisée du vicieux Prova, avec finition métallique et l'emblème du Lotus."
+  },
+  "/Lotus/Weapons/Infested/Melee/Nunchaku/InfNunchuck/InfNunchuck": {
+    "name": "Bursite",
+    "description": "Frappez et infectez avec ces deux morceaux de chair palpitants reliés par un ligament. Prenez en main l'évolution malsaine d'une ancienne arme martiale."
+  },
+  "/Lotus/Weapons/Infested/Melee/Staff/InfStaff/InfStaff": {
+    "name": "Pupacyste",
+    "description": "Une attaque en deux temps: le cocon muni d'os à l'extrémité de cette Arme d'Hast déchire la chair tandis que la masse virale vivant à l'intérieur se répand via les blessures de chacune de ses victimes."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Warfan/TnBrokenFrameWarfan/TnBrokenFrameWarfanWeapon": {
+    "name": "Quassus",
+    "description": "Repoussez l'ennemi avec ce lourd Éventail de guerre. Le Quassus disperse des dagues éthérées qui sont encore plus mortellement précises quand il est manié par Xaku."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeQuassus/PrimeQuassusWeapon": {
+    "name": "Quassus Prime",
+    "description": "Maniez l'élégant éventail de Xaku Prime, avec ses bords dorés conçus pour la précision et le prestige."
+  },
+  "/Lotus/Weapons/Syndicates/RedVeil/Melee/RVDarkDagger": {
+    "name": "Dague Sombre Rakta",
+    "description": "Infiltrez-vous sans vous faire détecter; réduit votre visibilité lorsque tenue. Frappez ensuite avec confiance; frapper des cibles irradiées restaure les Boucliers et crée des Exoboucliers."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Scythe/ReaperWeapon": {
+    "name": "Reaper Prime",
+    "description": "Le Reaper Prime est une Faux ornementale dont la lame fut forgée à partir de Rubedo trempé."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gunblade/TnoGunblade": {
+    "name": "Redeemer",
+    "description": "Après avoir frappé avec ses deux énormes lames jumelles, le Redeemer termine le travail avec un tir dévastateur de son Fusil à Pompe intégré."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gunblade/RedeemerPrime/RedeemerPrimeWep": {
+    "name": "Redeemer Prime",
+    "description": "Deux fois plus de dégâts avec ce Pistolame Prime."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerClaws/GrnClaws": {
+    "name": "Ripkas",
+    "description": "Une arme griffe faite d'une scie motorisée."
+  },
+  "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep": {
+    "name": "Rumblejack",
+    "description": "Une arme électrique faite de ferraille pour des éliminations rapides en Mêlée. Parfaite pour les adversaires peu méfiants."
+  },
+  "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon": {
+    "name": "Ruvox",
+    "description": "Les expériences d'Albrecht dans le Néant ont révélé le véritable potentiel destructeur de cette arme de poing. Sous forme Incarnon, effectuez des Frappes au Sol Lourdes pour empaler les ennemis proches avec des piques."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Hammer/DaxDuviriHammer/DaxDuviriHammerWeapon": {
+    "name": "Sampotes",
+    "description": "Un guerrier qui préfère la force brute tirera le meilleur parti du Sampotes. Ses Frappes au Sol et Frappes au Sol Lourdes ont une zone d'effet étendue."
+  },
+  "/Lotus/Weapons/Syndicates/NewLoka/Melee/NLMagistar": {
+    "name": "Magistar Sancti",
+    "description": "Chaque attaque chargée transforme la douleur des ennemis en une impulsion de soin qui guérit les alliés. Crée aussi une résistance aux Effets de Statut lorsque tenue."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Axe/WolfFrameAxeWeapon": {
+    "name": "Sarofang",
+    "description": "Infligez la douleur aiguë de la justice. Les Frappes au sol Lourdes créent un vortex qui attire les ennemis soulevés lorsque le multiplicateur de Combo du Sarofang atteint 8. Entre les mains de Voruna, le Sarofang n'a besoin que d'un multiplicateur de Combo de 5 pour invoquer le vortex."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gunblade/GunbladeAutomatic/TnoGunbladeAutomatic": {
+    "name": "Sarpa",
+    "description": "Réalise des coupes larges ponctuées de lourdes rafales de tirs."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Axe/AxeWeapon": {
+    "name": "Scindo",
+    "description": "La Scindo est une Hache de guerre lourde de conception Tenno. Peu maniable et peu rapide, elle est toutefois capable de frappes dévastatrices sur plusieurs cibles à la fois."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Axe/PrimeScindo/PrimeScindoWeapon": {
+    "name": "Scindo Prime",
+    "description": "Une ancienne arme de bourreau. L'honneur d'être décapité par le Scindo Prime n'était réservé qu'aux ennemis les plus respectés des Orokins."
+  },
+  "/Lotus/Weapons/Infested/Melee/Whip/InfestedWhip/InfestedWhipWeapon": {
+    "name": "Scoliac",
+    "description": "Le fouet Scoliac est une extension parasitaire purulente de cartilage et d'os qui peut transmettre un <DT_POISON_COLOR>Poison neurotoxique par ses attaques."
+  },
+  "/Lotus/Weapons/Syndicates/PerrinSequence/Melee/PSLecta": {
+    "name": "Lecta Secura",
+    "description": "Allégez les ennemis de leurs gains mal acquis; le double de Crédits est laissé lorsqu'un ennemi est éliminé."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Polearm/CorpusPolearm01/CorpusPolearmWeapon": {
+    "name": "Serro",
+    "description": "Conçu en tant que scie à énergie pour découper des vaisseaux désuets, cet outil fut rapidement banni lorsque des rebelles dans la région de Sedna ont découvert que cette scie pouvait être utilisée comme une arme très puissante."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Nunchaku/TnoNunchaku/TnoNunchaku": {
+    "name": "Shaku",
+    "description": "Avec ces nunchakus à la vitesse fulgurante, les ennemis ne sauront jamais ce qui les a frappés."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrineerCombatKnife/GrineerCombatKnife": {
+    "name": "Sheev",
+    "description": "Conçue pour le combat rapproché, la lame plasma du Sheev découpe la chair et les Armures avec la même aisance."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Hammer/IceHammer/IceHammer": {
+    "name": "Sibear",
+    "description": "La glace en mouvement peut écraser des montagnes, ce Marteau glacial en est également capable."
+  },
+  "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword": {
+    "name": "Sigma & Octantis",
+    "description": "Les coups de taille mortels de l'Épée Sigma ne sont égalés que par la force du Bouclier Octantis lorsqu'il est lancé depuis les airs."
+  },
+  "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/MeleeContestWinnerOne/TennoSwordShield": {
+    "name": "Silva & Aegis",
+    "description": "Cette combinaison entre Épée et Bouclier enflammés perfectionne les prouesses offensives et défensives d'un Tenno. Dans les mains d'un Maître, même un outil défensif comme un Bouclier peut être utilisé comme une arme."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeSilvaAegis/PrimeSilvaAegis": {
+    "name": "Silva & Aegis Prime",
+    "description": "Un couplage parfaitement conçu, cette combinaison de masse et de bouclier est sculptée pour être exposée, mais est équilibrée pour le champ de bataille."
+  },
+  "/Lotus/Weapons/Tenno/Melee/LongSword/LongSword": {
+    "name": "Skana",
+    "description": "Les Tennos maîtrisent le Skana mieux que toute autre arme. Cette lame simple devient extrêmement puissante entre les mains d'un maître. Chez les Tennos, c’est la base de leur style de combat et un pilier de leur culture."
+  },
+  "/Lotus/Weapons/Tenno/Melee/LongSword/SkanaPrime": {
+    "name": "Skana Prime",
+    "description": "Une lame basique connue sous le nom de Skana, fréquemment utilisée par les Tennos. Le modèle Prime inflige des Dégâts légèrement supérieurs."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/UmbraKatana/UmbraKatana": {
+    "name": "Skiajati",
+    "description": "Forgé en acier récolté à partir de la chair d'Umbra, ce Nikana élégant s'unit à sa Warframe pour former un seul être enragé."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnSharbola/GrnSharbolaWeapon": {
+    "name": "Slaytra",
+    "description": "Le Slaytra est une réitération puissante de la Machette Grineer traditionnelle qui double la durée des Effets de Statut <DT_SLASH_COLOR>Tranchants."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Gunblade/CrpGunBlade/CrpGunbladeWeapon": {
+    "name": "Stropha",
+    "description": "Une arme de mêlée à lame courte ayant plus d'un tour dans son sac. Envoyez valser les ennemis proches d'une puissante onde de choc à courte portée."
+  },
+  "/Lotus/Types/Friendly/PlayerControllable/Weapons/DuviriDualSwordsWeapon": {
+    "name": "Soleil & Lune",
+    "description": "Les lames jumelles de Teshin."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriKatana/DaxDuviriKatanaWeapon": {
+    "name": "Syam",
+    "description": "Le Syam est fait pour être entre les mains d'un guerrier concentré. Ses Attaques Lourdes génèrent des ondes de choc."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnTrident/GrnTridentWeapon": {
+    "name": "Sydon",
+    "description": "Infligez une dévastation maximale grâce à ce trident Grineer particulièrement massif."
+  },
+  "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor": {
+    "name": "Heliocor Synoid",
+    "description": "Ce Marteau intelligent prend un ennemi éliminé par une Attaque Lourde et le recompose en tant qu'allié. Chaque coup fatal avec cette arme effectue un scan pour le Codex."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/TnTwoHandedKatana/TnTwoHandedKatana": {
+    "name": "Tatsu",
+    "description": "Noble, redoutable et élégant, ce Nikana à deux mains fera la fierté de n'importe quel Arsenal. Les éliminations octroient des charges et des projectiles autoguidés sont libérés à l'aide d'une Attaque Glissée afin de trouver et étourdir les ennemis ne s'y attendant pas. Dans les mains de Revenant, le maximum de charges est augmenté."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/PrimeTatsu/PrimeTatsuWeapon": {
+    "name": "Tatsu Prime",
+    "description": "Le Tatsu Prime brille d'une splendeur spectrale. Il devient plus puissant à la mort de chaque ennemi, en particulier lorsqu'il est utilisé par Revenant."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Gauntlet/BrawlerKnuckles/BrawlerKnuckles": {
+    "name": "Tekko",
+    "description": "Pouvoir déchirer les ennemis sans efforts fait de ces poings de fer les armes de prédilection d'Atlas. Lorsque portés par Atlas, ces poings reçoivent une augmentation des Chances de Statut."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeTekko/PrimeTekko": {
+    "name": "Tekko Prime",
+    "description": "Aussi impitoyable et indestructible qu'Atlas Prime lui-même, le Tekko Prime écrase et déchire avec une force tectonique."
+  },
+  "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Melee/AHBoltace": {
+    "name": "Boltace Telos",
+    "description": "Les attaques tournoyantes libèrent le Cyclone, une tempête de chaos projetant tout ennemi qui est sur son chemin."
+  },
+  "/Lotus/Weapons/Corpus/Melee/ShieldAndSword/CrpHammerShield/CrpHammerShield": {
+    "name": "Agendus - Principe",
+    "description": "Allez droit au but avec ce marteau à impact massif. Les Attaques Lourdes lancent des disques d'énergie dévastateurs."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/CrpBigSlash/CrpBigSlash": {
+    "name": "Exec - Principe",
+    "description": "Tirez parti de la technologie de pointe Granum avec cette lame massive et lourde. Les Frappes au Sol envoient une cascade de trois ondes de choc, tandis que les Frappes au Sol Lourdes déclenchent une série d'ondes de choc."
+  },
+  "/Lotus/Weapons/Corpus/Melee/CrpBriefcaseScythe/CrpBriefcaseScythe": {
+    "name": "Grigori - Principe",
+    "description": "Sur Attaque Glissée Lourde, cette faux Corpus lance un disque d'énergie en rotation qui ricoche sur le champ de bataille. Sa durée de vie est dérivée de la taille du Compteur de Combos. Remarque: le système 'Attaché Granum' met le compte à rebours des combos en pause lorsque l'arme est rangée dans son étui."
+  },
+  "/Lotus/Weapons/Corpus/Melee/CrpBriefcase2HKatana/CrpBriefcase2HKatana": {
+    "name": "Livia - Principe",
+    "description": "Les lignes épurées de cette mallette 'Attaché Granum' dissimulent une lame à deux mains infiniment tranchante. Les attaques bloquées ont une chance d'augmenter l'angle de blocage. Note: le système 'Attaché Granum' met le compte à rebours des combos en pause lorsque l'arme est rangée dans son étui."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/TnoMonkStaff": {
+    "name": "Tipedo",
+    "description": "Avec ses lames en forme de croissant virevoltant en grands arcs et frappant à une vitesse incroyable, le Tipedo requiert beaucoup de concentration pour déployer son plein potentiel."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Staff/TipedoPrime/TipedoPrimeWeapon": {
+    "name": "Tipedo Prime",
+    "description": "Dans un dernier soupir, ils lèvent les yeux au ciel et disparaissent."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Polearms/FlowerPowerPolearm/FlowerPowerPolearmWep": {
+    "name": "Tonbo",
+    "description": "Durant les jours les plus sanglants de l'Ancienne Guerre, beaucoup de Tennos ne comptaient que sur leur Tonbo pour rester en vie."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnDualFireAxe/GrnDualFireAxe": {
+    "name": "Basolk Jumeaux",
+    "description": "Ces méchantes petites Haches coupent à travers l'acier comme si de rien n'était."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/DualGrnEgyptSwdWeapon": {
+    "name": "Krohkur Jumeaux",
+    "description": "La boucherie du champ de bataille devient beaucoup trop simple avec une lame de Krohkur dans chaque main."
+  },
+  "/Lotus/Weapons/Grineer/Melee/GunBlade/GrnGunBlade/GrnGunblade": {
+    "name": "Vastilok",
+    "description": "Mettez en pièces et réduisez vos ennemis en morceaux avec ce Pistolame brutal de conception Grineer. Combine des Dégâts tranchants avec les attaques lourdes d'un Fusil à pompe."
+  },
+  "/Lotus/Weapons/Syndicates/SteelMeridian/Melee/SMSydon": {
+    "name": "Sydon Vaykor",
+    "description": "La justice aveugle. Bloquez des coups pour charger Aveuglement Radial, puis déclenchez-le en activant le Blocage combiné avec une Attaque Lourde."
+  },
+  "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon": {
+    "name": "Venato",
+    "description": "La Faux emblématique de Caliban, forgée à partir d'un membre arraché à un Eidolon tombé il y a des siècles. 50% de chances d'augmenter le Compteur de Combo supplémentaires quand elle est utilisée par Caliban."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Claws/TennoClaws": {
+    "name": "Venka",
+    "description": "Avec l'aide d'une nouvelle Posture de combat, cette arme Tenno transforme les poings en griffes et les ennemis en de salissants tas de viande et de ferraille."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeVenKa/PrimeVenkaClaws": {
+    "name": "Venka Prime",
+    "description": "Des lames étincelant de blanc dessinent des lignes de sang du rouge le plus profond."
+  },
+  "/Lotus/Weapons/Archon/Melee/Whip/ArchonWhipPlayerWep": {
+    "name": "Verdilac",
+    "description": "Le Fouet fracassant de l'Archonte Nira. Il possède un Combo Tactique unique qui dégage une large vague d'énergie à chaque coup."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Warfan/TnMoonWarfan/MoonWarfanWeapon": {
+    "name": "Vericres",
+    "description": "Déployez cet Éventail de Guerre tel un croissant de lune mortel."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/NWIIIOrokinSword/NWOrokinSword": {
+    "name": "Vitrica",
+    "description": "L'Épée que le légendaire bourreau Orokin Nihil utilisait pour vitrifier les condamnés. Frappez pendant une Visée Planée pour vitrifier vos ennemis. Une Frappe au Sol écrasera les ennemis vitrifiés à proximité, tout en envoyant une onde de choc qui brisera les ennemis plus éloignés. Une Frappe au Sol Lourde enverra une onde de choc plus large avec une plus grande force."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Hammer/GlassHammer/GlassHammer": {
+    "name": "Volnus",
+    "description": "Déchirez et mutilez avec cet agile Marteau en verre léger. Dans les mains de Gara, son arme de Mêlée de prédilection reçoit un bonus de Rayon des Dégâts de Frappe au Sol."
+  },
+  "/Lotus/Weapons/Tenno/Melee/PrimeVolnus/VolnusPrimeWeapon": {
+    "name": "Volnus Prime",
+    "description": "La glorieuse conception Orokin originale du Marteau en verre emblématique de Gara. D'apparence légère et rapide, tout en restant mortellement efficace."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword": {
+    "name": "War",
+    "description": "L'Épée du Stalker lui a été confiée par le Sentient Hunhow."
+  },
+  "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer": {
+    "name": "Marteau du Loup",
+    "description": "L'arme emblématique du seul aliéné assez courageux pour s'échapper du Pénitencier de haute sécurité de Saturne Six. Une fois libéré, ce Marteau de lancer formidable revient toujours vers son propriétaire."
+  },
+  "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGhostCatcherGlaive/CrpGhostCatcherGlaive": {
+    "name": "Xoris",
+    "description": "Glaive obscur d'origine Corpus, intrinsèquement lié à la technologie des Spectres. Le Xoris frappe rapidement et inflige des dégâts importants. Peut enchaîner les Combos indéfiniment."
+  },
+  "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon": {
+    "name": "Zenistar",
+    "description": "Brûlez vos ennemis avec des tirs ardents, ou bien incendiez-les avec le disque volant de feu."
+  }
+}
