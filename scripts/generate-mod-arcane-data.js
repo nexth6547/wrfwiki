@@ -26,6 +26,32 @@ function normalizeItem(item) {
     chance: typeof drop.chance === "number" ? drop.chance : null,
     type: drop.type || null,
   }));
+  const officialWikiName = item.name
+    .replaceAll("'", "")
+    .replaceAll("&", "and")
+    .replace(/\s+/g, "_");
+  const officialWikiUrl =
+    item.wikiaUrl ||
+    `https://wiki.warframe.com/w/${officialWikiName}`;
+  const officialImageName = item.name
+    .replaceAll("'", "")
+    .replaceAll("&", "")
+    .replace(/\s+/g, "");
+  const officialImageUrl = item.category === "Arcanes"
+    ? `https://wiki.warframe.com/images/${officialImageName}.png`
+    : item.wikiaThumbnail || item.imageName
+      ? `https://cdn.warframestat.us/img/${item.imageName}`
+      : null;
+  let imageUrl = officialImageUrl;
+  if (item.category === "Mods") {
+    if (item.name === "Serration") {
+      imageUrl = "https://wiki.warframe.com/images/SerrationMod.png";
+    } else if (item.wikiaThumbnail) {
+      imageUrl = item.wikiaThumbnail;
+    } else {
+      imageUrl = `https://wiki.warframe.com/images/${officialImageName}Mod.png`;
+    }
+  }
 
   return {
     name: item.name,
@@ -48,9 +74,7 @@ function normalizeItem(item) {
     numUpgradesInSet: item.numUpgradesInSet ?? null,
     description: item.description || null,
     imageName: item.imageName || null,
-    imageUrl: item.imageName
-      ? `https://cdn.warframestat.us/img/${item.imageName}`
-      : item.wikiaThumbnail || null,
+    imageUrl,
     wikiThumbnail: item.wikiaThumbnail || null,
     translations: {
       en: {
@@ -89,7 +113,7 @@ function normalizeItem(item) {
     },
     introduction: item.introduced || null,
     releaseDate: item.releaseDate || item.introduced?.date || null,
-    wikiUrl: item.wikiaUrl || null,
+    wikiUrl: officialWikiUrl,
     wikiAvailable: item.wikiAvailable ?? false,
   };
 }
