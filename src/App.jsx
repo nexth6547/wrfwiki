@@ -202,7 +202,7 @@ function App() {
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
-            items={filteredItems}
+            items={activeCatalog.items}
             query={query}
             onQuery={setQuery}
             onOpenMesa={catalogId === "warframes" ? () => setSection("mesa") : null}
@@ -304,9 +304,129 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
     : catalog.id === "arcanes"
       ? enrichedArcanes
       : null;
-  const enrichedByName = enriched
-    ? new Map(enriched.map((item) => [item.name, item]))
-    : null;
+  const [rarityFilter, setRarityFilter] = useState("");
+  const [categoryFilter, setCategoryFilter] = useState("");
+  const [polarityFilter, setPolarityFilter] = useState("");
+  const [cardFilter, setCardFilter] = useState("all");
+  const [sortMode, setSortMode] = useState("name-asc");
+  const [viewMode, setViewMode] = useState("list");
+  const [visibleCount, setVisibleCount] = useState(80);
+
+  useEffect(() => {
+    setRarityFilter("");
+    setCategoryFilter("");
+    setPolarityFilter("");
+    setCardFilter("all");
+    setSortMode("name-asc");
+    setVisibleCount(80);
+  }, [catalog.id]);
+
+  const sourceItems = enriched || items;
+
+  function broadCategory(detail) {
+    const type = `${detail.type || ""} ${detail.compatName || ""}`.toLowerCase();
+    if (type.includes("warframe") || type.includes("aura")) return "Warframe";
+    if (type.includes("rifle") || type.includes("shotgun") || type.includes("primary")) return "Principale";
+    if (type.includes("pistol") || type.includes("secondary") || type.includes("throwing")) return "Secondaire";
+    if (type.includes("melee") || type.includes("stance") || type.includes("gunblade") || type.includes("sword") || type.includes("blade")) return "Mêlée";
+    if (type.includes("companion") || type.includes("beast") || type.includes("sentinel") || type.includes("kavat") || type.includes("kubrow") || type.includes("hound")) return "Compagnon";
+    if (type.includes("archwing") || type.includes("archgun") || type.includes("arch-melee")) return "Archwing";
+    if (type.includes("k-drive")) return "K-Drive";
+    if (type.includes("railjack")) return "Railjack";
+    if (type.includes("necramech")) return "Necramech";
+    if (type.includes("zaw")) return "Zaw";
+    return detail.compatName || detail.type || "Autre";
+  }
+
+  const rarityRank = { Common: 1, Uncommon: 2, Rare: 3, Legendary: 4 };
+  const displayName = (item) =>
+    language === "fr"
+      ? item.nameFr || item.translations?.fr?.name || item.name
+      : item.name;
+
+  const filterOptions = useMemo(() => {
+    const rarities = [...new Set(sourceItems.map((item) => item.rarity).filter(Boolean))].sort();
+    const categories = [...new Set(sourceItems.map((item) => broadCategory(item)).filter(Boolean))]
+      .sort((a, b) => a.localeCompare(b, "fr"));
+    const polarities = [...new Set(sourceItems.map((item) => item.polarity).filter(Boolean))]
+      .sort((a, b) => a.localeCompare(b, "fr"));
+    return { rarities, categories, polarities };
+  }, [sourceItems, catalog.id]);
+
+  const duplicateCounts = useMemo(() => {
+    const counts = {};
+    for (const item of sourceItems) {
+      const key = `${displayName(item)}\u001f${item.type || ""}`;
+      counts[key] = (counts[key] || 0) + 1;
+    }
+    return counts;
+  }, [sourceItems, language]);
+
+  const duplicateCountFor = (item) =>
+    duplicateCounts[`${displayName(item)}\u001f${item.type || ""}`] || 1;
+
+  const cardAvailable = (item) => {
+    if (catalog.id === "arcanes") return Boolean(item.cardImageEn);
+    return language === "fr" ? Boolean(item.cardImageFr) : Boolean(item.cardImageEn);
+  };
+
+  const filteredItems = useMemo(() => {
+    const normalized = query.trim().toLowerCase();
+    const result = sourceItems.filter((item) => {
+      if (normalized) {
+        const nameFr = item.nameFr || item.translations?.fr?.name || "";
+        const haystack = `${item.name} ${nameFr} ${item.uniqueName || ""}`.toLowerCase();
+        if (!haystack.includes(normalized)) return false;
+      }
+      if (rarityFilter && item.rarity !== rarityFilter) return false;
+      if (categoryFilter && broadCategory(item) !== categoryFilter) return false;
+      if (polarityFilter && item.polarity !== polarityFilter) return false;
+      if (cardFilter === "yes" && !cardAvailable(item)) return false;
+      if (cardFilter === "no" && cardAvailable(item)) return false;
+      return true;
+    });
+
+    return [...result].sort((a, b) => {
+      if (sortMode === "name-desc") return displayName(b).localeCompare(displayName(a), language === "fr" ? "fr" : "en");
+      if (sortMode === "rarity") {
+        return (rarityRank[b.rarity] || 0) - (rarityRank[a.rarity] || 0)
+          || displayName(a).localeCompare(displayName(b), language === "fr" ? "fr" : "en");
+      }
+      if (sortMode === "image") {
+        return Number(cardAvailable(b)) - Number(cardAvailable(a))
+          || displayName(a).localeCompare(displayName(b), language === "fr" ? "fr" : "en");
+      }
+      return displayName(a).localeCompare(displayName(b), language === "fr" ? "fr" : "en");
+    });
+  }, [sourceItems, query, rarityFilter, categoryFilter, polarityFilter, cardFilter, sortMode, language, catalog.id]);
+
+  const visibleItems = filteredItems.slice(0, visibleCount);
+  const duplicateVariants = Object.values(duplicateCounts).filter((count) => count > 1).length;
+
+  const renderCardImage = (item) => {
+    if (catalog.id === "arcanes") {
+      return item.cardImageEn
+        ? <img className="catalog-card-image" src={item.cardImageEn} alt="" loading="lazy" />
+        : <span className="catalog-card-missing">—</span>;
+    }
+    if (catalog.id !== "mods") {
+      return item.localImage
+        ? <img className="catalog-card-image" src={item.localImage} alt="" loading="lazy" />
+        : <span className="catalog-card-missing">—</span>;
+    }
+    const card = language === "fr" ? item.cardImageFr : item.cardImageEn;
+    return card
+      ? <img className="catalog-card-image" src={card} alt="" loading="lazy" />
+      : <span className="catalog-card-missing">—</span>;
+  };
+
+  const openItem = (item) => {
+    const isMesa = catalog.id === "warframes" && item.name === "Mesa";
+    if (isMesa) return onOpenMesa();
+    if (catalog.id === "mods" || catalog.id === "arcanes") {
+      return onOpenDetail(item, catalog.id === "arcanes" ? "arcane" : "mod");
+    }
+  };
 
   return (
     <div className="page">
@@ -320,76 +440,129 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
             <span className="kicker">{appText(language, "masterCatalog")}</span>
             <h1>{catalog.label}</h1>
           </div>
-          <label className="search">
-            <span>⌕</span>
-            <input
-              value={query}
-              onChange={(event) => onQuery(event.target.value)}
-              placeholder={appText(language, "search")}
-            />
-          </label>
+          <div className="catalog-heading-actions">
+            {catalog.id !== "mods" && (
+              <label className="search catalog-search">
+                <span>⌕</span>
+                <input
+                  value={query}
+                  onChange={(event) => { onQuery(event.target.value); setVisibleCount(80); }}
+                  placeholder={appText(language, "search")}
+                />
+              </label>
+            )}
+            <div className="view-switch" aria-label="Affichage">
+              <button className={viewMode === "grid" ? "active" : ""} onClick={() => setViewMode("grid")} title="Grille">▦</button>
+              <button className={viewMode === "list" ? "active" : ""} onClick={() => setViewMode("list")} title="Liste">≡</button>
+            </div>
+          </div>
         </div>
 
-        <div className="catalog-table">
-          <div className="table-head">
-            <span>Visuel</span>
-            <span>{appText(language, "name")}</span>
-            <span>{enriched ? appText(language, "rarity") : appText(language, "type")}</span>
-            <span>{enriched ? appText(language, "acquisition") : appText(language, "uniqueId")}</span>
+        {catalog.id === "mods" && (
+          <div className="catalog-filterbar">
+            <label className="catalog-search">
+              <span>⌕</span>
+              <input
+                value={query}
+                onChange={(event) => { onQuery(event.target.value); setVisibleCount(80); }}
+                placeholder={language === "fr" ? "Rechercher un mod..." : "Search mod..."}
+              />
+            </label>
+            <select value={rarityFilter} onChange={(event) => { setRarityFilter(event.target.value); setVisibleCount(80); }}>
+              <option value="">Toutes les raretés</option>
+              {filterOptions.rarities.map((rarity) => <option key={rarity} value={rarity}>{rarity}</option>)}
+            </select>
+            <select value={categoryFilter} onChange={(event) => { setCategoryFilter(event.target.value); setVisibleCount(80); }}>
+              <option value="">Toutes les catégories</option>
+              {filterOptions.categories.map((category) => <option key={category} value={category}>{category}</option>)}
+            </select>
+            <select value={polarityFilter} onChange={(event) => { setPolarityFilter(event.target.value); setVisibleCount(80); }}>
+              <option value="">Toutes les polarités</option>
+              {filterOptions.polarities.map((polarity) => <option key={polarity} value={polarity}>{polarity}</option>)}
+            </select>
+            <select value={cardFilter} onChange={(event) => { setCardFilter(event.target.value); setVisibleCount(80); }}>
+              <option value="all">Carte FR/EN : toutes</option>
+              <option value="yes">Carte disponible : oui</option>
+              <option value="no">Carte disponible : non</option>
+            </select>
+            <select value={sortMode} onChange={(event) => setSortMode(event.target.value)}>
+              <option value="name-asc">Nom A → Z</option>
+              <option value="name-desc">Nom Z → A</option>
+              <option value="rarity">Rareté</option>
+              <option value="image">Disponibilité image</option>
+            </select>
           </div>
-          {items.map((item) => {
-            const isMesa = catalog.id === "warframes" && item.name === "Mesa";
-            const detail = enrichedByName?.get(item.name);
-            return (
-              <button
-                className="table-row"
-                key={item.uniqueName}
-                onClick={
-                  isMesa
-                    ? onOpenMesa
-                    : detail
-                      ? () => onOpenDetail(detail, catalog.id === "arcanes" ? "arcane" : "mod")
-                      : undefined
-                }
-              >
-                {detail ? (
-                  language === "fr" ? (
-                    detail.cardImageFr ? (
-                      <img className="table-item-thumb" src={detail.cardImageFr} alt="" loading="lazy" />
-                    ) : (
-                      <span className="table-item-glyph" aria-label="Carte française indisponible">—</span>
-                    )
-                  ) : detail.cardImageEn ? (
-                    <img className="table-item-thumb" src={detail.cardImageEn} alt="" loading="lazy" />
-                  ) : (
-                    <span className="table-item-glyph" aria-label="Carte anglaise indisponible">—</span>
-                  )
-                ) : item.localImage ? (
-                  <img className="table-item-thumb" src={item.localImage} alt="" loading="lazy" />
-                ) : (
-                  <span className="table-item-glyph">{item.nameFr?.charAt(0) || item.name.charAt(0)}</span>
-                )}
-                <strong><ItemName item={item} catalogId={catalog.id} language={language} /></strong>
-                {detail ? (
-                  <>
-                    <span>{detail.rarity || "—"}</span>
-                    <code>
-                      {detail.acquisition.count > 0
-                        ? `${detail.acquisition.count} source${detail.acquisition.count > 1 ? "s" : ""}`
-                        : "Source non renseignée"}
-                    </code>
-                  </>
-                ) : (
-                  <>
-                    <span>{item.type || "—"}</span>
-                    <code>{item.uniqueName}</code>
-                  </>
-                )}
-                {isMesa && <b className="mesa-badge">Fiche</b>}
-              </button>
-            );
-          })}
+        )}
+
+        <div className="catalog-result-summary">
+          <span><strong>{filteredItems.length}</strong> résultat{filteredItems.length > 1 ? "s" : ""}</span>
+          {catalog.id === "mods" && duplicateVariants > 0 && (
+            <span className="duplicate-note">{duplicateVariants} noms ont plusieurs entrées distinctes ; les variantes restent séparées.</span>
+          )}
         </div>
+
+        {viewMode === "grid" ? (
+          <div className="catalog-card-grid">
+            {visibleItems.map((item) => (
+              <button className="mod-catalog-card" key={item.uniqueName} onClick={() => openItem(item)}>
+                <div className="mod-catalog-image">{renderCardImage(item)}</div>
+                <div className="mod-catalog-info">
+                  <strong>{displayName(item)}</strong>
+                  <span>{item.rarity || "Rareté inconnue"}</span>
+                  <small>{broadCategory(item)}</small>
+                  {catalog.id === "mods" && duplicateCountFor(item) > 1 && (
+                    <b className="variant-count">{duplicateCountFor(item)} variantes</b>
+                  )}
+                </div>
+              </button>
+            ))}
+          </div>
+        ) : (
+          <div className="catalog-table">
+            <div className="table-head">
+              <span>Visuel</span>
+              <span>{appText(language, "name")}</span>
+              <span>{enriched ? appText(language, "rarity") : appText(language, "type")}</span>
+              <span>{enriched ? appText(language, "acquisition") : appText(language, "uniqueId")}</span>
+            </div>
+            {visibleItems.map((item) => {
+              const isMesa = catalog.id === "warframes" && item.name === "Mesa";
+              return (
+                <button
+                  className="table-row"
+                  key={item.uniqueName}
+                  onClick={() => openItem(item)}
+                >
+                  {renderCardImage(item)}
+                  <strong>
+                    {displayName(item)}
+                    {catalog.id === "mods" && duplicateCountFor(item) > 1 && (
+                      <small className="variant-inline">{duplicateCountFor(item)} variantes</small>
+                    )}
+                  </strong>
+                  {enriched ? (
+                    <>
+                      <span>{item.rarity || "—"}</span>
+                      <code>{item.acquisition?.count > 0 ? `${item.acquisition.count} source${item.acquisition.count > 1 ? "s" : ""}` : "Source non renseignée"}</code>
+                    </>
+                  ) : (
+                    <>
+                      <span>{item.type || "—"}</span>
+                      <code>{item.uniqueName}</code>
+                    </>
+                  )}
+                  {isMesa && <b className="mesa-badge">Fiche</b>}
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {visibleCount < filteredItems.length && (
+          <button className="load-more" onClick={() => setVisibleCount((count) => count + 80)}>
+            Voir plus · {visibleItems.length}/{filteredItems.length}
+          </button>
+        )}
       </section>
     </div>
   );
@@ -410,7 +583,7 @@ function ItemDetail({ item, kind, language, onBack }) {
   const frCard = item.cardImageFr || null;
 
   function RealCard({ locale, expanded = false }) {
-    const card = locale === "fr" ? frCard : enCard;
+    const card = kind === "arcane" ? enCard : locale === "fr" ? frCard : enCard;
     if (!card) {
       return (
         <div className={`real-card-missing ${expanded ? "lightbox" : ""}`}>
