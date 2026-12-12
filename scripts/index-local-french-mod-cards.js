@@ -30,7 +30,9 @@ function normalize(value) {
 }
 
 function matchItem(items, fileName) {
-  const stem = normalize(fileName.replace(/\.[^.]+$/, ""));
+  let stem = normalize(fileName.replace(/\.[^.]+$/, ""));
+  if (stem.endsWith(" fr")) stem = stem.slice(0, -3).trim();
+  stem = stem.replace(/-fr$/, "");
   return items.find((item) => {
     const candidates = [
       item.name,

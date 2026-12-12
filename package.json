@@ -16,6 +16,8 @@
     "sync:card-images": "node scripts/sync-real-card-images.js",
     "download:french-mod-cards": "node scripts/download-french-mod-cards.js",
     "index:french-mod-cards": "node scripts/index-local-french-mod-cards.js",
+    "generate:browser-fr-cards": "node scripts/generate-browser-fr-card-downloader.js",
+    "tracking:missing-fr-cards": "node scripts/save-missing-fr-mod-cards.js",
     "test": "npm run generate:masters && npm run generate:mod-arcanes && npm run generate:translations && npm run generate:french"
   },
   "repository": {

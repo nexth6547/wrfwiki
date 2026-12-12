@@ -48,9 +48,15 @@ function syncCategory(category) {
     item.cardImageEn = enFile
       ? `/images/${category}/${path.basename(enFile)}`
       : null;
-    item.cardImageFr = resolvedFrFile
-      ? `/images/${category}/${path.basename(resolvedFrFile)}`
-      : null;
+    if (resolvedFrFile) {
+      const relative =
+        resolvedFrFile.includes(path.join(root, "public", "images", "mods-fr"))
+          ? `/images/mods-fr/${path.basename(resolvedFrFile)}`
+          : `/images/${category}/${path.basename(resolvedFrFile)}`;
+      item.cardImageFr = relative;
+    } else {
+      item.cardImageFr = null;
+    }
 
     if (item.cardImageEn) enCount++;
     if (item.cardImageFr) frCount++;
@@ -72,7 +78,14 @@ fs.writeFileSync(
       schemaVersion: 1,
       generatedAt: new Date().toISOString(),
       note: "cardImageFr is populated only for verified local French official-card assets.",
-      ...result,
+      mods: {
+        total: result.mods.total,
+        en: result.mods.en,
+        fr: result.mods.fr,
+        downloaded: result.mods.fr,
+        missing: result.mods.total - result.mods.fr,
+      },
+      arcanes: result.arcanes,
     },
     null,
     2,

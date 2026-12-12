@@ -12,6 +12,48 @@
     "Elimination",
     "Crowd Control"
   ],
+  "localized": {
+    "fr": {
+      "name": "Mesa",
+      "description": "Mesa est une Warframe de type flingueuse spécialisée dans les Dégâts rapides avec les armes secondaires. Baliste (Peacemaker) fournit un canal puissant avec des Régulateurs exaltés, soutenu par Galerie de Tir, un bonus aux armes, le contrôle de foule et une défense contre les tirs.",
+      "role": [
+        "DPS",
+        "Élimination",
+        "Contrôle de foule"
+      ],
+      "passiveName": "Tireuse",
+      "passiveDescription": "Mesa tire 15 % plus vite avec deux armes secondaires et recharge 25 % plus vite une arme secondaire à une main. Elle gagne aussi 50 points de Santé bonus lorsqu'elle n'équipe aucune arme de mêlée.",
+      "strengths": [
+        "Dégâts soutenus et d'explosion exceptionnels avec Baliste",
+        "Passif très avantageux pour les armes secondaires",
+        "Galerie de Tir augmente les Dégâts des armes et affaiblit les ennemis armés à distance",
+        "Bouclier Parage protège efficacement contre les tirs à trajectoire directe et les projectiles",
+        "Mesa Prime possède plus de Santé, d'Armure et d'Énergie"
+      ],
+      "weaknesses": [
+        "Baliste immobilise Mesa sans l'Augmentation Danse de Mesa",
+        "Les performances dépendent fortement de la Puissance et de l'Efficacité",
+        "Bouclier Parage ne protège pas des explosions, des attaques de mêlée ou des dégâts radiaux",
+        "Galerie de Tir ne contrôle pas les ennemis volants ni les unités avec une Surprotection",
+        "Les bonus passifs des armes secondaires n'améliorent pas directement Baliste"
+      ],
+      "statPriority": [
+        "1. Puissance — améliore les bonus de Galerie de Tir, la réduction de Dégâts de Bouclier Parage et les multiplicateurs de Baliste",
+        "2. Efficacité — réduit les coûts de canalisation et rend Bouclier Parage plus rentable",
+        "3. Durée — augmente la durée de Bouclier Parage et Galerie de Tir",
+        "4. Portée — utile pour le contrôle et la redirection, mais secondaire"
+      ],
+      "buildSummary": "Privilégiez la Puissance, complétez avec l'Efficacité pour maintenir Baliste, puis la Durée pour les autres capacités.",
+      "focusSchools": ["Madurai", "Naramon"]
+    },
+    "en": {
+      "name": "Mesa",
+      "description": "Mesa is a gunslinger Warframe centered on rapid secondary damage.",
+      "role": ["DPS", "Elimination", "Crowd Control"],
+      "passiveName": "Gunslinger",
+      "focusSchools": ["Madurai", "Naramon"]
+    }
+  },
   "acquisition": {
     "mesa": {
       "mainBlueprint": {

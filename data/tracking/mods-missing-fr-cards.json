@@ -1,0 +1,2351 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T21:56:19.790Z",
+  "total": 293,
+  "missing": [
+    {
+      "nameEn": "Affinity Spike",
+      "nameFr": "Affinity Spike",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Residual/MeleeXpFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Air Martial",
+      "nameFr": "Air Martial",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Melee/AirborneMeleeAutoTargetBonus",
+      "type": "Melee Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Amarsetmod",
+      "nameFr": "Amarsetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Amar/AmarSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Amp Spike",
+      "nameFr": "Amp Spike",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/ComboAmpDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Anti-V",
+      "nameFr": "Anti-V",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusSevenMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Guardian Armor",
+      "nameFr": "Armure Gardienne",
+      "uniqueName": "/Lotus/Powersuits/Dragon/DragonScalesAugmentTwoCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseChemReductionAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseFrostReductionAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseHealthBoost",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseIncendiaryReductionAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseIonicReductionAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseMaxArmor",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseMaxShield",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseShieldRecharge",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Engineering/BaseShieldRedirectionMod",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseCorpusFactionDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseDesperateMeasures",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseGrineerFactionDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseGunnerWeaponCritChance",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseGunnerWeaponCritDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseGunnerWeaponDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseGunnerWeaponHeat",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseMaxOrdnanceMunitions",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseOrdnanceDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseProtectiveShots",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseReduceArmorWeaponDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseReducedOrdnanceReload",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseSuperWeaponDamage",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/BaseWeaponFluxBoost",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseArchwingArmorAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseArchwingDamageAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseArchwingShieldAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseArchwingSpeedAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseBoostSpeed",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseCrewshipSpeedDamageAura",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseDodge",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseEmpPowerCap",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseShieldBoost",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Piloting/BaseSpeed",
+      "type": "Plexus Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/CrewShipInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/CrewShipInnateFireRateRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/ElectricTether/ElectricTetherInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/Laser/Beam/RailJackBeamInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/Laser/Blaster/BlasterInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/Laser/Blaster/BlasterShotgunInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/Laser/PulseLaser/PulseLaserInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/MassDriver/AutoCannon/AutoCannonInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/CrewShip/ShrapnelShotgun/ShrapnelShotgunInnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unfused Artifact",
+      "nameFr": "Artefact Non-Fusionné",
+      "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/Upgrades/InnateDamageRandomMod",
+      "type": "Railjack Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Ashensetmod",
+      "nameFr": "Ashensetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Ashen/AshenSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Augursetmod",
+      "nameFr": "Augursetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Augur/AugurSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Basilisk Gaze",
+      "nameFr": "Basilisk Gaze",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Stats/BlastRadiusFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Basilisk Scales",
+      "nameFr": "Basilisk Scales",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Stats/ArmourIncreaseFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Blazing Dash",
+      "nameFr": "Blazing Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/DashFireFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Threat Blocker",
+      "nameFr": "Bloqueur de Menaces",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusAndWeaponDamageOnUseMod",
+      "type": "Parazon Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Bonebladesetmod",
+      "nameFr": "Bonebladesetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Boneblade/BonebladeSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Magnetic Welt",
+      "nameFr": "Bordure Magnétique",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/WeaponMagneticOnImpactShotgunMod",
+      "type": "Shotgun Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Borealsetmod",
+      "nameFr": "Borealsetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Boreal/BorealSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Immuno Shield",
+      "nameFr": "Bouclier Immunitaire",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusOnUseMod",
+      "type": "Parazon Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Aegis Gale",
+      "nameFr": "Bourrasque de l'Égide",
+      "uniqueName": "/Lotus/Powersuits/IronFrame/IronFrameEruptionAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Keep-Clean",
+      "nameFr": "C du Propre",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusFourMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Worthy Comradery",
+      "nameFr": "Camaraderie Digne",
+      "uniqueName": "/Lotus/Upgrades/Mods/Aura/PlayerWeakpointCriticalChanceAuraMod",
+      "type": "Warframe Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Caustic Strike",
+      "nameFr": "Caustic Strike",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/SunderingDissipationUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Chained Sling",
+      "nameFr": "Chained Sling",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/ConsecutiveEfficienyUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Charged Chamber",
+      "nameFr": "Chambre Chargée Accrue",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/SniperReloadDamageModExpert",
+      "type": "Primary Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Polar Magazine",
+      "nameFr": "Chargeur Polaire",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingWeaponFreezeDamageMod",
+      "type": "Arch-Gun Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Seeker",
+      "nameFr": "Chercheur",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponPunctureDepthModBeginner",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Seeker",
+      "nameFr": "Chercheur",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Expert/WeaponPunctureDepthModExpert",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Seeker",
+      "nameFr": "Chercheur",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponPunctureDepthMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Transmute Core",
+      "nameFr": "Cœur de Transmutation",
+      "uniqueName": "/Lotus/Upgrades/Mods/TransmuteCores/BaseTransmuteCore",
+      "type": "Transmutation Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Madurai Transmute Core",
+      "nameFr": "Cœur de Transmutation Madurai",
+      "uniqueName": "/Lotus/Upgrades/Mods/TransmuteCores/AttackTransmuteCore",
+      "type": "Transmutation Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Naramon Transmute Core",
+      "nameFr": "Cœur de Transmutation Naramon",
+      "uniqueName": "/Lotus/Upgrades/Mods/TransmuteCores/TacticTransmuteCore",
+      "type": "Transmutation Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Vazarin Transmute Core",
+      "nameFr": "Cœur de Transmutation Vazarin",
+      "uniqueName": "/Lotus/Upgrades/Mods/TransmuteCores/DefenseTransmuteCore",
+      "type": "Transmutation Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Brute Conditioning",
+      "nameFr": "Conditionnement Brut",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastBruteConditioningMod",
+      "type": "Companion Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Disabling Conditioning",
+      "nameFr": "Conditionnement de Neutralisation",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastDisablingConditioningMod",
+      "type": "Companion Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Contamination Wave",
+      "nameFr": "Contamination Wave",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/GhostWaveUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Counterbalance",
+      "nameFr": "Contrepoids Accru",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponRecoilReductionModExpert",
+      "type": "Shotgun Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Quick Correct",
+      "nameFr": "Correction Rapide",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusSmallOnSingleUseMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Finishing Touch",
+      "nameFr": "Coup de Grâce",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponMeleeFinisherDamageModExpert",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Finishing Touch",
+      "nameFr": "Coup de Grâce",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/Intermediate/WeaponMeleeFinisherDamageModIntermediate",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Finishing Touch",
+      "nameFr": "Coup de Grâce",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponMeleeFinisherDamageMod",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Dual Rounds",
+      "nameFr": "Coups Doubles Accrus",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/PrimedArchwingRifleFireIterationsMod",
+      "type": "Arch-Gun Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Jet Stream",
+      "nameFr": "Courant-Jet",
+      "uniqueName": "/Lotus/Powersuits/Tengu/TurbulenceAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Crippling Dash",
+      "nameFr": "Crippling Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/DashReduceDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Harrowed Hook",
+      "nameFr": "Crochet Scarificateur",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Melee/GroundingMeleeMod",
+      "type": "Melee Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Magnetized Cycle",
+      "nameFr": "Cycle Magnétisé",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingEventMagneticFireRateRifleMod",
+      "type": "Arch-Gun Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Spectral Serration",
+      "nameFr": "Dentelure Spectrale",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponDamageAmountInvisibleMod",
+      "type": "Primary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Fast Deflection",
+      "nameFr": "Déviation Rapide Accrue",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/Expert/AvatarShieldRechargeRateModExpert",
+      "type": "Warframe Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Disarming Blast",
+      "nameFr": "Disarming Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/BlastDisarmFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Disarming Sling",
+      "nameFr": "Disarming Sling",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/DisarmingProjectionUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Disorienting Blast",
+      "nameFr": "Disorienting Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/BlastConfuseFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Distilled Contamination",
+      "nameFr": "Distilled Contamination",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/GhostlyTouchUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Heartseeker",
+      "nameFr": "Droit au Cœur",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Melee/DaggerMeleeAutoTargetBonus",
+      "type": "Melee Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Fizzbang Flourish",
+      "nameFr": "Éclosion Fizzbang",
+      "uniqueName": "/Lotus/Upgrades/Mods/Hoverboard/HBFireWorksMod",
+      "type": "K-Drive Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Lightning Dash",
+      "nameFr": "Élan Foudroyant",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/ElectricalParkourTwoMod",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Soaring Truth",
+      "nameFr": "Élan Véridique",
+      "uniqueName": "/Lotus/Upgrades/Mods/Syndicate/BallisticaMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Shotgun Elementalist",
+      "nameFr": "Élémentaliste Fusil à Pompe",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/ShotgunStatusDamageDuoMod",
+      "type": "Shotgun Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Pistol Elementalist",
+      "nameFr": "Élémentaliste Pistolet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/PistolStatusDamageDuoMod",
+      "type": "Secondary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Necramech Stamina",
+      "nameFr": "Endurance du Necramech",
+      "uniqueName": "/Lotus/Upgrades/Mods/Necromech/NecromechSprintEfficiencyMod",
+      "type": "Necramech Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Enduring Tides",
+      "nameFr": "Enduring Tides",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Stats/HealthMaxFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Energy Pulse",
+      "nameFr": "Energy Pulse",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Residual/EnergyOverTimeFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Spectral Spirit",
+      "nameFr": "Esprit Spectral",
+      "uniqueName": "/Lotus/Powersuits/Dagath/DagathApparitionAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Eternal Gaze",
+      "nameFr": "Eternal Gaze",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Stats/RegenAmmoFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Executing Dash",
+      "nameFr": "Executing Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/DashFinisherFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Far Sling",
+      "nameFr": "Far Sling",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/ProjectionStretchUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Fass",
+      "nameFr": "Fass",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalSixMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Femursetmod",
+      "nameFr": "Femursetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Femur/FemurSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Tranquil Cleave",
+      "nameFr": "Fente Tranquille",
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/MeleeTrees/KatanaCmbOneMeleeTree",
+      "type": "Stance Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Helminth Ferocity",
+      "nameFr": "Férocité de Helminth",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/ChargerFinisherMod",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Flame Blast",
+      "nameFr": "Flame Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/BlastFireballFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Argent Scourge",
+      "nameFr": "Fléau d'Argent",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Stances/PvPPolearmStanceOne",
+      "type": "Stance Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Valence Formation",
+      "nameFr": "Formation de Valence",
+      "uniqueName": "/Lotus/Powersuits/Alchemist/AlchemistPassiveAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Omikuji's Fortune",
+      "nameFr": "Fortune d'Omikuji",
+      "uniqueName": "/Lotus/Powersuits/Koumei/KoumeiFortuneAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Magnetic Strike",
+      "nameFr": "Frappe Magnétique",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastMagneticImpactMod",
+      "type": "Companion Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Discharge Strike",
+      "nameFr": "Frappe Spoliante",
+      "uniqueName": "/Lotus/Powersuits/Necro/SoulPunchPvPAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Merciless Gunfight",
+      "nameFr": "Fusillade Impitoyable",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/CriticalDamagePunchThroughMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Fused Crucible",
+      "nameFr": "Fusion du Creuset",
+      "uniqueName": "/Lotus/Powersuits/ConcreteFrame/ConcreteLaserAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Guardian",
+      "nameFr": "Gardien",
+      "uniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Guardian",
+      "type": "Companion Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Gastro",
+      "nameFr": "Gastro",
+      "uniqueName": "/Lotus/Powersuits/Devourer/DevourerRegurgitateAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Leaded Gas",
+      "nameFr": "Gaz au Plomb",
+      "uniqueName": "/Lotus/Upgrades/Mods/Nightwave/NightwaveLasSilencedPistolAugmentMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Gladiatorsetmod",
+      "nameFr": "Gladiatorsetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Gladiator/GladiatorSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Broad Eye",
+      "nameFr": "Grand Œil",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Shotgun/HigherAirAimFoVShotgunMod",
+      "type": "Shotgun Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Burning Claws",
+      "nameFr": "Griffes Brûlantes",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowHeatConversionMod",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Shocking Claws",
+      "nameFr": "Griffes Électriques",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowElectricConversionMod",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Sepsis Claws",
+      "nameFr": "Griffes Empoisonnées",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowToxicConversionMod",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Chilling Claws",
+      "nameFr": "Griffes Glaçantes",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/KubrowColdConversionMod",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Guardian Blast",
+      "nameFr": "Guardian Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/BlastAllyShieldFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Guardian Break",
+      "nameFr": "Guardian Break",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/DefenseShieldBreakFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Guardian Shell",
+      "nameFr": "Guardian Shell",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/BlastSelfShieldFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Guardian Shell",
+      "nameFr": "Guardian Shell",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/DefenseShieldFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Burning Hate",
+      "nameFr": "Haine Brûlante",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/Event/Nightwave/NightwaveStalkerScytheAugmentMod",
+      "type": "Melee Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Hardened Wellspring",
+      "nameFr": "Hardened Wellspring",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/PowerFieldFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Hawksetmod",
+      "nameFr": "Hawksetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Hawk/HawkSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Huntersetmod",
+      "nameFr": "Huntersetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Hunter/HunterSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Inner Gaze",
+      "nameFr": "Inner Gaze",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Stats/MoreAmmoFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Inner Might",
+      "nameFr": "Inner Might",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Residual/FreeAbilityCastsFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Jahu",
+      "nameFr": "Jahu",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalThreeMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Axios Javelineers",
+      "nameFr": "Javeliniers d'Axios",
+      "uniqueName": "/Lotus/Powersuits/Hoplite/HopliteImpaleAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Khra",
+      "nameFr": "Khra",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalEightMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Killer’S Rush",
+      "nameFr": "Killer’s Rush",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/FinisherTransferenceUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Last Gasp",
+      "nameFr": "Last Gasp",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Residual/SecondChanceFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Drive-Duster",
+      "nameFr": "Le Nettoyeur",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusFiveMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Lethal Levitation",
+      "nameFr": "Lethal Levitation",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/LiftHitDamageUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Damage Decoy",
+      "nameFr": "Leurre de Dégâts",
+      "uniqueName": "/Lotus/Powersuits/Loki/DecoyAugmentTwoCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Lightning Dash",
+      "nameFr": "Lightning Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/DashElectricityFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Lohk",
+      "nameFr": "Lohk",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalOneMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Cull The Weak",
+      "nameFr": "Loi de la Jungle",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastCullTheWeakMod",
+      "type": "Companion Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Parallax Scope",
+      "nameFr": "Lunette Parallax",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleCritChanceMod",
+      "type": "Arch-Gun Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Magnetic Blast",
+      "nameFr": "Magnetic Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/BlastBulletAttractorFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Magnetic Boost",
+      "nameFr": "Magnetic Boost",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/MagneticExtensionUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Magnetic Flare",
+      "nameFr": "Magnetic Flare",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/MagneticFieldFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Steady Hands",
+      "nameFr": "Mains Stables Accrues",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Expert/WeaponRecoilReductionModExpert",
+      "type": "Secondary Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Mischief",
+      "nameFr": "Malice",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowDistractPrecept",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Pistol Gambit",
+      "nameFr": "Manœuvre de Pistolet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Beginner/WeaponCritChanceModBeginner",
+      "type": "Secondary Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Pistol Gambit",
+      "nameFr": "Manœuvre de Pistolet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponCritChanceMod",
+      "type": "Secondary Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Pistol Gambit",
+      "nameFr": "Manœuvre de Pistolet Accrue",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Expert/WeaponCritChanceModBeginnerExpert",
+      "type": "Secondary Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Battering Maneuver",
+      "nameFr": "Manœuvre Fracassante",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/ImpactParkourTwoMod",
+      "type": "Warframe Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Deadly Maneuvers",
+      "nameFr": "Manœuvres Mortelles",
+      "uniqueName": "/Lotus/Upgrades/Mods/Nightwave/MagnusNightwaveMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Mechasetmod",
+      "nameFr": "Mechasetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Mecha/MechaSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Mending Soul",
+      "nameFr": "Mending Soul",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Residual/InstantReviveFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Mending Unity",
+      "nameFr": "Mending Unity",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Residual/RadialXpFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Loyal Merulina",
+      "nameFr": "Méruline Fidèle",
+      "uniqueName": "/Lotus/Powersuits/Yareli/YareliBoardAugmentTwoCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Ballista Measure",
+      "nameFr": "Mesure de Baliste",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Rifle/ArchwingRifleRangeMod",
+      "type": "Arch-Gun Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Meteoric Dash",
+      "nameFr": "Meteoric Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/DashDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Mind Sprint",
+      "nameFr": "Mind Sprint",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Stats/DashSpeedFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Mind Step",
+      "nameFr": "Mind Step",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Stats/MoveSpeedFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Archgun Riven Mod",
+      "nameFr": "Mod Riven d'Arch-Fusil",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/LotusArchgunRandomModRare",
+      "type": "Arch-Gun Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Archgun Riven Mod",
+      "nameFr": "Mod Riven d'Arch-Fusil",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawArchgunRandomMod",
+      "type": "Arch-Gun Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Companion Weapon Riven Mod",
+      "nameFr": "Mod Riven d'Arme de Compagnon",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawSentinelWeaponRandomMod",
+      "type": "Companion Weapon Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Rifle Riven Mod",
+      "nameFr": "Mod Riven de Fusil",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/LotusRifleRandomModRare",
+      "type": "Rifle Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Rifle Riven Mod",
+      "nameFr": "Mod Riven de Fusil",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawRifleRandomMod",
+      "type": "Rifle Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Shotgun Riven Mod",
+      "nameFr": "Mod Riven de Fusil à Pompe",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/LotusShotgunRandomModRare",
+      "type": "Shotgun Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Shotgun Riven Mod",
+      "nameFr": "Mod Riven de Fusil à Pompe",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawShotgunRandomMod",
+      "type": "Shotgun Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Kitgun Riven Mod",
+      "nameFr": "Mod Riven de Kitgun",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/LotusModularPistolRandomModRare",
+      "type": "Kitgun Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Kitgun Riven Mod",
+      "nameFr": "Mod Riven de Kitgun",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawModularPistolRandomMod",
+      "type": "Kitgun Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Melee Riven Mod",
+      "nameFr": "Mod Riven de Mêlée",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/PlayerMeleeWeaponRandomModRare",
+      "type": "Melee Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Melee Riven Mod",
+      "nameFr": "Mod Riven de Mêlée",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawMeleeRandomMod",
+      "type": "Melee Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Pistol Riven Mod",
+      "nameFr": "Mod Riven de Pistolet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/LotusPistolRandomModRare",
+      "type": "Pistol Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Pistol Riven Mod",
+      "nameFr": "Mod Riven de Pistolet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawPistolRandomMod",
+      "type": "Pistol Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Zaw Riven Mod",
+      "nameFr": "Mod Riven de Zaw",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/LotusModularMeleeRandomModRare",
+      "type": "Zaw Riven Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Zaw Riven Mod",
+      "nameFr": "Mod Riven de Zaw",
+      "uniqueName": "/Lotus/Upgrades/Mods/Randomized/RawModularMeleeRandomMod",
+      "type": "Zaw Riven Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Biotic Rounds",
+      "nameFr": "Munitions Biotiques",
+      "uniqueName": "/Lotus/Upgrades/Mods/Nightwave/NightwaveTC2024AK47AugmentMod",
+      "type": "Primary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Precision Munition",
+      "nameFr": "Munitions de Précision",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Rifle/TonkorAccuracySmallerMag",
+      "type": "Primary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Razor Munitions",
+      "nameFr": "Munitions Rasoirs",
+      "uniqueName": "/Lotus/Upgrades/Mods/PvPMods/Pistol/DamageBiasSlashPistolMod",
+      "type": "Secondary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Netra",
+      "nameFr": "Netra",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalSevenMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Neutralize",
+      "nameFr": "Neutralisation",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/KubrowDisarmPrecept",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Nirasetmod",
+      "nameFr": "Nirasetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Nira/NiraSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "No Quarter",
+      "nameFr": "No Quarter",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/DisarmedEnergyUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Eagle Eye",
+      "nameFr": "Œil d'Aigle",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/WeaponZoomFovModExpert",
+      "type": "Primary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Eagle Eye",
+      "nameFr": "Œil d'Aigle",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Intermediate/WeaponZoomFovModIntermediate",
+      "type": "Primary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Eagle Eye",
+      "nameFr": "Œil d'Aigle",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponZoomFovMod",
+      "type": "Primary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Cat's Eye",
+      "nameFr": "Œil de chat",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowCatsEyePrecept",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Hawk Eye",
+      "nameFr": "Œil de Faucon",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Expert/WeaponPistolZoomFovModExpert",
+      "type": "Secondary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Hawk Eye",
+      "nameFr": "Œil de Faucon",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/Intermediate/WeaponPistolZoomFovModIntermediate",
+      "type": "Secondary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Hawk Eye",
+      "nameFr": "Œil de Faucon",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponPistolZoomFovMod",
+      "type": "Secondary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Opening Slam",
+      "nameFr": "Opening Slam",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/SlamComboFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Oull",
+      "nameFr": "Oull",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalWildcardMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Fear Sense",
+      "nameFr": "Perception de la Peur",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/CatbrowPetPrecepts/CatbrowTremorSensePrecept",
+      "type": "Companion Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Resilient Focus",
+      "nameFr": "Persistance",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/AvatarDamageResistanceStun",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Waveband Disruptor",
+      "nameFr": "Perturbateur d'ondes",
+      "uniqueName": "/Lotus/Upgrades/Mods/Railjack/Gunnery/LavanCritBypassShieldTurret",
+      "type": "Plexus Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Phoenix Spirit",
+      "nameFr": "Phoenix Spirit",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Residual/ElementalDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Phoenix Talons",
+      "nameFr": "Phoenix Talons",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Residual/PhysicalDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Trample",
+      "nameFr": "Piétinement",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/KubrowPetPrecepts/ChargerChargePrecept",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Argon Plating",
+      "nameFr": "Placage d'Argon",
+      "uniqueName": "/Lotus/Upgrades/Mods/Archwing/Suit/ArchwingSuitArmourMod",
+      "type": "Archwing Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Poise",
+      "nameFr": "Poise",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/KnockdownImmunityFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Counter Pulse",
+      "nameFr": "Polarisation Inversée",
+      "uniqueName": "/Lotus/Powersuits/Mag/ShieldRegenAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Computer Cop",
+      "nameFr": "Police Informatique",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusEightMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Anabolic Pollination",
+      "nameFr": "Pollinisation Anabolique",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/CreaturePets/CreaturePrecepts/InfestedPredatorBuffSporesPrecept",
+      "type": "Companion Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Cataclysmic Gate",
+      "nameFr": "Porte Cataclysmique",
+      "uniqueName": "/Lotus/Powersuits/Wisp/WispSunAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Assassin Posture",
+      "nameFr": "Posture Assassine",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastVIPStance",
+      "type": "Posture Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Balanced Posture",
+      "nameFr": "Posture Équilibrée",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastNeutralStance",
+      "type": "Posture Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Frenzied Posture",
+      "nameFr": "Posture Frénétique",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastSpreadAttacksStance",
+      "type": "Posture Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Elusive Posture",
+      "nameFr": "Posture Insaisissable",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastPacifistStance",
+      "type": "Posture Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Persistent Posture",
+      "nameFr": "Posture Persistante",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastPersistentStance",
+      "type": "Posture Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Protector Posture",
+      "nameFr": "Posture Protectrice",
+      "uniqueName": "/Lotus/Types/Friendly/Pets/BeastWeapons/Stances/BeastProtectorStance",
+      "type": "Posture Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Power Spike",
+      "nameFr": "Power Spike",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Residual/MeleeComboFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Power Transfer",
+      "nameFr": "Power Transfer",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Residual/PowerSnapFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Pistol Acuity",
+      "nameFr": "Précision de Pistolet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/WeaponWeakpointCriticalChanceMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Amanata Pressure",
+      "nameFr": "Pression Amanata",
+      "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataAugment",
+      "type": "Melee Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Dark Propagation",
+      "nameFr": "Propagation Sombre",
+      "uniqueName": "/Lotus/Powersuits/Wraith/WraithSowAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Turbo Protect",
+      "nameFr": "Protection Turbo",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusAndSpeedOnUseMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Protective Sling",
+      "nameFr": "PROTECTIVE SLING",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/DashImmunityFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Raptorsetmod",
+      "nameFr": "Raptorsetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Raptor/RaptorSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Streamline",
+      "nameFr": "Rationalisation Accrue",
+      "uniqueName": "/Lotus/Upgrades/Mods/Warframe/Expert/AvatarAbilityEfficiencyModExpert",
+      "type": "Warframe Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Coil Recharge",
+      "nameFr": "Recharge des Spires",
+      "uniqueName": "/Lotus/Powersuits/Gyre/GyreSphereAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Reinforced Return",
+      "nameFr": "Reinforced Return",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/InvulnerableReturnFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Rejuvenating Tides",
+      "nameFr": "Rejuvenating Tides",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Stats/HealthRegenFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Warrior's Rest",
+      "nameFr": "Repos du Guerrier",
+      "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbraPassiveAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Divine Retribution",
+      "nameFr": "Rétribution Divine",
+      "uniqueName": "/Lotus/Powersuits/Nezha/NezhaSpearAugmentTwoCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Elusive Retribution",
+      "nameFr": "Rétribution Insaisissable",
+      "uniqueName": "/Lotus/Powersuits/Pacifist/PacifistDodgeAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Ris",
+      "nameFr": "Ris",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalFiveMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Rising Blast",
+      "nameFr": "Rising Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/BlastChargeFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Sacrificesetmod",
+      "nameFr": "Sacrificesetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Sacrifice/SacrificeSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Instant Secure",
+      "nameFr": "Sécurité Instantanée",
+      "uniqueName": "/Lotus/Upgrades/Mods/DataSpike/Potency/GainAntivirusLargeOnSingleUseMod",
+      "type": "Parazon Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Soft Safe",
+      "nameFr": "Sécurité Souple",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusSixMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Byteryte",
+      "nameFr": "Sécuroctet",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusOneMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Sling Strength",
+      "nameFr": "Sling Strength",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/ConsecutivePowerUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Sling Stun",
+      "nameFr": "Sling Stun",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/ProjectionExecutionUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Bloodthirst",
+      "nameFr": "Soif de Sang",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastDrainingBiteMod",
+      "type": "Companion Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Bell Ringer",
+      "nameFr": "Son de Cloche",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sentinel/Kubrow/BeastWeapon/BeastKnockdownWeaponMod",
+      "type": "Companion Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Augmented Sonar",
+      "nameFr": "Sonar Suraigu",
+      "uniqueName": "/Lotus/Powersuits/Banshee/SonarPvPAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Sonic Dash",
+      "nameFr": "Sonic Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/DashShockwaveFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Conductive Sphere",
+      "nameFr": "Sphère Conductrice",
+      "uniqueName": "/Lotus/Powersuits/Gyre/GyrePulseAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Spidersetmod",
+      "nameFr": "Spidersetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Spider/SpiderSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Squad Regen",
+      "nameFr": "Squad Regen",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/CloakHealOthersFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Stabilizer",
+      "nameFr": "Stabilisateur Accru",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Expert/WeaponRecoilReductionModExpert",
+      "type": "Primary Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Static Purge",
+      "nameFr": "Static Purge",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/ClearStaticOnKillFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Stone Skin",
+      "nameFr": "Stone Skin",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Residual/ArmourBuffFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Strainsetmod",
+      "nameFr": "Strainsetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Strain/StrainSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Sundering Dash",
+      "nameFr": "Sundering Dash",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/DashReduceArmourFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Dispatch Overdrive",
+      "nameFr": "Surcharge Expéditive",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/MoveSpeedOnChannelKillMod",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Synthsetmod",
+      "nameFr": "Synthsetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Synth/SynthSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Teksetmod",
+      "nameFr": "Teksetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Tek/TekSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Teleport Rush",
+      "nameFr": "Téléportation Rapide",
+      "uniqueName": "/Lotus/Powersuits/Ninja/TeleportToAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Ice Storm",
+      "nameFr": "Tempête de Glace",
+      "uniqueName": "/Lotus/Upgrades/Mods/Pistol/DualStat/IceStormMod",
+      "type": "Secondary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Temporal Drag",
+      "nameFr": "Temporal Drag",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/BlastSlowFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Temporal Shot",
+      "nameFr": "Temporal Shot",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Residual/SlowHeadshotDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Trojan Tracker",
+      "nameFr": "Trojan Tracker",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusThreeMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Primed Blunderbuss",
+      "nameFr": "Tromblon Accru",
+      "uniqueName": "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponCritChanceModExpert",
+      "type": "Shotgun Mod",
+      "rarity": "Legendary",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Umbrasetmod",
+      "nameFr": "Umbrasetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Umbra/UmbraSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unairu Wisp",
+      "nameFr": "Unairu Wisp",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/BlastDamagePickupFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Unairu Wisp",
+      "nameFr": "Unairu Wisp",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/UnairuWispFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Ice Wave Impedance",
+      "nameFr": "Vague de Glace Persistante",
+      "uniqueName": "/Lotus/Powersuits/Frost/IceSpikeAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Revenge",
+      "nameFr": "Vengeance",
+      "uniqueName": "/Lotus/Types/Sentinels/SentinelPrecepts/Revenge",
+      "type": "Companion Mod",
+      "rarity": "Common",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Vengeance",
+      "nameFr": "Vengeance",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Residual/SecondChanceDamageBuffFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "North Wind",
+      "nameFr": "Vent du Nord",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/Beginner/WeaponFreezeDamageModBeginner",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "North Wind",
+      "nameFr": "Vent du Nord",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/Expert/WeaponFreezeDamageModExpert",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "North Wind",
+      "nameFr": "Vent du Nord",
+      "uniqueName": "/Lotus/Upgrades/Mods/Melee/WeaponFreezeDamageMod",
+      "type": "Melee Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Worm Away",
+      "nameFr": "Vermifuge",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/AntivirusTwoMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Vigilantesetmod",
+      "nameFr": "Vigilantesetmod",
+      "uniqueName": "/Lotus/Upgrades/Mods/Sets/Vigilante/VigilanteSetMod",
+      "type": "Mod Set Mod",
+      "rarity": null,
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Argon Scope",
+      "nameFr": "Viseur à Argon",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/Event/CritChanceWhileAimingRifleMod",
+      "type": "Primary Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Parasitic Vitality",
+      "nameFr": "Vitalité Parasitaire",
+      "uniqueName": "/Lotus/Powersuits/Infestation/InfestLinkAugmentCard",
+      "type": "Warframe Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Terminal Velocity",
+      "nameFr": "Vitesse Terminale",
+      "uniqueName": "/Lotus/Upgrades/Mods/Rifle/WeaponProjectileSpeedMod",
+      "type": "Primary Mod",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Aegis",
+      "nameFr": "Void Aegis",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/CloakShieldFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Chrysalis",
+      "nameFr": "Void Chrysalis",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/CloakReduceDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Flow",
+      "nameFr": "Void Flow",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Stats/EnergyPoolFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Fuel",
+      "nameFr": "Void Fuel",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/AttackEfficiencyFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Hunter",
+      "nameFr": "Void Hunter",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/CloakRevealFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Levitation",
+      "nameFr": "Void Levitation",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/LiftHitWaveUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Radiance",
+      "nameFr": "Void Radiance",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/CloakBlindFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Regen",
+      "nameFr": "Void Regen",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/CloakHealFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Shadow",
+      "nameFr": "Void Shadow",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Active/CloakAllyCloakFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Singularity",
+      "nameFr": "Void Singularity",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/CloakPullFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Siphon",
+      "nameFr": "Void Siphon",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Stats/EnergyRestoreFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Snare",
+      "nameFr": "Void Snare",
+      "uniqueName": "/Lotus/Upgrades/Focus/Defense/Active/SonicDissipationUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Spines",
+      "nameFr": "Void Spines",
+      "uniqueName": "/Lotus/Upgrades/Focus/Ward/Residual/ReflectDamageFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Stalker",
+      "nameFr": "Void Stalker",
+      "uniqueName": "/Lotus/Upgrades/Focus/Tactic/Active/CloakMeleeCritFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Static",
+      "nameFr": "Void Static",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/CloakStaticFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Void Strike",
+      "nameFr": "Void Strike",
+      "uniqueName": "/Lotus/Upgrades/Focus/Attack/Active/CloakAttackChargeFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Voltaic Blast",
+      "nameFr": "Voltaic Blast",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/BlastBurstFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Vome",
+      "nameFr": "Vome",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalFourMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Wellspring",
+      "nameFr": "Wellspring",
+      "uniqueName": "/Lotus/Upgrades/Focus/Power/Active/DashBubbleFocusUpgrade",
+      "type": "Focus Way",
+      "rarity": "Uncommon",
+      "reason": "Carte officielle FR locale non disponible"
+    },
+    {
+      "nameEn": "Xata",
+      "nameFr": "Xata",
+      "uniqueName": "/Lotus/Upgrades/Mods/Immortal/ImmortalTwoMod",
+      "type": "Parazon Mod",
+      "rarity": "Rare",
+      "reason": "Carte officielle FR locale non disponible"
+    }
+  ]
+}

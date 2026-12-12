@@ -48,3 +48,9 @@ Import automatique depuis les fichiers locaux :
 npm run index:french-mod-cards
 npm run sync:card-images
 ```
+
+## Import des cartes FR depuis le navigateur
+
+1. Sur https://warframe.fandom.com/fr, ouvre la console développeur puis copie-colle le contenu de `scripts/browser-french-mod-card-downloader.js`.
+2. La progression est conservée dans `localStorage`; relance le même script après interruption pour reprendre au bon mod.
+3. Décompresse chaque ZIP dans `public/images/mods-fr-incoming/`, puis lance `npm run index:french-mod-cards` et `npm run sync:card-images`.

@@ -151,7 +151,6 @@ function App() {
 
         <div className="language-switch" aria-label="Language">
           <button className={language === "fr" ? "active" : ""} onClick={() => setLanguage("fr")}>FR</button>
-          <button className={language === "both" ? "active" : ""} onClick={() => setLanguage("both")}>EN/FR</button>
           <button className={language === "en" ? "active" : ""} onClick={() => setLanguage("en")}>EN</button>
         </div>
 
@@ -472,7 +471,7 @@ function ItemDetail({ item, kind, language, onBack }) {
             {item.isExilus && <span>Exilus</span>}
           </div>
         </div>
-        {(kind === "mod" || kind === "arcane") && (
+        {(kind === "mod" || kind === "arcane") && language !== "both" && (
           <button
             className="item-card-wrap real-card-wrap"
             type="button"

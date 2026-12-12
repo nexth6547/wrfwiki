@@ -26,6 +26,7 @@ crafting components rather than complete wieldable melee weapons.
 ## Detailed records
 
 - `warframes/mesa.json`: Mesa and Mesa Prime complete first-pass record.
+- `warframes/saryn.json`: Saryn and Saryn Prime complete first-pass record.
 - `enriched/mods.json`: Full normalized mod records with ranked stats and acquisition sources.
 - `enriched/arcanes.json`: Full normalized arcane records with ranked stats and acquisition sources.
 - `enriched/manifest.json`: Coverage and generation metadata.
