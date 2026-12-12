@@ -378,6 +378,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
 }
 
 function ItemDetail({ item, kind, language, onBack }) {
+  const [imageExpanded, setImageExpanded] = useState(false);
   const enName = item.translations?.en?.name || item.name;
   const frName = item.translations?.fr?.name || enName;
   const enDescription = item.translations?.en?.description;
@@ -426,7 +427,12 @@ function ItemDetail({ item, kind, language, onBack }) {
             {item.isExilus && <span>Exilus</span>}
           </div>
         </div>
-        <div className="item-image-wrap">
+        <button
+          className="item-image-wrap"
+          type="button"
+          onClick={() => item.imageUrl && setImageExpanded(true)}
+          aria-label={language === "fr" ? "Agrandir l'image" : "Expand image"}
+        >
           {item.imageUrl ? (
             <img
               src={item.imageUrl}
@@ -436,8 +442,39 @@ function ItemDetail({ item, kind, language, onBack }) {
           ) : (
             <div className="item-image-placeholder">{kind === "arcane" ? "A" : "M"}</div>
           )}
-        </div>
+          {item.imageUrl && <span className="zoom-hint">↗</span>}
+        </button>
       </section>
+      {imageExpanded && item.imageUrl && (
+        <div
+          className="image-lightbox"
+          role="dialog"
+          aria-modal="true"
+          onClick={() => setImageExpanded(false)}
+          aria-label={language === "fr" ? "Fermer l'image agrandie" : "Close expanded image"}
+        >
+          <span className="lightbox-backdrop" />
+          <figure onClick={(event) => event.stopPropagation()}>
+            <img
+              src={item.imageUrl}
+              alt={`${enName}${frName !== enName ? ` / ${frName}` : ""}`}
+            />
+            <figcaption>
+              <strong>{language === "fr" ? frName : enName}</strong>
+              {language === "both" && frName !== enName && (
+                <span>EN: {enName} · FR: {frName}</span>
+              )}
+            </figcaption>
+          </figure>
+          <button
+            className="lightbox-close"
+            type="button"
+            onClick={() => setImageExpanded(false)}
+          >
+            ×
+          </button>
+        </div>
+      )}
 
       <div className="detail-layout item-detail-layout">
         <article className="detail-main">
