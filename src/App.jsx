@@ -6,6 +6,8 @@ import secondaries from "../data/master/secondaries.json";
 import melee from "../data/master/melee.json";
 import mods from "../data/master/mods.json";
 import arcanes from "../data/master/arcanes.json";
+import enrichedMods from "../data/enriched/mods.json";
+import enrichedArcanes from "../data/enriched/arcanes.json";
 import mesa from "../data/warframes/mesa.json";
 
 const catalogs = [
@@ -186,6 +188,15 @@ function Home({ onOpenMesa, onOpenCatalog }) {
 }
 
 function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
+  const enriched = catalog.id === "mods"
+    ? enrichedMods
+    : catalog.id === "arcanes"
+      ? enrichedArcanes
+      : null;
+  const enrichedByName = enriched
+    ? new Map(enriched.map((item) => [item.name, item]))
+    : null;
+
   return (
     <div className="page">
       <header className="topbar">
@@ -210,10 +221,13 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
 
         <div className="catalog-table">
           <div className="table-head">
-            <span>Nom</span><span>Type</span><span>Identifiant unique</span>
+            <span>Nom</span>
+            <span>{enriched ? "Rareté" : "Type"}</span>
+            <span>{enriched ? "Obtention" : "Identifiant unique"}</span>
           </div>
           {items.map((item) => {
             const isMesa = catalog.id === "warframes" && item.name === "Mesa";
+            const detail = enrichedByName?.get(item.name);
             return (
               <button
                 className="table-row"
@@ -221,8 +235,21 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
                 onClick={isMesa ? onOpenMesa : undefined}
               >
                 <strong>{item.name}</strong>
-                <span>{item.type || "—"}</span>
-                <code>{item.uniqueName}</code>
+                {detail ? (
+                  <>
+                    <span>{detail.rarity || "—"}</span>
+                    <code>
+                      {detail.acquisition.count > 0
+                        ? `${detail.acquisition.count} source${detail.acquisition.count > 1 ? "s" : ""}`
+                        : "Source non renseignée"}
+                    </code>
+                  </>
+                ) : (
+                  <>
+                    <span>{item.type || "—"}</span>
+                    <code>{item.uniqueName}</code>
+                  </>
+                )}
                 {isMesa && <b className="mesa-badge">Fiche</b>}
               </button>
             );

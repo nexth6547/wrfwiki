@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T17:49:36.117Z",
+  "source": {
+    "name": "warframe-items",
+    "package": "warframe-items",
+    "project": "Warframe Community Developers",
+    "officialWiki": "https://wiki.warframe.com/"
+  },
+  "counts": {
+    "mods": 1733,
+    "arcanes": 172
+  },
+  "acquisitionCoverage": {
+    "modsWithSources": 1358,
+    "modsWithoutReportedSources": 375,
+    "arcanesWithSources": 162,
+    "arcanesWithoutReportedSources": 10
+  },
+  "notes": [
+    "Acquisition entries are normalized from WFCD data.",
+    "Items with no reported source may be market, TennoGen, event, Baro, crafting or currently incomplete dataset entries.",
+    "Official Wiki URLs are retained when supplied by WFCD."
+  ]
+}

@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0",
     "generate:masters": "node scripts/generate-master-lists.js",
-    "test": "npm run generate:masters"
+    "generate:mod-arcanes": "node scripts/generate-mod-arcane-data.js",
+    "test": "npm run generate:masters && npm run generate:mod-arcanes"
   },
   "repository": {
     "type": "git",

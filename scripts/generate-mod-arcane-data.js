@@ -1,0 +1,123 @@
+const fs = require("node:fs");
+const path = require("node:path");
+const Items = require("warframe-items");
+
+const root = path.resolve(__dirname, "..");
+const outputDir = path.join(root, "data", "enriched");
+fs.mkdirSync(outputDir, { recursive: true });
+
+function normalizeItem(item) {
+  const drops = (item.drops || []).map((drop) => ({
+    location: drop.location,
+    rarity: drop.rarity || null,
+    chance: typeof drop.chance === "number" ? drop.chance : null,
+    type: drop.type || null,
+  }));
+
+  return {
+    name: item.name,
+    uniqueName: item.uniqueName,
+    type: item.type || null,
+    category: item.category || null,
+    compatName: item.compatName || null,
+    rarity: item.rarity || null,
+    polarity: item.polarity || null,
+    baseDrain: item.baseDrain ?? null,
+    fusionLimit: item.fusionLimit ?? null,
+    tradable: item.tradable ?? null,
+    transmutable: item.transmutable ?? null,
+    isPrime: item.isPrime ?? false,
+    isAugment: item.isAugment ?? false,
+    isExilus: item.isExilus ?? false,
+    isUtility: item.isUtility ?? false,
+    modSet: item.modSet || null,
+    modSetValues: item.modSetValues || null,
+    numUpgradesInSet: item.numUpgradesInSet ?? null,
+    description: item.description || null,
+    levelStats: item.levelStats || [],
+    stats: item.stats || [],
+    acquisition: {
+      drops,
+      vendor: drops.filter((drop) =>
+        /Standing|Baro|Cetus|Entrati|Perrin|Red Veil|Steel Meridian|Arbiters|Cephalon|Hex|Syndicate/i.test(
+          `${drop.location} ${drop.type}`,
+        ),
+      ),
+      missions: drops.filter((drop) =>
+        !/Standing|Baro|Cetus|Entrati|Perrin|Red Veil|Steel Meridian|Arbiters|Cephalon|Hex|Syndicate/i.test(
+          `${drop.location} ${drop.type}`,
+        ),
+      ),
+      count: drops.length,
+      status:
+        drops.length > 0
+          ? "source_data_available"
+          : "not_reported_by_wfcd",
+    },
+    introduction: item.introduced || null,
+    releaseDate: item.releaseDate || item.introduced?.date || null,
+    wikiUrl: item.wikiaUrl || null,
+    wikiAvailable: item.wikiAvailable ?? false,
+  };
+}
+
+function uniqueSorted(items) {
+  const seen = new Set();
+  return [...items]
+    .sort((a, b) =>
+      a.name.localeCompare(b.name, "en", { sensitivity: "base"}) ||
+      a.uniqueName.localeCompare(b.uniqueName),
+    )
+    .filter((item) => {
+      const key = `${item.name}\u001f${item.uniqueName}`;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+}
+
+function build(category) {
+  const source = new Items({ category: [category] });
+  const items = uniqueSorted(source).map(normalizeItem);
+  fs.writeFileSync(
+    path.join(outputDir, `${category.toLowerCase()}.json`),
+    `${JSON.stringify(items, null, 2)}\n`,
+  );
+  return items;
+}
+
+const mods = build("Mods");
+const arcanes = build("Arcanes");
+
+const manifest = {
+  schemaVersion: 1,
+  generatedAt: new Date().toISOString(),
+  source: {
+    name: "warframe-items",
+    package: "warframe-items",
+    project: "Warframe Community Developers",
+    officialWiki: "https://wiki.warframe.com/",
+  },
+  counts: {
+    mods: mods.length,
+    arcanes: arcanes.length,
+  },
+  acquisitionCoverage: {
+    modsWithSources: mods.filter((item) => item.acquisition.count > 0).length,
+    modsWithoutReportedSources: mods.filter((item) => item.acquisition.count === 0).length,
+    arcanesWithSources: arcanes.filter((item) => item.acquisition.count > 0).length,
+    arcanesWithoutReportedSources: arcanes.filter((item) => item.acquisition.count === 0).length,
+  },
+  notes: [
+    "Acquisition entries are normalized from WFCD data.",
+    "Items with no reported source may be market, TennoGen, event, Baro, crafting or currently incomplete dataset entries.",
+    "Official Wiki URLs are retained when supplied by WFCD.",
+  ],
+};
+
+fs.writeFileSync(
+  path.join(outputDir, "manifest.json"),
+  `${JSON.stringify(manifest, null, 2)}\n`,
+);
+
+console.log(JSON.stringify(manifest, null, 2));
