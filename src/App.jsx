@@ -1,0 +1,361 @@
+import { useMemo, useState } from "react";
+import manifest from "../data/master/manifest.json";
+import warframes from "../data/master/warframes.json";
+import primaries from "../data/master/primaries.json";
+import secondaries from "../data/master/secondaries.json";
+import melee from "../data/master/melee.json";
+import mods from "../data/master/mods.json";
+import arcanes from "../data/master/arcanes.json";
+import mesa from "../data/warframes/mesa.json";
+
+const catalogs = [
+  { id: "warframes", label: "Warframes", items: warframes, count: manifest.counts.warframes },
+  { id: "primaries", label: "Armes principales", items: primaries, count: manifest.counts.primaries },
+  { id: "secondaries", label: "Armes secondaires", items: secondaries, count: manifest.counts.secondaries },
+  { id: "melee", label: "Armes de mêlée", items: melee, count: manifest.counts.melee },
+  { id: "mods", label: "Mods", items: mods, count: manifest.counts.mods },
+  { id: "arcanes", label: "Arcanes", items: arcanes, count: manifest.counts.arcanes },
+];
+
+function StatBar({ label, value, accent = false }) {
+  return (
+    <div className="stat-bar">
+      <div className="stat-bar__head">
+        <span>{label}</span>
+        <strong>{value}</strong>
+      </div>
+      <div className="stat-bar__track">
+        <span className={accent ? "accent" : ""} style={{ width: `${value}%` }} />
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  const [section, setSection] = useState("home");
+  const [query, setQuery] = useState("");
+  const [catalogId, setCatalogId] = useState("warframes");
+
+  const activeCatalog = catalogs.find((catalog) => catalog.id === catalogId);
+  const filteredItems = useMemo(() => {
+    const normalized = query.trim().toLowerCase();
+    if (!normalized) return activeCatalog.items.slice(0, 80);
+    return activeCatalog.items
+      .filter((item) => item.name.toLowerCase().includes(normalized))
+      .slice(0, 80);
+  }, [activeCatalog, query]);
+
+  function openCatalog(id) {
+    setCatalogId(id);
+    setQuery("");
+    setSection("catalog");
+  }
+
+  return (
+    <div className="app-shell">
+      <aside className="sidebar">
+        <button className="brand" onClick={() => setSection("home")} aria-label="Accueil">
+          <span className="brand-mark">O</span>
+          <span>ORDIS</span>
+        </button>
+
+        <nav className="nav">
+          <button className={section === "home" ? "active" : ""} onClick={() => setSection("home")}>
+            <span className="nav-icon">⌂</span> Accueil
+          </button>
+          <button className={section === "mesa" ? "active" : ""} onClick={() => setSection("mesa")}>
+            <span className="nav-icon">◇</span> Fiches détaillées
+            <span className="nav-count">1</span>
+          </button>
+          <button className={section === "catalog" ? "active" : ""} onClick={() => openCatalog("warframes")}>
+            <span className="nav-icon">▦</span> Catalogue
+          </button>
+        </nav>
+
+        <div className="sidebar-section">
+          <p>Collections</p>
+          {catalogs.map((catalog) => (
+            <button
+              className={section === "catalog" && catalogId === catalog.id ? "collection active" : "collection"}
+              key={catalog.id}
+              onClick={() => openCatalog(catalog.id)}
+            >
+              <span>{catalog.label}</span>
+              <b>{catalog.count}</b>
+            </button>
+          ))}
+        </div>
+
+        <div className="sidebar-footer">
+          <span className="status-dot" />
+          <div>
+            <strong>Données locales</strong>
+            <small>Synchronisé le 12 déc. 2026</small>
+          </div>
+        </div>
+      </aside>
+
+      <main>
+        {section === "home" && (
+          <Home
+            onOpenMesa={() => setSection("mesa")}
+            onOpenCatalog={openCatalog}
+          />
+        )}
+        {section === "mesa" && <MesaDetail />}
+        {section === "catalog" && (
+          <Catalog
+            catalog={activeCatalog}
+            items={filteredItems}
+            query={query}
+            onQuery={setQuery}
+            onOpenMesa={catalogId === "warframes" ? () => setSection("mesa") : null}
+          />
+        )}
+      </main>
+    </div>
+  );
+}
+
+function Home({ onOpenMesa, onOpenCatalog }) {
+  return (
+    <div className="page home-page">
+      <header className="topbar">
+        <div className="crumb"><span>Terminal</span><b>/</b><strong>Accueil</strong></div>
+        <span className="phase">Phase 2 · Fiches</span>
+      </header>
+
+      <section className="hero">
+        <div className="hero-grid" />
+        <div className="hero-copy">
+          <span className="eyebrow">ENCYCLOPÉDIE TENNO</span>
+          <h1>La connaissance est<br /><em>une arme.</em></h1>
+          <p>Explorez les Warframes, les arsenaux et les optimisations vérifiées.</p>
+        </div>
+        <div className="hero-orb">
+          <div className="orb-ring ring-one" />
+          <div className="orb-ring ring-two" />
+          <div className="orb-core">M</div>
+        </div>
+      </section>
+
+      <section className="collection-panel">
+        <div className="section-heading">
+          <div>
+            <span className="kicker">01 / COLLECTIONS</span>
+            <h2>Archives principales</h2>
+          </div>
+          <button onClick={() => onOpenCatalog("warframes")}>Tout explorer <span>↗</span></button>
+        </div>
+
+        <div className="collection-grid">
+          {catalogs.slice(0, 4).map((catalog, index) => (
+            <button className="collection-card" key={catalog.id} onClick={() => onOpenCatalog(catalog.id)}>
+              <span className="card-index">0{index + 1}</span>
+              <span className="card-glyph">{["W", "P", "S", "M"][index]}</span>
+              <div>
+                <h3>{catalog.label}</h3>
+                <p>{catalog.count} fiches</p>
+              </div>
+              <span className="card-arrow">→</span>
+            </button>
+          ))}
+        </div>
+      </section>
+
+      <section className="featured">
+        <div className="section-heading">
+          <div>
+            <span className="kicker">02 / ENRICHIES</span>
+            <h2>Dossiers vérifiés</h2>
+          </div>
+        </div>
+        <button className="mesa-feature" onClick={onOpenMesa}>
+          <div className="mesa-sigil">M</div>
+          <div className="mesa-feature-copy">
+            <span>WARFRAME · DPS</span>
+            <h3>Mesa <small>+ Mesa Prime</small></h3>
+            <p>Gunslinger · Peacemaker · Stat priority · Acquisition</p>
+          </div>
+          <span className="verified">✓ VÉRIFIÉ</span>
+          <span className="feature-arrow">↗</span>
+        </button>
+      </section>
+    </div>
+  );
+}
+
+function Catalog({ catalog, items, query, onQuery, onOpenMesa }) {
+  return (
+    <div className="page">
+      <header className="topbar">
+        <div className="crumb"><span>Archives</span><b>/</b><strong>{catalog.label}</strong></div>
+        <span className="phase">{catalog.count} entrées</span>
+      </header>
+      <section className="catalog-page">
+        <div className="catalog-heading">
+          <div>
+            <span className="kicker">CATALOGUE MAÎTRE</span>
+            <h1>{catalog.label}</h1>
+          </div>
+          <label className="search">
+            <span>⌕</span>
+            <input
+              value={query}
+              onChange={(event) => onQuery(event.target.value)}
+              placeholder="Rechercher..."
+            />
+          </label>
+        </div>
+
+        <div className="catalog-table">
+          <div className="table-head">
+            <span>Nom</span><span>Type</span><span>Identifiant unique</span>
+          </div>
+          {items.map((item) => {
+            const isMesa = catalog.id === "warframes" && item.name === "Mesa";
+            return (
+              <button
+                className="table-row"
+                key={item.uniqueName}
+                onClick={isMesa ? onOpenMesa : undefined}
+              >
+                <strong>{item.name}</strong>
+                <span>{item.type || "—"}</span>
+                <code>{item.uniqueName}</code>
+                {isMesa && <b className="mesa-badge">Fiche</b>}
+              </button>
+            );
+          })}
+        </div>
+      </section>
+    </div>
+  );
+}
+
+function MesaDetail() {
+  const base = mesa.variantsData[0];
+  const prime = mesa.variantsData[1];
+  return (
+    <div className="page detail-page">
+      <header className="topbar">
+        <div className="crumb"><span>Warframes</span><b>/</b><strong>Mesa</strong></div>
+        <span className="phase verified-phase">✓ Fiche vérifiée</span>
+      </header>
+
+      <section className="detail-hero">
+        <div className="detail-identity">
+          <span className="kicker">WARFRAME · DPS · CONTRÔLE</span>
+          <h1>Mesa</h1>
+          <p>{mesa.description}</p>
+          <div className="role-tags">
+            {mesa.role.map((role) => <span key={role}>{role}</span>)}
+          </div>
+        </div>
+        <div className="detail-sigil">
+          <span>M</span>
+        </div>
+      </section>
+
+      <div className="detail-layout">
+        <article className="detail-main">
+          <section className="content-section">
+            <div className="section-label">PASSIF</div>
+            <div className="passive-card">
+              <span className="ability-number">P</span>
+              <div>
+                <h3>{mesa.passive.name}</h3>
+                <p>{mesa.passive.description}</p>
+              </div>
+            </div>
+          </section>
+
+          <section className="content-section">
+            <div className="section-label">CAPACITÉS</div>
+            <div className="abilities">
+              {mesa.abilities.map((ability) => (
+                <div className="ability-card" key={ability.name}>
+                  <span className="ability-number">{ability.type}</span>
+                  <div>
+                    <h3>{ability.name}</h3>
+                    <p>{ability.description}</p>
+                    <div className="ability-stats">
+                      {ability.strength && <span><b>Puissance</b> {ability.strength}</span>}
+                      {ability.duration && <span><b>Durée</b> {ability.duration}</span>}
+                      {ability.range && <span><b>Portée</b> {ability.range}</span>}
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <section className="content-section">
+            <div className="section-label">ACQUISITION</div>
+            <div className="acquisition-grid">
+              <div className="acquisition-card">
+                <span className="variant-label">MESA</span>
+                <h3>Assassinat & Circuit</h3>
+                <p>Plan principal : {mesa.acquisition.mesa.mainBlueprint.method} · {mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("fr-FR")} crédits</p>
+                {mesa.acquisition.mesa.components.map((component) => (
+                  <div className="component-row" key={component.name}>
+                    <strong>{component.name}</strong>
+                    <span>{component.chance}</span>
+                  </div>
+                ))}
+                <small>{mesa.acquisition.mesa.questRequirementForBossKey} · {mesa.acquisition.mesa.bossKey}</small>
+              </div>
+              <div className="acquisition-card">
+                <span className="variant-label prime">MESA PRIME · {mesa.acquisition.mesaPrime.status}</span>
+                <h3>Relique du Néant</h3>
+                {mesa.acquisition.mesaPrime.components.map((component) => (
+                  <div className="relic-row" key={component.name}>
+                    <strong>{component.name}</strong>
+                    <span>{component.relics.slice(0, 4).join(" · ")}{component.relics.length > 4 ? " · +" : ""}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <aside className="detail-aside">
+          <section className="aside-card">
+            <div className="aside-title">STATISTIQUES</div>
+            <div className="variant-tabs"><span className="active">Mesa</span><span>Mesa Prime</span></div>
+            <StatBar label="Santé" value={base.base.health / 5} />
+            <StatBar label="Boucliers" value={base.base.shield / 5} />
+            <StatBar label="Armure" value={base.base.armor / 2} />
+            <StatBar label="Énergie" value={base.base.energy} accent />
+            <div className="variant-compare">
+              <span>Prime</span>
+              <b>+{prime.base.health - base.base.health} santé</b>
+              <b>+{prime.base.armor - base.base.armor} armure</b>
+              <b>+{prime.base.energy - base.base.energy} énergie</b>
+            </div>
+          </section>
+
+          <section className="aside-card">
+            <div className="aside-title">PRIORITÉ DES STATS</div>
+            {mesa.statPriority.map((priority) => (
+              <div className="priority-row" key={priority.stat}>
+                <span>{priority.rank}</span>
+                <div><strong>{priority.stat}</strong><p>{priority.reason}</p></div>
+              </div>
+            ))}
+          </section>
+
+          <section className="aside-card">
+            <div className="aside-title">SYNERGIES</div>
+            <div className="tag-list">
+              {mesa.synergies.focusSchool.map((school) => <span key={school}>{school}</span>)}
+              {mesa.arcanes.warframe.slice(0, 3).map((arcane) => <span key={arcane.name}>{arcane.name}</span>)}
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  );
+}
+
+export default App;

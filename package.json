@@ -4,6 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
     "generate:masters": "node scripts/generate-master-lists.js",
     "test": "npm run generate:masters"
   },
@@ -20,6 +23,12 @@
   },
   "homepage": "https://github.com/nexth6547/wrfwiki#readme",
   "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "warframe-items": "^1.1269.87"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
   }
 }
