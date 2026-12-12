@@ -5,6 +5,19 @@ const Items = require("warframe-items");
 const root = path.resolve(__dirname, "..");
 const outputDir = path.join(root, "data", "enriched");
 fs.mkdirSync(outputDir, { recursive: true });
+const i18n = JSON.parse(
+  fs.readFileSync(
+    path.join(
+      root,
+      "node_modules",
+      "warframe-items",
+      "data",
+      "json",
+      "i18n.json",
+    ),
+    "utf8",
+  ),
+);
 
 function normalizeItem(item) {
   const drops = (item.drops || []).map((drop) => ({
@@ -34,6 +47,26 @@ function normalizeItem(item) {
     modSetValues: item.modSetValues || null,
     numUpgradesInSet: item.numUpgradesInSet ?? null,
     description: item.description || null,
+    imageName: item.imageName || null,
+    imageUrl: item.imageName
+      ? `https://cdn.warframestat.us/img/${item.imageName}`
+      : item.wikiaThumbnail || null,
+    wikiThumbnail: item.wikiaThumbnail || null,
+    translations: {
+      en: {
+        name: item.name,
+        description:
+          i18n[item.uniqueName]?.en?.description ||
+          item.description ||
+          null,
+      },
+      fr: {
+        name: i18n[item.uniqueName]?.fr?.name || item.name,
+        description:
+          i18n[item.uniqueName]?.fr?.description ||
+          null,
+      },
+    },
     levelStats: item.levelStats || [],
     stats: item.stats || [],
     acquisition: {

@@ -118,6 +118,7 @@ function App() {
   const [query, setQuery] = useState("");
   const [catalogId, setCatalogId] = useState("warframes");
   const [language, setLanguage] = useState("both");
+  const [selectedDetail, setSelectedDetail] = useState(null);
 
   const activeCatalog = catalogs.find((catalog) => catalog.id === catalogId);
   const filteredItems = useMemo(() => {
@@ -206,6 +207,18 @@ function App() {
             onQuery={setQuery}
             onOpenMesa={catalogId === "warframes" ? () => setSection("mesa") : null}
             language={language}
+            onOpenDetail={(item, kind) => {
+              setSelectedDetail({ item, kind });
+              setSection("item");
+            }}
+          />
+        )}
+        {section === "item" && selectedDetail && (
+          <ItemDetail
+            item={selectedDetail.item}
+            kind={selectedDetail.kind}
+            language={language}
+            onBack={() => setSection("catalog")}
           />
         )}
       </main>
@@ -285,7 +298,7 @@ function Home({ onOpenMesa, onOpenCatalog, language }) {
   );
 }
 
-function Catalog({ catalog, items, query, onQuery, onOpenMesa, language }) {
+function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenDetail }) {
   const enriched = catalog.id === "mods"
     ? enrichedMods
     : catalog.id === "arcanes"
@@ -330,7 +343,13 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language }) {
               <button
                 className="table-row"
                 key={item.uniqueName}
-                onClick={isMesa ? onOpenMesa : undefined}
+                onClick={
+                  isMesa
+                    ? onOpenMesa
+                    : detail
+                      ? () => onOpenDetail(detail, catalog.id === "arcanes" ? "arcane" : "mod")
+                      : undefined
+                }
               >
                 <strong><ItemName item={item} catalogId={catalog.id} language={language} /></strong>
                 {detail ? (
@@ -354,6 +373,142 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language }) {
           })}
         </div>
       </section>
+    </div>
+  );
+}
+
+function ItemDetail({ item, kind, language, onBack }) {
+  const enName = item.translations?.en?.name || item.name;
+  const frName = item.translations?.fr?.name || enName;
+  const enDescription = item.translations?.en?.description;
+  const frDescription = item.translations?.fr?.description;
+  const maxRankStats = item.levelStats?.[item.levelStats.length - 1]?.stats || [];
+
+  return (
+    <div className="page detail-page">
+      <header className="topbar">
+        <div className="crumb">
+          <button className="back-link" onClick={onBack}>←</button>
+          <span>{kind === "arcane" ? "Arcanes" : "Mods"}</span>
+          <b>/</b>
+          <strong>{language === "fr" ? frName : enName}</strong>
+        </div>
+        <span className="phase">{kind === "arcane" ? "ARCANE" : "MOD"}</span>
+      </header>
+
+      <section className="item-detail-hero">
+        <div className="item-detail-identity">
+          <span className="kicker">{item.type || (kind === "arcane" ? "ARCANE" : "MOD")}</span>
+          <h1>{language === "fr" ? frName : enName}</h1>
+          {language === "both" && frName !== enName && (
+            <p className="alternate-name">English / Anglais : {enName}</p>
+          )}
+          {language === "both" ? (
+            <div className="bilingual-description">
+              {enDescription && <p><b>EN</b> {enDescription}</p>}
+              {frDescription && <p><b>FR</b> {frDescription}</p>}
+              {!enDescription && !frDescription && (
+                <p>{item.description || "Consultez les statistiques par rang ci-dessous."}</p>
+              )}
+            </div>
+          ) : (
+            <p>
+              {language === "fr"
+                ? frDescription || item.description || "Consultez les statistiques par rang ci-dessous."
+                : enDescription || item.description || "See the ranked stats below."}
+            </p>
+          )}
+          <div className="role-tags">
+            {item.rarity && <span>{item.rarity}</span>}
+            {item.compatName && <span>{item.compatName}</span>}
+            {item.isPrime && <span>Prime</span>}
+            {item.isAugment && <span>Augment</span>}
+            {item.isExilus && <span>Exilus</span>}
+          </div>
+        </div>
+        <div className="item-image-wrap">
+          {item.imageUrl ? (
+            <img
+              src={item.imageUrl}
+              alt={`${enName}${frName !== enName ? ` / ${frName}` : ""}`}
+              loading="lazy"
+            />
+          ) : (
+            <div className="item-image-placeholder">{kind === "arcane" ? "A" : "M"}</div>
+          )}
+        </div>
+      </section>
+
+      <div className="detail-layout item-detail-layout">
+        <article className="detail-main">
+          <section className="content-section">
+            <div className="section-label">
+              {language === "fr" ? "STATISTIQUES PAR RANG" : "STATS BY RANK"}
+            </div>
+            <div className="rank-stats">
+              {item.levelStats?.length ? item.levelStats.map((rank, index) => (
+                <div className="rank-row" key={index}>
+                  <span>{index === item.levelStats.length - 1 ? "MAX" : `R${index}`}</span>
+                  <div>
+                    {(rank.stats || []).map((stat, statIndex) => (
+                      <p key={statIndex}>{stat}</p>
+                    ))}
+                  </div>
+                </div>
+              )) : <p className="empty-state">Aucune statistique détaillée n'est disponible.</p>}
+            </div>
+          </section>
+        </article>
+
+        <aside className="detail-aside">
+          <section className="aside-card">
+            <div className="aside-title">{language === "fr" ? "INFORMATIONS" : "INFORMATION"}</div>
+            <dl className="item-properties">
+              {item.rarity && <div><dt>Rareté / Rarity</dt><dd>{item.rarity}</dd></div>}
+              {item.type && <div><dt>Type</dt><dd>{item.type}</dd></div>}
+              {item.polarity && <div><dt>Polarité / Polarity</dt><dd>{item.polarity}</dd></div>}
+              {item.baseDrain !== null && <div><dt>Drain</dt><dd>{item.baseDrain}</dd></div>}
+              {item.fusionLimit !== null && <div><dt>Fusion</dt><dd>{item.fusionLimit}</dd></div>}
+              {item.tradable !== null && (
+                <div>
+                  <dt>Échangeable / Tradable</dt>
+                  <dd>{item.tradable ? "Oui / Yes" : "Non / No"}</dd>
+                </div>
+              )}
+              {item.releaseDate && <div><dt>Sortie / Release</dt><dd>{item.releaseDate}</dd></div>}
+            </dl>
+          </section>
+
+          <section className="aside-card">
+            <div className="aside-title">{language === "fr" ? "OBTENTION" : "ACQUISITION"}</div>
+            {item.acquisition?.drops?.length ? (
+              <div className="drop-list">
+                {item.acquisition.drops.slice(0, 12).map((drop, index) => (
+                  <div className="drop-row" key={`${drop.location}-${index}`}>
+                    <strong>{drop.location}</strong>
+                    {typeof drop.chance === "number" && (
+                      <span>{(drop.chance * 100).toFixed(drop.chance < 0.01 ? 2 : 1)}%</span>
+                    )}
+                  </div>
+                ))}
+                {item.acquisition.drops.length > 12 && (
+                  <small>+{item.acquisition.drops.length - 12} autres sources</small>
+                )}
+              </div>
+            ) : (
+              <p className="empty-state">
+                Source non renseignée dans WFCD / Not reported by WFCD
+              </p>
+            )}
+          </section>
+
+          {item.wikiUrl && (
+            <a className="wiki-link" href={item.wikiUrl} target="_blank" rel="noreferrer">
+              Wiki officiel / Official Wiki <span>↗</span>
+            </a>
+          )}
+        </aside>
+      </div>
     </div>
   );
 }

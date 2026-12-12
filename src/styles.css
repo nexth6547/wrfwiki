@@ -135,6 +135,49 @@ main { grid-column: 2; min-width: 0; background: #0a0d0f; }
 .search { width: 260px; height: 40px; display: flex; align-items: center; gap: 8px; border: 1px solid #293138; border-radius: 3px; padding: 0 12px; color: #69747b; }.search input { width: 100%; border: 0; outline: 0; background: transparent; color: #edf0f2; }.search input::placeholder { color: #59646b; }
 .catalog-table { border: 1px solid #23292e; border-radius: 4px; overflow: hidden; }.table-head, .table-row { display: grid; grid-template-columns: 1fr 140px 260px; align-items: center; }.table-head { height: 38px; padding: 0 16px; color: #69747b; background: #101418; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }.table-row { position: relative; width: 100%; min-height: 50px; border: 0; border-top: 1px solid #1e2428; background: #0d1113; color: #cbd1d3; padding: 0 16px; text-align: left; }.table-row:hover { background: #121719; }.table-row strong { font-size: 12px; }.table-row span { color: #89939a; font-size: 11px; }.table-row code { color: #626e74; font-size: 9px; overflow: hidden; text-overflow: ellipsis; }.mesa-badge { position: absolute; right: 16px; color: #cb9668; border: 1px solid #65482f; border-radius: 12px; padding: 3px 7px; font-size: 8px; }
 .item-name-fr { display: block; margin-top: 3px; color: #9a704f; font-size: 9px; font-weight: 500; }
+.back-link {
+  border: 0; background: none; color: #b98256; padding: 4px 6px 4px 0;
+  font-size: 13px;
+}
+.item-detail-hero {
+  min-height: 230px; display: flex; align-items: center; justify-content: space-between;
+  gap: 30px; padding: 34px 6%; border-bottom: 1px solid #20262a;
+  background: radial-gradient(circle at 82% 50%, rgba(164,98,48,.13), transparent 24%), #101418;
+}
+.item-detail-identity { max-width: 720px; }.item-detail-identity h1 {
+  margin: 8px 0 10px; font-family: Georgia, serif; font-size: clamp(38px, 5vw, 58px);
+}
+.item-detail-identity > p { max-width: 680px; color: #929da2; font-size: 12px; line-height: 1.7; }
+.alternate-name { color: #b58a66 !important; font-size: 10px !important; }
+.bilingual-description p { margin: 5px 0; }
+.bilingual-description b { display: inline-block; width: 28px; color: #bd895d; }
+.item-image-wrap {
+  width: 150px; height: 150px; flex: 0 0 150px; display: grid; place-items: center;
+  border: 1px solid #343126; background: radial-gradient(circle, #1b1d1b, #0d1012);
+}
+.item-image-wrap img { max-width: 130px; max-height: 130px; object-fit: contain; image-rendering: auto; }
+.item-image-placeholder { color: #c58f61; font-family: Georgia, serif; font-size: 58px; }
+.item-detail-layout { grid-template-columns: minmax(0, 1fr) 320px; }
+.rank-stats { border: 1px solid #252b30; background: #101418; }
+.rank-row {
+  display: grid; grid-template-columns: 48px 1fr; gap: 12px; align-items: start;
+  border-bottom: 1px solid #20262a; padding: 10px 12px;
+}
+.rank-row:last-child { border-bottom: 0; }
+.rank-row > span { color: #ca9463; font-size: 9px; letter-spacing: .08em; }
+.rank-row p { margin: 0 0 4px; color: #9aa4a8; font-size: 10px; line-height: 1.5; }
+.rank-row p:last-child { margin-bottom: 0; }
+.item-properties { margin: 0; }
+.item-properties div { display: grid; grid-template-columns: 1fr auto; gap: 10px; border-bottom: 1px solid #20262a; padding: 8px 0; }
+.item-properties div:last-child { border-bottom: 0; }
+.item-properties dt { color: #7d898e; font-size: 9px; }
+.item-properties dd { margin: 0; color: #c8ced0; font-size: 9px; text-align: right; }
+.drop-list { display: grid; }
+.drop-row { display: grid; grid-template-columns: 1fr auto; gap: 8px; border-bottom: 1px solid #20262a; padding: 8px 0; }
+.drop-row strong { color: #aab3b6; font-size: 9px; }.drop-row span { color: #b9855b; font-size: 9px; }
+.drop-list small { color: #69747a; padding-top: 8px; }
+.empty-state { color: #7d878c; font-size: 10px; line-height: 1.6; }
+.wiki-link { display: flex; justify-content: space-between; border: 1px solid #3a332a; color: #c08b60; background: #121411; padding: 10px 12px; text-decoration: none; font-size: 9px; }
 
 .detail-hero { height: 230px; display: flex; align-items: center; justify-content: space-between; padding: 38px 6%; border-bottom: 1px solid #20262a; background: radial-gradient(circle at 82% 50%, rgba(164,98,48,.13), transparent 24%), #101418; }
 .detail-identity h1 { margin: 8px 0 10px; font-family: Georgia, serif; font-size: 58px; }.detail-identity p { max-width: 600px; margin: 0; color: #929da2; font-size: 12px; line-height: 1.7; }.role-tags { display: flex; gap: 6px; margin-top: 14px; }.role-tags span { color: #b0a08f; border: 1px solid #35312c; border-radius: 3px; padding: 5px 8px; font-size: 8px; text-transform: uppercase; letter-spacing: .08em; }
@@ -153,4 +196,5 @@ main { grid-column: 2; min-width: 0; background: #0a0d0f; }
 }
 @media (max-width: 760px) {
   .app-shell { grid-template-columns: 1fr; }.sidebar { position: static; width: 100%; height: auto; padding: 12px; }.brand { padding-bottom: 10px; }.sidebar-section, .sidebar-footer { display: none; }.nav { grid-template-columns: repeat(3, 1fr); }.nav button { justify-content: center; font-size: 10px; }.nav-count { display: none; }main { grid-column: 1; }.topbar { padding: 0 16px; }.hero { height: 290px; padding: 0 24px; }.hero-orb { width: 120px; height: 120px; }.ring-one { width: 120px; height: 120px; }.ring-two { width: 95px; height: 95px; }.orb-core { width: 60px; height: 60px; font-size: 36px; }.collection-panel, .featured { padding-inline: 18px; }.collection-grid { grid-template-columns: 1fr 1fr; }.mesa-feature { grid-template-columns: 70px 1fr auto; }.verified { display: none; }.detail-hero { height: auto; padding: 30px 20px; }.detail-sigil { width: 80px; height: 80px; }.detail-sigil span { font-size: 48px; }.detail-layout { padding-inline: 18px; }.detail-aside { grid-template-columns: 1fr; }.abilities, .acquisition-grid { grid-template-columns: 1fr; }.catalog-page { padding-inline: 18px; }.catalog-heading { align-items: flex-start; }.search { width: 180px; }.table-head, .table-row { grid-template-columns: 1fr 90px; }.table-head span:last-child, .table-row code { display: none; }
+  .item-detail-hero { align-items: flex-start; padding: 28px 18px; }.item-image-wrap { width: 100px; height: 100px; flex-basis: 100px; }.item-image-wrap img { max-width: 86px; max-height: 86px; }.item-detail-layout { grid-template-columns: 1fr; }
 }
