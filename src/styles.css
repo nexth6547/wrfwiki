@@ -101,6 +101,76 @@ main { grid-column: 2; min-width: 0; background: #0a0d0f; }
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
+/* Comfortable reading scale for dense encyclopedia views. */
+.brand { font-size: 17px; }
+.language-switch button { height: 31px; font-size: 9px; }
+.nav button, .collection { font-size: 14px; }
+.nav button { padding-block: 12px; }
+.collection { padding-block: 9px; }
+.sidebar-section p { font-size: 10px; }
+.nav-count, .collection b { font-size: 11px; }
+.sidebar-footer strong { font-size: 12px; }
+.sidebar-footer small { font-size: 10px; }
+.crumb { font-size: 12px; }
+.phase { font-size: 10px; }
+
+.eyebrow, .kicker { font-size: 10px; }
+.hero-copy p { font-size: 15px; }
+.section-heading h2 { font-size: 28px; }
+.section-heading button { font-size: 12px; }
+.collection-card h3 { font-size: 14px; }
+.collection-card p { font-size: 12px; }
+.card-index { font-size: 10px; }
+.mesa-feature-copy span { font-size: 9px; }
+.mesa-feature-copy h3 { font-size: 30px; }
+.mesa-feature-copy h3 small { font-size: 13px; }
+.mesa-feature-copy p { font-size: 12px; }
+.verified { font-size: 9px; }
+
+.catalog-heading h1 { font-size: 42px; }
+.search { height: 44px; font-size: 13px; }
+.table-head { height: 42px; font-size: 10px; }
+.table-row { min-height: 56px; }
+.table-row strong { font-size: 14px; }
+.table-row span { font-size: 12px; }
+.table-row code { font-size: 10px; }
+.item-name-fr { font-size: 10px; }
+.mesa-badge { font-size: 9px; }
+
+.detail-identity h1 { font-size: 62px; }
+.detail-identity p,
+.item-detail-identity > p { font-size: 13px; }
+.role-tags span { font-size: 9px; }
+.alternate-name { font-size: 11px !important; }
+.section-label, .aside-title { font-size: 9px; }
+.passive-card h3,
+.ability-card h3,
+.acquisition-card h3 { font-size: 15px; }
+.passive-card p,
+.ability-card p { font-size: 12px; }
+.ability-stats span { font-size: 10px; }
+.acquisition-card p,
+.acquisition-card small { font-size: 11px; }
+.component-row,
+.relic-row { font-size: 10px; }
+.variant-label { font-size: 9px; }
+.stat-bar__head { font-size: 10px; }
+.variant-compare b,
+.variant-compare span { font-size: 9px; }
+.priority-row strong { font-size: 11px; }
+.priority-row p { font-size: 9px; }
+.tag-list span { font-size: 9px; }
+
+.rank-row > span { font-size: 10px; }
+.rank-row p { font-size: 12px; }
+.item-properties dt,
+.item-properties dd { font-size: 10px; }
+.drop-row strong,
+.drop-row span { font-size: 10px; }
+.drop-list small,
+.empty-state { font-size: 11px; }
+.wiki-link { font-size: 10px; }
+
 .collection-panel, .featured { padding: 36px 8% 20px; }
 .featured { padding-bottom: 60px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 18px; }
