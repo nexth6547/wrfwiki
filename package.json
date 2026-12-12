@@ -10,6 +10,7 @@
     "generate:masters": "node scripts/generate-master-lists.js",
     "generate:mod-arcanes": "node scripts/generate-mod-arcane-data.js",
     "generate:translations": "node scripts/generate-translations.js",
+    "generate:local-images": "node scripts/download-local-images.js",
     "test": "npm run generate:masters && npm run generate:mod-arcanes && npm run generate:translations"
   },
   "repository": {
@@ -27,6 +28,7 @@
   "dependencies": {
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
     "warframe-items": "^1.1269.87"
   },
   "devDependencies": {

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import manifest from "../data/master/manifest.json";
 import warframes from "../data/master/warframes.json";
 import primaries from "../data/master/primaries.json";
@@ -384,6 +384,22 @@ function ItemDetail({ item, kind, language, onBack }) {
   const enDescription = item.translations?.en?.description;
   const frDescription = item.translations?.fr?.description;
   const maxRankStats = item.levelStats?.[item.levelStats.length - 1]?.stats || [];
+  const enImage =
+    item.localImageEn ||
+    item.imageUrl;
+  const officialImage = enImage;
+  const frImage =
+    item.localImageFr ||
+    enImage;
+
+  useEffect(() => {
+    if (!imageExpanded) return undefined;
+    function closeOnEscape(event) {
+      if (event.key === "Escape") setImageExpanded(false);
+    }
+    window.addEventListener("keydown", closeOnEscape);
+    return () => window.removeEventListener("keydown", closeOnEscape);
+  }, [imageExpanded]);
 
   return (
     <div className="page detail-page">
@@ -435,7 +451,7 @@ function ItemDetail({ item, kind, language, onBack }) {
         >
           {item.imageUrl ? (
             <img
-              src={item.imageUrl}
+              src={language === "fr" ? frImage : officialImage}
               alt={`${enName}${frName !== enName ? ` / ${frName}` : ""}`}
               loading="lazy"
             />
@@ -456,15 +472,9 @@ function ItemDetail({ item, kind, language, onBack }) {
           <span className="lightbox-backdrop" />
           <figure onClick={(event) => event.stopPropagation()}>
             <img
-              src={item.imageUrl}
+              src={language === "fr" ? frImage : officialImage}
               alt={`${enName}${frName !== enName ? ` / ${frName}` : ""}`}
             />
-            <figcaption>
-              <strong>{language === "fr" ? frName : enName}</strong>
-              {language === "both" && frName !== enName && (
-                <span>EN: {enName} · FR: {frName}</span>
-              )}
-            </figcaption>
           </figure>
           <button
             className="lightbox-close"
