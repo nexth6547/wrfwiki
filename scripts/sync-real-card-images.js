@@ -2,6 +2,15 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
+const CANCELLED_ARCANE_NAMES = new Set([
+  "Arcane Defense",
+  "Arcane Detoxifier",
+  "Arcane Liquid",
+  "Arcane Protection",
+  "Arcane Shield",
+  "Arcane Survival",
+  "Arcane Temperance",
+]);
 
 function slug(value) {
   return value
@@ -22,6 +31,12 @@ function syncCategory(category) {
   let frCount = 0;
 
   for (const item of items) {
+    if (category === "arcanes" &&
+      (CANCELLED_ARCANE_NAMES.has(item.name) ||
+       item.name === "Arcane" ||
+       !item.rarity)) {
+      continue;
+    }
     const id = slug(item.name);
     const enCandidates = [
       path.join(dir, `${id}-en.webp`),

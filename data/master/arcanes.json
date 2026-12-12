@@ -1,293 +1,120 @@
 [
   {
     "name": "Akimbo Slip Shot",
-    "nameFr": "Tir Glissé Akimbo",
+    "nameFr": "Akimbo Slip Shot",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnSliding",
     "imageName": "akimbo-slip-shot-2b668cc242.png",
-    "imageUrl": "https://cdn.warframestat.us/img/akimbo-slip-shot-2b668cc242.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/ModularWeaponCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/OperatorAmpCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/OperatorCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeAbilitiesCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeArmorCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeCompanionCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeEnergyCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeHealthCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeMovementCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeResistanceCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeShieldsCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeSpecialCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeWeapDmgCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Types/Game/WarframeWeapStatsCosmeticEnhancer",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane",
-    "nameFr": "Arcane",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttackSub",
-    "imageName": "arcane.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/akimbo-slip-shot-2b668cc242.png"
   },
   {
     "name": "Arcane Acceleration",
-    "nameFr": "Arcane Accélération",
+    "nameFr": "Arcane Acceleration",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunSpeedOnCrit",
     "imageName": "arcane-acceleration-55ddddd57b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-acceleration-55ddddd57b.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-acceleration-55ddddd57b.png"
   },
   {
     "name": "Arcane Aegis",
-    "nameFr": "Arcane Égide",
+    "nameFr": "Arcane Aegis",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GolemArcaneShieldRegenOnDamage",
     "imageName": "arcane-aegis-29a1aa402c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-aegis-29a1aa402c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-aegis-29a1aa402c.png"
   },
   {
     "name": "Arcane Agility",
-    "nameFr": "Arcane Agilité",
+    "nameFr": "Arcane Agility",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnDamage",
     "imageName": "arcane-agility-ad41572e0e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-agility-ad41572e0e.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-agility-ad41572e0e.png"
   },
   {
     "name": "Arcane Arachne",
-    "nameFr": "Arcane Arachné",
+    "nameFr": "Arcane Arachne",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneBonusDamageOnWallLatch",
     "imageName": "arcane-arachne-f5da7c069e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-arachne-f5da7c069e.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-arachne-f5da7c069e.png"
   },
   {
     "name": "Arcane Avenger",
-    "nameFr": "Arcane Vengeance",
+    "nameFr": "Arcane Avenger",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CritChanceOnDamage",
     "imageName": "arcane-avenger-16b7a3509d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-avenger-16b7a3509d.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-avenger-16b7a3509d.png"
   },
   {
     "name": "Arcane Awakening",
-    "nameFr": "Arcane Éveil",
+    "nameFr": "Arcane Awakening",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/PistolDamageOnReload",
     "imageName": "arcane-awakening-c7f13bda7b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-awakening-c7f13bda7b.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-awakening-c7f13bda7b.png"
   },
   {
     "name": "Arcane Barrier",
-    "nameFr": "Arcane Barrière",
+    "nameFr": "Arcane Barrier",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InstantShieldOnDamage",
     "imageName": "arcane-barrier-96d58a6f43.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-barrier-96d58a6f43.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-barrier-96d58a6f43.png"
   },
   {
     "name": "Arcane Battery",
-    "nameFr": "Arcane Batterie",
+    "nameFr": "Arcane Battery",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MaxEnergyForArmor",
     "imageName": "arcane-battery-f06aeedb80.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-battery-f06aeedb80.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-battery-f06aeedb80.png"
   },
   {
     "name": "Arcane Bellicose",
-    "nameFr": "Arcane Belliqueux",
+    "nameFr": "Arcane Bellicose",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthForMaxHealth",
     "imageName": "arcane-bellicose-525115aed7.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-bellicose-525115aed7.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-bellicose-525115aed7.png"
   },
   {
     "name": "Arcane Blade Charger",
-    "nameFr": "Arcane Chargeur de Lame",
+    "nameFr": "Arcane Blade Charger",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDmgOnRifleKill",
     "imageName": "arcane-blade-charger-1473f63483.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-blade-charger-1473f63483.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-blade-charger-1473f63483.png"
   },
   {
     "name": "Arcane Blessing",
-    "nameFr": "Arcane Bénédiction",
+    "nameFr": "Arcane Blessing",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/IncreaseMaxHealthOnHealthPickup",
     "imageName": "arcane-blessing-3ce40eaf28.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-blessing-3ce40eaf28.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-blessing-3ce40eaf28.png"
   },
   {
     "name": "Arcane Bodyguard",
-    "nameFr": "Arcane Garde du Corps",
+    "nameFr": "Arcane Bodyguard",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealCompanionOnSixMeleeKills",
     "imageName": "arcane-bodyguard-1d56402c26.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-bodyguard-1d56402c26.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-bodyguard-1d56402c26.png"
   },
   {
     "name": "Arcane Camisado",
@@ -296,178 +123,115 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnSummonAttack",
     "imageName": "arcane-camisado-9a22b4b62e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-camisado-9a22b4b62e.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Consequence",
-    "nameFr": "Arcane Conséquence",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneAimGlideOnHeadshot",
-    "imageName": "arcane-consequence-9198d9410b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-consequence-9198d9410b.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-camisado-9a22b4b62e.png"
   },
   {
     "name": "Arcane Crepuscular",
-    "nameFr": "Arcane Crépusculaire",
+    "nameFr": "Arcane Crepuscular",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStrengthAndCritDamageWhenInvisible",
     "imageName": "arcane-crepuscular-f326181403.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-crepuscular-f326181403.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Defense",
-    "nameFr": "Arcane Défense",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/PunctureProcResist",
-    "imageName": "arcane-defense-5fe39e6578.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-defense-5fe39e6578.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-crepuscular-f326181403.png"
   },
   {
     "name": "Arcane Deflection",
-    "nameFr": "Arcane Déviation",
+    "nameFr": "Arcane Deflection",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SlashProcResist",
     "imageName": "arcane-deflection-b5ed7ff588.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-deflection-b5ed7ff588.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Detoxifier",
-    "nameFr": "Arcane Détoxifiant",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/PoisonProcResist",
-    "imageName": "arcane-detoxifier-41359a1752.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-detoxifier-41359a1752.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-deflection-b5ed7ff588.png"
   },
   {
     "name": "Arcane Double Back",
-    "nameFr": "Arcane Repli",
+    "nameFr": "Arcane Double Back",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/DamageResistanceStacksOverTime",
     "imageName": "arcane-double-back-e3cac2a58c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-double-back-e3cac2a58c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-double-back-e3cac2a58c.png"
   },
   {
     "name": "Arcane Energize",
-    "nameFr": "Arcane Énergétique",
+    "nameFr": "Arcane Energize",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/GolemArcaneRadialEnergyOnEnergyPickup",
     "imageName": "arcane-energize-0a955c2bcd.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-energize-0a955c2bcd.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-energize-0a955c2bcd.png"
   },
   {
     "name": "Arcane Eruption",
-    "nameFr": "Arcane Éruption",
+    "nameFr": "Arcane Eruption",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialKnockdownOnEnergyPickup",
     "imageName": "arcane-eruption-8c1455576d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-eruption-8c1455576d.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-eruption-8c1455576d.png"
   },
   {
     "name": "Arcane Escapist",
-    "nameFr": "Arcane Retour",
+    "nameFr": "Arcane Escapist",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/InvulnerabilityOnDeathOnMercyKill",
     "imageName": "arcane-escapist-c82d67eff9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-escapist-c82d67eff9.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-escapist-c82d67eff9.png"
   },
   {
     "name": "Arcane Fury",
-    "nameFr": "Arcane Furie",
+    "nameFr": "Arcane Fury",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneMeleeDamageOnCrit",
     "imageName": "arcane-fury-96782e15fe.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-fury-96782e15fe.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Fury",
-    "nameFr": "Arcane Furie",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageOnCrit",
-    "imageName": "arcane-fury-0168c51290.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-fury-0168c51290.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-fury-96782e15fe.png"
   },
   {
     "name": "Arcane Grace",
-    "nameFr": "Arcane Grâce",
+    "nameFr": "Arcane Grace",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/HealthRegenOnDamage",
     "imageName": "arcane-grace-b93128d0fe.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-grace-b93128d0fe.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-grace-b93128d0fe.png"
   },
   {
     "name": "Arcane Guardian",
-    "nameFr": "Arcane Gardien",
+    "nameFr": "Arcane Guardian",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ArmourOnDamage",
     "imageName": "arcane-guardian-e3a8d4cb18.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-guardian-e3a8d4cb18.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-guardian-e3a8d4cb18.png"
   },
   {
     "name": "Arcane Healing",
-    "nameFr": "Arcane Guérison",
+    "nameFr": "Arcane Healing",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadiationProcResist",
     "imageName": "arcane-healing-b39a4b17b1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-healing-b39a4b17b1.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-healing-b39a4b17b1.png"
   },
   {
     "name": "Arcane Hot Shot",
-    "nameFr": "Arcane Tonnerre de Feu",
+    "nameFr": "Arcane Hot Shot",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityHeatProcsGiveCritChance",
     "imageName": "arcane-hot-shot-b41b75d96e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-hot-shot-b41b75d96e.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Ice",
-    "nameFr": "Arcane Glace",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FireProcResist",
-    "imageName": "arcane-ice-67762cd667.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-ice-67762cd667.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-hot-shot-b41b75d96e.png"
   },
   {
     "name": "Arcane Ice Storm",
-    "nameFr": "Arcane Tempête de Glace",
+    "nameFr": "Arcane Ice Storm",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityPowerOnFreeze",
     "imageName": "arcane-ice-storm-e6fc32cbe0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-ice-storm-e6fc32cbe0.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-ice-storm-e6fc32cbe0.png"
   },
   {
     "name": "Arcane Impetus",
@@ -476,8 +240,7 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityStatusProcsGiveAbilityStrengthAndEfficiency",
     "imageName": "arcane-impetus-0262299394.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-impetus-0262299394.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-impetus-0262299394.png"
   },
   {
     "name": "Arcane Intention",
@@ -486,108 +249,61 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealthWhileUsingChanneledAbilities",
     "imageName": "arcane-intention-4e93152744.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-intention-4e93152744.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Liquid",
-    "nameFr": "Arcane Liquide",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/GasProcResist",
-    "imageName": "arcane-liquid-ffa34aff02.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-liquid-ffa34aff02.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Momentum",
-    "nameFr": "Arcane Élan",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneSniperSpeedOnCrit",
-    "imageName": "arcane-momentum-2cb3bc0daa.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-momentum-2cb3bc0daa.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Nullifier",
-    "nameFr": "Arcane Zéro",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/MagneticProcResist",
-    "imageName": "arcane-nullifier-906d621c39.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-nullifier-906d621c39.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-intention-4e93152744.png"
   },
   {
     "name": "Arcane Phantasm",
-    "nameFr": "Arcane Fantasme",
+    "nameFr": "Arcane Phantasm",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/SpeedOnParry",
     "imageName": "arcane-phantasm-e9318a9e42.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-phantasm-e9318a9e42.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-phantasm-e9318a9e42.png"
   },
   {
     "name": "Arcane Pistoleer",
-    "nameFr": "Arcane Pistolier",
+    "nameFr": "Arcane Pistoleer",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AmmoEfficiencyOnPistolHeadshot",
     "imageName": "arcane-pistoleer-5126ae6bc6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-pistoleer-5126ae6bc6.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-pistoleer-5126ae6bc6.png"
   },
   {
     "name": "Arcane Power Ramp",
-    "nameFr": "Arcane Regain de Puissance",
+    "nameFr": "Arcane Power Ramp",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/AbilityStrengthOnCast",
     "imageName": "arcane-power-ramp-3fb19bde4d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-power-ramp-3fb19bde4d.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-power-ramp-3fb19bde4d.png"
   },
   {
     "name": "Arcane Precision",
-    "nameFr": "Arcane Précision",
+    "nameFr": "Arcane Precision",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolDamageOnHeadshot",
     "imageName": "arcane-precision-3679491726.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-precision-3679491726.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-precision-3679491726.png"
   },
   {
     "name": "Arcane Primary Charger",
-    "nameFr": "Arcane Chargeur Principal",
+    "nameFr": "Arcane Primary Charger",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDmgOnMeleeKill",
     "imageName": "arcane-primary-charger-5e33666e11.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-primary-charger-5e33666e11.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Protection",
-    "nameFr": "Arcane Protection",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/CorrosiveProcResist",
-    "imageName": "arcane-protection-6b8bd2928c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-protection-6b8bd2928c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-primary-charger-5e33666e11.png"
   },
   {
     "name": "Arcane Pulse",
-    "nameFr": "Arcane Impulsion",
+    "nameFr": "Arcane Pulse",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/RadialHealOnHealthPickup",
     "imageName": "arcane-pulse-bc2db7f0f3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-pulse-bc2db7f0f3.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-pulse-bc2db7f0f3.png"
   },
   {
     "name": "Arcane Rage",
@@ -596,118 +312,70 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongGunDamageOnHeadshot",
     "imageName": "arcane-rage-f05cd57b09.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-rage-f05cd57b09.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-rage-f05cd57b09.png"
   },
   {
     "name": "Arcane Reaper",
-    "nameFr": "Arcane Faucheur",
+    "nameFr": "Arcane Reaper",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthRegenAndArmorOnMeleeKill",
     "imageName": "arcane-reaper-4a6d3e1323.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-reaper-4a6d3e1323.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-reaper-4a6d3e1323.png"
   },
   {
     "name": "Arcane Resistance",
-    "nameFr": "Arcane Résistance",
+    "nameFr": "Arcane Resistance",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ElectricityProcResist",
     "imageName": "arcane-resistance-98b7ee0ea9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-resistance-98b7ee0ea9.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-resistance-98b7ee0ea9.png"
   },
   {
     "name": "Arcane Rise",
-    "nameFr": "Arcane Ascension",
+    "nameFr": "Arcane Rise",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LongGunDamageOnReload",
     "imageName": "arcane-rise-bbb49fb2c1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-rise-bbb49fb2c1.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Shield",
-    "nameFr": "Arcane Bouclier",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/ImpactProcResist",
-    "imageName": "arcane-shield-b19bf69aac.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-shield-b19bf69aac.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-rise-bbb49fb2c1.png"
   },
   {
     "name": "Arcane Steadfast",
-    "nameFr": "Arcane Inébranlable",
+    "nameFr": "Arcane Steadfast",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/NoCostCastChanceOnCast",
     "imageName": "arcane-steadfast-4a3aff6ff8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-steadfast-4a3aff6ff8.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-steadfast-4a3aff6ff8.png"
   },
   {
     "name": "Arcane Strike",
-    "nameFr": "Arcane Attaque",
+    "nameFr": "Arcane Strike",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeSpeedOnHit",
     "imageName": "arcane-strike-68cede4c21.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-strike-68cede4c21.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Survival",
-    "nameFr": "Arcane Survie",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/SlowerBleedOutOnPredeath",
-    "imageName": "arcane-survival-fec1d6f99c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-survival-fec1d6f99c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-strike-68cede4c21.png"
   },
   {
     "name": "Arcane Tanker",
-    "nameFr": "Arcane Tankiste",
+    "nameFr": "Arcane Tanker",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnHeavyGunEquipped",
     "imageName": "arcane-tanker-ca7b106d7a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-tanker-ca7b106d7a.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Temperance",
-    "nameFr": "Arcane Modération",
-    "type": "Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/DamageReductionDuringRevive",
-    "imageName": "arcane-temperance-ef6a5a17b3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-temperance-ef6a5a17b3.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Tempo",
-    "nameFr": "Arcane Tempo",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneShotgunSpeedOnCrit",
-    "imageName": "arcane-tempo-d9058ff548.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-tempo-d9058ff548.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-tanker-ca7b106d7a.png"
   },
   {
     "name": "Arcane Trickery",
-    "nameFr": "Arcane Tromperie",
+    "nameFr": "Arcane Trickery",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/InvisibilityOnFinisher",
     "imageName": "arcane-trickery-92489bb5ad.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-trickery-92489bb5ad.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-trickery-92489bb5ad.png"
   },
   {
     "name": "Arcane Truculence",
@@ -716,8 +384,7 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/RadialViralAttackOnOverguardGain",
     "imageName": "arcane-truculence-6a619c18f4.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-truculence-6a619c18f4.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-truculence-6a619c18f4.png"
   },
   {
     "name": "Arcane Ultimatum",
@@ -726,158 +393,133 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcaneArmorOnFinisher",
     "imageName": "arcane-ultimatum-9cd6eba010.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-ultimatum-9cd6eba010.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-ultimatum-9cd6eba010.png"
   },
   {
     "name": "Arcane Universal Fallout",
-    "nameFr": "Arcane Retombées Universelles",
+    "nameFr": "Arcane Universal Fallout",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/AbilityRadiationProcsCreateUniversalOrbsOnKill",
     "imageName": "arcane-universal-fallout-5414315aab.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-universal-fallout-5414315aab.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-universal-fallout-5414315aab.png"
   },
   {
     "name": "Arcane Velocity",
-    "nameFr": "Arcane Vélocité",
+    "nameFr": "Arcane Velocity",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GolemArcanePistolSpeedOnCrit",
     "imageName": "arcane-velocity-b54e371b7d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-velocity-b54e371b7d.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-velocity-b54e371b7d.png"
   },
   {
     "name": "Arcane Victory",
-    "nameFr": "Arcane Victoire",
+    "nameFr": "Arcane Victory",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HealthRegenOnHeadshot",
     "imageName": "arcane-victory-930d966215.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-victory-930d966215.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Arcane Warmth",
-    "nameFr": "Arcane Chaleur",
-    "type": "Warframe Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Defensive/FreezeProcResist",
-    "imageName": "arcane-warmth-755ba05d99.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arcane-warmth-755ba05d99.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/arcane-victory-930d966215.png"
   },
   {
     "name": "Cascadia Accuracy",
-    "nameFr": "Précision Cascadia",
+    "nameFr": "Cascadia Accuracy",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnRollCritChanceOnHeadshot",
     "imageName": "cascadia-accuracy-f49da000f0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cascadia-accuracy-f49da000f0.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/cascadia-accuracy-f49da000f0.png"
   },
   {
     "name": "Cascadia Empowered",
-    "nameFr": "Surcharge Cascadia",
+    "nameFr": "Cascadia Empowered",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnStatusProcBonusDamage",
     "imageName": "cascadia-empowered-dd06960971.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cascadia-empowered-dd06960971.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/cascadia-empowered-dd06960971.png"
   },
   {
     "name": "Cascadia Flare",
-    "nameFr": "Flamme Cascadia",
+    "nameFr": "Cascadia Flare",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnHeatProc",
     "imageName": "cascadia-flare-73b8ccfc65.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cascadia-flare-73b8ccfc65.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/cascadia-flare-73b8ccfc65.png"
   },
   {
     "name": "Cascadia Overcharge",
-    "nameFr": "Exocharge Cascadia",
+    "nameFr": "Cascadia Overcharge",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/SecondaryOnOvershieldCritChance",
     "imageName": "cascadia-overcharge-6f0fbf7666.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cascadia-overcharge-6f0fbf7666.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/cascadia-overcharge-6f0fbf7666.png"
   },
   {
     "name": "Conjunction Voltage",
-    "nameFr": "Tension de Conjonction",
+    "nameFr": "Conjunction Voltage",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryReloadSpeedAndMultishotOnElectricProc",
     "imageName": "conjunction-voltage-c1895d4a9c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/conjunction-voltage-c1895d4a9c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/conjunction-voltage-c1895d4a9c.png"
   },
   {
     "name": "Emergence Dissipate",
-    "nameFr": "Dissipation d'Émergence",
+    "nameFr": "Emergence Dissipate",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/EnergyOnGhostDissipate",
     "imageName": "emergence-dissipate-070c70a351.png",
-    "imageUrl": "https://cdn.warframestat.us/img/emergence-dissipate-070c70a351.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/emergence-dissipate-070c70a351.png"
   },
   {
     "name": "Emergence Renewed",
-    "nameFr": "Renouveau d'Émergence",
+    "nameFr": "Emergence Renewed",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnEnergyDepletedRegenEnergy",
     "imageName": "emergence-renewed-7525379af3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/emergence-renewed-7525379af3.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/emergence-renewed-7525379af3.png"
   },
   {
     "name": "Emergence Savior",
-    "nameFr": "Sauveur d'Émergence",
+    "nameFr": "Emergence Savior",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnDeathInvulnerability",
     "imageName": "emergence-savior-7e4a1b37ec.png",
-    "imageUrl": "https://cdn.warframestat.us/img/emergence-savior-7e4a1b37ec.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/emergence-savior-7e4a1b37ec.png"
   },
   {
     "name": "Eternal Eradicate",
-    "nameFr": "Éradication Éternelle",
+    "nameFr": "Eternal Eradicate",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/OperatorOnOperatorAbilityIncreaseDamage",
     "imageName": "eternal-eradicate-9cd458953d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/eternal-eradicate-9cd458953d.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/eternal-eradicate-9cd458953d.png"
   },
   {
     "name": "Eternal Logistics",
-    "nameFr": "Logistique Éternelle",
+    "nameFr": "Eternal Logistics",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnVoidSlingAmpAmmoEfficiency",
     "imageName": "eternal-logistics-9fc046977f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/eternal-logistics-9fc046977f.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/eternal-logistics-9fc046977f.png"
   },
   {
     "name": "Eternal Onslaught",
-    "nameFr": "Assaut Éternel",
+    "nameFr": "Eternal Onslaught",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/AmpOnEnergyDepletedCritChance",
     "imageName": "eternal-onslaught-06f96d2008.png",
-    "imageUrl": "https://cdn.warframestat.us/img/eternal-onslaught-06f96d2008.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/eternal-onslaught-06f96d2008.png"
   },
   {
     "name": "Exodia Brave",
@@ -886,8 +528,7 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ChannelKillEnergyRate",
     "imageName": "exodia-brave-4b3507459f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-brave-4b3507459f.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-brave-4b3507459f.png"
   },
   {
     "name": "Exodia Contagion",
@@ -896,18 +537,16 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneProjectileOnJump",
     "imageName": "exodia-contagion-2fbb91629e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-contagion-2fbb91629e.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-contagion-2fbb91629e.png"
   },
   {
     "name": "Exodia Epidemic",
-    "nameFr": "Exodia Épidémie",
+    "nameFr": "Exodia Epidemic",
     "type": "Zaw Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeArcaneShockwaveOnJump",
     "imageName": "exodia-epidemic-3d8ebce90a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-epidemic-3d8ebce90a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-epidemic-3d8ebce90a.png"
   },
   {
     "name": "Exodia Force",
@@ -916,98 +555,70 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusTriggerRadialDamage",
     "imageName": "exodia-force-3bf4dc31cc.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-force-3bf4dc31cc.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-force-3bf4dc31cc.png"
   },
   {
     "name": "Exodia Hunt",
-    "nameFr": "Exodia Chasse",
+    "nameFr": "Exodia Hunt",
     "type": "Zaw Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/GroundSlamPull",
     "imageName": "exodia-hunt-8c8708024a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-hunt-8c8708024a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-hunt-8c8708024a.png"
   },
   {
     "name": "Exodia Might",
-    "nameFr": "Exodia Puissance",
+    "nameFr": "Exodia Might",
     "type": "Zaw Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/FinisherLifesteal",
     "imageName": "exodia-might-e41c6c5827.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-might-e41c6c5827.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-might-e41c6c5827.png"
   },
   {
     "name": "Exodia Triumph",
-    "nameFr": "Exodia Triomphe",
+    "nameFr": "Exodia Triumph",
     "type": "Zaw Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusChannelingDamage",
     "imageName": "exodia-triumph-7237f74286.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-triumph-7237f74286.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-triumph-7237f74286.png"
   },
   {
     "name": "Exodia Valor",
-    "nameFr": "Exodia Bravoure",
+    "nameFr": "Exodia Valor",
     "type": "Zaw Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritChannelingDamage",
     "imageName": "exodia-valor-62d0587f6a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exodia-valor-62d0587f6a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/exodia-valor-62d0587f6a.png"
   },
   {
     "name": "Fractalized Reset",
-    "nameFr": "Réinitialisation Fractalisée",
+    "nameFr": "Fractalized Reset",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/PrimaryOnAbilityReloadSpeed",
     "imageName": "fractalized-reset-1bc42e00e1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/fractalized-reset-1bc42e00e1.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/fractalized-reset-1bc42e00e1.png"
   },
   {
     "name": "Longbow Sharpshot",
-    "nameFr": "Arc de précision",
+    "nameFr": "Longbow Sharpshot",
     "type": "Bow Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/LongbowDamageOnHeadshot",
     "imageName": "longbow-sharpshot-2f79489365.png",
-    "imageUrl": "https://cdn.warframestat.us/img/longbow-sharpshot-2f79489365.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Accelerant",
-    "nameFr": "Magus Accélérant",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatResistOnBlast",
-    "imageName": "magus-accelerant-f4b31fa9ce.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-accelerant-f4b31fa9ce.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/longbow-sharpshot-2f79489365.png"
   },
   {
     "name": "Magus Aggress",
-    "nameFr": "Magus Agression",
+    "nameFr": "Magus Aggress",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OperatorHeavyMeleeDamageOnTransference",
     "imageName": "magus-aggress-599b53f147.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-aggress-599b53f147.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Anomaly",
-    "nameFr": "Magus Anomalie",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/PullOnTransferenceIn",
-    "imageName": "magus-anomaly-b583dfcc59.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-anomaly-b583dfcc59.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-aggress-599b53f147.png"
   },
   {
     "name": "Magus Cadence",
@@ -1016,308 +627,232 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/SpeedOnVoidDash",
     "imageName": "magus-cadence-7dbb2a1f2a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-cadence-7dbb2a1f2a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-cadence-7dbb2a1f2a.png"
   },
   {
     "name": "Magus Cloud",
-    "nameFr": "Magus Nuage",
+    "nameFr": "Magus Cloud",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ImmunityFallDamageOnVoidDash",
     "imageName": "magus-cloud-2394adcaaa.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-cloud-2394adcaaa.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-cloud-2394adcaaa.png"
   },
   {
     "name": "Magus Destruct",
-    "nameFr": "Magus Destruction",
+    "nameFr": "Magus Destruct",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ProcResistOnBlast",
     "imageName": "magus-destruct-08e1ff363b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-destruct-08e1ff363b.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Drive",
-    "nameFr": "Magus Pilote",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HoverboardSpeedOnTransferenceIn",
-    "imageName": "magus-drive-edfc4d422e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-drive-edfc4d422e.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-destruct-08e1ff363b.png"
   },
   {
     "name": "Magus Elevate",
-    "nameFr": "Magus Magnification",
+    "nameFr": "Magus Elevate",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceIn",
     "imageName": "magus-elevate-3474bd78ef.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-elevate-3474bd78ef.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Firewall",
-    "nameFr": "Magus Pare-Feu",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/DamageReductionOnVoidMode",
-    "imageName": "magus-firewall-3ae3f4fb03.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-firewall-3ae3f4fb03.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-elevate-3474bd78ef.png"
   },
   {
     "name": "Magus Glitch",
-    "nameFr": "Magus Irrégularité",
+    "nameFr": "Magus Glitch",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/NoPenaltyOnDeath",
     "imageName": "magus-glitch-997ff49280.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-glitch-997ff49280.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Husk",
-    "nameFr": "Magus Coquille",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ArmourOnOperatorMode",
-    "imageName": "magus-husk-718c08141d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-husk-718c08141d.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-glitch-997ff49280.png"
   },
   {
     "name": "Magus Lockdown",
-    "nameFr": "Magus Confinement",
+    "nameFr": "Magus Lockdown",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/TetherMineOnDash",
     "imageName": "magus-lockdown-01607af649.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-lockdown-01607af649.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-lockdown-01607af649.png"
   },
   {
     "name": "Magus Melt",
-    "nameFr": "Magus Fusion",
+    "nameFr": "Magus Melt",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HeatDamageOnDash",
     "imageName": "magus-melt-e46021d807.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-melt-e46021d807.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-melt-e46021d807.png"
   },
   {
     "name": "Magus Nourish",
-    "nameFr": "Magus Sustentation",
+    "nameFr": "Magus Nourish",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnTransferenceOut",
     "imageName": "magus-nourish-265f9bd2f1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-nourish-265f9bd2f1.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Overload",
-    "nameFr": "Magus Surcharge",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/RobotStunOnBlast",
-    "imageName": "magus-overload-6afc80ebf0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-overload-6afc80ebf0.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-nourish-265f9bd2f1.png"
   },
   {
     "name": "Magus Repair",
-    "nameFr": "Magus Réparation",
+    "nameFr": "Magus Repair",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidMode",
     "imageName": "magus-repair-3a7cc4cae0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-repair-3a7cc4cae0.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-repair-3a7cc4cae0.png"
   },
   {
     "name": "Magus Replenish",
-    "nameFr": "Magus Alimentation",
+    "nameFr": "Magus Replenish",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealOnVoidDash",
     "imageName": "magus-replenish-bf78f13e66.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-replenish-bf78f13e66.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-replenish-bf78f13e66.png"
   },
   {
     "name": "Magus Revert",
-    "nameFr": "Magus Inverse",
+    "nameFr": "Magus Revert",
     "type": "Operator Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/ReverseOnDash",
     "imageName": "magus-revert-2b81eb1a01.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-revert-2b81eb1a01.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Magus Vigor",
-    "nameFr": "Magus Vigueur",
-    "type": "Operator Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorArmour/HealthOnOperatorMode",
-    "imageName": "magus-vigor-fc4e90f448.png",
-    "imageUrl": "https://cdn.warframestat.us/img/magus-vigor-fc4e90f448.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/magus-revert-2b81eb1a01.png"
   },
   {
     "name": "Melee Afflictions",
-    "nameFr": "Afflictions de Mêlée",
+    "nameFr": "Melee Afflictions",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/DuplicateStatusOnKnock",
     "imageName": "melee-afflictions-f2e95ca30e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-afflictions-f2e95ca30e.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-afflictions-f2e95ca30e.png"
   },
   {
     "name": "Melee Animosity",
-    "nameFr": "Animosité en Mêlée",
+    "nameFr": "Melee Animosity",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/HeavyCritOnRegularMelee",
     "imageName": "melee-animosity-cf53447bfa.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-animosity-cf53447bfa.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-animosity-cf53447bfa.png"
   },
   {
     "name": "Melee Crescendo",
-    "nameFr": "Crescendo de Mêlée",
+    "nameFr": "Melee Crescendo",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PermaComboOnFinisher",
     "imageName": "melee-crescendo-5f0063724f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-crescendo-5f0063724f.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-crescendo-5f0063724f.png"
   },
   {
     "name": "Melee Doughty",
-    "nameFr": "Mêlée Téméraire",
+    "nameFr": "Melee Doughty",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CritDamageForPunctureStatus",
     "imageName": "melee-doughty-188a6c9c38.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-doughty-188a6c9c38.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-doughty-188a6c9c38.png"
   },
   {
     "name": "Melee Duplicate",
-    "nameFr": "Duplication de Mêlée",
+    "nameFr": "Melee Duplicate",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ReplayLightCritHits",
     "imageName": "melee-duplicate-219c55980e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-duplicate-219c55980e.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-duplicate-219c55980e.png"
   },
   {
     "name": "Melee Exposure",
-    "nameFr": "Exposition de Mêlée",
+    "nameFr": "Melee Exposure",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CorrosiveMeleePerAbilityCast",
     "imageName": "melee-exposure-a13bf693f8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-exposure-a13bf693f8.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-exposure-a13bf693f8.png"
   },
   {
     "name": "Melee Fortification",
-    "nameFr": "Fortification de Mêlée",
+    "nameFr": "Melee Fortification",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ArmorOnMeleeKill",
     "imageName": "melee-fortification-1702a058a6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-fortification-1702a058a6.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-fortification-1702a058a6.png"
   },
   {
     "name": "Melee Influence",
-    "nameFr": "Influence de Mêlée",
+    "nameFr": "Melee Influence",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeProcsSpread",
     "imageName": "melee-influence-dc07407ecc.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-influence-dc07407ecc.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-influence-dc07407ecc.png"
   },
   {
     "name": "Melee Retaliation",
-    "nameFr": "Représailles de Mêlée",
+    "nameFr": "Melee Retaliation",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MeleeDamageForActiveShields",
     "imageName": "melee-retaliation-9655d02208.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-retaliation-9655d02208.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-retaliation-9655d02208.png"
   },
   {
     "name": "Melee Vortex",
-    "nameFr": "Vortex de Mêlée",
+    "nameFr": "Melee Vortex",
     "type": "Melee Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PullEnemiesOnMeleeKill",
     "imageName": "melee-vortex-ad74d9a929.png",
-    "imageUrl": "https://cdn.warframestat.us/img/melee-vortex-ad74d9a929.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/melee-vortex-ad74d9a929.png"
   },
   {
     "name": "Molt Augmented",
-    "nameFr": "Mue Augmentée",
+    "nameFr": "Molt Augmented",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PowerStrengthOnKill",
     "imageName": "molt-augmented-3b9cebae64.png",
-    "imageUrl": "https://cdn.warframestat.us/img/molt-augmented-3b9cebae64.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/molt-augmented-3b9cebae64.png"
   },
   {
     "name": "Molt Efficiency",
-    "nameFr": "Efficacité de Mue",
+    "nameFr": "Molt Efficiency",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnShieldUptimePowerDuration",
     "imageName": "molt-efficiency-81c94ec1d6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/molt-efficiency-81c94ec1d6.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/molt-efficiency-81c94ec1d6.png"
   },
   {
     "name": "Molt Reconstruct",
-    "nameFr": "Mue Reconstruite",
+    "nameFr": "Molt Reconstruct",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/HealAlliesOnEnergySpent",
     "imageName": "molt-reconstruct-edd3e70f75.png",
-    "imageUrl": "https://cdn.warframestat.us/img/molt-reconstruct-edd3e70f75.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/molt-reconstruct-edd3e70f75.png"
   },
   {
     "name": "Molt Vigor",
-    "nameFr": "Vigueur de Mue",
+    "nameFr": "Molt Vigor",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Zariman/WarframeOnOperatorAbilityPowerStrength",
     "imageName": "molt-vigor-974a163cac.png",
-    "imageUrl": "https://cdn.warframestat.us/img/molt-vigor-974a163cac.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/molt-vigor-974a163cac.png"
   },
   {
     "name": "Pax Bolt",
-    "nameFr": "Pax Borne",
+    "nameFr": "Pax Bolt",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/EnergyEfficiencyOnHeadshot",
     "imageName": "pax-bolt-8f7c075480.png",
-    "imageUrl": "https://cdn.warframestat.us/img/pax-bolt-8f7c075480.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/pax-bolt-8f7c075480.png"
   },
   {
     "name": "Pax Charge",
@@ -1326,298 +861,268 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/BulletToBattery",
     "imageName": "pax-charge-e14f8b15ac.png",
-    "imageUrl": "https://cdn.warframestat.us/img/pax-charge-e14f8b15ac.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/pax-charge-e14f8b15ac.png"
   },
   {
     "name": "Pax Seeker",
-    "nameFr": "Pax Chercheur",
+    "nameFr": "Pax Seeker",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SeekerProjOnHeadshotKill",
     "imageName": "pax-seeker-c48e8010c9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/pax-seeker-c48e8010c9.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/pax-seeker-c48e8010c9.png"
   },
   {
     "name": "Pax Soar",
-    "nameFr": "Pax Envol",
+    "nameFr": "Pax Soar",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/EyeInTheSky",
     "imageName": "pax-soar-6569822dab.png",
-    "imageUrl": "https://cdn.warframestat.us/img/pax-soar-6569822dab.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/pax-soar-6569822dab.png"
   },
   {
     "name": "Primary Blight",
-    "nameFr": "Dégradation Principale",
+    "nameFr": "Primary Blight",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryHeadshotCritMultOnHeadshot",
     "imageName": "primary-blight-03ff4cb099.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-blight-03ff4cb099.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-blight-03ff4cb099.png"
   },
   {
     "name": "Primary Crux",
-    "nameFr": "Croix Primaire",
+    "nameFr": "Primary Crux",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/StatusAndAmmoEfficiencyOnWeakpointHit",
     "imageName": "primary-crux-a66207fdfd.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-crux-a66207fdfd.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-crux-a66207fdfd.png"
   },
   {
     "name": "Primary Deadhead",
-    "nameFr": "Implacable - Principal",
+    "nameFr": "Primary Deadhead",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnNoMelee",
     "imageName": "primary-deadhead-5993a40301.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-deadhead-5993a40301.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-deadhead-5993a40301.png"
   },
   {
     "name": "Primary Dexterity",
-    "nameFr": "Dextérité - Principal",
+    "nameFr": "Primary Dexterity",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnMeleeKill",
     "imageName": "primary-dexterity-9705f431ea.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-dexterity-9705f431ea.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-dexterity-9705f431ea.png"
   },
   {
     "name": "Primary Exhilarate",
-    "nameFr": "Euphorie - Principal",
+    "nameFr": "Primary Exhilarate",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryEnergyRegenOnImpactProc",
     "imageName": "primary-exhilarate-75235142a1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-exhilarate-75235142a1.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-exhilarate-75235142a1.png"
   },
   {
     "name": "Primary Frostbite",
-    "nameFr": "Engelure Principale",
+    "nameFr": "Primary Frostbite",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryCritDmgAndMultishotOnColdProc",
     "imageName": "primary-frostbite-c6e5377d60.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-frostbite-c6e5377d60.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-frostbite-c6e5377d60.png"
   },
   {
     "name": "Primary Merciless",
-    "nameFr": "Impitoyable - Principal",
+    "nameFr": "Primary Merciless",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamageOnKill",
     "imageName": "primary-merciless-aec18df76a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-merciless-aec18df76a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-merciless-aec18df76a.png"
   },
   {
     "name": "Primary Obstruct",
-    "nameFr": "Obstruction - Principal",
+    "nameFr": "Primary Obstruct",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryJamEnemyWeaponsOnMagneticProc",
     "imageName": "primary-obstruct-58f6ca8beb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-obstruct-58f6ca8beb.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-obstruct-58f6ca8beb.png"
   },
   {
     "name": "Primary Plated Round",
-    "nameFr": "Balle Blindée - Principale",
+    "nameFr": "Primary Plated Round",
     "type": "Primary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/PrimaryDamagePerAmmoOnReload",
     "imageName": "primary-plated-round-734177dc2a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/primary-plated-round-734177dc2a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/primary-plated-round-734177dc2a.png"
   },
   {
     "name": "Residual Boils",
-    "nameFr": "Furoncles Résiduels",
+    "nameFr": "Residual Boils",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/BurningCystOnKill",
     "imageName": "residual-boils-fc013616af.png",
-    "imageUrl": "https://cdn.warframestat.us/img/residual-boils-fc013616af.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/residual-boils-fc013616af.png"
   },
   {
     "name": "Residual Malodor",
-    "nameFr": "Brume Résiduelle",
+    "nameFr": "Residual Malodor",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/IceMistOnKill",
     "imageName": "residual-malodor-7f9b19b80c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/residual-malodor-7f9b19b80c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/residual-malodor-7f9b19b80c.png"
   },
   {
     "name": "Residual Shock",
-    "nameFr": "Choc Résiduel",
+    "nameFr": "Residual Shock",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/LightningStrikeOnKill",
     "imageName": "residual-shock-7716292586.png",
-    "imageUrl": "https://cdn.warframestat.us/img/residual-shock-7716292586.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/residual-shock-7716292586.png"
   },
   {
     "name": "Residual Viremia",
-    "nameFr": "Virémie Résiduelle",
+    "nameFr": "Residual Viremia",
     "type": "Kitgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ToxicBloodOnKill",
     "imageName": "residual-viremia-90b79be06b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/residual-viremia-90b79be06b.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/residual-viremia-90b79be06b.png"
   },
   {
     "name": "Secondary Deadhead",
-    "nameFr": "Implacable - Secondaire",
+    "nameFr": "Secondary Deadhead",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnNoMelee",
     "imageName": "secondary-deadhead-b7ca4709e8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-deadhead-b7ca4709e8.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-deadhead-b7ca4709e8.png"
   },
   {
     "name": "Secondary Dexterity",
-    "nameFr": "Dextérité - Secondaire",
+    "nameFr": "Secondary Dexterity",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnMeleeKill",
     "imageName": "secondary-dexterity-b6a67c2c29.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-dexterity-b6a67c2c29.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-dexterity-b6a67c2c29.png"
   },
   {
     "name": "Secondary Encumber",
-    "nameFr": "Effet Secondaire",
+    "nameFr": "Secondary Encumber",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Utility/ExtraProcOnProc",
     "imageName": "secondary-encumber-fa6b2690b9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-encumber-fa6b2690b9.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-encumber-fa6b2690b9.png"
   },
   {
     "name": "Secondary Enervate",
-    "nameFr": "Énervement Secondaire",
+    "nameFr": "Secondary Enervate",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritOnHit",
     "imageName": "secondary-enervate-4355e3b990.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-enervate-4355e3b990.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-enervate-4355e3b990.png"
   },
   {
     "name": "Secondary Fortifier",
-    "nameFr": "Fortifiant Secondaire",
+    "nameFr": "Secondary Fortifier",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OverguardSteal",
     "imageName": "secondary-fortifier-c87086651a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-fortifier-c87086651a.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-fortifier-c87086651a.png"
   },
   {
     "name": "Secondary Kinship",
-    "nameFr": "Parenté Secondaire",
+    "nameFr": "Secondary Kinship",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryCritChancePerBuff",
     "imageName": "secondary-kinship-06c1006a92.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-kinship-06c1006a92.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-kinship-06c1006a92.png"
   },
   {
     "name": "Secondary Merciless",
-    "nameFr": "Impitoyable - Secondaire",
+    "nameFr": "Secondary Merciless",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryDamageOnKill",
     "imageName": "secondary-merciless-1715e4c78c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-merciless-1715e4c78c.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-merciless-1715e4c78c.png"
   },
   {
     "name": "Secondary Outburst",
-    "nameFr": "Explosion Secondaire",
+    "nameFr": "Secondary Outburst",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/MultishotForCombo",
     "imageName": "secondary-outburst-efcc102230.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-outburst-efcc102230.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-outburst-efcc102230.png"
   },
   {
     "name": "Secondary Shiver",
-    "nameFr": "Frisson - Secondaire",
+    "nameFr": "Secondary Shiver",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/SecondaryExtraDamagePerFreezeStack",
     "imageName": "secondary-shiver-687a4dc036.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-shiver-687a4dc036.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-shiver-687a4dc036.png"
   },
   {
     "name": "Secondary Surge",
-    "nameFr": "Surtension Secondaire",
+    "nameFr": "Secondary Surge",
     "type": "Secondary Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/BonusDamageNextShotForCurEnergy",
     "imageName": "secondary-surge-9fef6964d4.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secondary-surge-9fef6964d4.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/secondary-surge-9fef6964d4.png"
   },
   {
     "name": "Shotgun Vendetta",
-    "nameFr": "Vendetta au Fusil",
+    "nameFr": "Shotgun Vendetta",
     "type": "Shotgun Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/ShotgunMultishotAndReloadSpeedOnCloseKill",
     "imageName": "shotgun-vendetta-73055eada2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/shotgun-vendetta-73055eada2.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/shotgun-vendetta-73055eada2.png"
   },
   {
     "name": "Theorem Contagion",
-    "nameFr": "Théorème De Contagion",
+    "nameFr": "Theorem Contagion",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/OrbsOnResidualContact",
     "imageName": "theorem-contagion-743c5fe883.png",
-    "imageUrl": "https://cdn.warframestat.us/img/theorem-contagion-743c5fe883.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/theorem-contagion-743c5fe883.png"
   },
   {
     "name": "Theorem Demulcent",
-    "nameFr": "Théorème Émollient",
+    "nameFr": "Theorem Demulcent",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/WeaponDamageOnResidualContact",
     "imageName": "theorem-demulcent-dd778aa2b0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/theorem-demulcent-dd778aa2b0.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/theorem-demulcent-dd778aa2b0.png"
   },
   {
     "name": "Theorem Infection",
-    "nameFr": "Théorème d'Infection",
+    "nameFr": "Theorem Infection",
     "type": "Warframe Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/Offensive/CompanionDamageOnResidualContact",
     "imageName": "theorem-infection-78a12968eb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/theorem-infection-78a12968eb.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/theorem-infection-78a12968eb.png"
   },
   {
     "name": "Virtuos Forge",
@@ -1626,97 +1131,51 @@
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToHeatDamage",
     "imageName": "virtuos-forge-4cda16e8a4.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-forge-4cda16e8a4.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/virtuos-forge-4cda16e8a4.png"
   },
   {
     "name": "Virtuos Fury",
-    "nameFr": "Virtuos Furie",
+    "nameFr": "Virtuos Fury",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedDamageOnStatusProc",
     "imageName": "virtuos-fury-020b8e3873.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-fury-020b8e3873.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/virtuos-fury-020b8e3873.png"
   },
   {
     "name": "Virtuos Ghost",
-    "nameFr": "Virtuos Fantôme",
+    "nameFr": "Virtuos Ghost",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/StatusChanceOnHeadshot",
     "imageName": "virtuos-ghost-7873577085.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-ghost-7873577085.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Virtuos Null",
-    "nameFr": "Virtuos Zéro",
-    "type": "Amp Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/OperatorAmmoRegenOnKill",
-    "imageName": "virtuos-null-6788dfa747.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-null-6788dfa747.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/virtuos-ghost-7873577085.png"
   },
   {
     "name": "Virtuos Shadow",
-    "nameFr": "Virtuos Ombre",
+    "nameFr": "Virtuos Shadow",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/CriticalChanceOnHeadshot",
     "imageName": "virtuos-shadow-2981df6026.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-shadow-2981df6026.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Virtuos Spike",
-    "nameFr": "Virtuos Épines",
-    "type": "Amp Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToPunctureDamage",
-    "imageName": "virtuos-spike-2a802a68f6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-spike-2a802a68f6.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/virtuos-shadow-2981df6026.png"
   },
   {
     "name": "Virtuos Strike",
-    "nameFr": "Virtuos Attaque",
+    "nameFr": "Virtuos Strike",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/IncreasedCriticalDamageOnCriticalStrike",
     "imageName": "virtuos-strike-18ed8199a5.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-strike-18ed8199a5.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Virtuos Surge",
-    "nameFr": "Virtuos Surtension",
-    "type": "Amp Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToElectricDamage",
-    "imageName": "virtuos-surge-55877a8416.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-surge-55877a8416.png",
-    "descriptionFr": null
-  },
-  {
-    "name": "Virtuos Tempo",
-    "nameFr": "Virtuos Tempo",
-    "type": "Amp Arcane",
-    "category": "Arcanes",
-    "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/AttackSpeedOnKill",
-    "imageName": "virtuos-tempo-d2d1a36699.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-tempo-d2d1a36699.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/virtuos-strike-18ed8199a5.png"
   },
   {
     "name": "Virtuos Trojan",
-    "nameFr": "Virtuos Virus",
+    "nameFr": "Virtuos Trojan",
     "type": "Amp Arcane",
     "category": "Arcanes",
     "uniqueName": "/Lotus/Upgrades/CosmeticEnhancers/OperatorAmps/VoidToViralDamage",
     "imageName": "virtuos-trojan-07ab808d70.png",
-    "imageUrl": "https://cdn.warframestat.us/img/virtuos-trojan-07ab808d70.png",
-    "descriptionFr": null
+    "imageUrl": "https://cdn.warframestat.us/img/virtuos-trojan-07ab808d70.png"
   }
 ]

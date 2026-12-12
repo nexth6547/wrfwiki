@@ -19,6 +19,16 @@ const i18n = JSON.parse(
   ),
 );
 
+const CANCELLED_ARCANE_NAMES = new Set([
+  "Arcane Defense",
+  "Arcane Detoxifier",
+  "Arcane Liquid",
+  "Arcane Protection",
+  "Arcane Shield",
+  "Arcane Survival",
+  "Arcane Temperance",
+]);
+
 function normalizeItem(item) {
   const drops = (item.drops || []).map((drop) => ({
     location: drop.location,
@@ -137,7 +147,14 @@ function uniqueSorted(items) {
 
 function build(category) {
   const source = new Items({ category: [category] });
-  const items = uniqueSorted(source).map(normalizeItem);
+  const usableSource = category === "Arcanes"
+    ? source.filter((item) =>
+        item.name !== "Arcane" &&
+        !CANCELLED_ARCANE_NAMES.has(item.name) &&
+        item.rarity,
+      )
+    : source;
+  const items = uniqueSorted(usableSource).map(normalizeItem);
   fs.writeFileSync(
     path.join(outputDir, `${category.toLowerCase()}.json`),
     `${JSON.stringify(items, null, 2)}\n`,

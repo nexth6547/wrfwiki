@@ -81,7 +81,21 @@ const melee = normalize(
   load("Melee").filter((item) => item.type !== "Zaw Component"),
 );
 const mods = normalize(load("Mods"));
-const arcanes = normalize(load("Arcanes"));
+const arcanes = normalize(
+  load("Arcanes").filter((item) =>
+    item.name !== "Arcane" &&
+    ![
+      "Arcane Defense",
+      "Arcane Detoxifier",
+      "Arcane Liquid",
+      "Arcane Protection",
+      "Arcane Shield",
+      "Arcane Survival",
+      "Arcane Temperance",
+    ].includes(item.name) &&
+    item.rarity,
+  ),
+);
 
 const collections = {
   warframes,

@@ -6,9 +6,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/SapientPrimary/SapientPrimaryWeapon",
     "imageName": "acceltra-f87797699a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/acceltra-f87797699a.png",
-    "descriptionFr": "Tirez une salve de roquettes au Plasma avec l'arme favorite de Gauss pour dégager la voie. Se recharge plus facilement en sprintant, surtout dans les mains de Gauss. Les roquettes s'arment après une distance de sécurité.",
-    "localImage": "/images/primaries/acceltra.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/acceltra-f87797699a.png"
   },
   {
     "name": "Acceltra Prime",
@@ -17,9 +15,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeAcceltra/PrimeAcceltraWeapon",
     "imageName": "acceltra-prime-5628f3e466.png",
-    "imageUrl": "https://cdn.warframestat.us/img/acceltra-prime-5628f3e466.png",
-    "descriptionFr": "Engagez vos ennemis avec une vitesse mortelle. Cette arme se recharge plus vite lorsque son utilisateur sprinte, et plus vite encore avec Gauss.",
-    "localImage": "/images/primaries/acceltra-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/acceltra-prime-5628f3e466.png"
   },
   {
     "name": "Aeolak",
@@ -28,9 +24,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnRifleErsatz/TnRifleErsatzWeapon",
     "imageName": "aeolak-98339f06d2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/aeolak-98339f06d2.png",
-    "descriptionFr": "Ce Fusil automatique inhabituel semble étrangement familier et dispose de deux modes de tir. Le tir principal inflige des Dégâts de Radiations. Le tir alternatif envoie un projectile explosif.",
-    "localImage": "/images/primaries/aeolak.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/aeolak-98339f06d2.png"
   },
   {
     "name": "Afentis",
@@ -39,9 +33,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnHopliteSpear/TnHopliteSpearGunWeapon",
     "imageName": "afentis-a053c519b8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/afentis-a053c519b8.png",
-    "descriptionFr": "La Lance à Énergie de Styanax est à la hauteur de sa puissance. Lancez l'Afentis sur un ennemi et les ennemis proches seront également étourdis. Lancez l'Afentis au sol pour conférer Puissance Ballistarii aux alliés proches. Cela augmente la vitesse de rechargement, la cadence de tir, les réserves de munitions et réduit le recul. Les alliés qui éliminent des ennemis avec Puissance Ballistarii active conservent momentanément ses avantages quand ils s'éloignent de l'Afentis.",
-    "localImage": "/images/primaries/afentis.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/afentis-a053c519b8.png"
   },
   {
     "name": "Alternox",
@@ -50,20 +42,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/GyreRifle/GyreRifleWeapon",
     "imageName": "alternox-448bc76586.png",
-    "imageUrl": "https://cdn.warframestat.us/img/alternox-448bc76586.png",
-    "descriptionFr": "L'arme emblématique de Gyre a deux modes de tir. Le Tir principal choque les ennemis avec des orbes électriques. Le Tir alternatif est une grosse boule d'électricité qui colle à n'importe quelle surface et envoie des décharges <DT_ELECTRICITY_COLOR>Électriques avant d'exploser. Dans les mains de Gyre, l'arme a un petit avantage de Tir Multiple.",
-    "localImage": "/images/primaries/alternox.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/alternox-448bc76586.png"
   },
   {
     "name": "Ambassador",
-    "nameFr": "Ambassadeur",
+    "nameFr": "Ambassador",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpArSniper/CrpArSniperRifle",
     "imageName": "ambassador-0ff82bef8f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/ambassador-0ff82bef8f.png",
-    "descriptionFr": "Les réceptions de l'Ambassadeur sont toujours un succès grâce à ce fusil d'assaut Corpus. Passez sans efforts de tirs chargés explosifs de sniper à un mode d'assaut électrique à cadence rapide.",
-    "localImage": "/images/primaries/ambassador.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/ambassador-0ff82bef8f.png"
   },
   {
     "name": "Amprex",
@@ -72,9 +60,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/ChainLightningGun/ChainLightningRifle",
     "imageName": "amprex-9e41d98a19.png",
-    "imageUrl": "https://cdn.warframestat.us/img/amprex-9e41d98a19.png",
-    "descriptionFr": "L'Amprex envoie un rayon continu d'électricité à haut voltage qui peut s'arquer vers les ennemis à proximité. Cette arme est excellente pour le contrôle des foules.",
-    "localImage": "/images/primaries/amprex.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/amprex-9e41d98a19.png"
   },
   {
     "name": "Arca Plasmor",
@@ -83,9 +69,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShotgun/CrpShotgun",
     "imageName": "arca-plasmor-22aeed29c6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/arca-plasmor-22aeed29c6.png",
-    "descriptionFr": "Étourdissez et mettez à terre vos cibles grâce aux tirs de plasma de ce Fusil à Pompe Corpus. Les ennemis y survivant seront consumés par les radiations.",
-    "localImage": "/images/primaries/arca-plasmor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/arca-plasmor-22aeed29c6.png"
   },
   {
     "name": "Argonak",
@@ -94,9 +78,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/LaserAimRifle/LaserAimRifle",
     "imageName": "argonak-0823371815.png",
-    "imageUrl": "https://cdn.warframestat.us/img/argonak-0823371815.png",
-    "descriptionFr": "Décimez vos cibles une par une en les mettant en évidence avec le système de visée laser avancé de ce Fusil Grineer. Mortel à la fois en mode de tir simple et automatique.",
-    "localImage": "/images/primaries/argonak.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/argonak-0823371815.png"
   },
   {
     "name": "Astilla",
@@ -105,9 +87,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnGlassShotgun/TnGlassShotgunGun",
     "imageName": "astilla-c74cffb34c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/astilla-c74cffb34c.png",
-    "descriptionFr": "Pulvérisez les ennemis avec des débris de verre dévastant tout sur leur passage. Dans les mains de Gara, cette arme associée possède un maximum de Munitions plus élevé.",
-    "localImage": "/images/primaries/astilla.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/astilla-c74cffb34c.png"
   },
   {
     "name": "Astilla Prime",
@@ -116,9 +96,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeAstilla/AstillaPrimeWeapon",
     "imageName": "astilla-prime-41ef61f4d6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/astilla-prime-41ef61f4d6.png",
-    "descriptionFr": "Tirez des éclats de verre explosifs qui déchirent les ennemis avec le Fusil à Pompe emblématique de Gara, présenté ici sous sa forme Prime spectaculaire.",
-    "localImage": "/images/primaries/astilla-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/astilla-prime-41ef61f4d6.png"
   },
   {
     "name": "Attica",
@@ -127,20 +105,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnoPrmryXbow/TnoPrmryXbowWeapon",
     "imageName": "attica-325c1cffcc.png",
-    "imageUrl": "https://cdn.warframestat.us/img/attica-325c1cffcc.png",
-    "descriptionFr": "Tirez rapidement une volée de carreaux mortels avec l'Arbalète à répétition Attica.",
-    "localImage": "/images/primaries/attica.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/attica-325c1cffcc.png"
   },
   {
     "name": "Ax-52",
-    "nameFr": "AX-52",
+    "nameFr": "Ax-52",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Lasria/AK47/TC2024AK47Weapon",
     "imageName": "ax-52-7ebc7ac6cc.png",
-    "imageUrl": "https://cdn.warframestat.us/img/ax-52-7ebc7ac6cc.png",
-    "descriptionFr": "Cette arme pré-Orokin est devenue populaire grâce à sa fiabilité dans les conditions difficiles. Lors du tir au jugé, son Efficacité des Munitions augmente. Lorsque vous visez, les Tirs à la Tête ont une Chance de Critique élevée.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/ax-52-7ebc7ac6cc.png"
   },
   {
     "name": "Basmu",
@@ -149,9 +123,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Sentients/SentRifleNewWar/SentRifleNewWarGun",
     "imageName": "basmu-436ead3ef5.png",
-    "imageUrl": "https://cdn.warframestat.us/img/basmu-436ead3ef5.png",
-    "descriptionFr": "Cet instrument de guerre Sentient peut soit bombarder des cibles avec des éclairs explosifs, soit puiser dans sa batterie régénérative pour créer des faisceaux de plasma jumeaux qui pulvérisent les cibles. Une fois l'arme drainée, elle puise dans la Santé des ennemis proches pendant une courte période.",
-    "localImage": "/images/primaries/basmu.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/basmu-436ead3ef5.png"
   },
   {
     "name": "Battacor",
@@ -160,9 +132,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpSentExperimentRifle/CrpSentExperimentRifle",
     "imageName": "battacor-d2bf15dcde.png",
-    "imageUrl": "https://cdn.warframestat.us/img/battacor-d2bf15dcde.png",
-    "descriptionFr": "Une arme qui se charge avec les éliminations. Atteignez sa capacité maximale pour une puissante décharge annihilant tout sur son passage.",
-    "localImage": "/images/primaries/battacor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/battacor-d2bf15dcde.png"
   },
   {
     "name": "Baza",
@@ -171,9 +141,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnSMG/TnSMGWeapon",
     "imageName": "baza-288fcce16f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/baza-288fcce16f.png",
-    "descriptionFr": "Rendez la chasse plus facile avec cette mitraillette Tenno silencieuse, agile et d'une précision redoutable.",
-    "localImage": "/images/primaries/baza.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/baza-288fcce16f.png"
   },
   {
     "name": "Baza Prime",
@@ -182,9 +150,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeBaza/PrimeBazaGun",
     "imageName": "baza-prime-a05bfd6bfc.png",
-    "imageUrl": "https://cdn.warframestat.us/img/baza-prime-a05bfd6bfc.png",
-    "descriptionFr": "La version Orokin de cette arme classique incarne une mortalité des plus silencieuses.",
-    "localImage": "/images/primaries/baza-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/baza-prime-a05bfd6bfc.png"
   },
   {
     "name": "Boar",
@@ -193,9 +159,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/FullAutoShotgun",
     "imageName": "boar-8c3c569383.png",
-    "imageUrl": "https://cdn.warframestat.us/img/boar-8c3c569383.png",
-    "descriptionFr": "Un Fusil à Pompe peu précis ayant un fort recul, mais capable de vider son chargeur en tir auto. Le Boar est plus efficace à courte portée.",
-    "localImage": "/images/primaries/boar.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/boar-8c3c569383.png"
   },
   {
     "name": "Boar Prime",
@@ -204,9 +168,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/PrimeBoar",
     "imageName": "boar-prime-d357b12d62.png",
-    "imageUrl": "https://cdn.warframestat.us/img/boar-prime-d357b12d62.png",
-    "descriptionFr": "Véritable chef-d'œuvre de l'artisanat Tenno, le Boar Prime se caractérise par une cadence de tir plus élevée, un chargeur étendu et des Dégâts beaucoup plus importants.",
-    "localImage": "/images/primaries/boar-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/boar-prime-d357b12d62.png"
   },
   {
     "name": "Boltor",
@@ -215,9 +177,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BoltoRifle",
     "imageName": "boltor-4e53e6186d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/boltor-4e53e6186d.png",
-    "descriptionFr": "Le Boltor tire des carreaux lents et lourds capables de clouer les ennemis sur les murs.",
-    "localImage": "/images/primaries/boltor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/boltor-4e53e6186d.png"
   },
   {
     "name": "Boltor Prime",
@@ -226,9 +186,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor",
     "imageName": "boltor-prime-5340f53738.png",
-    "imageUrl": "https://cdn.warframestat.us/img/boltor-prime-5340f53738.png",
-    "descriptionFr": "Tire des projectiles de conception Orokin, plus rapides et plus dangereux.",
-    "localImage": "/images/primaries/boltor-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/boltor-prime-5340f53738.png"
   },
   {
     "name": "Braton",
@@ -237,9 +195,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/Rifle",
     "imageName": "braton-3e4617eb07.png",
-    "imageUrl": "https://cdn.warframestat.us/img/braton-3e4617eb07.png",
-    "descriptionFr": "La cadence de tir et la précision élevées du Braton en font une des armes favorites parmi les Tennos.",
-    "localImage": "/images/primaries/braton.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/braton-3e4617eb07.png"
   },
   {
     "name": "Braton Prime",
@@ -248,9 +204,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BratonPrime",
     "imageName": "braton-prime-f3ebb072cb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/braton-prime-f3ebb072cb.png",
-    "descriptionFr": "Une arme Orokin classique, le Braton Prime dispose de niveaux de dégâts modifiés et d'un chargeur plus grand par rapport au modèle standard.",
-    "localImage": "/images/primaries/braton-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/braton-prime-f3ebb072cb.png"
   },
   {
     "name": "Braton Vandal",
@@ -259,9 +213,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VIPRifle",
     "imageName": "braton-vandal-ce1731f85a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/braton-vandal-ce1731f85a.png",
-    "descriptionFr": "Une version spéciale du Fusil Braton standard disposant d'une Cadence de tir plus faible, mais offrant une précision et des Dégâts plus élevés. Le Braton Vandal a été personnalisé par les Tennos avec une finition métal bleu-vert et la marque du Lotus sur la crosse.",
-    "localImage": "/images/primaries/braton-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/braton-vandal-ce1731f85a.png"
   },
   {
     "name": "Bubonico",
@@ -270,9 +222,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon",
     "imageName": "bubonico-0b3130d7c8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/bubonico-0b3130d7c8.png",
-    "descriptionFr": "Faites pleuvoir une triple volée de bubons explosifs remplis de maladies, puis passez à la mise à mort en déchargeant un barrage de dards toxiques avec le tir principal.",
-    "localImage": "/images/primaries/bubonico.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/bubonico-0b3130d7c8.png"
   },
   {
     "name": "Burston",
@@ -281,9 +231,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/BurstRifle",
     "imageName": "burston-14c0cde636.png",
-    "imageUrl": "https://cdn.warframestat.us/img/burston-14c0cde636.png",
-    "descriptionFr": "Le Burston tire en courtes rafales de 3 balles, proposant un compromis entre la létalité d'une mitrailleuse et la précision d'un fusil semi-automatique.",
-    "localImage": "/images/primaries/burston.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/burston-14c0cde636.png"
   },
   {
     "name": "Burston Prime",
@@ -292,9 +240,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeBurston/PrimeBurston",
     "imageName": "burston-prime-f8bc26c184.png",
-    "imageUrl": "https://cdn.warframestat.us/img/burston-prime-f8bc26c184.png",
-    "descriptionFr": "Ses derniers exemplaires ayant été perdus il y a longtemps, les tentatives pour reconstruire le Burston Prime n'ont jamais complètement reproduit sa puissance et sa maniabilité originelles.",
-    "localImage": "/images/primaries/burston-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/burston-prime-f8bc26c184.png"
   },
   {
     "name": "Buzlok",
@@ -303,20 +249,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnGorgSniperRifle/GrnGorgSniperRifle",
     "imageName": "buzlok-e0a2b0d88f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/buzlok-e0a2b0d88f.png",
-    "descriptionFr": "Marquez vos cibles et lâchez un barrage de balles, les munitions à tête chercheuse du Buzlok trouvent toujours l'ennemi. Les cibles marquées sont plus susceptibles de prendre des coups critiques.",
-    "localImage": "/images/primaries/buzlok.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/buzlok-e0a2b0d88f.png"
   },
   {
     "name": "Carmine Penta",
-    "nameFr": "Penta Carmine",
+    "nameFr": "Carmine Penta",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/CarminePenta",
     "imageName": "carmine-penta-7534ca6319.png",
-    "imageUrl": "https://cdn.warframestat.us/img/carmine-penta-7534ca6319.png",
-    "descriptionFr": "Recouvert d'un émail composite couleur bordeaux, cette variante du Penta possède une cadence de tir plus élevée et un chargeur à la capacité augmentée.",
-    "localImage": "/images/primaries/carmine-penta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/carmine-penta-7534ca6319.png"
   },
   {
     "name": "Cedo",
@@ -325,9 +267,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnAlchemistShotgun/TnAlchemistShotgun",
     "imageName": "cedo-02506f3d01.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cedo-02506f3d01.png",
-    "descriptionFr": "Lancez un glaive qui ricoche sur les surfaces, infligeant des rafales de Dégâts élémentaires, puis perforez les ennemis avec le Tir Principal précis. Les Dégâts augmentent avec chaque Effet de Statut affectant une cible. Lavos convertit une petite partie de tout ramassage de munitions en munitions d'arme Principale lorsqu'il est équipé de son Cedo emblématique.",
-    "localImage": "/images/primaries/cedo.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/cedo-02506f3d01.png"
   },
   {
     "name": "Cedo Prime",
@@ -336,9 +276,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeCedo/PrimeCedoWeapon",
     "imageName": "cedo-prime-348235f853.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cedo-prime-348235f853.png",
-    "descriptionFr": "Un Fusil à Pompe en or, forgé pour ceux qui rendent le jugement.",
-    "localImage": "/images/primaries/cedo-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/cedo-prime-348235f853.png"
   },
   {
     "name": "Cernos",
@@ -347,9 +285,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/AntlerBow/AntlerBow",
     "imageName": "cernos-c01dea74b2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cernos-c01dea74b2.png",
-    "descriptionFr": "Évoquant le style des anciens arcs, l'impact puissant du Cernos est parfait pour chasser les ennemis lourdement blindés.",
-    "localImage": "/images/primaries/cernos.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/cernos-c01dea74b2.png"
   },
   {
     "name": "Cernos Prime",
@@ -358,9 +294,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/PrimeCernos/PrimeCernos",
     "imageName": "cernos-prime-e0019e3c84.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cernos-prime-e0019e3c84.png",
-    "descriptionFr": "Un Arc noble pour chasser les bêtes infernales.",
-    "localImage": "/images/primaries/cernos-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/cernos-prime-e0019e3c84.png"
   },
   {
     "name": "Cinta",
@@ -369,53 +303,43 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/DaxDuviriAsymetricalBow/DaxDuviriAsymmetricalLongBowPlayerWeapon",
     "imageName": "cinta-50b4c86898.png",
-    "imageUrl": "https://cdn.warframestat.us/img/cinta-50b4c86898.png",
-    "descriptionFr": "Le Cinta polyvalent peut tirer des flèches en succession rapide, charger rapidement une onde de choc ou charger complètement un puissant tir ciblé.",
-    "localImage": "/images/primaries/cinta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/cinta-50b4c86898.png"
   },
   {
     "name": "Coda Bassocyst",
-    "nameFr": "Bassocyste Coda",
+    "nameFr": "Coda Bassocyst",
     "type": "Shotgun",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/1999InfShotgun/1999InfShotgunWeapon",
     "imageName": "coda-bassocyst-90c0e70718.png",
-    "imageUrl": "https://cdn.warframestat.us/img/coda-bassocyst-90c0e70718.png",
-    "descriptionFr": "Amplifiez les ondes de choc dévastatrices de ce Fusil à Pompe Infesté du virus Technocyte, assoiffé de sang et désireux de se repaître de ses ennemis. Utiliser le tir Alternatif sur les ennemis non vulnérables aux Miséricordes les inondera de Mites Infestées, tandis qu'il effectuera une exécution à distance sur ceux qui y sont vulnérables. ",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/coda-bassocyst-90c0e70718.png"
   },
   {
     "name": "Coda Hema",
-    "nameFr": "Hema Coda",
+    "nameFr": "Coda Hema",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaHema",
     "imageName": "coda-hema-eda9bfa56a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/coda-hema-eda9bfa56a.png",
-    "descriptionFr": "Le virus Technocyte n'a fait qu'augmenter la soif de sang de l'Hema. Avec une augmentation de la Cadence de Tir, de la Taille du Chargeur, des Chances de Critique, du Multip. Critique, des Chances de Statut et des Dégâts.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/coda-hema-eda9bfa56a.png"
   },
   {
     "name": "Coda Sporothrix",
-    "nameFr": "Sporothrix Coda",
+    "nameFr": "Coda Sporothrix",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSporothrix",
     "imageName": "coda-sporothrix-b0976a87f9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/coda-sporothrix-b0976a87f9.png",
-    "descriptionFr": "Envoie à sa victime une pointe imprégnée de virus qui continue de lui infliger des Dégâts avant d'exploser. Avec des statistiques de Dégâts, de Vitesse de Rechargement, de Taille de Chargeur et Explosives augmentées.",
-    "localImage": "/images/primaries/coda-sporothrix.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/coda-sporothrix-b0976a87f9.png"
   },
   {
     "name": "Coda Synapse",
-    "nameFr": "Synapse Coda",
+    "nameFr": "Coda Synapse",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSynapse",
     "imageName": "coda-synapse-72028210ad.png",
-    "imageUrl": "https://cdn.warframestat.us/img/coda-synapse-72028210ad.png",
-    "descriptionFr": "Tirant un rayon continu de suc gastrique corrosif, le Synapse Coda est doté d'une Taille de Chargeur, d'une Longueur de Rayon, de Chances de Statut, de Pénétration et de Dégâts accrus.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/coda-synapse-72028210ad.png"
   },
   {
     "name": "Convectrix",
@@ -424,9 +348,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpSplitLaser/CrpSplitLaser",
     "imageName": "convectrix-32577a6926.png",
-    "imageUrl": "https://cdn.warframestat.us/img/convectrix-32577a6926.png",
-    "descriptionFr": "Lorsque les lasers jumelés convergent sur une cible, un circuit est créé, faisant frire le sujet.",
-    "localImage": "/images/primaries/convectrix.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/convectrix-32577a6926.png"
   },
   {
     "name": "Corinth",
@@ -435,9 +357,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnHeavyShotgun/TnHeavyShotgunGun",
     "imageName": "corinth-cd2d0831f4.png",
-    "imageUrl": "https://cdn.warframestat.us/img/corinth-cd2d0831f4.png",
-    "descriptionFr": "Envoyez un coup massif avec chaque détonation de ce Fusil à Pompe, ou lancez une munition qui explosera en l'air pour renverser les ennemis proches.",
-    "localImage": "/images/primaries/corinth.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/corinth-cd2d0831f4.png"
   },
   {
     "name": "Corinth Prime",
@@ -446,9 +366,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeCorinth/PrimeCorinth",
     "imageName": "corinth-prime-cacf3e9a9f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/corinth-prime-cacf3e9a9f.png",
-    "descriptionFr": "Un allié de poids avec un recul non négligeable. La version Prime de ce Fusil à Pompe comporte une fonction de détonation à distance des projectiles explosifs.",
-    "localImage": "/images/primaries/corinth-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/corinth-prime-cacf3e9a9f.png"
   },
   {
     "name": "Daikyu",
@@ -457,9 +375,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/AsymetricalBow/AsymetricalBow",
     "imageName": "daikyu-7d251e8941.png",
-    "imageUrl": "https://cdn.warframestat.us/img/daikyu-7d251e8941.png",
-    "descriptionFr": "Le Daikyu requiert beaucoup de force pour le bander, mais chaque flèche tirée voit sa puissance et sa portée améliorées.",
-    "localImage": "/images/primaries/daikyu.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/daikyu-7d251e8941.png"
   },
   {
     "name": "Dera",
@@ -468,9 +384,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Energy/EnergyRifle",
     "imageName": "dera-64d79d44e1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/dera-64d79d44e1.png",
-    "descriptionFr": "Le Dera est une arme à répétition qui tire du plasma surchauffé.",
-    "localImage": "/images/primaries/dera.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/dera-64d79d44e1.png"
   },
   {
     "name": "Dera Vandal",
@@ -479,9 +393,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Energy/DeraVandal",
     "imageName": "dera-vandal-fa64fda12e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/dera-vandal-fa64fda12e.png",
-    "descriptionFr": "Une version personnalisée du Dera, présentant une finition métallique et l'emblème du Lotus.",
-    "localImage": "/images/primaries/dera-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/dera-vandal-fa64fda12e.png"
   },
   {
     "name": "Dex Sybaris",
@@ -490,9 +402,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/DexTheThird/DexTheThird",
     "imageName": "dex-sybaris-e1be4d45a0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/dex-sybaris-e1be4d45a0.png",
-    "descriptionFr": "Un présent de la part du Lotus pour commémorer le troisième anniversaire du premier Tenno se réveillant de cryostase.",
-    "localImage": "/images/primaries/dex-sybaris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/dex-sybaris-e1be4d45a0.png"
   },
   {
     "name": "Drakgoon",
@@ -501,9 +411,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerFlakCannon/FlakCannon",
     "imageName": "drakgoon-9da8bc59fb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/drakgoon-9da8bc59fb.png",
-    "descriptionFr": "Le Canon antiaérien Drakgoon tire des salves d'éclats chauffés à blanc qui ricochent partout. Peut tirer en rafales dispersantes ou concentrées.",
-    "localImage": "/images/primaries/drakgoon.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/drakgoon-9da8bc59fb.png"
   },
   {
     "name": "Dread",
@@ -512,31 +420,25 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/StalkerBow",
     "imageName": "dread-ce937b379d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/dread-ce937b379d.png",
-    "descriptionFr": "Le Dread est la marque de fabrique du Stalker. Il tire des flèches pouvant décapiter.",
-    "localImage": "/images/primaries/dread.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/dread-ce937b379d.png"
   },
   {
     "name": "Efv-5 Jupiter",
-    "nameFr": "EFV-5 Jupiter",
+    "nameFr": "Efv-5 Jupiter",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Lasria/LasGooAK/LasGooAKPlayerWeapon",
     "imageName": "efv-5-jupiter-e993642339.png",
-    "imageUrl": "https://cdn.warframestat.us/img/efv-5-jupiter-e993642339.png",
-    "descriptionFr": "Perforez le Techrot et tous ceux qui se dressent sur votre chemin avec cette mitrailleuse Scaldra. Le tir Alternatif frappe les cibles avec des chevrotines imprégnées d'Efervon.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/efv-5-jupiter-e993642339.png"
   },
   {
     "name": "Evensong",
-    "nameFr": "Vêpres",
+    "nameFr": "Evensong",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/TnChoirBow/TnChoirBow",
     "imageName": "evensong-d10f6a1e78.png",
-    "imageUrl": "https://cdn.warframestat.us/img/evensong-d10f6a1e78.png",
-    "descriptionFr": "Contrez la peur de la bataille avec un chant de louange. Les ennemis ne peuvent pas blesser vos alliés s'ils sont touchés par les flèches de Vêpres. Les éliminations avec Vêpres renforcent les armes alliées avec Tir Multiple.\n\nDécouvrez la véritable puissance de l'Ensemble de Jade lorsque Vêpres, Cantare et Harmonie chantent ensemble.",
-    "localImage": "/images/primaries/evensong.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/evensong-d10f6a1e78.png"
   },
   {
     "name": "Exergis",
@@ -545,9 +447,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShapeBlast/CrpShapeBlastShotgun",
     "imageName": "exergis-1a341582c9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/exergis-1a341582c9.png",
-    "descriptionFr": "Attention au recul de ce Fusil Corpus qui déverse une forte concentration de cristaux sur tout ce qui vous barre la route.",
-    "localImage": "/images/primaries/exergis.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/exergis-1a341582c9.png"
   },
   {
     "name": "Felarx",
@@ -556,9 +456,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Zariman/LongGuns/PumpShotgun/ZarimanPumpShotgun",
     "imageName": "felarx-1df1ee184f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/felarx-1df1ee184f.png",
-    "descriptionFr": "Le Felarx évoque les temps anciens où les aristocrates chassaient le gibier. Pour les cérémonies, les élites Orokins élevaient des créatures rappelant le gibier à plumes pour entretenir les mythes culturels. Ils ont donné à l'équipage du Zariman un Felarx et un couple d'oiseaux en signe d'acceptation dans l'élite de la société. Le couple d'oiseaux est devenu une paire de pistolets par la grâce du Néant.",
-    "localImage": "/images/primaries/felarx.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/felarx-1df1ee184f.png"
   },
   {
     "name": "Ferrox",
@@ -567,20 +465,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/Spears/Railgun/CorpusRailgun",
     "imageName": "ferrox-43de4de20e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/ferrox-43de4de20e.png",
-    "descriptionFr": "Libérez un rayon ionisé mortel ou projetez le Ferrox comme une lance et créez un champ d'attraction localisé dont aucun ennemi ne pourra s'échapper.",
-    "localImage": "/images/primaries/ferrox.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/ferrox-43de4de20e.png"
   },
   {
     "name": "Flux Rifle",
-    "nameFr": "Fusil à Flux",
+    "nameFr": "Flux Rifle",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Energy/CrpLaserRifle",
     "imageName": "flux-rifle-79615a53ed.png",
-    "imageUrl": "https://cdn.warframestat.us/img/flux-rifle-79615a53ed.png",
-    "descriptionFr": "Fusil laser Corpus dont la sécurité a été enlevée.",
-    "localImage": "/images/primaries/flux-rifle.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/flux-rifle-79615a53ed.png"
   },
   {
     "name": "Fulmin",
@@ -589,9 +483,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnWispRifle/TnWispRifle",
     "imageName": "fulmin-65c9477900.png",
-    "imageUrl": "https://cdn.warframestat.us/img/fulmin-65c9477900.png",
-    "descriptionFr": "Foudroyez silencieusement ou assourdissez avec du tonnerre. Alternez entre des décharges électriques de courte portée furtives et un Fusil automatique envoyant des éclairs. Le passage d'un mode de tir à l'autre se fait plus rapidement si utilisé par Wisp.",
-    "localImage": "/images/primaries/fulmin.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/fulmin-65c9477900.png"
   },
   {
     "name": "Fulmin Prime",
@@ -600,9 +492,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeFulmin/PrimeFulmin",
     "imageName": "fulmin-prime-15bc184b1c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/fulmin-prime-15bc184b1c.png",
-    "descriptionFr": "Contrôlez la tempête. Les cartouches électriques du Fulmin Prime alternent entre les rayons de foudre et les rafales à courte portée. Wisp passe rapidement d'un mode à l'autre grâce à ses prouesses élémentaires.",
-    "localImage": "/images/primaries/fulmin-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/fulmin-prime-15bc184b1c.png"
   },
   {
     "name": "Glaxion",
@@ -611,9 +501,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/CrpFreezeRayRifle",
     "imageName": "glaxion-0d0d150e30.png",
-    "imageUrl": "https://cdn.warframestat.us/img/glaxion-0d0d150e30.png",
-    "descriptionFr": "Tire un rayon à photons qui arrête les vibrations moléculaires, causant une congélation instantanée et douloureuse.",
-    "localImage": "/images/primaries/glaxion.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/glaxion-0d0d150e30.png"
   },
   {
     "name": "Glaxion Vandal",
@@ -622,9 +510,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/Vandal/CrpFreezeRayVandalRifle",
     "imageName": "glaxion-vandal-a688a13488.png",
-    "imageUrl": "https://cdn.warframestat.us/img/glaxion-vandal-a688a13488.png",
-    "descriptionFr": "Un accélérateur d'électrons performant à refroidissement halogène capable de transformer une cible en glaçon en un instant.",
-    "localImage": "/images/primaries/glaxion-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/glaxion-vandal-a688a13488.png"
   },
   {
     "name": "Gorgon",
@@ -633,9 +519,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/HeavyRifle",
     "imageName": "gorgon-71592be274.png",
-    "imageUrl": "https://cdn.warframestat.us/img/gorgon-71592be274.png",
-    "descriptionFr": "Le Gorgon dispose d'un chargeur haute capacité permettant d'effectuer des tirs de suppression et de maintenir un taux élevé de Dégâts sur une longue période. Son impressionnante cadence de tir ne peut être atteinte qu'après un court cycle de tir initial.",
-    "localImage": "/images/primaries/gorgon.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/gorgon-71592be274.png"
   },
   {
     "name": "Gorgon Wraith",
@@ -644,9 +528,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/WraithGorgon/WraithGorgon",
     "imageName": "gorgon-wraith-c4203ce84d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/gorgon-wraith-c4203ce84d.png",
-    "descriptionFr": "Le Gorgon Wraith est une puissante variante de son précurseur qui se distingue par son style unique.",
-    "localImage": "/images/primaries/gorgon-wraith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/gorgon-wraith-c4203ce84d.png"
   },
   {
     "name": "Gotva Prime",
@@ -655,9 +537,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnOrokinRifle/GrnOrokinRifleWeapon",
     "imageName": "gotva-prime-034c90b3d0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/gotva-prime-034c90b3d0.png",
-    "descriptionFr": "Bien avant que la pourriture des clones ne s'installe, les commandants d'élite Grineers utilisaient ces fusils remarquables pour protéger les Orokins survivants lors de la rébellion Warframe. Quand le Gotva Prime inflige un Effet de Statut, ses tirs ont une chance d'infliger des Coups Super Critiques.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/gotva-prime-034c90b3d0.png"
   },
   {
     "name": "Grakata",
@@ -666,9 +546,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/GrnAssaultRifle",
     "imageName": "grakata-217dd84e27.png",
-    "imageUrl": "https://cdn.warframestat.us/img/grakata-217dd84e27.png",
-    "descriptionFr": "Équipé d'un chargeur énorme et disposant d'une cadence de tir impressionnante, le Grakata est l'arme de prédilection des lanciers Grineers.",
-    "localImage": "/images/primaries/grakata.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/grakata-217dd84e27.png"
   },
   {
     "name": "Grinlok",
@@ -677,9 +555,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/GLARifle",
     "imageName": "grinlok-5e66b615e9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/grinlok-5e66b615e9.png",
-    "descriptionFr": "D'une précision chirurgicale, le Fusil à levier Grinlok peut facilement trouver le point faible de n'importe quelle cible.",
-    "localImage": "/images/primaries/grinlok.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/grinlok-5e66b615e9.png"
   },
   {
     "name": "Harpak",
@@ -688,9 +564,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnHarpoonGun/GrnHarpoonGun",
     "imageName": "harpak-c600486d27.png",
-    "imageUrl": "https://cdn.warframestat.us/img/harpak-c600486d27.png",
-    "descriptionFr": "Épinglez vos ennemis aux murs ou ramenez-les vers vous avec ce Fusil Harpon à rafale.",
-    "localImage": "/images/primaries/harpak.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/harpak-c600486d27.png"
   },
   {
     "name": "Hek",
@@ -699,9 +573,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/QuadShotgun",
     "imageName": "hek-2b2c31c1f4.png",
-    "imageUrl": "https://cdn.warframestat.us/img/hek-2b2c31c1f4.png",
-    "descriptionFr": "Le Hek est un puissant Fusil à Pompe avec une faible dispersion, ce qui en fait une arme efficace à moyenne portée tant que son fort recul est géré.",
-    "localImage": "/images/primaries/hek.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/hek-2b2c31c1f4.png"
   },
   {
     "name": "Hema",
@@ -710,9 +582,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfWFAccompanyingPri/InfestedBurstRifle",
     "imageName": "hema-6087206be7.png",
-    "imageUrl": "https://cdn.warframestat.us/img/hema-6087206be7.png",
-    "descriptionFr": "Une sangsue. Ce Fusil à rafale symbiotique se nourrit de Santé comme munition puis la restaure à chaque tir à la tête.",
-    "localImage": "/images/primaries/hema.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/hema-6087206be7.png"
   },
   {
     "name": "Higasa",
@@ -721,9 +591,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon",
     "imageName": "higasa-a7bc564af2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/higasa-a7bc564af2.png",
-    "descriptionFr": "Faites confiance à l'Higasa quand les balles pleuvent. Viser crée un bouclier qui bloque les tirs. Les éliminations et les tirs bloqués chargent un rayon émis par le tir alternatif.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/higasa-a7bc564af2.png"
   },
   {
     "name": "Hind",
@@ -732,9 +600,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/BurstRifle/GrnBurstRifle",
     "imageName": "hind-833c41d865.png",
-    "imageUrl": "https://cdn.warframestat.us/img/hind-833c41d865.png",
-    "descriptionFr": "Puissant Fusil à moyenne portée utilisé par les troupes de choc Grineers, le Hind tire par rafales de cinq balles.",
-    "localImage": "/images/primaries/hind.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/hind-833c41d865.png"
   },
   {
     "name": "Ignis",
@@ -743,9 +609,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Chemical/FlameThrower",
     "imageName": "ignis-d9c0e80dba.png",
-    "imageUrl": "https://cdn.warframestat.us/img/ignis-d9c0e80dba.png",
-    "descriptionFr": "L’Ignis produit un intense flux de chaleur.",
-    "localImage": "/images/primaries/ignis.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/ignis-d9c0e80dba.png"
   },
   {
     "name": "Ignis Wraith",
@@ -754,9 +618,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Chemical/FlameThrowerWraith",
     "imageName": "ignis-wraith-5654d84ee2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/ignis-wraith-5654d84ee2.png",
-    "descriptionFr": "Une version rouge sang de ce lance-flamme destructeur.",
-    "localImage": "/images/primaries/ignis-wraith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/ignis-wraith-5654d84ee2.png"
   },
   {
     "name": "Javlok",
@@ -765,9 +627,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnFlameSpear/GrnFlameSpear",
     "imageName": "javlok-d5d80c28db.png",
-    "imageUrl": "https://cdn.warframestat.us/img/javlok-d5d80c28db.png",
-    "descriptionFr": "Tirez des munitions surchauffées sur un ennemi, ou lancez l'arme entière pour mettre le feu à un groupe d'ennemis dans un enfer éclair.",
-    "localImage": "/images/primaries/javlok.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/javlok-d5d80c28db.png"
   },
   {
     "name": "Karak",
@@ -776,9 +636,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/GrineerM16Rifle",
     "imageName": "karak-fa5ee22d86.png",
-    "imageUrl": "https://cdn.warframestat.us/img/karak-fa5ee22d86.png",
-    "descriptionFr": "Solide, fiable et mortel. Le Karak est un Fusil standard dans de nombreux pelotons Grineers.",
-    "localImage": "/images/primaries/karak.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/karak-fa5ee22d86.png"
   },
   {
     "name": "Karak Wraith",
@@ -787,9 +645,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/KarakWraith",
     "imageName": "karak-wraith-d9830ab5ca.png",
-    "imageUrl": "https://cdn.warframestat.us/img/karak-wraith-d9830ab5ca.png",
-    "descriptionFr": "Variante d'un Fusil d'assaut Grineer commun, le Karak Wraith possède un style unique.",
-    "localImage": "/images/primaries/karak-wraith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/karak-wraith-d9830ab5ca.png"
   },
   {
     "name": "Kohm",
@@ -798,9 +654,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnSpark/GrnSparkRifle",
     "imageName": "kohm-4679277fd3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kohm-4679277fd3.png",
-    "descriptionFr": "Pour chaque tir successif, le Kohm libère une balle supplémentaire et devient ainsi plus mortel.",
-    "localImage": "/images/primaries/kohm.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kohm-4679277fd3.png"
   },
   {
     "name": "Komorex",
@@ -809,141 +663,115 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpSentAmlgSniper/CrpSentAmlgSniper",
     "imageName": "komorex-1388959bc3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/komorex-1388959bc3.png",
-    "descriptionFr": "Par leur ingéniosité, les Corpus sont parvenus à tirer parti des technologies provenant du système Tau pour mettre au point un Fusil de Sniper à double fonction de haute capacité. Monter le niveau de zoom réduit le recul et ajoute de la pénétration aux projectiles. Monter au maximum le niveau de zoom permet de tirer des munitions infligeant des Dégâts Viraux, mais avec une cadence de tir réduite. Le Komorex est aussi pourvu d'une conversion interne des munitions.",
-    "localImage": "/images/primaries/komorex.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/komorex-1388959bc3.png"
   },
   {
     "name": "Kuva Bramma",
-    "nameFr": "Bramma Kuva",
+    "nameFr": "Kuva Bramma",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/Bows/GrnBow/GrnBowWeapon",
     "imageName": "kuva-bramma-71777b6b0f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-bramma-71777b6b0f.png",
-    "descriptionFr": "Cet Arc Grineer est la vengeance incarnée sous la forme de flèches à pointe explosive pouvant détoner en l'air ou à l'impact. Faible capacité de carquois, mais les flèches sont récupérées.",
-    "localImage": "/images/primaries/kuva-bramma.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-bramma-71777b6b0f.png"
   },
   {
     "name": "Kuva Chakkhurr",
-    "nameFr": "Chakkhurr Kuva",
+    "nameFr": "Kuva Chakkhurr",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnKuvaLichRifle/GrnKuvaLichRifleWeapon",
     "imageName": "kuva-chakkhurr-b047965182.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-chakkhurr-b047965182.png",
-    "descriptionFr": "Faites sauter les têtes avec ce Fusil à tir lent qui récompense la précision.",
-    "localImage": "/images/primaries/kuva-chakkhurr.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-chakkhurr-b047965182.png"
   },
   {
     "name": "Kuva Drakgoon",
-    "nameFr": "Drakgoon Kuva",
+    "nameFr": "Kuva Drakgoon",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Drakgoon/KuvaDrakgoon",
     "imageName": "kuva-drakgoon-fb643c315f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-drakgoon-fb643c315f.png",
-    "descriptionFr": "Le Canon antiaérien Drakgoon Kuva envoie des salves d'éclats chauffés à blanc qui ricochent dans toute la salle et ne ralentissent pas. Comprend une capacité de chargeur plus importante et une vitesse de rechargement améliorée. Peut tirer en rafales dispersantes ou concentrées.",
-    "localImage": "/images/primaries/kuva-drakgoon.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-drakgoon-fb643c315f.png"
   },
   {
     "name": "Kuva Hek",
-    "nameFr": "Hek Kuva",
+    "nameFr": "Kuva Hek",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hek/KuvaHekWeapon",
     "imageName": "kuva-hek-66bf5f6bcf.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-hek-66bf5f6bcf.png",
-    "descriptionFr": "Fabriqué à la demande de la Reine Grineer elle-même, ce fusil de chasse déjà puissant a désormais la capacité supplémentaire de tirer des quatre canons simultanément.",
-    "localImage": "/images/primaries/kuva-hek.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-hek-66bf5f6bcf.png"
   },
   {
     "name": "Kuva Hind",
-    "nameFr": "Hind Kuva",
+    "nameFr": "Kuva Hind",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hind/KuvaHind",
     "imageName": "kuva-hind-c616ac2f49.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-hind-c616ac2f49.png",
-    "descriptionFr": "Ce puissant Fusil a été modernisé pour ajouter les modes de tirs auto et semi-auto.",
-    "localImage": "/images/primaries/kuva-hind.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-hind-c616ac2f49.png"
   },
   {
     "name": "Kuva Karak",
-    "nameFr": "Karak Kuva",
+    "nameFr": "Kuva Karak",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Karak/KuvaKarak",
     "imageName": "kuva-karak-7e2d8b29a9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-karak-7e2d8b29a9.png",
-    "descriptionFr": "Arme personnalisée d'une terrifiante Liche Kuva. Il a une plus grande Vitesse de Rechargement, un recul moindre et une meilleure précision que son modèle standard.",
-    "localImage": "/images/primaries/kuva-karak.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-karak-7e2d8b29a9.png"
   },
   {
     "name": "Kuva Kohm",
-    "nameFr": "Kohm Kuva",
+    "nameFr": "Kuva Kohm",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm",
     "imageName": "kuva-kohm-bc73fd8e3e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-kohm-bc73fd8e3e.png",
-    "descriptionFr": "Cette variante Kohm Kuva a une plus grande Cadence de tir que le modèle original. Pour chaque tir en succession rapide, l'arme tire une balle supplémentaire et devient plus mortelle.",
-    "localImage": "/images/primaries/kuva-kohm.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-kohm-bc73fd8e3e.png"
   },
   {
     "name": "Kuva Ogris",
-    "nameFr": "Ogris Kuva",
+    "nameFr": "Kuva Ogris",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Ogris/KuvaOgris",
     "imageName": "kuva-ogris-bdcb7f621b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-ogris-bdcb7f621b.png",
-    "descriptionFr": "Arme personnalisée d'une terrifiante Liche Kuva. Contrairement à sa version de base, l'Ogris Kuva tire de manière semi-auto des cartouches infusées d'un chargeur à taille réduite, tout en infligeant de plus grands dégâts par coup tiré.",
-    "localImage": "/images/primaries/kuva-ogris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-ogris-bdcb7f621b.png"
   },
   {
     "name": "Kuva Quartakk",
-    "nameFr": "Quartakk Kuva",
+    "nameFr": "Kuva Quartakk",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Quartakk/KuvaQuartakk",
     "imageName": "kuva-quartakk-e5d77095e8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-quartakk-e5d77095e8.png",
-    "descriptionFr": "Contrairement au modèle standard, la variante Kuva tire à la hanche en mode auto mais garde sa fonctionnalité originale en visant: 4 tirs simultanés.",
-    "localImage": "/images/primaries/kuva-quartakk.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-quartakk-e5d77095e8.png"
   },
   {
     "name": "Kuva Sobek",
-    "nameFr": "Sobek Kuva",
+    "nameFr": "Kuva Sobek",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Sobek/KuvaSobek",
     "imageName": "kuva-sobek-083b987193.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-sobek-083b987193.png",
-    "descriptionFr": "La Vitesse de Rechargement, les Chances de Critique et les Chances de Statut exceptionnelles du Sobek Kuva en font un choix naturel pour l'esprit dominant de la Liche Kuva.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-sobek-083b987193.png"
   },
   {
     "name": "Kuva Tonkor",
-    "nameFr": "Tonkor Kuva",
+    "nameFr": "Kuva Tonkor",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Tonkor/KuvaTonkor",
     "imageName": "kuva-tonkor-9ae9d48224.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-tonkor-9ae9d48224.png",
-    "descriptionFr": "Cette variante Liche du lance-grenades sème la destruction et le carnage grâce à une meilleure Vitesse de Rechargement.",
-    "localImage": "/images/primaries/kuva-tonkor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-tonkor-9ae9d48224.png"
   },
   {
     "name": "Kuva Zarr",
-    "nameFr": "Zarr Kuva",
+    "nameFr": "Kuva Zarr",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Zarr/KuvaZarr",
     "imageName": "kuva-zarr-8d631dc1a1.png",
-    "imageUrl": "https://cdn.warframestat.us/img/kuva-zarr-8d631dc1a1.png",
-    "descriptionFr": "Un canon Zarr encore plus puissant pour répondre aux exigences des Liches Kuva. Avec des barrages explosifs plus puissants et des tirs antiaériens à longue portée.",
-    "localImage": "/images/primaries/kuva-zarr.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-zarr-8d631dc1a1.png"
   },
   {
     "name": "Lanka",
@@ -952,9 +780,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Energy/Railgun",
     "imageName": "lanka-49355e9fbb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/lanka-49355e9fbb.png",
-    "descriptionFr": "Le Lanka tire des projectiles à haute vélocité par induction magnétique.",
-    "localImage": "/images/primaries/lanka.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/lanka-49355e9fbb.png"
   },
   {
     "name": "Latron",
@@ -963,9 +789,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SemiAutoRifle",
     "imageName": "latron-19592d27da.png",
-    "imageUrl": "https://cdn.warframestat.us/img/latron-19592d27da.png",
-    "descriptionFr": "Le Latron est un Fusil très performant à longue et moyenne portée. Sa précision en fait une arme mortelle dans les mains d'un tireur habile.",
-    "localImage": "/images/primaries/latron.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/latron-19592d27da.png"
   },
   {
     "name": "Latron Prime",
@@ -974,9 +798,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/LatronPrime",
     "imageName": "latron-prime-aaf23a9b9f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/latron-prime-aaf23a9b9f.png",
-    "descriptionFr": "Le très ornementé Latron Prime exploite une antique technologie Orokin afin d'augmenter ses Dégâts par rapport au Latron standard.",
-    "localImage": "/images/primaries/latron-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/latron-prime-aaf23a9b9f.png"
   },
   {
     "name": "Latron Wraith",
@@ -985,9 +807,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/WraithLatron/WraithLatron",
     "imageName": "latron-wraith-f37270321b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/latron-wraith-f37270321b.png",
-    "descriptionFr": "Le Latron Wraith est une puissante variation du Fusil semi-automatique standard possédant un style unique.",
-    "localImage": "/images/primaries/latron-wraith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/latron-wraith-f37270321b.png"
   },
   {
     "name": "Lenz",
@@ -996,9 +816,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/Bow/Longbow/CrpBow",
     "imageName": "lenz-3ae618622a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/lenz-3ae618622a.png",
-    "descriptionFr": "Les carreaux tirés par cet arc Corpus infligent une pulsation glaciale suivie d'une explosion un peu plus conventionnelle. Les munitions ramassées en surplus pour d'autres armes seront converties en charges pour le Lenz. \n\nAttention: ll n'existe pas de protocole de sécurité pour ce prototype.",
-    "localImage": "/images/primaries/lenz.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/lenz-3ae618622a.png"
   },
   {
     "name": "Miter",
@@ -1007,64 +825,52 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSawbladeGun/SawBladeGun",
     "imageName": "miter-0e90938cdd.png",
-    "imageUrl": "https://cdn.warframestat.us/img/miter-0e90938cdd.png",
-    "descriptionFr": "Le Miter propulse des lames de scie à grande vitesse, déchirant n'importe qui d'assez malheureux pour s'être retrouvé sur leur chemin.",
-    "localImage": "/images/primaries/miter.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/miter-0e90938cdd.png"
   },
   {
     "name": "Mk1-Braton",
-    "nameFr": "MK1-Braton",
+    "nameFr": "Mk1-Braton",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/StartingRifle",
     "imageName": "mk1-braton-c0c71253c0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/mk1-braton-c0c71253c0.png",
-    "descriptionFr": "Le MK1-Braton est le Fusil standard en vigueur chez les Tennos. Une arme polyvalente pouvant être personnalisée pour convenir à votre style de jeu.",
-    "localImage": "/images/primaries/mk1-braton.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/mk1-braton-c0c71253c0.png"
   },
   {
     "name": "Mk1-Paris",
-    "nameFr": "MK1-Paris",
+    "nameFr": "Mk1-Paris",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/MK1Series/MK1Paris",
     "imageName": "mk1-paris-75283dc75d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/mk1-paris-75283dc75d.png",
-    "descriptionFr": "Le MK1-Paris est l'Arc standard de tous les Tennos.",
-    "localImage": "/images/primaries/mk1-paris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/mk1-paris-75283dc75d.png"
   },
   {
     "name": "Mk1-Strun",
-    "nameFr": "MK1-Strun",
+    "nameFr": "Mk1-Strun",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/MK1Series/MK1Strun",
     "imageName": "mk1-strun-5030224711.png",
-    "imageUrl": "https://cdn.warframestat.us/img/mk1-strun-5030224711.png",
-    "descriptionFr": "Le Strun est un Fusil à Pompe standard. Fiable, polyvalent et mortel.",
-    "localImage": "/images/primaries/mk1-strun.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/mk1-strun-5030224711.png"
   },
   {
     "name": "Mutalist Cernos",
-    "nameFr": "Cernos Mutaliste",
+    "nameFr": "Mutalist Cernos",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos",
     "imageName": "mutalist-cernos-9c41c757fc.png",
-    "imageUrl": "https://cdn.warframestat.us/img/mutalist-cernos-9c41c757fc.png",
-    "descriptionFr": "Imprégnées de l'Infestation, les flèches de cet Arc diffusent une substance toxique sur toute surface qu'elles touchent.",
-    "localImage": "/images/primaries/mutalist-cernos.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/mutalist-cernos-9c41c757fc.png"
   },
   {
     "name": "Mutalist Quanta",
-    "nameFr": "Quanta Mutaliste",
+    "nameFr": "Mutalist Quanta",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfCrpShockSwarm/InfCrpShockSwarmRifle",
     "imageName": "mutalist-quanta-930c8241b7.png",
-    "imageUrl": "https://cdn.warframestat.us/img/mutalist-quanta-930c8241b7.png",
-    "descriptionFr": "Une combinaison étrange de la technologie Corpus et de la biologie Infestée. Ce Fusil automatique peut aussi déployer une masse Infestée irradiée qui reste en suspension dans les airs. Davantage de tests sont nécessaires pour comprendre le plein potentiel de cette arme.",
-    "localImage": "/images/primaries/mutalist-quanta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/mutalist-quanta-930c8241b7.png"
   },
   {
     "name": "Nagantaka",
@@ -1073,9 +879,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/GarudaCrossbow/GarudaCrossbow",
     "imageName": "nagantaka-8722c7da0f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/nagantaka-8722c7da0f.png",
-    "descriptionFr": "Tailladez vos cibles avec un carreau bien placé de l'Arbalète de prédilection de Garuda. Le tir alternatif relâche un barrage de carreaux. Tous les carreaux ont une chance de causer un Effet de Statut <DT_SLASH_COLOR>Tranchant, et les Tirs à la Tête augmentent la Vitesse de rechargement. Dans les mains de Garuda, le Nagantaka peut Pénétrer légèrement.",
-    "localImage": "/images/primaries/nagantaka.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/nagantaka-8722c7da0f.png"
   },
   {
     "name": "Nagantaka Prime",
@@ -1084,9 +888,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeNagantaka/PrimeNagantakaWeapon",
     "imageName": "nagantaka-prime-3505ebdbfa.png",
-    "imageUrl": "https://cdn.warframestat.us/img/nagantaka-prime-3505ebdbfa.png",
-    "descriptionFr": "Une version dorée de l'Arbalète polyvalente de Garuda, créée par les meilleurs armuriers Orokins. Le tir alternatif envoie un barrage de carreaux. Tous les carreaux ont une chance de causer un Effet de Statut <DT_SLASH_COLOR>Tranchant, et les éliminations sur Tirs à la tête augmentent la Vitesse de rechargement. Dans les mains de Garuda, le Nagantaka peut avoir une légère Pénétration.",
-    "localImage": "/images/primaries/nagantaka-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/nagantaka-prime-3505ebdbfa.png"
   },
   {
     "name": "Nataruk",
@@ -1095,9 +897,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/Omicrus/OmicrusPlayerWep",
     "imageName": "nataruk-39097570a7.png",
-    "imageUrl": "https://cdn.warframestat.us/img/nataruk-39097570a7.png",
-    "descriptionFr": "Le don de Hunhow, taillé dans les os des siens. Les tirs peuvent être chargés et maintenus; relâchez-les juste avant la charge complète pour un effet maximal.",
-    "localImage": "/images/primaries/nataruk.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/nataruk-39097570a7.png"
   },
   {
     "name": "Ogris",
@@ -1106,9 +906,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Chemical/RocketLauncher",
     "imageName": "ogris-8133344510.png",
-    "imageUrl": "https://cdn.warframestat.us/img/ogris-8133344510.png",
-    "descriptionFr": "L'Ogris envoie des charges de Détonite.",
-    "localImage": "/images/primaries/ogris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/ogris-8133344510.png"
   },
   {
     "name": "Opticor",
@@ -1117,9 +915,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpBFG/CrpBFG",
     "imageName": "opticor-167e48eb52.png",
-    "imageUrl": "https://cdn.warframestat.us/img/opticor-167e48eb52.png",
-    "descriptionFr": "Une fois chargé, ce Canon laser Corpus envoie une rafale dévastatrice d'énergie lumineuse.",
-    "localImage": "/images/primaries/opticor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/opticor-167e48eb52.png"
   },
   {
     "name": "Opticor Vandal",
@@ -1128,9 +924,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpBFG/Vandal/VandalCrpBFG",
     "imageName": "opticor-vandal-303084c984.png",
-    "imageUrl": "https://cdn.warframestat.us/img/opticor-vandal-303084c984.png",
-    "descriptionFr": "Avec une lentille fabriquée avec minutie, cet Opticor personnalisé atteint un niveau de performance autrefois hors de portée.",
-    "localImage": "/images/primaries/opticor-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/opticor-vandal-303084c984.png"
   },
   {
     "name": "Panthera",
@@ -1139,9 +933,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/Miter/TnoMiter",
     "imageName": "panthera-59d06a174f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/panthera-59d06a174f.png",
-    "descriptionFr": "Avec ses lames à haute vitesse, cette arme peut être utilisée comme scie de guerre, découpant tout sur son chemin.",
-    "localImage": "/images/primaries/panthera.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/panthera-59d06a174f.png"
   },
   {
     "name": "Panthera Prime",
@@ -1150,20 +942,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimePanthera/PrimePanthera",
     "imageName": "panthera-prime-02f5cc4156.png",
-    "imageUrl": "https://cdn.warframestat.us/img/panthera-prime-02f5cc4156.png",
-    "descriptionFr": "Le lanceur de scies à haute vitesse s'est perfectionné. Comprend un chargeur élargi, une cadence de tir plus élevée ainsi qu'un effet de ricochet tranchant radial.",
-    "localImage": "/images/primaries/panthera-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/panthera-prime-02f5cc4156.png"
   },
   {
     "name": "Paracyst",
-    "nameFr": "Paracyste",
+    "nameFr": "Paracyst",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/QuantaFullyInfested/InfQuantaRifle",
     "imageName": "paracyst-6ece783e5b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/paracyst-6ece783e5b.png",
-    "descriptionFr": "Complètement assimilé par les bio-organismes Infestés, cet ancien Quanta tire désormais des charges organiques et lance un harpon-appendice.",
-    "localImage": "/images/primaries/paracyst.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/paracyst-6ece783e5b.png"
   },
   {
     "name": "Paris",
@@ -1172,9 +960,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/HuntingBow",
     "imageName": "paris-236b0318e4.png",
-    "imageUrl": "https://cdn.warframestat.us/img/paris-236b0318e4.png",
-    "descriptionFr": "S’appuyant sur l'un des designs les plus anciens du monde, cette arme Tenno peut être utilisée à la fois en toute discrétion et en plein combat. Le Paris utilise un champ magnétique rechargeable pour tirer des flèches capables de clouer les ennemis aux murs.",
-    "localImage": "/images/primaries/paris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/paris-236b0318e4.png"
   },
   {
     "name": "Paris Prime",
@@ -1183,9 +969,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/PrimeHuntingBow",
     "imageName": "paris-prime-0423f3edf6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/paris-prime-0423f3edf6.png",
-    "descriptionFr": "Découvert au fin fond d'un antique temple Orokin en ruines, le Paris Prime augmente l'énergie cinétique de chaque flèche qu'il tire, infligeant plus de Dégâts que son homologue plus commun.",
-    "localImage": "/images/primaries/paris-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/paris-prime-0423f3edf6.png"
   },
   {
     "name": "Penta",
@@ -1194,9 +978,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/GrenadeLauncher",
     "imageName": "penta-5329710362.png",
-    "imageUrl": "https://cdn.warframestat.us/img/penta-5329710362.png",
-    "descriptionFr": "Le Lanceur Penta tire jusqu'à cinq grenades qui peuvent être déclenchées à distance juste au bon moment.",
-    "localImage": "/images/primaries/penta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/penta-5329710362.png"
   },
   {
     "name": "Perigale",
@@ -1205,9 +987,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnQuadSniper/TnQuadSniper",
     "imageName": "perigale-ea7219b8d0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/perigale-ea7219b8d0.png",
-    "descriptionFr": "Les tirs de cette arme de précision à canons multiples sont ressentis mais jamais détectés par ses cibles. Les Tirs à la Tête en succession rapide augmentent l'efficacité des munitions du Perigale. Lorsque le Perigale est utilisé par Voruna, sa réserve de munitions augmente.",
-    "localImage": "/images/primaries/perigale.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/perigale-ea7219b8d0.png"
   },
   {
     "name": "Phage",
@@ -1216,9 +996,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/Tentacluster/InfestedShotgun",
     "imageName": "phage-5cf65499b3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/phage-5cf65499b3.png",
-    "descriptionFr": "Tire sept rayons d'énergie biochimique continue qui anéantissent toute forme de vie des surfaces qu'ils touchent.",
-    "localImage": "/images/primaries/phage.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/phage-5cf65499b3.png"
   },
   {
     "name": "Phantasma",
@@ -1227,9 +1005,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/RevenantShotgun/RevenantShotgun",
     "imageName": "phantasma-dccca8f9e5.png",
-    "imageUrl": "https://cdn.warframestat.us/img/phantasma-dccca8f9e5.png",
-    "descriptionFr": "Irradiez vos ennemis avec un flot continu de plasma mortel. Charger le tir secondaire relâche un globe de plasma d'où jaillissent des petites bombes à tête chercheuse lors de l'impact. Dans les mains de Revenant, la Taille du Chargeur est augmentée.",
-    "localImage": "/images/primaries/phantasma.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/phantasma-dccca8f9e5.png"
   },
   {
     "name": "Phantasma Prime",
@@ -1238,9 +1014,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimePhantasma/PhantasmaPrimeShotgun",
     "imageName": "phantasma-prime-e76512a07d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/phantasma-prime-e76512a07d.png",
-    "descriptionFr": "Le Phantasma Prime renferme une force mortelle. Entre les mains de Revenant, il a une capacité de chargeur accrue. La puissance de son plasma irradié rappelle les redoutables Eidolons.",
-    "localImage": "/images/primaries/phantasma-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/phantasma-prime-e76512a07d.png"
   },
   {
     "name": "Phenmor",
@@ -1249,75 +1023,61 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Zariman/LongGuns/SemiAutoRifle/ZarimanSemiAutoRifle",
     "imageName": "phenmor-a24d538533.png",
-    "imageUrl": "https://cdn.warframestat.us/img/phenmor-a24d538533.png",
-    "descriptionFr": "Les colons du Zariman avaient à l'origine l'intention d'utiliser le Phenmor dans les rites funéraires. Dans la société Orokin, plus le rang est élevé, plus le nombre de salves tirées en l'honneur du défunt est élevé. Sa crosse est taillée dans du pin Phenaureus, un arbre conçu pour libérer des semis sur la terre brûlée uniquement. En contact avec le Néant, le Phenmor devient beaucoup plus agressif.",
-    "localImage": "/images/primaries/phenmor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/phenmor-a24d538533.png"
   },
   {
     "name": "Prisma Gorgon",
-    "nameFr": "Gorgon Prisma",
+    "nameFr": "Prisma Gorgon",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/VoidTraderGorgon/VTGorgon",
     "imageName": "prisma-gorgon-b7bb39c89d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/prisma-gorgon-b7bb39c89d.png",
-    "descriptionFr": "Décorée de cristaux Prisma durcis par le Néant, cette variante du Gorgon est vantée pour son raffinement exceptionnel et sa mécanique améliorée.",
-    "localImage": "/images/primaries/prisma-gorgon.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-gorgon-b7bb39c89d.png"
   },
   {
     "name": "Prisma Grakata",
-    "nameFr": "Grakata Prisma",
+    "nameFr": "Prisma Grakata",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/VoidTrader/PrismaGrakata",
     "imageName": "prisma-grakata-ae8f90655d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/prisma-grakata-ae8f90655d.png",
-    "descriptionFr": "Habillé de plaques raffinées à partir de cristaux Prisma, cet élément rare donne à ce Fusil d'assaut un lustre particulièrement rayonnant.",
-    "localImage": "/images/primaries/prisma-grakata.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-grakata-ae8f90655d.png"
   },
   {
     "name": "Prisma Grinlok",
-    "nameFr": "Grinlok Prisma",
+    "nameFr": "Prisma Grinlok",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/PrismaGrinlokWeapon",
     "imageName": "prisma-grinlok-3b093dd9b9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/prisma-grinlok-3b093dd9b9.png",
-    "descriptionFr": "Cette amélioration aux cristaux prisma nous apporte ici un instrument prestigieux. Une arme capable d'abattre sa cible à une distance surprenante avec une seule pression sur cette détente de confection exquise.",
-    "localImage": "/images/primaries/prisma-grinlok.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-grinlok-3b093dd9b9.png"
   },
   {
     "name": "Prisma Lenz",
-    "nameFr": "Lenz Prisma",
+    "nameFr": "Prisma Lenz",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/Bow/Longbow/PrismaLenz/PrismaLenzWeapon",
     "imageName": "prisma-lenz-ecf5cbfed0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/prisma-lenz-ecf5cbfed0.png",
-    "descriptionFr": "Le potentiel explosif du Lenz, renforcé par des cristaux Prisma.",
-    "localImage": "/images/primaries/prisma-lenz.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-lenz-ecf5cbfed0.png"
   },
   {
     "name": "Prisma Tetra",
-    "nameFr": "Tetra Prisma",
+    "nameFr": "Prisma Tetra",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/PrismaCorpusUMP",
     "imageName": "prisma-tetra-206f7886e9.png",
-    "imageUrl": "https://cdn.warframestat.us/img/prisma-tetra-206f7886e9.png",
-    "descriptionFr": "Lorsque baigné dans de l'Énergie du Néant et imprégné de cristal prisma, le simple Tetra devient un signe ostentatoire de style et de puissance.",
-    "localImage": "/images/primaries/prisma-tetra.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-tetra-206f7886e9.png"
   },
   {
     "name": "Proboscis Cernos",
-    "nameFr": "Cernos Proboscis",
+    "nameFr": "Proboscis Cernos",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Bows/PrimeDerelictCernos/DerelictCernos",
     "imageName": "proboscis-cernos-9fa202f9e7.png",
-    "imageUrl": "https://cdn.warframestat.us/img/proboscis-cernos-9fa202f9e7.png",
-    "descriptionFr": "Chaque flèche engendre un essaim d'appendices collants à l'impact. Ces sondes en forme de langue s'accrochent aux malheureux à proximité et les attirent avant d'éclater et de répandre une substance gluante contaminée.",
-    "localImage": "/images/primaries/proboscis-cernos.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/proboscis-cernos-9fa202f9e7.png"
   },
   {
     "name": "Purgator 1",
@@ -1326,9 +1086,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Lasria/LasGrenadeLauncher/LasrianNoxPlayerWeapon",
     "imageName": "purgator-1-75a267df15.png",
-    "imageUrl": "https://cdn.warframestat.us/img/purgator-1-75a267df15.png",
-    "descriptionFr": "Faites en sorte qu'ils restent à terre, avec cette arme Scaldra.",
-    "localImage": "/images/primaries/purgator-1.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/purgator-1-75a267df15.png"
   },
   {
     "name": "Quanta",
@@ -1337,9 +1095,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/CrpShockRifle",
     "imageName": "quanta-be0abe2f6a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/quanta-be0abe2f6a.png",
-    "descriptionFr": "Cette arme a été conçue en tant qu'outil pour aider à l'excavation de gisements de minéraux d'astéroïdes. Elle a toutefois été adaptée pour une utilisation militaire.",
-    "localImage": "/images/primaries/quanta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/quanta-be0abe2f6a.png"
   },
   {
     "name": "Quanta Vandal",
@@ -1348,9 +1104,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/QuantaVandal",
     "imageName": "quanta-vandal-0afacef7c8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/quanta-vandal-0afacef7c8.png",
-    "descriptionFr": "Une version personnalisée du Quanta, avec finition métallique estampillée de la marque du Lotus.",
-    "localImage": "/images/primaries/quanta-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/quanta-vandal-0afacef7c8.png"
   },
   {
     "name": "Quartakk",
@@ -1359,9 +1113,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnFourBarrelRifle/GrnFourBarrelRifleWeapon",
     "imageName": "quartakk-a9f55e0df8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/quartakk-a9f55e0df8.png",
-    "descriptionFr": "Annihilez vos cibles avec quatre tirs simultanés provenant de ce Fusil Grineer de haute qualité.",
-    "localImage": "/images/primaries/quartakk.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/quartakk-a9f55e0df8.png"
   },
   {
     "name": "Quellor",
@@ -1370,20 +1122,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnRailjackRifle/RailjackRifleGun",
     "imageName": "quellor-18785323c2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/quellor-18785323c2.png",
-    "descriptionFr": "Le Quellor faisait partie de l'équipement standard pour les équipages Dax de Railjack de l'Ancienne Guerre, remontant au plus ancien modèle pré-Sigma. Fusil d'assaut à tir rapide avec un chargeur à haute capacité, le Quellor est une arme polyvalente. Également capable d'envoyer de grandes explosions cryogéniques à courte portée.",
-    "localImage": "/images/primaries/quellor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/quellor-18785323c2.png"
   },
   {
     "name": "Rakta Cernos",
-    "nameFr": "Cernos Rakta",
+    "nameFr": "Rakta Cernos",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Syndicates/RedVeil/Bows/RVCernos",
     "imageName": "rakta-cernos-1f148e5ebd.png",
-    "imageUrl": "https://cdn.warframestat.us/img/rakta-cernos-1f148e5ebd.png",
-    "descriptionFr": "Un instrument d'assassinat finement réglé.",
-    "localImage": "/images/primaries/rakta-cernos.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/rakta-cernos-1f148e5ebd.png"
   },
   {
     "name": "Rauta",
@@ -1392,9 +1140,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PaxDuviricusShotgun/PaxDuviricusShotgun",
     "imageName": "rauta-690de20bfb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/rauta-690de20bfb.png",
-    "descriptionFr": "L'arme emblématique de Kullervo bénéficie d'une synergie de Mêlée. Chaque tir qui atteint son but augmente le nombre de combos de Mêlée. Lorsque Kullervo utilise le Rauta, cela augmente également la durée de son combo de Mêlée.",
-    "localImage": "/images/primaries/rauta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/rauta-690de20bfb.png"
   },
   {
     "name": "Reconifex",
@@ -1403,9 +1149,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnBeltFedRifle/TnBeltFedRifleWeapon",
     "imageName": "reconifex-ad08aef093.png",
-    "imageUrl": "https://cdn.warframestat.us/img/reconifex-ad08aef093.png",
-    "descriptionFr": "Le Fusil emblématique de Cyte-09 est idéal pour les tireurs énergiques. Un rechargement minuté avec précision augmente la Vitesse de rechargement et confère au nouveau Chargeur des Dégâts de Feu.",
-    "localImage": "/images/primaries/reconifex.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/reconifex-ad08aef093.png"
   },
   {
     "name": "Rubico",
@@ -1414,9 +1158,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/FiveShotSniper/FiveShotSniper",
     "imageName": "rubico-d3c3d07208.png",
-    "imageUrl": "https://cdn.warframestat.us/img/rubico-d3c3d07208.png",
-    "descriptionFr": "Débusquez les ennemis à distance avec ce Fusil longue portée possédant un style de revolver.",
-    "localImage": "/images/primaries/rubico.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/rubico-d3c3d07208.png"
   },
   {
     "name": "Rubico Prime",
@@ -1425,20 +1167,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/RubicoPrime/RubicoPrimeWeapon",
     "imageName": "rubico-prime-1ea479c379.png",
-    "imageUrl": "https://cdn.warframestat.us/img/rubico-prime-1ea479c379.png",
-    "descriptionFr": "Pour les chasseurs, le summum au niveau de l'art des snipers. Pour les proies par contre, il est synonyme de passage vers l'au-delà.",
-    "localImage": "/images/primaries/rubico-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/rubico-prime-1ea479c379.png"
   },
   {
     "name": "Sancti Tigris",
-    "nameFr": "Tigris Sancti",
+    "nameFr": "Sancti Tigris",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Syndicates/NewLoka/LongGuns/NLTigris",
     "imageName": "sancti-tigris-2b0dd379b8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/sancti-tigris-2b0dd379b8.png",
-    "descriptionFr": "Faites écho à la beauté violente de la nature avec ce Tigris spécial.",
-    "localImage": "/images/primaries/sancti-tigris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/sancti-tigris-2b0dd379b8.png"
   },
   {
     "name": "Scourge",
@@ -1447,9 +1185,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnPriestSpear/TnPriestSpearGun",
     "imageName": "scourge-075d7af31e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/scourge-075d7af31e.png",
-    "descriptionFr": "Faites fondre vos ennemis avec ces projectiles corrosifs en plasma, ou lancez le Sceptre pour déployer un champ d'énergie amplifiant leurs ondes cérébrales afin qu'ils attirent les balles.",
-    "localImage": "/images/primaries/scourge.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/scourge-075d7af31e.png"
   },
   {
     "name": "Scourge Prime",
@@ -1458,20 +1194,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeScourge/PrimeScourgeWeapon",
     "imageName": "scourge-prime-6c0e894c91.png",
-    "imageUrl": "https://cdn.warframestat.us/img/scourge-prime-6c0e894c91.png",
-    "descriptionFr": "Châtiez les impies avec la Lance à Énergie emblématique de Harrow Prime.",
-    "localImage": "/images/primaries/scourge-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/scourge-prime-6c0e894c91.png"
   },
   {
     "name": "Secura Penta",
-    "nameFr": "Penta Secura",
+    "nameFr": "Secura Penta",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Syndicates/PerrinSequence/LongGuns/PSPenta",
     "imageName": "secura-penta-63168ca5a8.png",
-    "imageUrl": "https://cdn.warframestat.us/img/secura-penta-63168ca5a8.png",
-    "descriptionFr": "Impitoyable et efficient, tout comme le libre marché.",
-    "localImage": "/images/primaries/secura-penta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/secura-penta-63168ca5a8.png"
   },
   {
     "name": "Shedu",
@@ -1480,9 +1212,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Sentients/Shedu/SheduHeavyWeapon",
     "imageName": "shedu-d2d1c0c38d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/shedu-d2d1c0c38d.png",
-    "descriptionFr": "Ce Canon à bras, arraché à un Sentient, tire des impulsions thermiques rapides qui explosent en déflagrations électriques. Comprend un condensateur de charge rapide sans munitions qui émet une impulsion repoussant les ennemis et qui élimine la résistance aux Dégâts des Sentients une fois complètement chargé.",
-    "localImage": "/images/primaries/shedu.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/shedu-d2d1c0c38d.png"
   },
   {
     "name": "Simulor",
@@ -1491,9 +1221,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Cephalon/Primary/CephPrimary/CephPrimary",
     "imageName": "simulor-b5d00441df.png",
-    "imageUrl": "https://cdn.warframestat.us/img/simulor-b5d00441df.png",
-    "descriptionFr": "Génère des singularités gravitationnelles miniatures pouvant servir à des fins de recherches scientifiques ou à l'auto-défense.",
-    "localImage": "/images/primaries/simulor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/simulor-b5d00441df.png"
   },
   {
     "name": "Sirocco",
@@ -1502,9 +1230,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon",
     "imageName": "sirocco-5e978fb468.png",
-    "imageUrl": "https://cdn.warframestat.us/img/sirocco-5e978fb468.png",
-    "descriptionFr": "Un Amplificateur silencieux de style pistolet pour le Voyageur. Génère ses propres munitions à partir de l'Énergie du Néant. Recharger au bon moment augmente la puissance du prochain coup.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/sirocco-5e978fb468.png"
   },
   {
     "name": "Snipetron",
@@ -1513,9 +1239,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/SniperRifle",
     "imageName": "snipetron-0f587c4490.png",
-    "imageUrl": "https://cdn.warframestat.us/img/snipetron-0f587c4490.png",
-    "descriptionFr": "Fabriqué par les Corpus, le Snipetron est un Fusil puissant et précis équipé d’un zoom optique. Parfait pour les affrontements à longue distance.",
-    "localImage": "/images/primaries/snipetron.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/snipetron-0f587c4490.png"
   },
   {
     "name": "Snipetron Vandal",
@@ -1524,9 +1248,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/VandalSniperRifle",
     "imageName": "snipetron-vandal-883d7276fb.png",
-    "imageUrl": "https://cdn.warframestat.us/img/snipetron-vandal-883d7276fb.png",
-    "descriptionFr": "Une version personnalisée de l'insaisissable Snipetron, avec finition métallique et l'emblème du Lotus.",
-    "localImage": "/images/primaries/snipetron-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/snipetron-vandal-883d7276fb.png"
   },
   {
     "name": "Sobek",
@@ -1535,9 +1257,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/DoubleBarrelShotgun",
     "imageName": "sobek-61244846cd.png",
-    "imageUrl": "https://cdn.warframestat.us/img/sobek-61244846cd.png",
-    "descriptionFr": "Le Sobek est un Fusil à Pompe Grineer à cadence de tir élevée dont les tirs sont moins dévastateurs. Il possède par contre un chargeur à très grande capacité.",
-    "localImage": "/images/primaries/sobek.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/sobek-61244846cd.png"
   },
   {
     "name": "Soma",
@@ -1546,9 +1266,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/TennoAR",
     "imageName": "soma-71f2434a0a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/soma-71f2434a0a.png",
-    "descriptionFr": "Une bonne précision et un grand chargeur font du fusil d'assaut Soma une arme formidable.",
-    "localImage": "/images/primaries/soma.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/soma-71f2434a0a.png"
   },
   {
     "name": "Soma Prime",
@@ -1557,9 +1275,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle",
     "imageName": "soma-prime-16e75e3a35.png",
-    "imageUrl": "https://cdn.warframestat.us/img/soma-prime-16e75e3a35.png",
-    "descriptionFr": "Connu pour sa capacité à descendre des escouades entières grâce à son gigantesque chargeur, peu d'armes sont aussi redoutées que le Soma Prime.",
-    "localImage": "/images/primaries/soma-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/soma-prime-16e75e3a35.png"
   },
   {
     "name": "Sporothrix",
@@ -1568,9 +1284,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfSniperRifle/InfSniperRifle",
     "imageName": "sporothrix-b7ac62464a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/sporothrix-b7ac62464a.png",
-    "descriptionFr": "Ce Fusil à longue portée tire un dard acéré comme un rasoir et imbibé de virus qui continue d'infliger des Dégâts à son hôte avant d'éclater violemment dans une brume chargée de spores. Les tirs à la tête avec le viseur augmentent la létalité.",
-    "localImage": "/images/primaries/sporothrix.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/sporothrix-b7ac62464a.png"
   },
   {
     "name": "Stahlta",
@@ -1579,9 +1293,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpRubanRifle/CrpRubanRifle",
     "imageName": "stahlta-c12c06b094.png",
-    "imageUrl": "https://cdn.warframestat.us/img/stahlta-c12c06b094.png",
-    "descriptionFr": "Clouez-les au mur! Le Fusil auto Stahlta propulse à grande vitesse des tiges d'acier trempé, tandis que son Tir chargé permet de fusionner un certain nombre de tiges volatiles pour déclencher ensuite une grande explosion radioactive.",
-    "localImage": "/images/primaries/stahlta.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/stahlta-c12c06b094.png"
   },
   {
     "name": "Steflos",
@@ -1590,9 +1302,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnoLotusPodShotgun/TnoLotusPodShotgun",
     "imageName": "steflos-2444088d3f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/steflos-2444088d3f.png",
-    "descriptionFr": "Un projectile d'énergie jaillit du Steflos et grandit en fonçant vers les ennemis. La durée du projectile augmente lorsqu'il touche un ennemi. Lorsque Citrine utilise le Steflos, sa vitesse de projectile augmente.",
-    "localImage": "/images/primaries/steflos.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/steflos-2444088d3f.png"
   },
   {
     "name": "Stradavar",
@@ -1601,9 +1311,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TennoTommyGun/TennoTommyGunRifle",
     "imageName": "stradavar-0ff7688b1f.png",
-    "imageUrl": "https://cdn.warframestat.us/img/stradavar-0ff7688b1f.png",
-    "descriptionFr": "Exécutrice à haute capacité, infligeant de lourds dégâts, cette arme peut permuter entre les modes de tir semi-automatique et automatique.",
-    "localImage": "/images/primaries/stradavar.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/stradavar-0ff7688b1f.png"
   },
   {
     "name": "Stradavar Prime",
@@ -1612,9 +1320,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeStradavar/PrimeStradavarGun",
     "imageName": "stradavar-prime-150ba6fb80.png",
-    "imageUrl": "https://cdn.warframestat.us/img/stradavar-prime-150ba6fb80.png",
-    "descriptionFr": "Entre les staccatos mesurés et les crescendos superposés, le Stradavar Prime mène toujours à un final dévastateur.",
-    "localImage": "/images/primaries/stradavar-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/stradavar-prime-150ba6fb80.png"
   },
   {
     "name": "Strun",
@@ -1623,9 +1329,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/Shotgun",
     "imageName": "strun-12937e9e52.png",
-    "imageUrl": "https://cdn.warframestat.us/img/strun-12937e9e52.png",
-    "descriptionFr": "Le Strun est un Fusil à Pompe standard. Fiable, polyvalent et mortel.",
-    "localImage": "/images/primaries/strun.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/strun-12937e9e52.png"
   },
   {
     "name": "Strun Prime",
@@ -1634,9 +1338,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeStrun/PrimeStrunWeapon",
     "imageName": "strun-prime-32870cfe57.png",
-    "imageUrl": "https://cdn.warframestat.us/img/strun-prime-32870cfe57.png",
-    "descriptionFr": "Un Fusil à Pompe classique, embelli pour l'élite comme seuls les Orokins pouvaient le faire.",
-    "localImage": "/images/primaries/strun-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/strun-prime-32870cfe57.png"
   },
   {
     "name": "Strun Wraith",
@@ -1645,9 +1347,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Shotgun/ShotgunVandal",
     "imageName": "strun-wraith-1ec54edc8d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/strun-wraith-1ec54edc8d.png",
-    "descriptionFr": "Variante d'un Fusil à Pompe commun, le Strun Wraith possède un style unique.",
-    "localImage": "/images/primaries/strun-wraith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/strun-wraith-1ec54edc8d.png"
   },
   {
     "name": "Supra",
@@ -1656,9 +1356,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Energy/CrpHeavyRifle",
     "imageName": "supra-02cc80bc5b.png",
-    "imageUrl": "https://cdn.warframestat.us/img/supra-02cc80bc5b.png",
-    "descriptionFr": "Le SUPRA est une Mitrailleuse laser lourde avec un temps de charge court.",
-    "localImage": "/images/primaries/supra.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/supra-02cc80bc5b.png"
   },
   {
     "name": "Supra Vandal",
@@ -1667,9 +1365,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal",
     "imageName": "supra-vandal-a1297d8609.png",
-    "imageUrl": "https://cdn.warframestat.us/img/supra-vandal-a1297d8609.png",
-    "descriptionFr": "Une version personnalisée du puissant Supra, présentant une finition métallique et l'emblème du Lotus.",
-    "localImage": "/images/primaries/supra-vandal.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/supra-vandal-a1297d8609.png"
   },
   {
     "name": "Sybaris",
@@ -1678,9 +1374,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnoLeverAction/TnoLeverActionRifle",
     "imageName": "sybaris-af73df59a0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/sybaris-af73df59a0.png",
-    "descriptionFr": "Ce Fusil à levier de conception Tenno est une arme aussi élégante que mortelle.",
-    "localImage": "/images/primaries/sybaris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/sybaris-af73df59a0.png"
   },
   {
     "name": "Sybaris Prime",
@@ -1689,9 +1383,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeSybaris/PrimeSybarisRifle",
     "imageName": "sybaris-prime-42f220480d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/sybaris-prime-42f220480d.png",
-    "descriptionFr": "Élégant et fin, un symbole doré de la perfection Tenno.",
-    "localImage": "/images/primaries/sybaris-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/sybaris-prime-42f220480d.png"
   },
   {
     "name": "Synapse",
@@ -1700,97 +1392,79 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Infested/LongGuns/InfestedRifle",
     "imageName": "synapse-83cde9ed76.png",
-    "imageUrl": "https://cdn.warframestat.us/img/synapse-83cde9ed76.png",
-    "descriptionFr": "Alimenté par une réaction biochimique, le Fusil Infesté Synapse fait frire ses cibles avec un flux continu d'énergie <DT_CORROSIVE_COLOR>Corrosive.",
-    "localImage": "/images/primaries/synapse.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/synapse-83cde9ed76.png"
   },
   {
     "name": "Synoid Simulor",
-    "nameFr": "Simulor Synoid",
+    "nameFr": "Synoid Simulor",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/LongGuns/CSSimulor",
     "imageName": "synoid-simulor-16a8baa8b0.png",
-    "imageUrl": "https://cdn.warframestat.us/img/synoid-simulor-16a8baa8b0.png",
-    "descriptionFr": "La version personnalisée du Simulor a été conçue pour satisfaire la curiosité du Céphalon Suda",
-    "localImage": "/images/primaries/synoid-simulor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/synoid-simulor-16a8baa8b0.png"
   },
   {
     "name": "Telos Boltor",
-    "nameFr": "Boltor Telos",
+    "nameFr": "Telos Boltor",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/LongGuns/AHBoltor",
     "imageName": "telos-boltor-111b9c4941.png",
-    "imageUrl": "https://cdn.warframestat.us/img/telos-boltor-111b9c4941.png",
-    "descriptionFr": "Apportez la justice, avec ce Boltor fabriqué par les Arbitres de Hexis.",
-    "localImage": "/images/primaries/telos-boltor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/telos-boltor-111b9c4941.png"
   },
   {
     "name": "Tenet Arca Plasmor",
-    "nameFr": "Arca Plasmor - Principe",
+    "nameFr": "Tenet Arca Plasmor",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEArcaPlasmor/CrpBEArcaPlasmor",
     "imageName": "tenet-arca-plasmor-711b009551.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenet-arca-plasmor-711b009551.png",
-    "descriptionFr": "Variante personnalisée d'un classique Corpus. Les tirs déstabilisants ricochent maintenant et ont une plus grande portée au prix d'une cadence de tir et d'une vitesse de rechargement réduites. Les ennemis y survivant seront consumés par les radiations.",
-    "localImage": "/images/primaries/tenet-arca-plasmor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-arca-plasmor-711b009551.png"
   },
   {
     "name": "Tenet Envoy",
-    "nameFr": "Envoi - Principe",
+    "nameFr": "Tenet Envoy",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher",
     "imageName": "tenet-envoy-ac79f3d3e2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenet-envoy-ac79f3d3e2.png",
-    "descriptionFr": "Ce lance-roquettes discret passe aussi bien dans une réunion de direction que lors d'une sortie décontractée. Les roquettes visées sont filoguidées pour une plus grande précision, mais se déplacent plus lentement. Le système breveté 'Attaché Granum' recharge l'arme lorsqu'elle est dans son étui.",
-    "localImage": "/images/primaries/tenet-envoy.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-envoy-ac79f3d3e2.png"
   },
   {
     "name": "Tenet Ferrox",
-    "nameFr": "Ferrox - Principe",
+    "nameFr": "Tenet Ferrox",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFerrox/CrpBEFerrox",
     "imageName": "tenet-ferrox-011ccea0e2.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenet-ferrox-011ccea0e2.png",
-    "descriptionFr": "Les ingénieurs experts de Parvos Granum ont optimisé la puissance létale du Ferrox.",
-    "localImage": "/images/primaries/tenet-ferrox.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-ferrox-011ccea0e2.png"
   },
   {
     "name": "Tenet Flux Rifle",
-    "nameFr": "Fusil à Flux - Principe",
+    "nameFr": "Tenet Flux Rifle",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFluxRifle/CrpBEFluxRifle",
     "imageName": "tenet-flux-rifle-0332ab5202.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenet-flux-rifle-0332ab5202.png",
-    "descriptionFr": "Fusil à Flux modifié par les Sœurs avec une cadence de tir et une portée accrues. Le rechargement a été remplacé par des chargeurs pour répondre à des besoins plus importants en énergie.",
-    "localImage": "/images/primaries/tenet-flux-rifle.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-flux-rifle-0332ab5202.png"
   },
   {
     "name": "Tenet Glaxion",
-    "nameFr": "Glaxion - Principe",
+    "nameFr": "Tenet Glaxion",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion",
     "imageName": "tenet-glaxion-7236ec1e72.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenet-glaxion-7236ec1e72.png",
-    "descriptionFr": "Les progrès de la microélectronique ont amélioré un classique Corpus. Le faisceau de photons du Glaxion - Principe frappe jusqu'à quatre ennemis à la fois. Il offre également des Dégâts, des Chances de Critique et des Chances de Statut supérieurs.",
-    "localImage": "/images/primaries/tenet-glaxion.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-glaxion-7236ec1e72.png"
   },
   {
     "name": "Tenet Tetra",
-    "nameFr": "Tetra - Principe",
+    "nameFr": "Tenet Tetra",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBETetra/CrpBETetra",
     "imageName": "tenet-tetra-2659bb14a6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenet-tetra-2659bb14a6.png",
-    "descriptionFr": "Amélioration parvosienne du Tetra classique. Cadence de tir plus lente mais avec un chargeur élargi. Peut désormais vider le chargeur au complet via le tir alternatif en tant que lance-grenades à grand rayon d'explosion.",
-    "localImage": "/images/primaries/tenet-tetra.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-tetra-2659bb14a6.png"
   },
   {
     "name": "Tenora",
@@ -1799,9 +1473,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnBardRifle/TnBardRifle",
     "imageName": "tenora-0980845df3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenora-0980845df3.png",
-    "descriptionFr": "Enchaînez un roulement percutant de tirs ou faites résonner la note finale avec un tir chargé. Dans les mains d'Octavia, les Tirs à la Tête fatals du tir alternatif de son Fusil emblématique ont une chance de renflouer instantanément le chargeur.",
-    "localImage": "/images/primaries/tenora.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenora-0980845df3.png"
   },
   {
     "name": "Tenora Prime",
@@ -1810,9 +1482,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTenora/TenoraPrimeWeapon",
     "imageName": "tenora-prime-88bf75873a.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tenora-prime-88bf75873a.png",
-    "descriptionFr": "Ajoutez des percussions piquées mortelles aux mélodies d'Octavia avec ce Fusil d'assaut magistral.",
-    "localImage": "/images/primaries/tenora-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tenora-prime-88bf75873a.png"
   },
   {
     "name": "Tetra",
@@ -1821,9 +1491,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/CorpusUMP",
     "imageName": "tetra-551b2b3792.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tetra-551b2b3792.png",
-    "descriptionFr": "Grâce à son énorme chargeur et à ses quatre chambres, le Tetra est capable de tirer un barrage soutenu de carreaux d'énergie létaux.",
-    "localImage": "/images/primaries/tetra.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tetra-551b2b3792.png"
   },
   {
     "name": "Tiberon",
@@ -1832,9 +1500,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/DrakeRifle/DrakeRifle",
     "imageName": "tiberon-9bea2c1863.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tiberon-9bea2c1863.png",
-    "descriptionFr": "Façonné par un maître armurier, ce Fusil à rafale Tenno abattra vos cibles avec précision et rapidité.",
-    "localImage": "/images/primaries/tiberon.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tiberon-9bea2c1863.png"
   },
   {
     "name": "Tiberon Prime",
@@ -1843,9 +1509,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTiberon/PrimeTiberonRifle",
     "imageName": "tiberon-prime-5da4edf098.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tiberon-prime-5da4edf098.png",
-    "descriptionFr": "Art et ingéniosité se combinent avec ce Fusil aussi magnifique que mortel.",
-    "localImage": "/images/primaries/tiberon-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tiberon-prime-5da4edf098.png"
   },
   {
     "name": "Tigris",
@@ -1854,9 +1518,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun",
     "imageName": "tigris-1f7521bba5.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tigris-1f7521bba5.png",
-    "descriptionFr": "Le Fusil à Pompe à double canon Tigris tire deux rafales en succession rapide. Capable de mettre à terre la proie la plus coriace.",
-    "localImage": "/images/primaries/tigris.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tigris-1f7521bba5.png"
   },
   {
     "name": "Tigris Prime",
@@ -1865,9 +1527,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTigris/PrimeTigris",
     "imageName": "tigris-prime-7f61d1abde.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tigris-prime-7f61d1abde.png",
-    "descriptionFr": "Un artefact d'une exquise beauté. Une arme au dessein meurtrier.",
-    "localImage": "/images/primaries/tigris-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tigris-prime-7f61d1abde.png"
   },
   {
     "name": "Tonkor",
@@ -1876,9 +1536,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnGrenadeLauncher/GrnGrenadeLauncher",
     "imageName": "tonkor-f6c37f3e23.png",
-    "imageUrl": "https://cdn.warframestat.us/img/tonkor-f6c37f3e23.png",
-    "descriptionFr": "Semez le chaos et la destruction avec ce lance-grenades Grineer.",
-    "localImage": "/images/primaries/tonkor.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/tonkor-f6c37f3e23.png"
   },
   {
     "name": "Torid",
@@ -1887,9 +1545,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/ClanTech/Bio/BioWeapon",
     "imageName": "torid-76f7af07f3.png",
-    "imageUrl": "https://cdn.warframestat.us/img/torid-76f7af07f3.png",
-    "descriptionFr": "Le Torid lance une charge toxique.",
-    "localImage": "/images/primaries/torid.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/torid-76f7af07f3.png"
   },
   {
     "name": "Trumna",
@@ -1898,9 +1554,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle",
     "imageName": "trumna-ed20f6dae6.png",
-    "imageUrl": "https://cdn.warframestat.us/img/trumna-ed20f6dae6.png",
-    "descriptionFr": "Une arme ancienne conçue par les Entrati pour être utilisée par leurs Necramechs. Le tir principal draine l'essence vitale de la cible pour alimenter un tir secondaire dévastateur. Il s'agit d'un Fusil lourd auto massif infligeant rapidement des Dégâts de Feu. Le tir secondaire envoie des projectiles pouvant ricocher des surfaces et des ennemis, explosant à chaque impact.",
-    "localImage": "/images/primaries/trumna.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/trumna-ed20f6dae6.png"
   },
   {
     "name": "Trumna Prime",
@@ -1909,20 +1563,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeTrumna/PrimeTrumnaWeapon",
     "imageName": "trumna-prime-7c10f9cb60.png",
-    "imageUrl": "https://cdn.warframestat.us/img/trumna-prime-7c10f9cb60.png",
-    "descriptionFr": "Des lignes épurées et des accents dorés définissent ce chef-d'œuvre de l'illustre famille Entrati.",
-    "localImage": null
+    "imageUrl": "https://cdn.warframestat.us/img/trumna-prime-7c10f9cb60.png"
   },
   {
     "name": "Vaykor Hek",
-    "nameFr": "Hek Vaykor",
+    "nameFr": "Vaykor Hek",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Syndicates/SteelMeridian/LongGuns/SMHek",
     "imageName": "vaykor-hek-d30f841248.png",
-    "imageUrl": "https://cdn.warframestat.us/img/vaykor-hek-d30f841248.png",
-    "descriptionFr": "Forgé dans les feux de la rébellion, ce Fusil à Pompe est une force de libération.",
-    "localImage": "/images/primaries/vaykor-hek.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/vaykor-hek-d30f841248.png"
   },
   {
     "name": "Vectis",
@@ -1931,9 +1581,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/Rifle/TennoSniperRifle",
     "imageName": "vectis-81d8622164.png",
-    "imageUrl": "https://cdn.warframestat.us/img/vectis-81d8622164.png",
-    "descriptionFr": "Fusil de Sniper Tenno classique, le Vectis est idéal pour les attaques à distance.",
-    "localImage": "/images/primaries/vectis.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/vectis-81d8622164.png"
   },
   {
     "name": "Vectis Prime",
@@ -1942,9 +1590,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle",
     "imageName": "vectis-prime-2029f25b9e.png",
-    "imageUrl": "https://cdn.warframestat.us/img/vectis-prime-2029f25b9e.png",
-    "descriptionFr": "Longtemps cru détruit, le Vectis Prime a été redécouvert et réanime maintenant d'anciennes traditions martiales Tennos.",
-    "localImage": "/images/primaries/vectis-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/vectis-prime-2029f25b9e.png"
   },
   {
     "name": "Veldt",
@@ -1953,9 +1599,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun",
     "imageName": "veldt-f78c644647.png",
-    "imageUrl": "https://cdn.warframestat.us/img/veldt-f78c644647.png",
-    "descriptionFr": "Une arme qui réunit précision, stabilité et détente sensible. Bipèdes ou quadrupèdes, les cibles les plus robustes ne se relèveront pas.",
-    "localImage": "/images/primaries/veldt.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/veldt-f78c644647.png"
   },
   {
     "name": "Vulkar",
@@ -1964,9 +1608,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle",
     "imageName": "vulkar-320bdad1d5.png",
-    "imageUrl": "https://cdn.warframestat.us/img/vulkar-320bdad1d5.png",
-    "descriptionFr": "Construit par les Grineers pour leurs forces d'élite, le Vulkar est une arme à distance dévastatrice. Dans des mains expertes, il est capable de venir à bout des cibles bien longtemps avant qu'elles ne soient en mesure de riposter.",
-    "localImage": "/images/primaries/vulkar.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/vulkar-320bdad1d5.png"
   },
   {
     "name": "Vulkar Wraith",
@@ -1975,9 +1617,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/VulkarWraith",
     "imageName": "vulkar-wraith-00f7dafc90.png",
-    "imageUrl": "https://cdn.warframestat.us/img/vulkar-wraith-00f7dafc90.png",
-    "descriptionFr": "Une variante rouge sang de ce Fusil de Sniper dévastateur.",
-    "localImage": "/images/primaries/vulkar-wraith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/vulkar-wraith-00f7dafc90.png"
   },
   {
     "name": "Zarr",
@@ -1986,20 +1626,16 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonWeapon",
     "imageName": "zarr-7e10b8897d.png",
-    "imageUrl": "https://cdn.warframestat.us/img/zarr-7e10b8897d.png",
-    "descriptionFr": "Déchaînez un barrage d'explosifs ou un puissant tir antiaérien avec cet énorme canon.",
-    "localImage": "/images/primaries/zarr.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/zarr-7e10b8897d.png"
   },
   {
     "name": "Zenith",
-    "nameFr": "Zénith",
+    "nameFr": "Zenith",
     "type": "Rifle",
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle",
     "imageName": "zenith-f5a930b480.png",
-    "imageUrl": "https://cdn.warframestat.us/img/zenith-f5a930b480.png",
-    "descriptionFr": "Déployez le disque radar pour révéler les ennemis cachés puis frappez avec des tirs de précision qui traversent tous les obstacles sur le chemin.",
-    "localImage": "/images/primaries/zenith.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/zenith-f5a930b480.png"
   },
   {
     "name": "Zhuge",
@@ -2008,9 +1644,7 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/RepeatingCrossbow/RepeatingCrossbow",
     "imageName": "zhuge-3d401a1901.png",
-    "imageUrl": "https://cdn.warframestat.us/img/zhuge-3d401a1901.png",
-    "descriptionFr": "Cette Arbalète automatique dévastatrice est le parfait mariage entre l'ancien armement Terrien et la technologie Tenno.",
-    "localImage": "/images/primaries/zhuge.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/zhuge-3d401a1901.png"
   },
   {
     "name": "Zhuge Prime",
@@ -2019,8 +1653,6 @@
     "category": "Primary",
     "uniqueName": "/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow",
     "imageName": "zhuge-prime-c282e9ce24.png",
-    "imageUrl": "https://cdn.warframestat.us/img/zhuge-prime-c282e9ce24.png",
-    "descriptionFr": "Art Tenno authentique, et ancien. Une arme de précision chirurgicale aux effets dévastateurs. Chaque carreau tiré par le Zhuge Prime explose peu après s'être encastré.",
-    "localImage": "/images/primaries/zhuge-prime.webp"
+    "imageUrl": "https://cdn.warframestat.us/img/zhuge-prime-c282e9ce24.png"
   }
 ]

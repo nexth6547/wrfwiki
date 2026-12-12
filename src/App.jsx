@@ -309,7 +309,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
   const [polarityFilter, setPolarityFilter] = useState("");
   const [cardFilter, setCardFilter] = useState("all");
   const [sortMode, setSortMode] = useState("name-asc");
-  const [viewMode, setViewMode] = useState("list");
+  const [viewMode, setViewMode] = useState("grid");
   const [visibleCount, setVisibleCount] = useState(80);
 
   useEffect(() => {
@@ -318,6 +318,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
     setPolarityFilter("");
     setCardFilter("all");
     setSortMode("name-asc");
+    setViewMode("grid");
     setVisibleCount(80);
   }, [catalog.id]);
 

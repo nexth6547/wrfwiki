@@ -1,189 +1,185 @@
-name,nameFr,type,category,uniqueName,descriptionFr
-Acceltra,Acceltra,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/SapientPrimary/SapientPrimaryWeapon,"Tirez une salve de roquettes au Plasma avec l'arme favorite de Gauss pour dégager la voie. Se recharge plus facilement en sprintant, surtout dans les mains de Gauss. Les roquettes s'arment après une distance de sécurité."
-Acceltra Prime,Acceltra Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeAcceltra/PrimeAcceltraWeapon,"Engagez vos ennemis avec une vitesse mortelle. Cette arme se recharge plus vite lorsque son utilisateur sprinte, et plus vite encore avec Gauss."
-Aeolak,Aeolak,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnRifleErsatz/TnRifleErsatzWeapon,Ce Fusil automatique inhabituel semble étrangement familier et dispose de deux modes de tir. Le tir principal inflige des Dégâts de Radiations. Le tir alternatif envoie un projectile explosif.
-Afentis,Afentis,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnHopliteSpear/TnHopliteSpearGunWeapon,"La Lance à Énergie de Styanax est à la hauteur de sa puissance. Lancez l'Afentis sur un ennemi et les ennemis proches seront également étourdis. Lancez l'Afentis au sol pour conférer Puissance Ballistarii aux alliés proches. Cela augmente la vitesse de rechargement, la cadence de tir, les réserves de munitions et réduit le recul. Les alliés qui éliminent des ennemis avec Puissance Ballistarii active conservent momentanément ses avantages quand ils s'éloignent de l'Afentis."
-Alternox,Alternox,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/GyreRifle/GyreRifleWeapon,"L'arme emblématique de Gyre a deux modes de tir. Le Tir principal choque les ennemis avec des orbes électriques. Le Tir alternatif est une grosse boule d'électricité qui colle à n'importe quelle surface et envoie des décharges <DT_ELECTRICITY_COLOR>Électriques avant d'exploser. Dans les mains de Gyre, l'arme a un petit avantage de Tir Multiple."
-Ambassador,Ambassadeur,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpArSniper/CrpArSniperRifle,Les réceptions de l'Ambassadeur sont toujours un succès grâce à ce fusil d'assaut Corpus. Passez sans efforts de tirs chargés explosifs de sniper à un mode d'assaut électrique à cadence rapide.
-Amprex,Amprex,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/ChainLightningGun/ChainLightningRifle,L'Amprex envoie un rayon continu d'électricité à haut voltage qui peut s'arquer vers les ennemis à proximité. Cette arme est excellente pour le contrôle des foules.
-Arca Plasmor,Arca Plasmor,Shotgun,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShotgun/CrpShotgun,Étourdissez et mettez à terre vos cibles grâce aux tirs de plasma de ce Fusil à Pompe Corpus. Les ennemis y survivant seront consumés par les radiations.
-Argonak,Argonak,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/LaserAimRifle/LaserAimRifle,Décimez vos cibles une par une en les mettant en évidence avec le système de visée laser avancé de ce Fusil Grineer. Mortel à la fois en mode de tir simple et automatique.
-Astilla,Astilla,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnGlassShotgun/TnGlassShotgunGun,"Pulvérisez les ennemis avec des débris de verre dévastant tout sur leur passage. Dans les mains de Gara, cette arme associée possède un maximum de Munitions plus élevé."
-Astilla Prime,Astilla Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeAstilla/AstillaPrimeWeapon,"Tirez des éclats de verre explosifs qui déchirent les ennemis avec le Fusil à Pompe emblématique de Gara, présenté ici sous sa forme Prime spectaculaire."
-Attica,Attica,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnoPrmryXbow/TnoPrmryXbowWeapon,Tirez rapidement une volée de carreaux mortels avec l'Arbalète à répétition Attica.
-Ax-52,AX-52,Rifle,Primary,/Lotus/Weapons/Lasria/AK47/TC2024AK47Weapon,"Cette arme pré-Orokin est devenue populaire grâce à sa fiabilité dans les conditions difficiles. Lors du tir au jugé, son Efficacité des Munitions augmente. Lorsque vous visez, les Tirs à la Tête ont une Chance de Critique élevée."
-Basmu,Basmu,Rifle,Primary,/Lotus/Weapons/Sentients/SentRifleNewWar/SentRifleNewWarGun,"Cet instrument de guerre Sentient peut soit bombarder des cibles avec des éclairs explosifs, soit puiser dans sa batterie régénérative pour créer des faisceaux de plasma jumeaux qui pulvérisent les cibles. Une fois l'arme drainée, elle puise dans la Santé des ennemis proches pendant une courte période."
-Battacor,Battacor,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpSentExperimentRifle/CrpSentExperimentRifle,Une arme qui se charge avec les éliminations. Atteignez sa capacité maximale pour une puissante décharge annihilant tout sur son passage.
-Baza,Baza,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnSMG/TnSMGWeapon,"Rendez la chasse plus facile avec cette mitraillette Tenno silencieuse, agile et d'une précision redoutable."
-Baza Prime,Baza Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeBaza/PrimeBazaGun,La version Orokin de cette arme classique incarne une mortalité des plus silencieuses.
-Boar,Boar,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/FullAutoShotgun,"Un Fusil à Pompe peu précis ayant un fort recul, mais capable de vider son chargeur en tir auto. Le Boar est plus efficace à courte portée."
-Boar Prime,Boar Prime,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/PrimeBoar,"Véritable chef-d'œuvre de l'artisanat Tenno, le Boar Prime se caractérise par une cadence de tir plus élevée, un chargeur étendu et des Dégâts beaucoup plus importants."
-Boltor,Boltor,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/BoltoRifle,Le Boltor tire des carreaux lents et lourds capables de clouer les ennemis sur les murs.
-Boltor Prime,Boltor Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor,"Tire des projectiles de conception Orokin, plus rapides et plus dangereux."
-Braton,Braton,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/Rifle,La cadence de tir et la précision élevées du Braton en font une des armes favorites parmi les Tennos.
-Braton Prime,Braton Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/BratonPrime,"Une arme Orokin classique, le Braton Prime dispose de niveaux de dégâts modifiés et d'un chargeur plus grand par rapport au modèle standard."
-Braton Vandal,Braton Vandal,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/VIPRifle,"Une version spéciale du Fusil Braton standard disposant d'une Cadence de tir plus faible, mais offrant une précision et des Dégâts plus élevés. Le Braton Vandal a été personnalisé par les Tennos avec une finition métal bleu-vert et la marque du Lotus sur la crosse."
-Bubonico,Bubonico,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon,"Faites pleuvoir une triple volée de bubons explosifs remplis de maladies, puis passez à la mise à mort en déchargeant un barrage de dards toxiques avec le tir principal."
-Burston,Burston,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/BurstRifle,"Le Burston tire en courtes rafales de 3 balles, proposant un compromis entre la létalité d'une mitrailleuse et la précision d'un fusil semi-automatique."
-Burston Prime,Burston Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeBurston/PrimeBurston,"Ses derniers exemplaires ayant été perdus il y a longtemps, les tentatives pour reconstruire le Burston Prime n'ont jamais complètement reproduit sa puissance et sa maniabilité originelles."
-Buzlok,Buzlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnGorgSniperRifle/GrnGorgSniperRifle,"Marquez vos cibles et lâchez un barrage de balles, les munitions à tête chercheuse du Buzlok trouvent toujours l'ennemi. Les cibles marquées sont plus susceptibles de prendre des coups critiques."
-Carmine Penta,Penta Carmine,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/CarminePenta,"Recouvert d'un émail composite couleur bordeaux, cette variante du Penta possède une cadence de tir plus élevée et un chargeur à la capacité augmentée."
-Cedo,Cedo,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnAlchemistShotgun/TnAlchemistShotgun,"Lancez un glaive qui ricoche sur les surfaces, infligeant des rafales de Dégâts élémentaires, puis perforez les ennemis avec le Tir Principal précis. Les Dégâts augmentent avec chaque Effet de Statut affectant une cible. Lavos convertit une petite partie de tout ramassage de munitions en munitions d'arme Principale lorsqu'il est équipé de son Cedo emblématique."
-Cedo Prime,Cedo Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeCedo/PrimeCedoWeapon,"Un Fusil à Pompe en or, forgé pour ceux qui rendent le jugement."
-Cernos,Cernos,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/AntlerBow/AntlerBow,"Évoquant le style des anciens arcs, l'impact puissant du Cernos est parfait pour chasser les ennemis lourdement blindés."
-Cernos Prime,Cernos Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/PrimeCernos/PrimeCernos,Un Arc noble pour chasser les bêtes infernales.
-Cinta,Cinta,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/DaxDuviriAsymetricalBow/DaxDuviriAsymmetricalLongBowPlayerWeapon,"Le Cinta polyvalent peut tirer des flèches en succession rapide, charger rapidement une onde de choc ou charger complètement un puissant tir ciblé."
-Coda Bassocyst,Bassocyste Coda,Shotgun,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/1999InfShotgun/1999InfShotgunWeapon,"Amplifiez les ondes de choc dévastatrices de ce Fusil à Pompe Infesté du virus Technocyte, assoiffé de sang et désireux de se repaître de ses ennemis. Utiliser le tir Alternatif sur les ennemis non vulnérables aux Miséricordes les inondera de Mites Infestées, tandis qu'il effectuera une exécution à distance sur ceux qui y sont vulnérables. "
-Coda Hema,Hema Coda,Rifle,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaHema,"Le virus Technocyte n'a fait qu'augmenter la soif de sang de l'Hema. Avec une augmentation de la Cadence de Tir, de la Taille du Chargeur, des Chances de Critique, du Multip. Critique, des Chances de Statut et des Dégâts."
-Coda Sporothrix,Sporothrix Coda,Rifle,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSporothrix,"Envoie à sa victime une pointe imprégnée de virus qui continue de lui infliger des Dégâts avant d'exploser. Avec des statistiques de Dégâts, de Vitesse de Rechargement, de Taille de Chargeur et Explosives augmentées."
-Coda Synapse,Synapse Coda,Rifle,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSynapse,"Tirant un rayon continu de suc gastrique corrosif, le Synapse Coda est doté d'une Taille de Chargeur, d'une Longueur de Rayon, de Chances de Statut, de Pénétration et de Dégâts accrus."
-Convectrix,Convectrix,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpSplitLaser/CrpSplitLaser,"Lorsque les lasers jumelés convergent sur une cible, un circuit est créé, faisant frire le sujet."
-Corinth,Corinth,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnHeavyShotgun/TnHeavyShotgunGun,"Envoyez un coup massif avec chaque détonation de ce Fusil à Pompe, ou lancez une munition qui explosera en l'air pour renverser les ennemis proches."
-Corinth Prime,Corinth Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeCorinth/PrimeCorinth,Un allié de poids avec un recul non négligeable. La version Prime de ce Fusil à Pompe comporte une fonction de détonation à distance des projectiles explosifs.
-Daikyu,Daikyu,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/AsymetricalBow/AsymetricalBow,"Le Daikyu requiert beaucoup de force pour le bander, mais chaque flèche tirée voit sa puissance et sa portée améliorées."
-Dera,Dera,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/EnergyRifle,Le Dera est une arme à répétition qui tire du plasma surchauffé.
-Dera Vandal,Dera Vandal,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/DeraVandal,"Une version personnalisée du Dera, présentant une finition métallique et l'emblème du Lotus."
-Dex Sybaris,Dex Sybaris,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/DexTheThird/DexTheThird,Un présent de la part du Lotus pour commémorer le troisième anniversaire du premier Tenno se réveillant de cryostase.
-Drakgoon,Drakgoon,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerFlakCannon/FlakCannon,Le Canon antiaérien Drakgoon tire des salves d'éclats chauffés à blanc qui ricochent partout. Peut tirer en rafales dispersantes ou concentrées.
-Dread,Dread,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/StalkerBow,Le Dread est la marque de fabrique du Stalker. Il tire des flèches pouvant décapiter.
-Efv-5 Jupiter,EFV-5 Jupiter,Rifle,Primary,/Lotus/Weapons/Lasria/LasGooAK/LasGooAKPlayerWeapon,Perforez le Techrot et tous ceux qui se dressent sur votre chemin avec cette mitrailleuse Scaldra. Le tir Alternatif frappe les cibles avec des chevrotines imprégnées d'Efervon.
-Evensong,Vêpres,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/TnChoirBow/TnChoirBow,"Contrez la peur de la bataille avec un chant de louange. Les ennemis ne peuvent pas blesser vos alliés s'ils sont touchés par les flèches de Vêpres. Les éliminations avec Vêpres renforcent les armes alliées avec Tir Multiple.
-
-Découvrez la véritable puissance de l'Ensemble de Jade lorsque Vêpres, Cantare et Harmonie chantent ensemble."
-Exergis,Exergis,Shotgun,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShapeBlast/CrpShapeBlastShotgun,Attention au recul de ce Fusil Corpus qui déverse une forte concentration de cristaux sur tout ce qui vous barre la route.
-Felarx,Felarx,Shotgun,Primary,/Lotus/Weapons/Tenno/Zariman/LongGuns/PumpShotgun/ZarimanPumpShotgun,"Le Felarx évoque les temps anciens où les aristocrates chassaient le gibier. Pour les cérémonies, les élites Orokins élevaient des créatures rappelant le gibier à plumes pour entretenir les mythes culturels. Ils ont donné à l'équipage du Zariman un Felarx et un couple d'oiseaux en signe d'acceptation dans l'élite de la société. Le couple d'oiseaux est devenu une paire de pistolets par la grâce du Néant."
-Ferrox,Ferrox,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/Spears/Railgun/CorpusRailgun,Libérez un rayon ionisé mortel ou projetez le Ferrox comme une lance et créez un champ d'attraction localisé dont aucun ennemi ne pourra s'échapper.
-Flux Rifle,Fusil à Flux,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/CrpLaserRifle,Fusil laser Corpus dont la sécurité a été enlevée.
-Fulmin,Fulmin,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnWispRifle/TnWispRifle,Foudroyez silencieusement ou assourdissez avec du tonnerre. Alternez entre des décharges électriques de courte portée furtives et un Fusil automatique envoyant des éclairs. Le passage d'un mode de tir à l'autre se fait plus rapidement si utilisé par Wisp.
-Fulmin Prime,Fulmin Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeFulmin/PrimeFulmin,Contrôlez la tempête. Les cartouches électriques du Fulmin Prime alternent entre les rayons de foudre et les rafales à courte portée. Wisp passe rapidement d'un mode à l'autre grâce à ses prouesses élémentaires.
-Glaxion,Glaxion,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/CrpFreezeRayRifle,"Tire un rayon à photons qui arrête les vibrations moléculaires, causant une congélation instantanée et douloureuse."
-Glaxion Vandal,Glaxion Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/Vandal/CrpFreezeRayVandalRifle,Un accélérateur d'électrons performant à refroidissement halogène capable de transformer une cible en glaçon en un instant.
-Gorgon,Gorgon,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/HeavyRifle,Le Gorgon dispose d'un chargeur haute capacité permettant d'effectuer des tirs de suppression et de maintenir un taux élevé de Dégâts sur une longue période. Son impressionnante cadence de tir ne peut être atteinte qu'après un court cycle de tir initial.
-Gorgon Wraith,Gorgon Wraith,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/WraithGorgon/WraithGorgon,Le Gorgon Wraith est une puissante variante de son précurseur qui se distingue par son style unique.
-Gotva Prime,Gotva Prime,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnOrokinRifle/GrnOrokinRifleWeapon,"Bien avant que la pourriture des clones ne s'installe, les commandants d'élite Grineers utilisaient ces fusils remarquables pour protéger les Orokins survivants lors de la rébellion Warframe. Quand le Gotva Prime inflige un Effet de Statut, ses tirs ont une chance d'infliger des Coups Super Critiques."
-Grakata,Grakata,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/GrnAssaultRifle,"Équipé d'un chargeur énorme et disposant d'une cadence de tir impressionnante, le Grakata est l'arme de prédilection des lanciers Grineers."
-Grinlok,Grinlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/GLARifle,"D'une précision chirurgicale, le Fusil à levier Grinlok peut facilement trouver le point faible de n'importe quelle cible."
-Harpak,Harpak,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnHarpoonGun/GrnHarpoonGun,Épinglez vos ennemis aux murs ou ramenez-les vers vous avec ce Fusil Harpon à rafale.
-Hek,Hek,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/QuadShotgun,"Le Hek est un puissant Fusil à Pompe avec une faible dispersion, ce qui en fait une arme efficace à moyenne portée tant que son fort recul est géré."
-Hema,Hema,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfWFAccompanyingPri/InfestedBurstRifle,Une sangsue. Ce Fusil à rafale symbiotique se nourrit de Santé comme munition puis la restaure à chaque tir à la tête.
-Higasa,Higasa,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon,Faites confiance à l'Higasa quand les balles pleuvent. Viser crée un bouclier qui bloque les tirs. Les éliminations et les tirs bloqués chargent un rayon émis par le tir alternatif.
-Hind,Hind,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/BurstRifle/GrnBurstRifle,"Puissant Fusil à moyenne portée utilisé par les troupes de choc Grineers, le Hind tire par rafales de cinq balles."
-Ignis,Ignis,Rifle,Primary,/Lotus/Weapons/ClanTech/Chemical/FlameThrower,L’Ignis produit un intense flux de chaleur.
-Ignis Wraith,Ignis Wraith,Rifle,Primary,/Lotus/Weapons/ClanTech/Chemical/FlameThrowerWraith,Une version rouge sang de ce lance-flamme destructeur.
-Javlok,Javlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnFlameSpear/GrnFlameSpear,"Tirez des munitions surchauffées sur un ennemi, ou lancez l'arme entière pour mettre le feu à un groupe d'ennemis dans un enfer éclair."
-Karak,Karak,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/GrineerM16Rifle,"Solide, fiable et mortel. Le Karak est un Fusil standard dans de nombreux pelotons Grineers."
-Karak Wraith,Karak Wraith,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/KarakWraith,"Variante d'un Fusil d'assaut Grineer commun, le Karak Wraith possède un style unique."
-Kohm,Kohm,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnSpark/GrnSparkRifle,"Pour chaque tir successif, le Kohm libère une balle supplémentaire et devient ainsi plus mortel."
-Komorex,Komorex,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpSentAmlgSniper/CrpSentAmlgSniper,"Par leur ingéniosité, les Corpus sont parvenus à tirer parti des technologies provenant du système Tau pour mettre au point un Fusil de Sniper à double fonction de haute capacité. Monter le niveau de zoom réduit le recul et ajoute de la pénétration aux projectiles. Monter au maximum le niveau de zoom permet de tirer des munitions infligeant des Dégâts Viraux, mais avec une cadence de tir réduite. Le Komorex est aussi pourvu d'une conversion interne des munitions."
-Kuva Bramma,Bramma Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/Bows/GrnBow/GrnBowWeapon,"Cet Arc Grineer est la vengeance incarnée sous la forme de flèches à pointe explosive pouvant détoner en l'air ou à l'impact. Faible capacité de carquois, mais les flèches sont récupérées."
-Kuva Chakkhurr,Chakkhurr Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnKuvaLichRifle/GrnKuvaLichRifleWeapon,Faites sauter les têtes avec ce Fusil à tir lent qui récompense la précision.
-Kuva Drakgoon,Drakgoon Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Drakgoon/KuvaDrakgoon,Le Canon antiaérien Drakgoon Kuva envoie des salves d'éclats chauffés à blanc qui ricochent dans toute la salle et ne ralentissent pas. Comprend une capacité de chargeur plus importante et une vitesse de rechargement améliorée. Peut tirer en rafales dispersantes ou concentrées.
-Kuva Hek,Hek Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hek/KuvaHekWeapon,"Fabriqué à la demande de la Reine Grineer elle-même, ce fusil de chasse déjà puissant a désormais la capacité supplémentaire de tirer des quatre canons simultanément."
-Kuva Hind,Hind Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hind/KuvaHind,Ce puissant Fusil a été modernisé pour ajouter les modes de tirs auto et semi-auto.
-Kuva Karak,Karak Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Karak/KuvaKarak,"Arme personnalisée d'une terrifiante Liche Kuva. Il a une plus grande Vitesse de Rechargement, un recul moindre et une meilleure précision que son modèle standard."
-Kuva Kohm,Kohm Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm,"Cette variante Kohm Kuva a une plus grande Cadence de tir que le modèle original. Pour chaque tir en succession rapide, l'arme tire une balle supplémentaire et devient plus mortelle."
-Kuva Ogris,Ogris Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Ogris/KuvaOgris,"Arme personnalisée d'une terrifiante Liche Kuva. Contrairement à sa version de base, l'Ogris Kuva tire de manière semi-auto des cartouches infusées d'un chargeur à taille réduite, tout en infligeant de plus grands dégâts par coup tiré."
-Kuva Quartakk,Quartakk Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Quartakk/KuvaQuartakk,"Contrairement au modèle standard, la variante Kuva tire à la hanche en mode auto mais garde sa fonctionnalité originale en visant: 4 tirs simultanés."
-Kuva Sobek,Sobek Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Sobek/KuvaSobek,"La Vitesse de Rechargement, les Chances de Critique et les Chances de Statut exceptionnelles du Sobek Kuva en font un choix naturel pour l'esprit dominant de la Liche Kuva."
-Kuva Tonkor,Tonkor Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Tonkor/KuvaTonkor,Cette variante Liche du lance-grenades sème la destruction et le carnage grâce à une meilleure Vitesse de Rechargement.
-Kuva Zarr,Zarr Kuva,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Zarr/KuvaZarr,Un canon Zarr encore plus puissant pour répondre aux exigences des Liches Kuva. Avec des barrages explosifs plus puissants et des tirs antiaériens à longue portée.
-Lanka,Lanka,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/Railgun,Le Lanka tire des projectiles à haute vélocité par induction magnétique.
-Latron,Latron,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/SemiAutoRifle,Le Latron est un Fusil très performant à longue et moyenne portée. Sa précision en fait une arme mortelle dans les mains d'un tireur habile.
-Latron Prime,Latron Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/LatronPrime,Le très ornementé Latron Prime exploite une antique technologie Orokin afin d'augmenter ses Dégâts par rapport au Latron standard.
-Latron Wraith,Latron Wraith,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/WraithLatron/WraithLatron,Le Latron Wraith est une puissante variation du Fusil semi-automatique standard possédant un style unique.
-Lenz,Lenz,Rifle,Primary,/Lotus/Weapons/Corpus/Bow/Longbow/CrpBow,"Les carreaux tirés par cet arc Corpus infligent une pulsation glaciale suivie d'une explosion un peu plus conventionnelle. Les munitions ramassées en surplus pour d'autres armes seront converties en charges pour le Lenz. 
-
-Attention: ll n'existe pas de protocole de sécurité pour ce prototype."
-Miter,Miter,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerSawbladeGun/SawBladeGun,"Le Miter propulse des lames de scie à grande vitesse, déchirant n'importe qui d'assez malheureux pour s'être retrouvé sur leur chemin."
-Mk1-Braton,MK1-Braton,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/StartingRifle,Le MK1-Braton est le Fusil standard en vigueur chez les Tennos. Une arme polyvalente pouvant être personnalisée pour convenir à votre style de jeu.
-Mk1-Paris,MK1-Paris,Rifle,Primary,/Lotus/Weapons/MK1Series/MK1Paris,Le MK1-Paris est l'Arc standard de tous les Tennos.
-Mk1-Strun,MK1-Strun,Rifle,Primary,/Lotus/Weapons/MK1Series/MK1Strun,"Le Strun est un Fusil à Pompe standard. Fiable, polyvalent et mortel."
-Mutalist Cernos,Cernos Mutaliste,Rifle,Primary,/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos,"Imprégnées de l'Infestation, les flèches de cet Arc diffusent une substance toxique sur toute surface qu'elles touchent."
-Mutalist Quanta,Quanta Mutaliste,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfCrpShockSwarm/InfCrpShockSwarmRifle,Une combinaison étrange de la technologie Corpus et de la biologie Infestée. Ce Fusil automatique peut aussi déployer une masse Infestée irradiée qui reste en suspension dans les airs. Davantage de tests sont nécessaires pour comprendre le plein potentiel de cette arme.
-Nagantaka,Nagantaka,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/GarudaCrossbow/GarudaCrossbow,"Tailladez vos cibles avec un carreau bien placé de l'Arbalète de prédilection de Garuda. Le tir alternatif relâche un barrage de carreaux. Tous les carreaux ont une chance de causer un Effet de Statut <DT_SLASH_COLOR>Tranchant, et les Tirs à la Tête augmentent la Vitesse de rechargement. Dans les mains de Garuda, le Nagantaka peut Pénétrer légèrement."
-Nagantaka Prime,Nagantaka Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeNagantaka/PrimeNagantakaWeapon,"Une version dorée de l'Arbalète polyvalente de Garuda, créée par les meilleurs armuriers Orokins. Le tir alternatif envoie un barrage de carreaux. Tous les carreaux ont une chance de causer un Effet de Statut <DT_SLASH_COLOR>Tranchant, et les éliminations sur Tirs à la tête augmentent la Vitesse de rechargement. Dans les mains de Garuda, le Nagantaka peut avoir une légère Pénétration."
-Nataruk,Nataruk,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/Omicrus/OmicrusPlayerWep,"Le don de Hunhow, taillé dans les os des siens. Les tirs peuvent être chargés et maintenus; relâchez-les juste avant la charge complète pour un effet maximal."
-Ogris,Ogris,Rifle,Primary,/Lotus/Weapons/ClanTech/Chemical/RocketLauncher,L'Ogris envoie des charges de Détonite.
-Opticor,Opticor,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpBFG/CrpBFG,"Une fois chargé, ce Canon laser Corpus envoie une rafale dévastatrice d'énergie lumineuse."
-Opticor Vandal,Opticor Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpBFG/Vandal/VandalCrpBFG,"Avec une lentille fabriquée avec minutie, cet Opticor personnalisé atteint un niveau de performance autrefois hors de portée."
-Panthera,Panthera,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/Miter/TnoMiter,"Avec ses lames à haute vitesse, cette arme peut être utilisée comme scie de guerre, découpant tout sur son chemin."
-Panthera Prime,Panthera Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimePanthera/PrimePanthera,"Le lanceur de scies à haute vitesse s'est perfectionné. Comprend un chargeur élargi, une cadence de tir plus élevée ainsi qu'un effet de ricochet tranchant radial."
-Paracyst,Paracyste,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/QuantaFullyInfested/InfQuantaRifle,"Complètement assimilé par les bio-organismes Infestés, cet ancien Quanta tire désormais des charges organiques et lance un harpon-appendice."
-Paris,Paris,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/HuntingBow,"S’appuyant sur l'un des designs les plus anciens du monde, cette arme Tenno peut être utilisée à la fois en toute discrétion et en plein combat. Le Paris utilise un champ magnétique rechargeable pour tirer des flèches capables de clouer les ennemis aux murs."
-Paris Prime,Paris Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/PrimeHuntingBow,"Découvert au fin fond d'un antique temple Orokin en ruines, le Paris Prime augmente l'énergie cinétique de chaque flèche qu'il tire, infligeant plus de Dégâts que son homologue plus commun."
-Penta,Penta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/GrenadeLauncher,Le Lanceur Penta tire jusqu'à cinq grenades qui peuvent être déclenchées à distance juste au bon moment.
-Perigale,Perigale,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnQuadSniper/TnQuadSniper,"Les tirs de cette arme de précision à canons multiples sont ressentis mais jamais détectés par ses cibles. Les Tirs à la Tête en succession rapide augmentent l'efficacité des munitions du Perigale. Lorsque le Perigale est utilisé par Voruna, sa réserve de munitions augmente."
-Phage,Phage,Shotgun,Primary,/Lotus/Weapons/Infested/LongGuns/Tentacluster/InfestedShotgun,Tire sept rayons d'énergie biochimique continue qui anéantissent toute forme de vie des surfaces qu'ils touchent.
-Phantasma,Phantasma,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/RevenantShotgun/RevenantShotgun,"Irradiez vos ennemis avec un flot continu de plasma mortel. Charger le tir secondaire relâche un globe de plasma d'où jaillissent des petites bombes à tête chercheuse lors de l'impact. Dans les mains de Revenant, la Taille du Chargeur est augmentée."
-Phantasma Prime,Phantasma Prime,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimePhantasma/PhantasmaPrimeShotgun,"Le Phantasma Prime renferme une force mortelle. Entre les mains de Revenant, il a une capacité de chargeur accrue. La puissance de son plasma irradié rappelle les redoutables Eidolons."
-Phenmor,Phenmor,Rifle,Primary,/Lotus/Weapons/Tenno/Zariman/LongGuns/SemiAutoRifle/ZarimanSemiAutoRifle,"Les colons du Zariman avaient à l'origine l'intention d'utiliser le Phenmor dans les rites funéraires. Dans la société Orokin, plus le rang est élevé, plus le nombre de salves tirées en l'honneur du défunt est élevé. Sa crosse est taillée dans du pin Phenaureus, un arbre conçu pour libérer des semis sur la terre brûlée uniquement. En contact avec le Néant, le Phenmor devient beaucoup plus agressif."
-Prisma Gorgon,Gorgon Prisma,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/VoidTraderGorgon/VTGorgon,"Décorée de cristaux Prisma durcis par le Néant, cette variante du Gorgon est vantée pour son raffinement exceptionnel et sa mécanique améliorée."
-Prisma Grakata,Grakata Prisma,Rifle,Primary,/Lotus/Weapons/VoidTrader/PrismaGrakata,"Habillé de plaques raffinées à partir de cristaux Prisma, cet élément rare donne à ce Fusil d'assaut un lustre particulièrement rayonnant."
-Prisma Grinlok,Grinlok Prisma,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/PrismaGrinlokWeapon,Cette amélioration aux cristaux prisma nous apporte ici un instrument prestigieux. Une arme capable d'abattre sa cible à une distance surprenante avec une seule pression sur cette détente de confection exquise.
-Prisma Lenz,Lenz Prisma,Rifle,Primary,/Lotus/Weapons/Corpus/Bow/Longbow/PrismaLenz/PrismaLenzWeapon,"Le potentiel explosif du Lenz, renforcé par des cristaux Prisma."
-Prisma Tetra,Tetra Prisma,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/PrismaCorpusUMP,"Lorsque baigné dans de l'Énergie du Néant et imprégné de cristal prisma, le simple Tetra devient un signe ostentatoire de style et de puissance."
-Proboscis Cernos,Cernos Proboscis,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/PrimeDerelictCernos/DerelictCernos,Chaque flèche engendre un essaim d'appendices collants à l'impact. Ces sondes en forme de langue s'accrochent aux malheureux à proximité et les attirent avant d'éclater et de répandre une substance gluante contaminée.
-Purgator 1,Purgator 1,Rifle,Primary,/Lotus/Weapons/Lasria/LasGrenadeLauncher/LasrianNoxPlayerWeapon,"Faites en sorte qu'ils restent à terre, avec cette arme Scaldra."
-Quanta,Quanta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/CrpShockRifle,Cette arme a été conçue en tant qu'outil pour aider à l'excavation de gisements de minéraux d'astéroïdes. Elle a toutefois été adaptée pour une utilisation militaire.
-Quanta Vandal,Quanta Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/QuantaVandal,"Une version personnalisée du Quanta, avec finition métallique estampillée de la marque du Lotus."
-Quartakk,Quartakk,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnFourBarrelRifle/GrnFourBarrelRifleWeapon,Annihilez vos cibles avec quatre tirs simultanés provenant de ce Fusil Grineer de haute qualité.
-Quellor,Quellor,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnRailjackRifle/RailjackRifleGun,"Le Quellor faisait partie de l'équipement standard pour les équipages Dax de Railjack de l'Ancienne Guerre, remontant au plus ancien modèle pré-Sigma. Fusil d'assaut à tir rapide avec un chargeur à haute capacité, le Quellor est une arme polyvalente. Également capable d'envoyer de grandes explosions cryogéniques à courte portée."
-Rakta Cernos,Cernos Rakta,Rifle,Primary,/Lotus/Weapons/Syndicates/RedVeil/Bows/RVCernos,Un instrument d'assassinat finement réglé.
-Rauta,Rauta,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/PaxDuviricusShotgun/PaxDuviricusShotgun,"L'arme emblématique de Kullervo bénéficie d'une synergie de Mêlée. Chaque tir qui atteint son but augmente le nombre de combos de Mêlée. Lorsque Kullervo utilise le Rauta, cela augmente également la durée de son combo de Mêlée."
-Reconifex,Reconifex,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnBeltFedRifle/TnBeltFedRifleWeapon,Le Fusil emblématique de Cyte-09 est idéal pour les tireurs énergiques. Un rechargement minuté avec précision augmente la Vitesse de rechargement et confère au nouveau Chargeur des Dégâts de Feu.
-Rubico,Rubico,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/FiveShotSniper/FiveShotSniper,Débusquez les ennemis à distance avec ce Fusil longue portée possédant un style de revolver.
-Rubico Prime,Rubico Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/RubicoPrime/RubicoPrimeWeapon,"Pour les chasseurs, le summum au niveau de l'art des snipers. Pour les proies par contre, il est synonyme de passage vers l'au-delà."
-Sancti Tigris,Tigris Sancti,Rifle,Primary,/Lotus/Weapons/Syndicates/NewLoka/LongGuns/NLTigris,Faites écho à la beauté violente de la nature avec ce Tigris spécial.
-Scourge,Scourge,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnPriestSpear/TnPriestSpearGun,"Faites fondre vos ennemis avec ces projectiles corrosifs en plasma, ou lancez le Sceptre pour déployer un champ d'énergie amplifiant leurs ondes cérébrales afin qu'ils attirent les balles."
-Scourge Prime,Scourge Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeScourge/PrimeScourgeWeapon,Châtiez les impies avec la Lance à Énergie emblématique de Harrow Prime.
-Secura Penta,Penta Secura,Rifle,Primary,/Lotus/Weapons/Syndicates/PerrinSequence/LongGuns/PSPenta,"Impitoyable et efficient, tout comme le libre marché."
-Shedu,Shedu,Rifle,Primary,/Lotus/Weapons/Sentients/Shedu/SheduHeavyWeapon,"Ce Canon à bras, arraché à un Sentient, tire des impulsions thermiques rapides qui explosent en déflagrations électriques. Comprend un condensateur de charge rapide sans munitions qui émet une impulsion repoussant les ennemis et qui élimine la résistance aux Dégâts des Sentients une fois complètement chargé."
-Simulor,Simulor,Rifle,Primary,/Lotus/Weapons/Cephalon/Primary/CephPrimary/CephPrimary,Génère des singularités gravitationnelles miniatures pouvant servir à des fins de recherches scientifiques ou à l'auto-défense.
-Sirocco,Sirocco,Pistol,Primary,/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon,Un Amplificateur silencieux de style pistolet pour le Voyageur. Génère ses propres munitions à partir de l'Énergie du Néant. Recharger au bon moment augmente la puissance du prochain coup.
-Snipetron,Snipetron,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/SniperRifle,"Fabriqué par les Corpus, le Snipetron est un Fusil puissant et précis équipé d’un zoom optique. Parfait pour les affrontements à longue distance."
-Snipetron Vandal,Snipetron Vandal,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/VandalSniperRifle,"Une version personnalisée de l'insaisissable Snipetron, avec finition métallique et l'emblème du Lotus."
-Sobek,Sobek,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/DoubleBarrelShotgun,Le Sobek est un Fusil à Pompe Grineer à cadence de tir élevée dont les tirs sont moins dévastateurs. Il possède par contre un chargeur à très grande capacité.
-Soma,Soma,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/TennoAR,Une bonne précision et un grand chargeur font du fusil d'assaut Soma une arme formidable.
-Soma Prime,Soma Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle,"Connu pour sa capacité à descendre des escouades entières grâce à son gigantesque chargeur, peu d'armes sont aussi redoutées que le Soma Prime."
-Sporothrix,Sporothrix,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfSniperRifle/InfSniperRifle,Ce Fusil à longue portée tire un dard acéré comme un rasoir et imbibé de virus qui continue d'infliger des Dégâts à son hôte avant d'éclater violemment dans une brume chargée de spores. Les tirs à la tête avec le viseur augmentent la létalité.
-Stahlta,Stahlta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpRubanRifle/CrpRubanRifle,"Clouez-les au mur! Le Fusil auto Stahlta propulse à grande vitesse des tiges d'acier trempé, tandis que son Tir chargé permet de fusionner un certain nombre de tiges volatiles pour déclencher ensuite une grande explosion radioactive."
-Steflos,Steflos,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnoLotusPodShotgun/TnoLotusPodShotgun,"Un projectile d'énergie jaillit du Steflos et grandit en fonçant vers les ennemis. La durée du projectile augmente lorsqu'il touche un ennemi. Lorsque Citrine utilise le Steflos, sa vitesse de projectile augmente."
-Stradavar,Stradavar,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TennoTommyGun/TennoTommyGunRifle,"Exécutrice à haute capacité, infligeant de lourds dégâts, cette arme peut permuter entre les modes de tir semi-automatique et automatique."
-Stradavar Prime,Stradavar Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeStradavar/PrimeStradavarGun,"Entre les staccatos mesurés et les crescendos superposés, le Stradavar Prime mène toujours à un final dévastateur."
-Strun,Strun,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/Shotgun,"Le Strun est un Fusil à Pompe standard. Fiable, polyvalent et mortel."
-Strun Prime,Strun Prime,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeStrun/PrimeStrunWeapon,"Un Fusil à Pompe classique, embelli pour l'élite comme seuls les Orokins pouvaient le faire."
-Strun Wraith,Strun Wraith,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/ShotgunVandal,"Variante d'un Fusil à Pompe commun, le Strun Wraith possède un style unique."
-Supra,Supra,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/CrpHeavyRifle,Le SUPRA est une Mitrailleuse laser lourde avec un temps de charge court.
-Supra Vandal,Supra Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal,"Une version personnalisée du puissant Supra, présentant une finition métallique et l'emblème du Lotus."
-Sybaris,Sybaris,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnoLeverAction/TnoLeverActionRifle,Ce Fusil à levier de conception Tenno est une arme aussi élégante que mortelle.
-Sybaris Prime,Sybaris Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeSybaris/PrimeSybarisRifle,"Élégant et fin, un symbole doré de la perfection Tenno."
-Synapse,Synapse,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfestedRifle,"Alimenté par une réaction biochimique, le Fusil Infesté Synapse fait frire ses cibles avec un flux continu d'énergie <DT_CORROSIVE_COLOR>Corrosive."
-Synoid Simulor,Simulor Synoid,Rifle,Primary,/Lotus/Weapons/Syndicates/CephalonSuda/LongGuns/CSSimulor,La version personnalisée du Simulor a été conçue pour satisfaire la curiosité du Céphalon Suda
-Telos Boltor,Boltor Telos,Rifle,Primary,/Lotus/Weapons/Syndicates/ArbitersOfHexis/LongGuns/AHBoltor,"Apportez la justice, avec ce Boltor fabriqué par les Arbitres de Hexis."
-Tenet Arca Plasmor,Arca Plasmor - Principe,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEArcaPlasmor/CrpBEArcaPlasmor,Variante personnalisée d'un classique Corpus. Les tirs déstabilisants ricochent maintenant et ont une plus grande portée au prix d'une cadence de tir et d'une vitesse de rechargement réduites. Les ennemis y survivant seront consumés par les radiations.
-Tenet Envoy,Envoi - Principe,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher,"Ce lance-roquettes discret passe aussi bien dans une réunion de direction que lors d'une sortie décontractée. Les roquettes visées sont filoguidées pour une plus grande précision, mais se déplacent plus lentement. Le système breveté 'Attaché Granum' recharge l'arme lorsqu'elle est dans son étui."
-Tenet Ferrox,Ferrox - Principe,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFerrox/CrpBEFerrox,Les ingénieurs experts de Parvos Granum ont optimisé la puissance létale du Ferrox.
-Tenet Flux Rifle,Fusil à Flux - Principe,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFluxRifle/CrpBEFluxRifle,Fusil à Flux modifié par les Sœurs avec une cadence de tir et une portée accrues. Le rechargement a été remplacé par des chargeurs pour répondre à des besoins plus importants en énergie.
-Tenet Glaxion,Glaxion - Principe,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion,"Les progrès de la microélectronique ont amélioré un classique Corpus. Le faisceau de photons du Glaxion - Principe frappe jusqu'à quatre ennemis à la fois. Il offre également des Dégâts, des Chances de Critique et des Chances de Statut supérieurs."
-Tenet Tetra,Tetra - Principe,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBETetra/CrpBETetra,Amélioration parvosienne du Tetra classique. Cadence de tir plus lente mais avec un chargeur élargi. Peut désormais vider le chargeur au complet via le tir alternatif en tant que lance-grenades à grand rayon d'explosion.
-Tenora,Tenora,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnBardRifle/TnBardRifle,"Enchaînez un roulement percutant de tirs ou faites résonner la note finale avec un tir chargé. Dans les mains d'Octavia, les Tirs à la Tête fatals du tir alternatif de son Fusil emblématique ont une chance de renflouer instantanément le chargeur."
-Tenora Prime,Tenora Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTenora/TenoraPrimeWeapon,Ajoutez des percussions piquées mortelles aux mélodies d'Octavia avec ce Fusil d'assaut magistral.
-Tetra,Tetra,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/CorpusUMP,"Grâce à son énorme chargeur et à ses quatre chambres, le Tetra est capable de tirer un barrage soutenu de carreaux d'énergie létaux."
-Tiberon,Tiberon,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/DrakeRifle/DrakeRifle,"Façonné par un maître armurier, ce Fusil à rafale Tenno abattra vos cibles avec précision et rapidité."
-Tiberon Prime,Tiberon Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTiberon/PrimeTiberonRifle,Art et ingéniosité se combinent avec ce Fusil aussi magnifique que mortel.
-Tigris,Tigris,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun,Le Fusil à Pompe à double canon Tigris tire deux rafales en succession rapide. Capable de mettre à terre la proie la plus coriace.
-Tigris Prime,Tigris Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTigris/PrimeTigris,Un artefact d'une exquise beauté. Une arme au dessein meurtrier.
-Tonkor,Tonkor,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnGrenadeLauncher/GrnGrenadeLauncher,Semez le chaos et la destruction avec ce lance-grenades Grineer.
-Torid,Torid,Rifle,Primary,/Lotus/Weapons/ClanTech/Bio/BioWeapon,Le Torid lance une charge toxique.
-Trumna,Trumna,Rifle,Primary,/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle,"Une arme ancienne conçue par les Entrati pour être utilisée par leurs Necramechs. Le tir principal draine l'essence vitale de la cible pour alimenter un tir secondaire dévastateur. Il s'agit d'un Fusil lourd auto massif infligeant rapidement des Dégâts de Feu. Le tir secondaire envoie des projectiles pouvant ricocher des surfaces et des ennemis, explosant à chaque impact."
-Trumna Prime,Trumna Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTrumna/PrimeTrumnaWeapon,Des lignes épurées et des accents dorés définissent ce chef-d'œuvre de l'illustre famille Entrati.
-Vaykor Hek,Hek Vaykor,Rifle,Primary,/Lotus/Weapons/Syndicates/SteelMeridian/LongGuns/SMHek,"Forgé dans les feux de la rébellion, ce Fusil à Pompe est une force de libération."
-Vectis,Vectis,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/TennoSniperRifle,"Fusil de Sniper Tenno classique, le Vectis est idéal pour les attaques à distance."
-Vectis Prime,Vectis Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle,"Longtemps cru détruit, le Vectis Prime a été redécouvert et réanime maintenant d'anciennes traditions martiales Tennos."
-Veldt,Veldt,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun,"Une arme qui réunit précision, stabilité et détente sensible. Bipèdes ou quadrupèdes, les cibles les plus robustes ne se relèveront pas."
-Vulkar,Vulkar,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle,"Construit par les Grineers pour leurs forces d'élite, le Vulkar est une arme à distance dévastatrice. Dans des mains expertes, il est capable de venir à bout des cibles bien longtemps avant qu'elles ne soient en mesure de riposter."
-Vulkar Wraith,Vulkar Wraith,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/VulkarWraith,Une variante rouge sang de ce Fusil de Sniper dévastateur.
-Zarr,Zarr,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonWeapon,Déchaînez un barrage d'explosifs ou un puissant tir antiaérien avec cet énorme canon.
-Zenith,Zénith,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle,Déployez le disque radar pour révéler les ennemis cachés puis frappez avec des tirs de précision qui traversent tous les obstacles sur le chemin.
-Zhuge,Zhuge,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/RepeatingCrossbow/RepeatingCrossbow,Cette Arbalète automatique dévastatrice est le parfait mariage entre l'ancien armement Terrien et la technologie Tenno.
-Zhuge Prime,Zhuge Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow,"Art Tenno authentique, et ancien. Une arme de précision chirurgicale aux effets dévastateurs. Chaque carreau tiré par le Zhuge Prime explose peu après s'être encastré."
+name,type,category,uniqueName
+Acceltra,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/SapientPrimary/SapientPrimaryWeapon
+Acceltra Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeAcceltra/PrimeAcceltraWeapon
+Aeolak,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnRifleErsatz/TnRifleErsatzWeapon
+Afentis,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnHopliteSpear/TnHopliteSpearGunWeapon
+Alternox,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/GyreRifle/GyreRifleWeapon
+Ambassador,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpArSniper/CrpArSniperRifle
+Amprex,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/ChainLightningGun/ChainLightningRifle
+Arca Plasmor,Shotgun,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShotgun/CrpShotgun
+Argonak,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/LaserAimRifle/LaserAimRifle
+Astilla,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnGlassShotgun/TnGlassShotgunGun
+Astilla Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeAstilla/AstillaPrimeWeapon
+Attica,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnoPrmryXbow/TnoPrmryXbowWeapon
+Ax-52,Rifle,Primary,/Lotus/Weapons/Lasria/AK47/TC2024AK47Weapon
+Basmu,Rifle,Primary,/Lotus/Weapons/Sentients/SentRifleNewWar/SentRifleNewWarGun
+Battacor,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpSentExperimentRifle/CrpSentExperimentRifle
+Baza,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnSMG/TnSMGWeapon
+Baza Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeBaza/PrimeBazaGun
+Boar,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/FullAutoShotgun
+Boar Prime,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/PrimeBoar
+Boltor,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/BoltoRifle
+Boltor Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeBoltor/PrimeBoltor
+Braton,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/Rifle
+Braton Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/BratonPrime
+Braton Vandal,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/VIPRifle
+Bubonico,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfArmCannon/InfArmCannon
+Burston,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/BurstRifle
+Burston Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeBurston/PrimeBurston
+Buzlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnGorgSniperRifle/GrnGorgSniperRifle
+Carmine Penta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/CarminePenta
+Cedo,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnAlchemistShotgun/TnAlchemistShotgun
+Cedo Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeCedo/PrimeCedoWeapon
+Cernos,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/AntlerBow/AntlerBow
+Cernos Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/PrimeCernos/PrimeCernos
+Cinta,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/DaxDuviriAsymetricalBow/DaxDuviriAsymmetricalLongBowPlayerWeapon
+Coda Bassocyst,Shotgun,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/1999InfShotgun/1999InfShotgunWeapon
+Coda Hema,Rifle,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaHema
+Coda Sporothrix,Rifle,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSporothrix
+Coda Synapse,Rifle,Primary,/Lotus/Weapons/Infested/InfestedLich/LongGuns/CodaSynapse
+Convectrix,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpSplitLaser/CrpSplitLaser
+Corinth,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnHeavyShotgun/TnHeavyShotgunGun
+Corinth Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeCorinth/PrimeCorinth
+Daikyu,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/AsymetricalBow/AsymetricalBow
+Dera,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/EnergyRifle
+Dera Vandal,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/DeraVandal
+Dex Sybaris,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/DexTheThird/DexTheThird
+Drakgoon,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerFlakCannon/FlakCannon
+Dread,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/StalkerBow
+Efv-5 Jupiter,Rifle,Primary,/Lotus/Weapons/Lasria/LasGooAK/LasGooAKPlayerWeapon
+Evensong,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/TnChoirBow/TnChoirBow
+Exergis,Shotgun,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShapeBlast/CrpShapeBlastShotgun
+Felarx,Shotgun,Primary,/Lotus/Weapons/Tenno/Zariman/LongGuns/PumpShotgun/ZarimanPumpShotgun
+Ferrox,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/Spears/Railgun/CorpusRailgun
+Flux Rifle,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/CrpLaserRifle
+Fulmin,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnWispRifle/TnWispRifle
+Fulmin Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeFulmin/PrimeFulmin
+Glaxion,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/CrpFreezeRayRifle
+Glaxion Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpFreezeRay/Vandal/CrpFreezeRayVandalRifle
+Gorgon,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/HeavyRifle
+Gorgon Wraith,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/WraithGorgon/WraithGorgon
+Gotva Prime,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnOrokinRifle/GrnOrokinRifleWeapon
+Grakata,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/GrnAssaultRifle
+Grinlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/GLARifle
+Harpak,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnHarpoonGun/GrnHarpoonGun
+Hek,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/QuadShotgun
+Hema,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfWFAccompanyingPri/InfestedBurstRifle
+Higasa,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/Gunbrella/ShrineMaidenGunbrellaWeapon
+Hind,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/BurstRifle/GrnBurstRifle
+Ignis,Rifle,Primary,/Lotus/Weapons/ClanTech/Chemical/FlameThrower
+Ignis Wraith,Rifle,Primary,/Lotus/Weapons/ClanTech/Chemical/FlameThrowerWraith
+Javlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnFlameSpear/GrnFlameSpear
+Karak,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/GrineerM16Rifle
+Karak Wraith,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerM16Homage/KarakWraith
+Kohm,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnSpark/GrnSparkRifle
+Komorex,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpSentAmlgSniper/CrpSentAmlgSniper
+Kuva Bramma,Rifle,Primary,/Lotus/Weapons/Grineer/Bows/GrnBow/GrnBowWeapon
+Kuva Chakkhurr,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnKuvaLichRifle/GrnKuvaLichRifleWeapon
+Kuva Drakgoon,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Drakgoon/KuvaDrakgoon
+Kuva Hek,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hek/KuvaHekWeapon
+Kuva Hind,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Hind/KuvaHind
+Kuva Karak,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Karak/KuvaKarak
+Kuva Kohm,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Kohm/KuvaKohm
+Kuva Ogris,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Ogris/KuvaOgris
+Kuva Quartakk,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Quartakk/KuvaQuartakk
+Kuva Sobek,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Sobek/KuvaSobek
+Kuva Tonkor,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Tonkor/KuvaTonkor
+Kuva Zarr,Rifle,Primary,/Lotus/Weapons/Grineer/KuvaLich/LongGuns/Zarr/KuvaZarr
+Lanka,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/Railgun
+Latron,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/SemiAutoRifle
+Latron Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/LatronPrime
+Latron Wraith,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/WraithLatron/WraithLatron
+Lenz,Rifle,Primary,/Lotus/Weapons/Corpus/Bow/Longbow/CrpBow
+Miter,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerSawbladeGun/SawBladeGun
+Mk1-Braton,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/StartingRifle
+Mk1-Paris,Rifle,Primary,/Lotus/Weapons/MK1Series/MK1Paris
+Mk1-Strun,Rifle,Primary,/Lotus/Weapons/MK1Series/MK1Strun
+Mutalist Cernos,Rifle,Primary,/Lotus/Weapons/Infested/Bow/InfCernosBow/InfCernos
+Mutalist Quanta,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfCrpShockSwarm/InfCrpShockSwarmRifle
+Nagantaka,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/GarudaCrossbow/GarudaCrossbow
+Nagantaka Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeNagantaka/PrimeNagantakaWeapon
+Nataruk,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/Omicrus/OmicrusPlayerWep
+Ogris,Rifle,Primary,/Lotus/Weapons/ClanTech/Chemical/RocketLauncher
+Opticor,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpBFG/CrpBFG
+Opticor Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpBFG/Vandal/VandalCrpBFG
+Panthera,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/Miter/TnoMiter
+Panthera Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimePanthera/PrimePanthera
+Paracyst,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/QuantaFullyInfested/InfQuantaRifle
+Paris,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/HuntingBow
+Paris Prime,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/PrimeHuntingBow
+Penta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/GrenadeLauncher/GrenadeLauncher
+Perigale,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnQuadSniper/TnQuadSniper
+Phage,Shotgun,Primary,/Lotus/Weapons/Infested/LongGuns/Tentacluster/InfestedShotgun
+Phantasma,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/RevenantShotgun/RevenantShotgun
+Phantasma Prime,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimePhantasma/PhantasmaPrimeShotgun
+Phenmor,Rifle,Primary,/Lotus/Weapons/Tenno/Zariman/LongGuns/SemiAutoRifle/ZarimanSemiAutoRifle
+Prisma Gorgon,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/VoidTraderGorgon/VTGorgon
+Prisma Grakata,Rifle,Primary,/Lotus/Weapons/VoidTrader/PrismaGrakata
+Prisma Grinlok,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerLeverActionRifle/PrismaGrinlokWeapon
+Prisma Lenz,Rifle,Primary,/Lotus/Weapons/Corpus/Bow/Longbow/PrismaLenz/PrismaLenzWeapon
+Prisma Tetra,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/PrismaCorpusUMP
+Proboscis Cernos,Rifle,Primary,/Lotus/Weapons/Tenno/Bows/PrimeDerelictCernos/DerelictCernos
+Purgator 1,Rifle,Primary,/Lotus/Weapons/Lasria/LasGrenadeLauncher/LasrianNoxPlayerWeapon
+Quanta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/CrpShockRifle
+Quanta Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpShockRifle/QuantaVandal
+Quartakk,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnFourBarrelRifle/GrnFourBarrelRifleWeapon
+Quellor,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnRailjackRifle/RailjackRifleGun
+Rakta Cernos,Rifle,Primary,/Lotus/Weapons/Syndicates/RedVeil/Bows/RVCernos
+Rauta,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/PaxDuviricusShotgun/PaxDuviricusShotgun
+Reconifex,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnBeltFedRifle/TnBeltFedRifleWeapon
+Rubico,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/FiveShotSniper/FiveShotSniper
+Rubico Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/RubicoPrime/RubicoPrimeWeapon
+Sancti Tigris,Rifle,Primary,/Lotus/Weapons/Syndicates/NewLoka/LongGuns/NLTigris
+Scourge,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnPriestSpear/TnPriestSpearGun
+Scourge Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeScourge/PrimeScourgeWeapon
+Secura Penta,Rifle,Primary,/Lotus/Weapons/Syndicates/PerrinSequence/LongGuns/PSPenta
+Shedu,Rifle,Primary,/Lotus/Weapons/Sentients/Shedu/SheduHeavyWeapon
+Simulor,Rifle,Primary,/Lotus/Weapons/Cephalon/Primary/CephPrimary/CephPrimary
+Sirocco,Pistol,Primary,/Lotus/Weapons/Operator/Pistols/DrifterPistol/DrifterPistolPlayerWeapon
+Snipetron,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/SniperRifle
+Snipetron Vandal,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/VandalSniperRifle
+Sobek,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/DoubleBarrelShotgun
+Soma,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/TennoAR
+Soma Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeSoma/PrimeSomaRifle
+Sporothrix,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfSniperRifle/InfSniperRifle
+Stahlta,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpRubanRifle/CrpRubanRifle
+Steflos,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/TnoLotusPodShotgun/TnoLotusPodShotgun
+Stradavar,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TennoTommyGun/TennoTommyGunRifle
+Stradavar Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeStradavar/PrimeStradavarGun
+Strun,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/Shotgun
+Strun Prime,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeStrun/PrimeStrunWeapon
+Strun Wraith,Shotgun,Primary,/Lotus/Weapons/Tenno/Shotgun/ShotgunVandal
+Supra,Rifle,Primary,/Lotus/Weapons/ClanTech/Energy/CrpHeavyRifle
+Supra Vandal,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/Machinegun/SupraVandal
+Sybaris,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnoLeverAction/TnoLeverActionRifle
+Sybaris Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeSybaris/PrimeSybarisRifle
+Synapse,Rifle,Primary,/Lotus/Weapons/Infested/LongGuns/InfestedRifle
+Synoid Simulor,Rifle,Primary,/Lotus/Weapons/Syndicates/CephalonSuda/LongGuns/CSSimulor
+Telos Boltor,Rifle,Primary,/Lotus/Weapons/Syndicates/ArbitersOfHexis/LongGuns/AHBoltor
+Tenet Arca Plasmor,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEArcaPlasmor/CrpBEArcaPlasmor
+Tenet Envoy,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CrpBriefcaseLauncher/CrpBriefcaseLauncher
+Tenet Ferrox,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFerrox/CrpBEFerrox
+Tenet Flux Rifle,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEFluxRifle/CrpBEFluxRifle
+Tenet Glaxion,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBEGlaxion/CrpBEGlaxion
+Tenet Tetra,Rifle,Primary,/Lotus/Weapons/Corpus/BoardExec/Primary/CrpBETetra/CrpBETetra
+Tenora,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnBardRifle/TnBardRifle
+Tenora Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTenora/TenoraPrimeWeapon
+Tetra,Rifle,Primary,/Lotus/Weapons/Corpus/LongGuns/CorpusUMP/CorpusUMP
+Tiberon,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/DrakeRifle/DrakeRifle
+Tiberon Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTiberon/PrimeTiberonRifle
+Tigris,Shotgun,Primary,/Lotus/Weapons/Tenno/LongGuns/DoubleBarrelShotgun/TennoDoubleBarrelShotgun
+Tigris Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTigris/PrimeTigris
+Tonkor,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnGrenadeLauncher/GrnGrenadeLauncher
+Torid,Rifle,Primary,/Lotus/Weapons/ClanTech/Bio/BioWeapon
+Trumna,Rifle,Primary,/Lotus/Weapons/Thanotech/ThanoRifle/ThanotechRifle
+Trumna Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeTrumna/PrimeTrumnaWeapon
+Vaykor Hek,Rifle,Primary,/Lotus/Weapons/Syndicates/SteelMeridian/LongGuns/SMHek
+Vectis,Rifle,Primary,/Lotus/Weapons/Tenno/Rifle/TennoSniperRifle
+Vectis Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeVectis/PrimeVectisRifle
+Veldt,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/TnRevolverRifle/TnRevolverRifleGun
+Vulkar,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/GrnSniperRifle
+Vulkar Wraith,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrineerSniperRifle/VulkarWraith
+Zarr,Rifle,Primary,/Lotus/Weapons/Grineer/LongGuns/GrnCannon/GrnCannonWeapon
+Zenith,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/LoginPrimary/SundialRifle
+Zhuge,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/RepeatingCrossbow/RepeatingCrossbow
+Zhuge Prime,Rifle,Primary,/Lotus/Weapons/Tenno/LongGuns/PrimeZhuge/PrimeZhugeCrossbow

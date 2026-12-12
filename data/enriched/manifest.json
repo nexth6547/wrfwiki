@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:32:55.395Z",
+  "generatedAt": "2026-12-12T23:02:26.960Z",
   "source": {
     "name": "warframe-items",
     "package": "warframe-items",
@@ -9,13 +9,13 @@
   },
   "counts": {
     "mods": 1733,
-    "arcanes": 172
+    "arcanes": 131
   },
   "acquisitionCoverage": {
     "modsWithSources": 1358,
     "modsWithoutReportedSources": 375,
-    "arcanesWithSources": 162,
-    "arcanesWithoutReportedSources": 10
+    "arcanesWithSources": 128,
+    "arcanesWithoutReportedSources": 3
   },
   "notes": [
     "Acquisition entries are normalized from WFCD data.",
