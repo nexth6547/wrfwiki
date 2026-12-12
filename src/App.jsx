@@ -819,24 +819,38 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
     <section className="arsenal-section">
       <div className="arsenal-heading">
         <div>
-          <span className="kicker">ARSenal / BUILD</span>
-          <h2>{language === "fr" ? "Configuration proposée" : "Suggested build"}</h2>
+          <span className="kicker">{language === "fr" ? "AMÉLIORATIONS" : "ENHANCEMENTS"} / BUILD</span>
+          <h2>{frameName} — {language === "fr" ? "Configuration proposée" : "Suggested build"}</h2>
         </div>
-        <div className="capacity-meter">
-          <span>{language === "fr" ? "Capacité" : "Capacity"}</span>
-          <strong>{used} / {capacity}</strong>
-          <small>{remaining >= 0 ? `${remaining} disponibles` : "Dépassement"}</small>
+        <div className="arsenal-tools">
+          <div className="arsenal-language">
+            <button className={language === "fr" ? "active" : ""}>FR</button>
+            <button className={language === "en" ? "active" : ""}>EN</button>
+          </div>
+          <div className="capacity-meter">
+            <span>{language === "fr" ? "Capacité" : "Capacity"}</span>
+            <strong>{used} / {capacity}</strong>
+            <small>{remaining >= 0 ? `${remaining} disponibles` : "Dépassement"}</small>
+          </div>
         </div>
       </div>
       <div className="arsenal-grid">
-        <div className="arsenal-special">
-          <div className="arsenal-slot aura"><span>AURA</span><strong>+14</strong></div>
-          <div className="arsenal-slot exilus"><span>EXILUS</span><strong>+7</strong></div>
+        <div className="arsenal-main">
+          <div className="arsenal-special">
+            <div className="arsenal-slot aura">
+              <span className="slot-label">AURA</span>
+              <strong>+14</strong>
+            </div>
+            <div className="arsenal-slot exilus">
+              <span className="slot-label">EXILUS</span>
+              <strong>+7</strong>
+            </div>
+          </div>
+          <div className="arsenal-mods">
+            {modItems.map((mod, index) => renderMod(mod, index))}
+          </div>
         </div>
-        <div className="arsenal-mods">
-          {modItems.map((mod, index) => renderMod(mod, index))}
-        </div>
-        <div className="arsenal-arcanes">
+        <aside className="arsenal-arcanes">
           {Array.from({ length: 2 }, (_, index) => {
             const arcaneName = recommendedArcanes[index];
             const arcane = arcaneName
@@ -846,12 +860,13 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
               <div className="arsenal-slot arcane" key={`arcane-${index}`}>
                 {arcane?.cardImageEn
                   ? <img src={arcane.cardImageEn} alt={arcane.name} loading="lazy" />
-                  : <span>A</span>}
+                  : <span className="arcane-placeholder">A</span>}
                 <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
+                <small>{language === "fr" ? "Rang 5" : "Rank 5"}</small>
               </div>
             );
           })}
-        </div>
+        </aside>
       </div>
       <p className="arsenal-note">
         {language === "fr"
