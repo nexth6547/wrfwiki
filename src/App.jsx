@@ -15,6 +15,7 @@ import secondaryTranslations from "../data/translations/secondaries.json";
 import meleeTranslations from "../data/translations/melee.json";
 import modTranslations from "../data/translations/mods.json";
 import arcaneTranslations from "../data/translations/arcanes.json";
+import uiAssets from "../public/assets/manifest.json";
 
 const translationMaps = {
   warframes: warframeTranslations,
@@ -79,7 +80,7 @@ function appText(language, key) {
 
 function ItemName({ item, catalogId, language }) {
   const translation = translationMaps[catalogId]?.[item.uniqueName];
-  const french = translation?.name;
+  const french = item.nameFr || translation?.name;
   if (!french || language === "en") return <>{item.name}</>;
   if (language === "fr") return <>{french}</>;
   return (
@@ -117,7 +118,7 @@ function App() {
   const [section, setSection] = useState("home");
   const [query, setQuery] = useState("");
   const [catalogId, setCatalogId] = useState("warframes");
-  const [language, setLanguage] = useState("both");
+  const [language, setLanguage] = useState("fr");
   const [selectedDetail, setSelectedDetail] = useState(null);
 
   const activeCatalog = catalogs.find((catalog) => catalog.id === catalogId);
@@ -332,6 +333,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
 
         <div className="catalog-table">
           <div className="table-head">
+            <span>Visuel</span>
             <span>{appText(language, "name")}</span>
             <span>{enriched ? appText(language, "rarity") : appText(language, "type")}</span>
             <span>{enriched ? appText(language, "acquisition") : appText(language, "uniqueId")}</span>
@@ -351,6 +353,11 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
                       : undefined
                 }
               >
+                {item.localImage ? (
+                  <img className="table-item-thumb" src={item.localImage} alt="" loading="lazy" />
+                ) : (
+                  <span className="table-item-glyph">{item.nameFr?.charAt(0) || item.name.charAt(0)}</span>
+                )}
                 <strong><ItemName item={item} catalogId={catalog.id} language={language} /></strong>
                 {detail ? (
                   <>
@@ -384,13 +391,41 @@ function ItemDetail({ item, kind, language, onBack }) {
   const enDescription = item.translations?.en?.description;
   const frDescription = item.translations?.fr?.description;
   const maxRankStats = item.levelStats?.[item.levelStats.length - 1]?.stats || [];
-  const enImage =
+  const displayedRankStats =
+    language === "fr" && item.levelStatsFr?.length
+      ? item.levelStatsFr
+      : item.levelStats || [];
+  const enCard =
+    item.cardImageEn ||
     item.localImageEn ||
-    item.imageUrl;
-  const officialImage = enImage;
-  const frImage =
+    null;
+  const frCard =
+    item.cardImageFr ||
     item.localImageFr ||
-    enImage;
+    null;
+
+  function RealCard({ locale, expanded = false }) {
+    const card = locale === "fr" ? frCard : enCard;
+    if (!card) {
+      return (
+        <div className={`real-card-missing ${expanded ? "lightbox" : ""}`}>
+          <span>{locale === "fr" ? "FR" : "EN"}</span>
+          <strong>
+            {locale === "fr"
+              ? "Image officielle française introuvable"
+              : "Image officielle anglaise introuvable"}
+          </strong>
+        </div>
+      );
+    }
+    return (
+      <img
+        className={expanded ? "real-card expanded" : "real-card"}
+        src={card}
+        alt={`${locale.toUpperCase()} - ${locale === "fr" ? frName : enName}`}
+      />
+    );
+  }
 
   useEffect(() => {
     if (!imageExpanded) return undefined;
@@ -443,25 +478,26 @@ function ItemDetail({ item, kind, language, onBack }) {
             {item.isExilus && <span>Exilus</span>}
           </div>
         </div>
-        <button
-          className="item-image-wrap"
-          type="button"
-          onClick={() => item.imageUrl && setImageExpanded(true)}
-          aria-label={language === "fr" ? "Agrandir l'image" : "Expand image"}
-        >
-          {item.imageUrl ? (
-            <img
-              src={language === "fr" ? frImage : officialImage}
-              alt={`${enName}${frName !== enName ? ` / ${frName}` : ""}`}
-              loading="lazy"
-            />
-          ) : (
-            <div className="item-image-placeholder">{kind === "arcane" ? "A" : "M"}</div>
-          )}
-          {item.imageUrl && <span className="zoom-hint">↗</span>}
-        </button>
+        {(kind === "mod" || kind === "arcane") && (
+          <button
+            className="item-card-wrap real-card-wrap"
+            type="button"
+            onClick={() => setImageExpanded(true)}
+            aria-label={language === "fr" ? "Agrandir la carte" : "Expand card"}
+          >
+            {language === "both" ? (
+              <>
+                <RealCard locale="en" />
+                <RealCard locale="fr" />
+              </>
+            ) : (
+              <RealCard locale={language === "fr" ? "fr" : "en"} />
+            )}
+            <span className="zoom-hint">↗</span>
+          </button>
+        )}
       </section>
-      {imageExpanded && item.imageUrl && (
+      {imageExpanded && (
         <div
           className="image-lightbox"
           role="dialog"
@@ -470,11 +506,15 @@ function ItemDetail({ item, kind, language, onBack }) {
           aria-label={language === "fr" ? "Fermer l'image agrandie" : "Close expanded image"}
         >
           <span className="lightbox-backdrop" />
-          <figure onClick={(event) => event.stopPropagation()}>
-            <img
-              src={language === "fr" ? frImage : officialImage}
-              alt={`${enName}${frName !== enName ? ` / ${frName}` : ""}`}
-            />
+          <figure className="card-lightbox-content" onClick={(event) => event.stopPropagation()}>
+            {language === "both" ? (
+              <>
+                <RealCard locale="en" expanded />
+                <RealCard locale="fr" expanded />
+              </>
+            ) : (
+              <RealCard locale={language === "fr" ? "fr" : "en"} expanded />
+            )}
           </figure>
           <button
             className="lightbox-close"
@@ -493,9 +533,9 @@ function ItemDetail({ item, kind, language, onBack }) {
               {language === "fr" ? "STATISTIQUES PAR RANG" : "STATS BY RANK"}
             </div>
             <div className="rank-stats">
-              {item.levelStats?.length ? item.levelStats.map((rank, index) => (
+              {displayedRankStats?.length ? displayedRankStats.map((rank, index) => (
                 <div className="rank-row" key={index}>
-                  <span>{index === item.levelStats.length - 1 ? "MAX" : `R${index}`}</span>
+                  <span>{index === displayedRankStats.length - 1 ? "MAX" : `R${index}`}</span>
                   <div>
                     {(rank.stats || []).map((stat, statIndex) => (
                       <p key={statIndex}>{stat}</p>

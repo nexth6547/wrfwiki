@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T19:33:37.107Z",
+  "locale": "fr",
+  "source": "WFCD warframe-items i18n.json",
+  "coverage": {
+    "warframes": {
+      "total": 110,
+      "names": 110,
+      "descriptions": 109
+    },
+    "primaries": {
+      "total": 184,
+      "names": 184,
+      "descriptions": 184
+    },
+    "secondaries": {
+      "total": 144,
+      "names": 144,
+      "descriptions": 144
+    },
+    "melee": {
+      "total": 212,
+      "names": 212,
+      "descriptions": 212
+    },
+    "mods": {
+      "total": 1733,
+      "names": 1714,
+      "descriptions": 141
+    },
+    "arcanes": {
+      "total": 172,
+      "names": 172,
+      "descriptions": 0
+    }
+  }
+}

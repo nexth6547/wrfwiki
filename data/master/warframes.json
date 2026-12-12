@@ -1,662 +1,1212 @@
 [
   {
     "name": "Ash",
+    "nameFr": "Ash",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Ninja/Ninja"
+    "uniqueName": "/Lotus/Powersuits/Ninja/Ninja",
+    "imageName": "ash-f2c6f3ab3f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ash-f2c6f3ab3f.png",
+    "descriptionFr": "Admirez le saint patron de l'école d'assassinat politique Orokin. Ash est spécialisé dans la furtivité. Ses victimes sentent sa lame avant de la voir.",
+    "localImage": "/images/warframes/ash.webp"
   },
   {
     "name": "Ash Prime",
+    "nameFr": "Ash Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Ninja/AshPrime"
+    "uniqueName": "/Lotus/Powersuits/Ninja/AshPrime",
+    "imageName": "ash-prime-bfcb09331e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ash-prime-bfcb09331e.png",
+    "descriptionFr": "La distraction et les subterfuges deviennent des armes mortelles avec Ash Prime. Elle possède des polarités de mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/ash-prime.webp"
   },
   {
     "name": "Atlas",
+    "nameFr": "Atlas",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Brawler/Brawler"
+    "uniqueName": "/Lotus/Powersuits/Brawler/Brawler",
+    "imageName": "atlas-a39443cc8b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/atlas-a39443cc8b.png",
+    "descriptionFr": "Les ennemis tremblent devant le bagarreur aux poings aussi durs que la pierre. Atlas inflige des dégâts importants. Contrôlez les éléments terrestres qui constituent la base de tout champ de bataille.",
+    "localImage": "/images/warframes/atlas.webp"
   },
   {
     "name": "Atlas Prime",
+    "nameFr": "Atlas Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Brawler/AtlasPrime"
+    "uniqueName": "/Lotus/Powersuits/Brawler/AtlasPrime",
+    "imageName": "atlas-prime-7312f6d838.png",
+    "imageUrl": "https://cdn.warframestat.us/img/atlas-prime-7312f6d838.png",
+    "descriptionFr": "Au temps jadis, on disait que les montagnes abritaient des guerriers. Aujourd'hui, la montagne est devenue le guerrier.",
+    "localImage": "/images/warframes/atlas-prime.webp"
   },
   {
     "name": "Banshee",
+    "nameFr": "Banshee",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Banshee/Banshee"
+    "uniqueName": "/Lotus/Powersuits/Banshee/Banshee",
+    "imageName": "banshee-f3216d3957.png",
+    "imageUrl": "https://cdn.warframestat.us/img/banshee-f3216d3957.png",
+    "descriptionFr": "L'appel de Banshee annonce la mort. Elle maintient le contrôle des foules et identifie les points faibles de l'ennemi avec des attaques sonores. Peu d'adversaires peuvent tenir leur position lorsqu'ils sont frappés par sa force.",
+    "localImage": "/images/warframes/banshee.webp"
   },
   {
     "name": "Banshee Prime",
+    "nameFr": "Banshee Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Banshee/BansheePrime"
+    "uniqueName": "/Lotus/Powersuits/Banshee/BansheePrime",
+    "imageName": "banshee-prime-7bebac6654.png",
+    "imageUrl": "https://cdn.warframestat.us/img/banshee-prime-7bebac6654.png",
+    "descriptionFr": "Banshee Prime assaille ses ennemis en manipulant les forces soniques à des fins meurtrières. Elle possède des polarités de mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/banshee-prime.webp"
   },
   {
     "name": "Baruuk",
+    "nameFr": "Baruuk",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Pacifist/Pacifist"
+    "uniqueName": "/Lotus/Powersuits/Pacifist/Pacifist",
+    "imageName": "baruuk-e935d0749d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/baruuk-e935d0749d.png",
+    "descriptionFr": "Méfiez-vous de la patience. Baruuk maîtrise la capacité de survie et le contrôle des foules. Poussé au-delà de ses limites, il déchaîne sa tempête intérieure.",
+    "localImage": "/images/warframes/baruuk.webp"
   },
   {
     "name": "Baruuk Prime",
+    "nameFr": "Baruuk Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Pacifist/BaruukPrime"
+    "uniqueName": "/Lotus/Powersuits/Pacifist/BaruukPrime",
+    "imageName": "baruuk-prime-7e1a50c877.png",
+    "imageUrl": "https://cdn.warframestat.us/img/baruuk-prime-7e1a50c877.png",
+    "descriptionFr": "Condamnés sont les fous qui attaquent la paix et épuisent la retenue de ce guerrier réticent.",
+    "localImage": "/images/warframes/baruuk-prime.webp"
   },
   {
     "name": "Bonewidow",
+    "nameFr": "Bonewidow",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/EntratiMech/ThanoTech"
+    "uniqueName": "/Lotus/Powersuits/EntratiMech/ThanoTech",
+    "imageName": "bonewidow-e6080b9313.png",
+    "imageUrl": "https://cdn.warframestat.us/img/bonewidow-e6080b9313.png",
+    "descriptionFr": "Ce redoutable Necramech, conçu en l'honneur de la matriarche Entrati, est un solide combattant de première ligne. Privilégiant l'Armure et la Santé plutôt que la résistance du Bouclier, Bonewidow peut attraper et lancer des ennemis, déployer un bouclier lourd pour la défense personnelle et traverser les rangs adverses avec une lame de guerre massive.",
+    "localImage": null
   },
   {
     "name": "Caliban",
+    "nameFr": "Caliban",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Sentient/Sentient"
+    "uniqueName": "/Lotus/Powersuits/Sentient/Sentient",
+    "imageName": "caliban-c2f7820be2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/caliban-c2f7820be2.png",
+    "descriptionFr": "L'héritier des royaumes jumeaux. Les vies biologique et Sentient se rencontrent avec Caliban. Monarque habile, il offre à la fois un contrôle des foules et une bonne capacité de survie. Son créateur avait plus d'un monde en tête.",
+    "localImage": "/images/warframes/caliban.webp"
   },
   {
     "name": "Chroma",
+    "nameFr": "Chroma",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Dragon/Dragon"
+    "uniqueName": "/Lotus/Powersuits/Dragon/Dragon",
+    "imageName": "chroma-2fd0ea0ba6.png",
+    "imageUrl": "https://cdn.warframestat.us/img/chroma-2fd0ea0ba6.png",
+    "descriptionFr": "Libérez le draconique. Chroma utilise le Feu, l'Électricité, le Poison et la Glace pour infliger des Dégâts importants tout en maintenant sa capacité de survie. Envolez-vous avec fureur.",
+    "localImage": "/images/warframes/chroma.webp"
   },
   {
     "name": "Chroma Prime",
+    "nameFr": "Chroma Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Dragon/ChromaPrime"
+    "uniqueName": "/Lotus/Powersuits/Dragon/ChromaPrime",
+    "imageName": "chroma-prime-2ac05d2866.png",
+    "imageUrl": "https://cdn.warframestat.us/img/chroma-prime-2ac05d2866.png",
+    "descriptionFr": "Maîtrisez les éléments et libérez une destruction sans précédent avec Chroma Prime. Possède des polarités de mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/chroma-prime.webp"
   },
   {
     "name": "Citrine",
+    "nameFr": "Citrine",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Geode/Geode"
+    "uniqueName": "/Lotus/Powersuits/Geode/Geode",
+    "imageName": "citrine-d7392c4d7d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/citrine-d7392c4d7d.png",
+    "descriptionFr": "Contemplez le Bastion de Cristal. La puissance cristalline de Citrine soutient les alliés sur le champ de bataille. Le combat ne fait qu'améliorer sa beauté fractale.",
+    "localImage": "/images/warframes/citrine.webp"
   },
   {
     "name": "Cyte-09",
+    "nameFr": "Cyte-09",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Frumentarius/Frumentarius"
+    "uniqueName": "/Lotus/Powersuits/Frumentarius/Frumentarius",
+    "imageName": "cyte-09-62e778e37c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cyte-09-62e778e37c.png",
+    "descriptionFr": "Bougez comme une ombre, frappez avec force. Les Orokins ont créé une Warframe qui allie Dégâts et furtivité pour éliminer les problèmes, mais elle a disparu dans le chaos de leur déclin. Il ne reste qu'un code de production: Cyte-09.",
+    "localImage": null
   },
   {
     "name": "Dagath",
+    "nameFr": "Dagath",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Dagath/Dagath"
+    "uniqueName": "/Lotus/Powersuits/Dagath/Dagath",
+    "imageName": "dagath-7589f2ce5b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dagath-7589f2ce5b.png",
+    "descriptionFr": "Ne sous-estimez jamais le pouvoir et la colère d’une tristesse maussade. La malveillance de Dagath inflige des dégâts importants.",
+    "localImage": null
   },
   {
     "name": "Dante",
+    "nameFr": "Dante",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Pagemaster/Pagemaster"
+    "uniqueName": "/Lotus/Powersuits/Pagemaster/Pagemaster",
+    "imageName": "dante-43d70fb91a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dante-43d70fb91a.png",
+    "descriptionFr": "Protecteur des connaissances. Gardien du passé. Chercheur audacieux de la tradition du Cabinet de Curiosités. Dante compose des contes mystérieux pour soutenir ses alliés et dévaster ses ennemis.",
+    "localImage": null
   },
   {
     "name": "Ember",
+    "nameFr": "Ember",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Ember/Ember"
+    "uniqueName": "/Lotus/Powersuits/Ember/Ember",
+    "imageName": "ember-338265ce88.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ember-338265ce88.png",
+    "descriptionFr": "Exploitez la puissance du feu. La chaleur d'Ember inflige des Dégâts importants. Elle garde la tête froide dans le feu de l'action.",
+    "localImage": "/images/warframes/ember.webp"
   },
   {
     "name": "Ember Prime",
+    "nameFr": "Ember Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Ember/EmberPrime"
+    "uniqueName": "/Lotus/Powersuits/Ember/EmberPrime",
+    "imageName": "ember-prime-e978f28a35.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ember-prime-e978f28a35.png",
+    "descriptionFr": "Ember Prime offre le même potentiel de destruction qu'Ember mais dispose de polarités de mod uniques, permettant une plus grande personnalisation.",
+    "localImage": "/images/warframes/ember-prime.webp"
   },
   {
     "name": "Equinox",
+    "nameFr": "Equinox",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/YinYang/YinYang"
+    "uniqueName": "/Lotus/Powersuits/YinYang/YinYang",
+    "imageName": "equinox-ae1572be82.png",
+    "imageUrl": "https://cdn.warframestat.us/img/equinox-ae1572be82.png",
+    "descriptionFr": "Equinox émerge du jour et de la nuit. Sa forme Diurne offre un soutien offensif tandis que sa forme Nocturne fournit un soutien défensif. Elle prospère entre les royaumes.",
+    "localImage": "/images/warframes/equinox.webp"
   },
   {
     "name": "Equinox Prime",
+    "nameFr": "Equinox Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/YinYang/EquinoxPrime"
+    "uniqueName": "/Lotus/Powersuits/YinYang/EquinoxPrime",
+    "imageName": "equinox-prime-9fbe947b57.png",
+    "imageUrl": "https://cdn.warframestat.us/img/equinox-prime-9fbe947b57.png",
+    "descriptionFr": "Le Jour et la Nuit dans leur forme parfaitement équilibrée, la grâce parfaite de l'être parcourant les lisières.",
+    "localImage": "/images/warframes/equinox-prime.webp"
   },
   {
     "name": "Excalibur",
+    "nameFr": "Excalibur",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur"
+    "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur",
+    "imageName": "excalibur-2621a69bfa.png",
+    "imageUrl": "https://cdn.warframestat.us/img/excalibur-2621a69bfa.png",
+    "descriptionFr": "Excalibur représente l'esprit guerrier. Son art de l'épée inflige des Dégâts importants. Il est l'incarnation de l'excellence martiale.",
+    "localImage": "/images/warframes/excalibur.webp"
   },
   {
     "name": "Excalibur Prime",
+    "nameFr": "Excalibur Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburPrime"
+    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburPrime",
+    "imageName": "excalibur-prime-6d56b10bbf.png",
+    "imageUrl": "https://cdn.warframestat.us/img/excalibur-prime-6d56b10bbf.png",
+    "descriptionFr": "Excalibur Prime est l'exemple même de la mobilité et de l'attaque, et offre les mêmes caractéristiques qu'Excalibur, mais dispose d'un unique emplacement polarisé préinstallé pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/excalibur-prime.webp"
   },
   {
     "name": "Excalibur Umbra",
+    "nameFr": "Excalibur Umbra",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbra"
+    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburUmbra",
+    "imageName": "excalibur-umbra-d421af56c1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/excalibur-umbra-d421af56c1.png",
+    "descriptionFr": "Des ombres d'une nuit immémoriale émerge un nouvel Excalibur.",
+    "localImage": "/images/warframes/excalibur-umbra.webp"
   },
   {
     "name": "Frost",
+    "nameFr": "Frost",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Frost/Frost"
+    "uniqueName": "/Lotus/Powersuits/Frost/Frost",
+    "imageName": "frost-620cddb4a6.png",
+    "imageUrl": "https://cdn.warframestat.us/img/frost-620cddb4a6.png",
+    "descriptionFr": "Lorsque Frost arrive sur le champ de bataille, les ennemis ressentent un frisson. Les attaques de Frost contrôlent les foules, protègent les objectifs et augmentent la capacité de survie. Maîtrisez le froid mordant.",
+    "localImage": "/images/warframes/frost.webp"
   },
   {
     "name": "Frost Prime",
+    "nameFr": "Frost Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Frost/FrostPrime"
+    "uniqueName": "/Lotus/Powersuits/Frost/FrostPrime",
+    "imageName": "frost-prime-f177de2e0c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/frost-prime-f177de2e0c.png",
+    "descriptionFr": "En plus des Pouvoirs polaires de Frost, Frost Prime dispose de polarités de Mods uniques lui permettant de gagner en puissance.",
+    "localImage": "/images/warframes/frost-prime.webp"
   },
   {
     "name": "Gara",
+    "nameFr": "Gara",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Glass/Glass"
+    "uniqueName": "/Lotus/Powersuits/Glass/Glass",
+    "imageName": "gara-b2089c43f8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gara-b2089c43f8.png",
+    "descriptionFr": "Les ennemis sont fragilisés par le toucher mortel de Gara. Les Pouvoirs vitriques de Gara lui offrent, à elle et à ses alliés, une capacité de survie et infligent des Dégâts importants. Brisez l'ennemi.",
+    "localImage": "/images/warframes/gara.webp"
   },
   {
     "name": "Gara Prime",
+    "nameFr": "Gara Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Glass/GaraPrime"
+    "uniqueName": "/Lotus/Powersuits/Glass/GaraPrime",
+    "imageName": "gara-prime-faf70dfd7c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gara-prime-faf70dfd7c.png",
+    "descriptionFr": "Continuez la légende du guerrier de verre, Gara. Dominez le champ de bataille avec la puissance et la pureté du cristal.",
+    "localImage": "/images/warframes/gara-prime.webp"
   },
   {
     "name": "Garuda",
+    "nameFr": "Garuda",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Garuda/Garuda"
+    "uniqueName": "/Lotus/Powersuits/Garuda/Garuda",
+    "imageName": "garuda-5e3cc04493.png",
+    "imageUrl": "https://cdn.warframestat.us/img/garuda-5e3cc04493.png",
+    "descriptionFr": "La jeune envoyée de la mort aiguise ses serres. Garuda fait couler le sang de ses ennemis et inflige des Dégâts importants. La beauté sanguinaire de la puissance mortelle.",
+    "localImage": "/images/warframes/garuda.webp"
   },
   {
     "name": "Garuda Prime",
+    "nameFr": "Garuda Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Garuda/GarudaPrime"
+    "uniqueName": "/Lotus/Powersuits/Garuda/GarudaPrime",
+    "imageName": "garuda-prime-2c4ce210a0.png",
+    "imageUrl": "https://cdn.warframestat.us/img/garuda-prime-2c4ce210a0.png",
+    "descriptionFr": "Parée de blanc, d'or et d'un écarlate des plus profonds, la reine sanglante se présente dans toute sa gloire.",
+    "localImage": "/images/warframes/garuda-prime.webp"
   },
   {
     "name": "Gauss",
+    "nameFr": "Gauss",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Runner/Runner"
+    "uniqueName": "/Lotus/Powersuits/Runner/Runner",
+    "imageName": "gauss-8060019853.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gauss-8060019853.png",
+    "descriptionFr": "Prenez les choses en main avec le Conquérant d'Altra. Gauss est rapide, inflige des Dégâts importants et a une forte capacité de survie. Le mouvement charge sa puissante batterie, alors n'arrêtez jamais de bouger.",
+    "localImage": "/images/warframes/gauss.webp"
   },
   {
     "name": "Gauss Prime",
+    "nameFr": "Gauss Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Runner/GaussPrime"
+    "uniqueName": "/Lotus/Powersuits/Runner/GaussPrime",
+    "imageName": "gauss-prime-170a77a036.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gauss-prime-170a77a036.png",
+    "descriptionFr": "Le vif-argent prend forme. Gauss Prime ne tolère aucune allusion à la défaite.",
+    "localImage": "/images/warframes/gauss-prime.webp"
   },
   {
     "name": "Grendel",
+    "nameFr": "Grendel",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Devourer/Devourer"
+    "uniqueName": "/Lotus/Powersuits/Devourer/Devourer",
+    "imageName": "grendel-4d1c382605.png",
+    "imageUrl": "https://cdn.warframestat.us/img/grendel-4d1c382605.png",
+    "descriptionFr": "Grendel voit chaque champ de bataille comme un buffet. Son appétit insatiable le récompense avec une grande capacité de survie. Les ennemis seront mangés. Et régurgités.",
+    "localImage": "/images/warframes/grendel.webp"
   },
   {
     "name": "Grendel Prime",
+    "nameFr": "Grendel Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Devourer/GrendelPrime"
+    "uniqueName": "/Lotus/Powersuits/Devourer/GrendelPrime",
+    "imageName": "grendel-prime-e23d41072d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/grendel-prime-e23d41072d.png",
+    "descriptionFr": "Primitif. Insatiable. Grendel Prime dévore tous ceux qui s'opposent à lui.",
+    "localImage": "/images/warframes/grendel-prime.webp"
   },
   {
     "name": "Gyre",
+    "nameFr": "Gyre",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Gyre/Gyre"
+    "uniqueName": "/Lotus/Powersuits/Gyre/Gyre",
+    "imageName": "gyre-b17b2d4464.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gyre-b17b2d4464.png",
+    "descriptionFr": "Anéantissez les ennemis avec la conductivité des bobines et des émetteurs. Les attaques électriques de Gyre permettent de contrôler les foules. Elle est l'incarnation d'une théorie élégante.",
+    "localImage": "/images/warframes/gyre.webp"
   },
   {
     "name": "Harrow",
+    "nameFr": "Harrow",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Priest/Priest"
+    "uniqueName": "/Lotus/Powersuits/Priest/Priest",
+    "imageName": "harrow-7f74b91fce.png",
+    "imageUrl": "https://cdn.warframestat.us/img/harrow-7f74b91fce.png",
+    "descriptionFr": "Atteignez la rédemption par la vengeance. Harrow augmente les Dégâts pour soutenir les alliés. Défiez les ennemis et élevez-vous.",
+    "localImage": "/images/warframes/harrow.webp"
   },
   {
     "name": "Harrow Prime",
+    "nameFr": "Harrow Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Priest/HarrowPrime"
+    "uniqueName": "/Lotus/Powersuits/Priest/HarrowPrime",
+    "imageName": "harrow-prime-8237c36a69.png",
+    "imageUrl": "https://cdn.warframestat.us/img/harrow-prime-8237c36a69.png",
+    "descriptionFr": "L'Inquisiteur Éternel se lève, sanctifié par le Néant, prêchant un évangile de fer et de flamme.",
+    "localImage": null
   },
   {
     "name": "Helminth",
+    "nameFr": "Helminth",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/Helminth"
+    "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/Helminth",
+    "imageName": null,
+    "imageUrl": null,
+    "descriptionFr": null,
+    "localImage": null
   },
   {
     "name": "Hildryn",
+    "nameFr": "Hildryn",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/IronFrame/IronFrame"
+    "uniqueName": "/Lotus/Powersuits/IronFrame/IronFrame",
+    "imageName": "hildryn-ceaeb4320d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hildryn-ceaeb4320d.png",
+    "descriptionFr": "La force est la vertu d'Hildryn. Ses Pouvoirs uniques aux Dégâts élevés sont alimentés par ses Boucliers, qui peuvent être rechargés avec de l'Énergie. Hildryn prouve qu'une attaque puissante est une bonne défense.",
+    "localImage": "/images/warframes/hildryn.webp"
   },
   {
     "name": "Hildryn Prime",
+    "nameFr": "Hildryn Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/IronFrame/IronFramePrime"
+    "uniqueName": "/Lotus/Powersuits/IronFrame/IronFramePrime",
+    "imageName": "hildryn-prime-20937cebe2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hildryn-prime-20937cebe2.png",
+    "descriptionFr": "Hildryn Prime prouve que le succès récompense la discipline.",
+    "localImage": null
   },
   {
     "name": "Hydroid",
+    "nameFr": "Hydroid",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Pirate/Pirate"
+    "uniqueName": "/Lotus/Powersuits/Pirate/Pirate",
+    "imageName": "hydroid-e97d6abb00.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hydroid-e97d6abb00.png",
+    "descriptionFr": "Hydroid invoque la puissance des profondeurs de l'océan. Il peut contrôler les foules avec ses attaques. Ses ennemis connaîtront une mort aquatique.",
+    "localImage": "/images/warframes/hydroid.webp"
   },
   {
     "name": "Hydroid Prime",
+    "nameFr": "Hydroid Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Pirate/HydroidPrime"
+    "uniqueName": "/Lotus/Powersuits/Pirate/HydroidPrime",
+    "imageName": "hydroid-prime-718aec2104.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hydroid-prime-718aec2104.png",
+    "descriptionFr": "Maîtrisez la furie de l'océan avec ce souverain d'or et d'argent. Hydroid Prime possède des polarités de mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/hydroid-prime.webp"
   },
   {
     "name": "Inaros",
+    "nameFr": "Inaros",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Sandman/Sandman"
+    "uniqueName": "/Lotus/Powersuits/Sandman/Sandman",
+    "imageName": "inaros-826f62196f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/inaros-826f62196f.png",
+    "descriptionFr": "Inaros contrôle le redoutable désert. Il survit comme les sables trompeurs qui lui donnent son pouvoir. La légende se souvient d'Inaros comme du dévoreur de peur.",
+    "localImage": "/images/warframes/inaros.webp"
   },
   {
     "name": "Inaros Prime",
+    "nameFr": "Inaros Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Sandman/InarosPrime"
+    "uniqueName": "/Lotus/Powersuits/Sandman/InarosPrime",
+    "imageName": "inaros-prime-f6689c5568.png",
+    "imageUrl": "https://cdn.warframestat.us/img/inaros-prime-f6689c5568.png",
+    "descriptionFr": "Lève-toi, immortel, pour leur insuffler la peur d'Inaros. Doté de polarités de Mod modifiées pour une personnalisation améliorée.",
+    "localImage": "/images/warframes/inaros-prime.webp"
   },
   {
     "name": "Ivara",
+    "nameFr": "Ivara",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Ranger/Ranger"
+    "uniqueName": "/Lotus/Powersuits/Ranger/Ranger",
+    "imageName": "ivara-d0be78df04.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ivara-d0be78df04.png",
+    "descriptionFr": "La chasseresse bande son arc. Ivara est la furtivité incarnée. Ses ennemis vivent dans la crainte de ses attaques soudaines.",
+    "localImage": "/images/warframes/ivara.webp"
   },
   {
     "name": "Ivara Prime",
+    "nameFr": "Ivara Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Ranger/IvaraPrime"
+    "uniqueName": "/Lotus/Powersuits/Ranger/IvaraPrime",
+    "imageName": "ivara-prime-1be20f1393.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ivara-prime-1be20f1393.png",
+    "descriptionFr": "Aussi majestueuse et fatale qu'une forêt lugubre, voici la reine de la chasse dans sa forme la plus exquise.",
+    "localImage": "/images/warframes/ivara-prime.webp"
   },
   {
     "name": "Jade",
+    "nameFr": "Jade",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Choir/Choir"
+    "uniqueName": "/Lotus/Powersuits/Choir/Choir",
+    "imageName": "jade-d88fcb42ca.png",
+    "imageUrl": "https://cdn.warframestat.us/img/jade-d88fcb42ca.png",
+    "descriptionFr": "Laissez-vous captiver par le chant de la dévastation. À travers elle, la Lumière de Jade peut être une puissance de destruction ou une source de soutien.",
+    "localImage": null
   },
   {
     "name": "Khora",
+    "nameFr": "Khora",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Khora/Khora"
+    "uniqueName": "/Lotus/Powersuits/Khora/Khora",
+    "imageName": "khora-2062e830c0.png",
+    "imageUrl": "https://cdn.warframestat.us/img/khora-2062e830c0.png",
+    "descriptionFr": "Khora est toute en fouet et en griffe. Elle travaille avec son compagnon Kavat, Venari, pour infliger des Dégâts importants et assurer le contrôle des foules. Deux corps, une seule volonté.",
+    "localImage": "/images/warframes/khora.webp"
   },
   {
     "name": "Khora Prime",
+    "nameFr": "Khora Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Khora/KhoraPrime"
+    "uniqueName": "/Lotus/Powersuits/Khora/KhoraPrime",
+    "imageName": "khora-prime-29d9f8a9d7.png",
+    "imageUrl": "https://cdn.warframestat.us/img/khora-prime-29d9f8a9d7.png",
+    "descriptionFr": "Maîtresse et monstre dans un ensemble harmonieux. Cette chasseresse parée d'or et son loyal Kavat, Venari, dominent le champ de bataille de leur volonté.",
+    "localImage": "/images/warframes/khora-prime.webp"
   },
   {
     "name": "Koumei",
+    "nameFr": "Koumei",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Koumei/Koumei"
+    "uniqueName": "/Lotus/Powersuits/Koumei/Koumei",
+    "imageName": "koumei-6cf94f7516.png",
+    "imageUrl": "https://cdn.warframestat.us/img/koumei-6cf94f7516.png",
+    "descriptionFr": "Tentez votre chance avec la jeune fille aux dés. Koumei tisse le destin pour générer des Dégâts et assurer sa survie. Pour les vertueux, elle est un oracle. Pour les malfaisants, un jeu de hasard périlleux.",
+    "localImage": "/images/warframes/koumei.webp"
   },
   {
     "name": "Kullervo",
+    "nameFr": "Kullervo",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricus"
+    "uniqueName": "/Lotus/Powersuits/PaxDuviricus/PaxDuviricus",
+    "imageName": "kullervo-994239dee1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kullervo-994239dee1.png",
+    "descriptionFr": "Kullervo répond de ses péchés et des péchés des autres. Ses poignards et ses prouesses au corps à corps infligent des Dégâts importants. Utilisez le pouvoir de la trahison pour étancher sa soif de vengeance.",
+    "localImage": "/images/warframes/kullervo.webp"
   },
   {
     "name": "Lavos",
+    "nameFr": "Lavos",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Alchemist/Alchemist"
+    "uniqueName": "/Lotus/Powersuits/Alchemist/Alchemist",
+    "imageName": "lavos-aea18ae52f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/lavos-aea18ae52f.png",
+    "descriptionFr": "Les serpents de Lavos l'encouragent alors qu'il transmute le champ de bataille. Il utilise le Poison, la Glace, l'Électricité et le Feu pour infliger des Dégâts Élémentaires. Exploitez le pouvoir de ce sombre alchimiste.",
+    "localImage": "/images/warframes/lavos.webp"
   },
   {
     "name": "Lavos Prime",
+    "nameFr": "Lavos Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Alchemist/LavosPrime"
+    "uniqueName": "/Lotus/Powersuits/Alchemist/LavosPrime",
+    "imageName": "lavos-prime-90a6c16d29.png",
+    "imageUrl": "https://cdn.warframestat.us/img/lavos-prime-90a6c16d29.png",
+    "descriptionFr": "Certaines Warframes étaient Prime dès le départ. D'autres ont évolué. Lavos, le maître de la transmutation, ne s'est incliné devant personne alors qu'il forgeait son propre chemin vers la bravoure.",
+    "localImage": "/images/warframes/lavos-prime.webp"
   },
   {
     "name": "Limbo",
+    "nameFr": "Limbo",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Magician/Magician"
+    "uniqueName": "/Lotus/Powersuits/Magician/Magician",
+    "imageName": "limbo-c107f3bcc2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/limbo-c107f3bcc2.png",
+    "descriptionFr": "Maîtrisez le fossé entre l'ombre et la substance. Limbo perturbe l'espace-temps pour contrôler les foules. Il est chez lui là où d'autres luttent avec ce qui est réel.",
+    "localImage": "/images/warframes/limbo.webp"
   },
   {
     "name": "Limbo Prime",
+    "nameFr": "Limbo Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Magician/LimboPrime"
+    "uniqueName": "/Lotus/Powersuits/Magician/LimboPrime",
+    "imageName": "limbo-prime-7449a6c1ce.png",
+    "imageUrl": "https://cdn.warframestat.us/img/limbo-prime-7449a6c1ce.png",
+    "descriptionFr": "Dansez entre les réalités avec ce voyageur dimensionnel doré. Possédant des polarités de mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/limbo-prime.webp"
   },
   {
     "name": "Loki",
+    "nameFr": "Loki",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Loki/Loki"
+    "uniqueName": "/Lotus/Powersuits/Loki/Loki",
+    "imageName": "loki-04905b317a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/loki-04905b317a.png",
+    "descriptionFr": "Loki connaît l'art de la tromperie. Il utilise la furtivité pour tromper les ennemis et répandre la confusion.",
+    "localImage": "/images/warframes/loki.webp"
   },
   {
     "name": "Loki Prime",
+    "nameFr": "Loki Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Loki/LokiPrime"
+    "uniqueName": "/Lotus/Powersuits/Loki/LokiPrime",
+    "imageName": "loki-prime-5b192774c4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/loki-prime-5b192774c4.png",
+    "descriptionFr": "Semez la confusion, trompez et détruisez avec Loki Prime. Possède des polarités de mod altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/loki-prime.webp"
   },
   {
     "name": "Mag",
+    "nameFr": "Mag",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Mag/Mag"
+    "uniqueName": "/Lotus/Powersuits/Mag/Mag",
+    "imageName": "mag-1a461f5a07.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mag-1a461f5a07.png",
+    "descriptionFr": "Abattez vos ennemis avec une force magnétique. Mag modifie les champs magnétiques pour contrôler les foules et dépouiller les défenses ennemies. Peu de gens peuvent résister à son attraction ou à sa répulsion.",
+    "localImage": "/images/warframes/mag.webp"
   },
   {
     "name": "Mag Prime",
+    "nameFr": "Mag Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Mag/MagPrime"
+    "uniqueName": "/Lotus/Powersuits/Mag/MagPrime",
+    "imageName": "mag-prime-a3d6c2f9ba.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mag-prime-a3d6c2f9ba.png",
+    "descriptionFr": "L'exquise Mag Prime offre les mêmes Pouvoirs que Mag, mais avec des polarités de Mods uniques pour une plus grande personnalisation.",
+    "localImage": "/images/warframes/mag-prime.webp"
   },
   {
     "name": "Mesa",
+    "nameFr": "Mesa",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Cowgirl/Cowgirl"
+    "uniqueName": "/Lotus/Powersuits/Cowgirl/Cowgirl",
+    "imageName": "mesa-30651569ff.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mesa-30651569ff.png",
+    "descriptionFr": "La flingueuse a des mains qui ne tremblent jamais. Chaque tir inflige des Dégâts importants. Mesa est la tireuse le plus rapide du royaume.",
+    "localImage": "/images/warframes/mesa.webp"
   },
   {
     "name": "Mesa Prime",
+    "nameFr": "Mesa Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Cowgirl/MesaPrime"
+    "uniqueName": "/Lotus/Powersuits/Cowgirl/MesaPrime",
+    "imageName": "mesa-prime-f912b57a14.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mesa-prime-f912b57a14.png",
+    "descriptionFr": "Cette exécutrice tire plus rapidement que son ombre. Possède des polarités de mods modifiées pour plus de personnalisation.",
+    "localImage": "/images/warframes/mesa-prime.webp"
   },
   {
     "name": "Mirage",
+    "nameFr": "Mirage",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Harlequin/Harlequin"
+    "uniqueName": "/Lotus/Powersuits/Harlequin/Harlequin",
+    "imageName": "mirage-83f6195ffb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mirage-83f6195ffb.png",
+    "descriptionFr": "Le Tour de Passe-Passe de Mirage complète sa puissance. Ses ennemis éblouis subissent de lourds Dégâts. Doubles, lasers et pièges font partie de la mise en scène.",
+    "localImage": "/images/warframes/mirage.webp"
   },
   {
     "name": "Mirage Prime",
+    "nameFr": "Mirage Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Harlequin/MiragePrime"
+    "uniqueName": "/Lotus/Powersuits/Harlequin/MiragePrime",
+    "imageName": "mirage-prime-96a31c01da.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mirage-prime-96a31c01da.png",
+    "descriptionFr": "Jouez-vous de vos adversaires avec cette grande maîtresse de l'illusion et du chaos. Elle dispose de polarités de mod modifiées qui ouvrent de nouvelles perspectives en matière de personnalisation.",
+    "localImage": "/images/warframes/mirage-prime.webp"
   },
   {
     "name": "Nekros",
+    "nameFr": "Nekros",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Necro/Necro"
+    "uniqueName": "/Lotus/Powersuits/Necro/Necro",
+    "imageName": "nekros-61cb2c9f69.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nekros-61cb2c9f69.png",
+    "descriptionFr": "Il y a un faucheur connu sous le nom de Nekros. Il assure un contrôle en tous points mortel des foules. Les anciens ennemis deviennent des alliés lorsque Nekros les rappelle d'entre les morts.",
+    "localImage": "/images/warframes/nekros.webp"
   },
   {
     "name": "Nekros Prime",
+    "nameFr": "Nekros Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Necro/NekrosPrime"
+    "uniqueName": "/Lotus/Powersuits/Necro/NekrosPrime",
+    "imageName": "nekros-prime-4f3e86be2a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nekros-prime-4f3e86be2a.png",
+    "descriptionFr": "Le nouveau seigneur de la Mort, encore plus puissant grâce à ses polarités de mod modifiées.",
+    "localImage": "/images/warframes/nekros-prime.webp"
   },
   {
     "name": "Nezha",
+    "nameFr": "Nezha",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Nezha/Nezha"
+    "uniqueName": "/Lotus/Powersuits/Nezha/Nezha",
+    "imageName": "nezha-39ab6803c6.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nezha-39ab6803c6.png",
+    "descriptionFr": "Ce guerrier polyvalent protège les innocents. Les tactiques à multiples facettes de Nezha lui confèrent une grande capacité de survie car il inflige des Dégâts et permet de contrôler les foules. Son feu est porteur d'espoir.",
+    "localImage": "/images/warframes/nezha.webp"
   },
   {
     "name": "Nezha Prime",
+    "nameFr": "Nezha Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Nezha/NezhaPrime"
+    "uniqueName": "/Lotus/Powersuits/Nezha/NezhaPrime",
+    "imageName": "nezha-prime-b5e9ddf42b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nezha-prime-b5e9ddf42b.png",
+    "descriptionFr": "Contemplez l'Héritier des Vents Ardents dans sa mise la plus raffinée. Comprend des Polarités de Mods modifiées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/nezha-prime.webp"
   },
   {
     "name": "Nidus",
+    "nameFr": "Nidus",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Infestation/Infestation"
+    "uniqueName": "/Lotus/Powersuits/Infestation/Infestation",
+    "imageName": "nidus-02067c4ce9.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nidus-02067c4ce9.png",
+    "descriptionFr": "Nidus tire sa force de l'Infestation. Cela renforce sa capacité de survie car il inflige des Dégâts importants et il contrôle facilement les foules. Gangrenez vos ennemis.",
+    "localImage": "/images/warframes/nidus.webp"
   },
   {
     "name": "Nidus Prime",
+    "nameFr": "Nidus Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Infestation/InfestationPrime"
+    "uniqueName": "/Lotus/Powersuits/Infestation/InfestationPrime",
+    "imageName": "nidus-prime-c1781ebcc9.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nidus-prime-c1781ebcc9.png",
+    "descriptionFr": "La mutation est infinie. Le porteur du mal dévorant revient sous une forme depuis longtemps oubliée, affecté par une souche primitive de l'Infestation.",
+    "localImage": "/images/warframes/nidus-prime.webp"
   },
   {
     "name": "Nova",
+    "nameFr": "Nova",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/AntiMatter/Anti"
+    "uniqueName": "/Lotus/Powersuits/AntiMatter/Anti",
+    "imageName": "nova-1f908986f1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nova-1f908986f1.png",
+    "descriptionFr": "Maîtrisez l'antimatière. Nova utilise des antiparticules pour contrôler les foules et amplifier les Dégâts. Elle anéantit les ennemis en déstabilisant la matière elle-même.",
+    "localImage": "/images/warframes/nova.webp"
   },
   {
     "name": "Nova Prime",
+    "nameFr": "Nova Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/AntiMatter/NovaPrime"
+    "uniqueName": "/Lotus/Powersuits/AntiMatter/NovaPrime",
+    "imageName": "nova-prime-2345192401.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nova-prime-2345192401.png",
+    "descriptionFr": "Nova Prime sème la dévastation sur ses ennemis à l'aide de l'antimatière volatile. Elle possède des polarités modifiées pour plus de personnalisation.",
+    "localImage": "/images/warframes/nova-prime.webp"
   },
   {
     "name": "Nyx",
+    "nameFr": "Nyx",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Jade/Jade"
+    "uniqueName": "/Lotus/Powersuits/Jade/Jade",
+    "imageName": "nyx-b6f1ec8736.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nyx-b6f1ec8736.png",
+    "descriptionFr": "Les attaques psychiques font de Nyx un adversaire dangereux. Elle atteint la conscience ennemie pour contrôler les foules et retourner leurs attaques contre eux. Une telle manipulation peut renverser le cours de la bataille.",
+    "localImage": "/images/warframes/nyx.webp"
   },
   {
     "name": "Nyx Prime",
+    "nameFr": "Nyx Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Jade/NyxPrime"
+    "uniqueName": "/Lotus/Powersuits/Jade/NyxPrime",
+    "imageName": "nyx-prime-b16b670098.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nyx-prime-b16b670098.png",
+    "descriptionFr": "Infiltrez-vous dans les pensées de vos ennemis avec Nyx Prime. Comporte d'ailleurs des polarités de mod modifiées pour permettre plus de personnalisation.",
+    "localImage": "/images/warframes/nyx-prime.webp"
   },
   {
     "name": "Oberon",
+    "nameFr": "Oberon",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Paladin/Paladin"
+    "uniqueName": "/Lotus/Powersuits/Paladin/Paladin",
+    "imageName": "oberon-61900220ad.png",
+    "imageUrl": "https://cdn.warframestat.us/img/oberon-61900220ad.png",
+    "descriptionFr": "La guérison et la souffrance répondent aux ordres d'Oberon. Sa maîtrise du monde naturel soutient les alliés. Aubaine pour ses amis, fléau pour ses ennemis.",
+    "localImage": "/images/warframes/oberon.webp"
   },
   {
     "name": "Oberon Prime",
+    "nameFr": "Oberon Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Paladin/PaladinPrime"
+    "uniqueName": "/Lotus/Powersuits/Paladin/PaladinPrime",
+    "imageName": "oberon-prime-71fc40c9ca.png",
+    "imageUrl": "https://cdn.warframestat.us/img/oberon-prime-71fc40c9ca.png",
+    "descriptionFr": "Protégez l'équilibre avec ce majestueux gardien de la forêt. Il possède des polarités de mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/oberon-prime.webp"
   },
   {
     "name": "Octavia",
+    "nameFr": "Octavia",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Bard/Bard"
+    "uniqueName": "/Lotus/Powersuits/Bard/Bard",
+    "imageName": "octavia-d57837e36e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/octavia-d57837e36e.png",
+    "descriptionFr": "Octavia transforme la basse, le rythme et la mélodie en une symphonie de dévastation. La musique de son Mandaccord lui donne une grande capacité de survie et soutient ses alliés. Sa composition entraîne la destruction de l'ennemi.",
+    "localImage": "/images/warframes/octavia.webp"
   },
   {
     "name": "Octavia Prime",
+    "nameFr": "Octavia Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Bard/OctaviaPrime"
+    "uniqueName": "/Lotus/Powersuits/Bard/OctaviaPrime",
+    "imageName": "octavia-prime-93e1ad02f0.png",
+    "imageUrl": "https://cdn.warframestat.us/img/octavia-prime-93e1ad02f0.png",
+    "descriptionFr": "Composez une symphonie de destruction avec la maîtresse de la musique, Octavia, dans sa forme la plus grandiose et la plus spectaculaire. Dotée de polarités de Mods modifiées pour plus de personnalisation.",
+    "localImage": "/images/warframes/octavia-prime.webp"
   },
   {
     "name": "Protea",
+    "nameFr": "Protea",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Odalisk/Odalisk"
+    "uniqueName": "/Lotus/Powersuits/Odalisk/Odalisk",
+    "imageName": "protea-69a74795e8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/protea-69a74795e8.png",
+    "descriptionFr": "Protea sait tout ce qu'il y a à savoir sur la protection. Son vaste arsenal inflige des Dégâts et fournit un soutien aux alliés. Elle peut même manipuler le temps.",
+    "localImage": "/images/warframes/protea.webp"
   },
   {
     "name": "Protea Prime",
+    "nameFr": "Protea Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Odalisk/ProteaPrime"
+    "uniqueName": "/Lotus/Powersuits/Odalisk/ProteaPrime",
+    "imageName": "protea-prime-86cbc2b038.png",
+    "imageUrl": "https://cdn.warframestat.us/img/protea-prime-86cbc2b038.png",
+    "descriptionFr": "L'enfant née de deux pères. Protea Prime a autrefois réalisé la vision de Parvos Granum d'un gardien manipulant le temps. Maintenant, elle défend l'idéal Tenno de protéger les plus faibles.",
+    "localImage": "/images/warframes/protea-prime.webp"
   },
   {
     "name": "Qorvex",
+    "nameFr": "Qorvex",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/ConcreteFrame/ConcreteFrame"
+    "uniqueName": "/Lotus/Powersuits/ConcreteFrame/ConcreteFrame",
+    "imageName": "qorvex-ec9d170e8b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/qorvex-ec9d170e8b.png",
+    "descriptionFr": "Albrecht Entrati a conçu Qorvex pour protéger un Opérateur choisi des dangers uniques de son laboratoire. Un cœur de Creuset donne à Qorvex une grande capacité de survie via le contrôle des foules.",
+    "localImage": null
   },
   {
     "name": "Revenant",
+    "nameFr": "Revenant",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Revenant/Revenant"
+    "uniqueName": "/Lotus/Powersuits/Revenant/Revenant",
+    "imageName": "revenant-c9bd7cfbcc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/revenant-c9bd7cfbcc.png",
+    "descriptionFr": "La puissance spectrale macabre a augmenté. Imprégné de l'essence des Eidolons, Revenant a une forte capacité de survie et inflige des Dégâts importants. Les ennemis deviennent ses esclaves.",
+    "localImage": "/images/warframes/revenant.webp"
   },
   {
     "name": "Revenant Prime",
+    "nameFr": "Revenant Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Revenant/RevenantPrime"
+    "uniqueName": "/Lotus/Powersuits/Revenant/RevenantPrime",
+    "imageName": "revenant-prime-a5be34cbf2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/revenant-prime-a5be34cbf2.png",
+    "descriptionFr": "L'égaré se lève. Réifiez l'essence Eidolon en utilisant la puissance de Revenant Prime.",
+    "localImage": "/images/warframes/revenant-prime.webp"
   },
   {
     "name": "Rhino",
+    "nameFr": "Rhino",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Rhino/Rhino"
+    "uniqueName": "/Lotus/Powersuits/Rhino/Rhino",
+    "imageName": "rhino-87af2466b6.png",
+    "imageUrl": "https://cdn.warframestat.us/img/rhino-87af2466b6.png",
+    "descriptionFr": "Rhino a du punch. Il bénéficie d'une grande capacité de survie et de contrôle des foules. Le sage ferait bien de se tenir à l'écart lorsqu'il charge.",
+    "localImage": "/images/warframes/rhino.webp"
   },
   {
     "name": "Rhino Prime",
+    "nameFr": "Rhino Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Rhino/RhinoPrime"
+    "uniqueName": "/Lotus/Powersuits/Rhino/RhinoPrime",
+    "imageName": "rhino-prime-7142165571.png",
+    "imageUrl": "https://cdn.warframestat.us/img/rhino-prime-7142165571.png",
+    "descriptionFr": "Propulsez les anciens Pouvoirs percutants de Rhino au niveau supérieur avec des polarités de mod altérées pour un contrôle encore plus aisé dans le feu de l'action.",
+    "localImage": "/images/warframes/rhino-prime.webp"
   },
   {
     "name": "Saryn",
+    "nameFr": "Saryn",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Saryn/Saryn"
+    "uniqueName": "/Lotus/Powersuits/Saryn/Saryn",
+    "imageName": "saryn-88c1d4da08.png",
+    "imageUrl": "https://cdn.warframestat.us/img/saryn-88c1d4da08.png",
+    "descriptionFr": "La toxicité est la force de Saryn. Ses pouvoirs serpentins infligent de lourds Dégâts. Pour Saryn, le venin est une vertu.",
+    "localImage": "/images/warframes/saryn.webp"
   },
   {
     "name": "Saryn Prime",
+    "nameFr": "Saryn Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime"
+    "uniqueName": "/Lotus/Powersuits/Saryn/SarynPrime",
+    "imageName": "saryn-prime-8703933001.png",
+    "imageUrl": "https://cdn.warframestat.us/img/saryn-prime-8703933001.png",
+    "descriptionFr": "Une fleur dorée cache en elle un nectar des plus mortels. Possède des polarités de mod altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/saryn-prime.webp"
   },
   {
     "name": "Sevagoth",
+    "nameFr": "Sevagoth",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Wraith/Wraith"
+    "uniqueName": "/Lotus/Powersuits/Wraith/Wraith",
+    "imageName": "sevagoth-9264d64897.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sevagoth-9264d64897.png",
+    "descriptionFr": "N'étant plus à la dérive dans le Néant, Sevagoth est de retour. Son Ombre et lui-même infligent de lourds Dégâts et ont une capacité de survie élevée. Ils sont soutenus par la récolte des âmes rétives.",
+    "localImage": "/images/warframes/sevagoth.webp"
   },
   {
     "name": "Sevagoth Prime",
+    "nameFr": "Sevagoth Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Wraith/SevagothPrime"
+    "uniqueName": "/Lotus/Powersuits/Wraith/SevagothPrime",
+    "imageName": "sevagoth-prime-5f34bf2dba.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sevagoth-prime-5f34bf2dba.png",
+    "descriptionFr": "Le timonier doré émerge de la tempête, son ombre étant un appât pour les âmes damnées.",
+    "localImage": "/images/warframes/sevagoth-prime.webp"
   },
   {
     "name": "Styanax",
+    "nameFr": "Styanax",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Hoplite/Hoplite"
+    "uniqueName": "/Lotus/Powersuits/Hoplite/Hoplite",
+    "imageName": "styanax-09419fb39f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/styanax-09419fb39f.png",
+    "descriptionFr": "Styanax ne se demande jamais combien d'ennemis il affrontera, seulement où il pourra les trouver. Le Hoplite inflige des Dégâts importants. Les ennemis tremblent devant sa lance et son bouclier.",
+    "localImage": "/images/warframes/styanax.webp"
   },
   {
     "name": "Temple",
+    "nameFr": "Temple",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Temple/Temple"
+    "uniqueName": "/Lotus/Powersuits/Temple/Temple",
+    "imageName": "temple-c3d2feb7ae.png",
+    "imageUrl": "https://cdn.warframestat.us/img/temple-c3d2feb7ae.png",
+    "descriptionFr": "Brûlant de glamour et armé d'une guitare Infestée, Lizzie, Temple et ses accords puissants allument les flammes de la révolution.",
+    "localImage": null
   },
   {
     "name": "Titania",
+    "nameFr": "Titania",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Fairy/Fairy"
+    "uniqueName": "/Lotus/Powersuits/Fairy/Fairy",
+    "imageName": "titania-dd20b18d5b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/titania-dd20b18d5b.png",
+    "descriptionFr": "L'apparence féerique de Titania cache un formidable pouvoir. L'enchanteresse inflige des Dégâts importants et contrôle les foules. Elle oblige les ennemis à plier ou à périr.",
+    "localImage": "/images/warframes/titania.webp"
   },
   {
     "name": "Titania Prime",
+    "nameFr": "Titania Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Fairy/TitaniaPrime"
+    "uniqueName": "/Lotus/Powersuits/Fairy/TitaniaPrime",
+    "imageName": "titania-prime-7a328a3d8a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/titania-prime-7a328a3d8a.png",
+    "descriptionFr": "Envoûtante et terrifiante, voici Titania dans sa forme ultime.",
+    "localImage": "/images/warframes/titania-prime.webp"
   },
   {
     "name": "Trinity",
+    "nameFr": "Trinity",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Trinity/Trinity"
+    "uniqueName": "/Lotus/Powersuits/Trinity/Trinity",
+    "imageName": "trinity-b59556a37b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/trinity-b59556a37b.png",
+    "descriptionFr": "Trinity incarne la rédemption et la santé. Ses pouvoirs de guérison extraordinaires soutiennent les alliés. Là où d'autres détruisent, elle restaure.",
+    "localImage": "/images/warframes/trinity.webp"
   },
   {
     "name": "Trinity Prime",
+    "nameFr": "Trinity Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Trinity/TrinityPrime"
+    "uniqueName": "/Lotus/Powersuits/Trinity/TrinityPrime",
+    "imageName": "trinity-prime-aa68b6373d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/trinity-prime-aa68b6373d.png",
+    "descriptionFr": "Devenez le bastion défendant ses alliés en utilisant de puissants Pouvoirs de soin avec Trinity Prime. Elle possède des polarités de Mods altérées pour une meilleure personnalisation.",
+    "localImage": "/images/warframes/trinity-prime.webp"
   },
   {
     "name": "Valkyr",
+    "nameFr": "Valkyr",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Berserker/Berserker"
+    "uniqueName": "/Lotus/Powersuits/Berserker/Berserker",
+    "imageName": "valkyr-c1f7e5d2ab.png",
+    "imageUrl": "https://cdn.warframestat.us/img/valkyr-c1f7e5d2ab.png",
+    "descriptionFr": "Valkyr a été transformée en une tueuse très motivée et redoutable. Elle est apte à infliger des Dégâts et à survivre. Son cri de guerre sème la terreur chez tous ceux qui l'entendent.",
+    "localImage": "/images/warframes/valkyr.webp"
   },
   {
     "name": "Valkyr Prime",
+    "nameFr": "Valkyr Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Berserker/ValkyrPrime"
+    "uniqueName": "/Lotus/Powersuits/Berserker/ValkyrPrime",
+    "imageName": "valkyr-prime-354cd87f77.png",
+    "imageUrl": "https://cdn.warframestat.us/img/valkyr-prime-354cd87f77.png",
+    "descriptionFr": "Une fière guerrière se dresse indemne, épargnée par les affres du temps et par les tourments. Elle dispose de polarités de mod uniques lui permettant de gagner en puissance.",
+    "localImage": "/images/warframes/valkyr-prime.webp"
   },
   {
     "name": "Vauban",
+    "nameFr": "Vauban",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Trapper/Trapper"
+    "uniqueName": "/Lotus/Powersuits/Trapper/Trapper",
+    "imageName": "vauban-c95db9ee09.png",
+    "imageUrl": "https://cdn.warframestat.us/img/vauban-c95db9ee09.png",
+    "descriptionFr": "Vauban est un modèle de technologie innovante. Il déploie des inventions intelligentes pour assurer le contrôle des foules. Sa ténacité et sa concentration le rendent redoutable.",
+    "localImage": "/images/warframes/vauban.webp"
   },
   {
     "name": "Vauban Prime",
+    "nameFr": "Vauban Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Trapper/TrapperPrime"
+    "uniqueName": "/Lotus/Powersuits/Trapper/TrapperPrime",
+    "imageName": "vauban-prime-f9c539bdde.png",
+    "imageUrl": "https://cdn.warframestat.us/img/vauban-prime-f9c539bdde.png",
+    "descriptionFr": "Transformez le champ de bataille en arme avec ce tacticien hors pair. Cette Warframe possède des polarités de Mods uniques pour une personnalisation poussée.",
+    "localImage": "/images/warframes/vauban-prime.webp"
   },
   {
     "name": "Voidrig",
+    "nameFr": "Voidrig",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/EntratiMech/NechroTech"
+    "uniqueName": "/Lotus/Powersuits/EntratiMech/NechroTech",
+    "imageName": "voidrig-51bc3a4b3c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/voidrig-51bc3a4b3c.png",
+    "descriptionFr": "Rien d'extraordinaire, mais il fait bien son travail et plus encore. Avec son Armure électrifiée, ce mécha rugueux et prêt au combat peut rendre le champ de bataille dangereux pour l'ennemi grâce à son Arsenal d'explosifs.",
+    "localImage": null
   },
   {
     "name": "Volt",
+    "nameFr": "Volt",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Volt/Volt"
+    "uniqueName": "/Lotus/Powersuits/Volt/Volt",
+    "imageName": "volt-9ad956c441.png",
+    "imageUrl": "https://cdn.warframestat.us/img/volt-9ad956c441.png",
+    "descriptionFr": "L'électricité émane de Volt. Ses attaques infligent des Dégâts importants. Les ennemis seront choqués.",
+    "localImage": "/images/warframes/volt.webp"
   },
   {
     "name": "Volt Prime",
+    "nameFr": "Volt Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Volt/VoltPrime"
+    "uniqueName": "/Lotus/Powersuits/Volt/VoltPrime",
+    "imageName": "volt-prime-dd65a6befd.png",
+    "imageUrl": "https://cdn.warframestat.us/img/volt-prime-dd65a6befd.png",
+    "descriptionFr": "Un glorieux combattant du passé, Volt Prime offre les mêmes Pouvoirs que Volt, mais avec une configuration de polarités unique et plus riche.",
+    "localImage": "/images/warframes/volt-prime.webp"
   },
   {
     "name": "Voruna",
+    "nameFr": "Voruna",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Werewolf/Werewolf"
+    "uniqueName": "/Lotus/Powersuits/Werewolf/Werewolf",
+    "imageName": "voruna-83e8799edc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/voruna-83e8799edc.png",
+    "descriptionFr": "Quatre bêtes, un seul cœur. La fidèle meute de loups de Voruna est une combinaison mortelle de force et de furtivité. Méfiez-vous du hurlement monstrueux qui annonce les crocs de la vengeance.",
+    "localImage": null
   },
   {
     "name": "Wisp",
+    "nameFr": "Wisp",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Wisp/Wisp"
+    "uniqueName": "/Lotus/Powersuits/Wisp/Wisp",
+    "imageName": "wisp-a046bb62f4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/wisp-a046bb62f4.png",
+    "descriptionFr": "Wisp flotte entre la matière et l'éthéré. Elle accède à de multiples dimensions pour soutenir ses alliés. Son visage est mystérieux et énigmatique.",
+    "localImage": "/images/warframes/wisp.webp"
   },
   {
     "name": "Wisp Prime",
+    "nameFr": "Wisp Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Wisp/WispPrime"
+    "uniqueName": "/Lotus/Powersuits/Wisp/WispPrime",
+    "imageName": "wisp-prime-7a898e071d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/wisp-prime-7a898e071d.png",
+    "descriptionFr": "La splendeur dorée de Wisp Prime hante le champ de bataille. Les alliés célèbrent sa beauté interdimensionnelle.",
+    "localImage": "/images/warframes/wisp-prime.webp"
   },
   {
     "name": "Wukong",
+    "nameFr": "Wukong",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/MonkeyKing/MonkeyKing"
+    "uniqueName": "/Lotus/Powersuits/MonkeyKing/MonkeyKing",
+    "imageName": "wukong-bbc641319b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/wukong-bbc641319b.png",
+    "descriptionFr": "Le guerrier simien est une montagne de force. Wukong inflige de lourds Dégâts et a une capacité de survie élevée. Ses tactiques rapides et rusées sont inoubliables.",
+    "localImage": "/images/warframes/wukong.webp"
   },
   {
     "name": "Wukong Prime",
+    "nameFr": "Wukong Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/MonkeyKing/WukongPrime"
+    "uniqueName": "/Lotus/Powersuits/MonkeyKing/WukongPrime",
+    "imageName": "wukong-prime-4e1c56fd43.png",
+    "imageUrl": "https://cdn.warframestat.us/img/wukong-prime-4e1c56fd43.png",
+    "descriptionFr": "Le guerrier-farceur s'élève à une nouvelle incarnation.",
+    "localImage": "/images/warframes/wukong-prime.webp"
   },
   {
     "name": "Xaku",
+    "nameFr": "Xaku",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/BrokenFrame/BrokenFrame"
+    "uniqueName": "/Lotus/Powersuits/BrokenFrame/BrokenFrame",
+    "imageName": "xaku-8fb3ad2779.png",
+    "imageUrl": "https://cdn.warframestat.us/img/xaku-8fb3ad2779.png",
+    "descriptionFr": "Les Warframes brisées à la dérive dans le Néant ont convergé pour créer Xaku. Ensemble, elles infligent de gros Dégâts. Xaku prouve que l'union fait la force.",
+    "localImage": "/images/warframes/xaku.webp"
   },
   {
     "name": "Xaku Prime",
+    "nameFr": "Xaku Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/BrokenFrame/XakuPrime"
+    "uniqueName": "/Lotus/Powersuits/BrokenFrame/XakuPrime",
+    "imageName": "xaku-prime-f6213dd36f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/xaku-prime-f6213dd36f.png",
+    "descriptionFr": "L'enfant de la guerre et du Néant renaît en or. Ce qui a été brisé un jour peut se relever plus fort que ce qui n'a jamais été endommagé.",
+    "localImage": "/images/warframes/xaku-prime.webp"
   },
   {
     "name": "Yareli",
+    "nameFr": "Yareli",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Yareli/Yareli"
+    "uniqueName": "/Lotus/Powersuits/Yareli/Yareli",
+    "imageName": "yareli-3b577c5064.png",
+    "imageUrl": "https://cdn.warframestat.us/img/yareli-3b577c5064.png",
+    "descriptionFr": "La waverider peut déclencher un déluge de destruction sur le champ de bataille. Les attaques aquatiques de Yareli infligent des Dégâts importants. Surfez et décimez.",
+    "localImage": "/images/warframes/yareli.webp"
   },
   {
     "name": "Zephyr",
+    "nameFr": "Zephyr",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Tengu/Tengu"
+    "uniqueName": "/Lotus/Powersuits/Tengu/Tengu",
+    "imageName": "zephyr-02db9643ed.png",
+    "imageUrl": "https://cdn.warframestat.us/img/zephyr-02db9643ed.png",
+    "descriptionFr": "Contrôlez la puissance du vent. Les Pouvoirs cycloniques de Zephyr la protègent, infligent des Dégâts importants et permettent de contrôler les foules. Elle attaque en piqué et ne laisse que la destruction derrière elle.",
+    "localImage": "/images/warframes/zephyr.webp"
   },
   {
     "name": "Zephyr Prime",
+    "nameFr": "Zephyr Prime",
     "type": "Warframe",
     "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Tengu/ZephyrPrime"
+    "uniqueName": "/Lotus/Powersuits/Tengu/ZephyrPrime",
+    "imageName": "zephyr-prime-c777d1497b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/zephyr-prime-c777d1497b.png",
+    "descriptionFr": "Envolez-vous dans les cieux avec cet oiseau doré et destructeur.",
+    "localImage": "/images/warframes/zephyr-prime.webp"
   }
 ]

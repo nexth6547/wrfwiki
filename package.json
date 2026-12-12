@@ -11,7 +11,10 @@
     "generate:mod-arcanes": "node scripts/generate-mod-arcane-data.js",
     "generate:translations": "node scripts/generate-translations.js",
     "generate:local-images": "node scripts/download-local-images.js",
-    "test": "npm run generate:masters && npm run generate:mod-arcanes && npm run generate:translations"
+    "generate:french": "node scripts/generate-french-master-data.js",
+    "generate:assets": "node scripts/download-ui-assets.js",
+    "sync:card-images": "node scripts/sync-real-card-images.js",
+    "test": "npm run generate:masters && npm run generate:mod-arcanes && npm run generate:translations && npm run generate:french"
   },
   "repository": {
     "type": "git",

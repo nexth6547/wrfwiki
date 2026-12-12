@@ -55,6 +55,7 @@ function normalizeItem(item) {
 
   return {
     name: item.name,
+    nameFr: i18n[item.uniqueName]?.fr?.name || item.name,
     uniqueName: item.uniqueName,
     type: item.type || null,
     category: item.category || null,
@@ -92,6 +93,7 @@ function normalizeItem(item) {
       },
     },
     levelStats: item.levelStats || [],
+    levelStatsFr: i18n[item.uniqueName]?.fr?.levelStats || [],
     stats: item.stats || [],
     acquisition: {
       drops,

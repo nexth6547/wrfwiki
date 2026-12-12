@@ -1,1274 +1,2334 @@
 [
   {
     "name": "Ack & Brunt",
+    "nameFr": "Ack & Brunt",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerTylAxeAndBoar/RegorAxeShield"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerTylAxeAndBoar/RegorAxeShield",
+    "imageName": "ack-&-brunt-2e80c10c0d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ack-&-brunt-2e80c10c0d.png",
+    "descriptionFr": "Ce Bouclier et cette Hache personnalisés sont les outils préférés de Tyl Regor quand vient le temps d'éliminer ses 'frustrations'.",
+    "localImage": null
   },
   {
     "name": "Amanata",
+    "nameFr": "Amanata",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/Naginata/ShrineMaidenNaginataWeapon",
+    "imageName": "amanata-05760c3533.png",
+    "imageUrl": "https://cdn.warframestat.us/img/amanata-05760c3533.png",
+    "descriptionFr": "Lancez le dé de Koumei tous les 30 coups d'Amanata pour vous donner 1 des 5 Bénédictions de Koumei. Obtenez un 6 pour recevoir toutes les Bénédictions en même temps.",
+    "localImage": null
   },
   {
     "name": "Amphis",
+    "nameFr": "Amphis",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/GrnStaff"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/GrnStaff",
+    "imageName": "amphis-6b69bc1995.png",
+    "imageUrl": "https://cdn.warframestat.us/img/amphis-6b69bc1995.png",
+    "descriptionFr": "Fabriqué avec des matériaux Grineers et équilibré pour une utilisation par l'infanterie de marine, le Bâton Lourd Amphis est un Bâton traditionnel ayant subi une refonte totale lui permettant d'infliger des Dégâts Électriques pendant une attaque sautée. Frappe plusieurs ennemis à la fois.",
+    "localImage": null
   },
   {
     "name": "Anku",
+    "nameFr": "Anku",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/ParisScythe/ParisScythe"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/ParisScythe/ParisScythe",
+    "imageName": "anku-0064a960cc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/anku-0064a960cc.png",
+    "descriptionFr": "Récoltez la destruction avec cette Faux grandeur nature de conception Tenno.",
+    "localImage": null
   },
   {
     "name": "Ankyros",
+    "nameFr": "Ankyros",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/Gauntlet"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/Gauntlet",
+    "imageName": "ankyros-9fe87ef6d1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ankyros-9fe87ef6d1.png",
+    "descriptionFr": "Les Ankyros sont de puissants gantelets créés par les Tennos pour le combat en Mêlée. Ils compensent leur manque de portée par une vitesse accrue.",
+    "localImage": null
   },
   {
     "name": "Ankyros Prime",
+    "nameFr": "Ankyros Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/PrimeAnkyros/PrimeAnkyros"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/PrimeAnkyros/PrimeAnkyros",
+    "imageName": "ankyros-prime-db23dcbd9d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ankyros-prime-db23dcbd9d.png",
+    "descriptionFr": "Cette variante Orokin de l'Ankyros est supérieure à son successeur en tous points.",
+    "localImage": null
   },
   {
     "name": "Arca Titron",
+    "nameFr": "Arca Titron",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Hammer/CorpusHammerWeapon"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Hammer/CorpusHammerWeapon",
+    "imageName": "arca-titron-b18e4d9e56.png",
+    "imageUrl": "https://cdn.warframestat.us/img/arca-titron-b18e4d9e56.png",
+    "descriptionFr": "Chaque élimination successive effectuée grâce à ce Marteau à électrons massif génère une charge d'électrons, relâchée lors des Frappes au Sol.",
+    "localImage": null
   },
   {
     "name": "Argo & Vel",
+    "nameFr": "Argo & Vel",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/DaxDuviriMaceShieldWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/DaxDuviriMaceShieldWeapon",
+    "imageName": "argo-&-vel-c520623cce.png",
+    "imageUrl": "https://cdn.warframestat.us/img/argo-&-vel-c520623cce.png",
+    "descriptionFr": "L'Argo & Vel renforce le guerrier déterminé. Ses Attaques Lourdes envoient un glaive spectral qui ricoche sur les ennemis.",
+    "localImage": null
   },
   {
     "name": "Arum Spinosa",
+    "nameFr": "Arum Spinosa",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfWarfan/InfWarfanWeapon"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfWarfan/InfWarfanWeapon",
+    "imageName": "arum-spinosa-c004a6cfa1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/arum-spinosa-c004a6cfa1.png",
+    "descriptionFr": "Tranchez les ennemis avec deux feuilles de la plante extrêmement rare Arum Spinosa. Une Attaque Lourde fouettera les ennemis à distance avec un déluge d'épines toxiques.",
+    "localImage": null
   },
   {
     "name": "Atterax",
+    "nameFr": "Atterax",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerWhip/GrineerWhip"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerWhip/GrineerWhip",
+    "imageName": "atterax-a78c2ad927.png",
+    "imageUrl": "https://cdn.warframestat.us/img/atterax-a78c2ad927.png",
+    "descriptionFr": "Un fouet à lames multiples très pratique pour écorcher la peau jusqu'aux os. Dans certains cas extrêmes, les Grineers désobéissants sont condamnés à la mort par Atterax.",
+    "localImage": null
   },
   {
     "name": "Azothane",
+    "nameFr": "Azothane",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriTwoHandedKatana/DaxDuviriTwoHandedKatanaWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriTwoHandedKatana/DaxDuviriTwoHandedKatanaWeapon",
+    "imageName": "azothane-c72f98d997.png",
+    "imageUrl": "https://cdn.warframestat.us/img/azothane-c72f98d997.png",
+    "descriptionFr": "L'Azothane appelle le guerrier visionnaire pour inverser le cours de la bataille. Bloquez et attaquez en Mêlée en même temps pour planter l'Azothane dans le sol, endommageant les ennemis proches d'une onde de choc et ajoutant au compteur de combo.",
+    "localImage": null
   },
   {
     "name": "Bo",
+    "nameFr": "Bo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/Staff"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/Staff",
+    "imageName": "bo-1f219ba48d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/bo-1f219ba48d.png",
+    "descriptionFr": "Un Bâton renforcé tenu à deux mains pouvant expédier de nombreux ennemis en l'air.",
+    "localImage": null
   },
   {
     "name": "Bo Prime",
+    "nameFr": "Bo Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/PrimeBo/PrimeBoWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/PrimeBo/PrimeBoWeapon",
+    "imageName": "bo-prime-fa6bb7ec1b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/bo-prime-fa6bb7ec1b.png",
+    "descriptionFr": "Arme Orokin classique, le Bo Prime crée une élégante fureur sur le champ de bataille.",
+    "localImage": null
   },
   {
     "name": "Boltace",
+    "nameFr": "Boltace",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/Boltonfa/Boltonfa"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/Boltonfa/Boltonfa",
+    "imageName": "boltace-55d2605914.png",
+    "imageUrl": "https://cdn.warframestat.us/img/boltace-55d2605914.png",
+    "descriptionFr": "Un ensemble de Tonfas intimidant conçu pour s'appareiller au style épineux du Boltor.",
+    "localImage": null
   },
   {
     "name": "Broken Scepter",
+    "nameFr": "Sceptre Brisé",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnQueenSceptre/GrnQueenSceptreWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnQueenSceptre/GrnQueenSceptreWeapon",
+    "imageName": "broken-scepter-0d9d345a91.png",
+    "imageUrl": "https://cdn.warframestat.us/img/broken-scepter-0d9d345a91.png",
+    "descriptionFr": "Un talisman brisé de la Reine Grineer Aînée. Il aspire des Orbes de Santé des ennemis morts et des Orbes d'Énergie des robots détruits.",
+    "localImage": null
   },
   {
     "name": "Broken War",
+    "nameFr": "War Brisée",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoSmallSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoSmallSword",
+    "imageName": "broken-war-25efd4d746.png",
+    "imageUrl": "https://cdn.warframestat.us/img/broken-war-25efd4d746.png",
+    "descriptionFr": "Un fragment de l'Épée War du Stalker, symbole de sa défaite.",
+    "localImage": null
   },
   {
     "name": "Cadus",
+    "nameFr": "Cadus",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/SingleStaff",
+    "imageName": "cadus-31f6896606.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cadus-31f6896606.png",
+    "descriptionFr": "Un Tenno solitaire a utilisé naguère ce Bâton pour combattre une horde d'Infestés.",
+    "localImage": null
   },
   {
     "name": "Cassowar",
+    "nameFr": "Cassowar",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/TnHalberdPolearm/TnHalberdPolearmWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/TnHalberdPolearm/TnHalberdPolearmWeapon",
+    "imageName": "cassowar-ff3272dbfb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cassowar-ff3272dbfb.png",
+    "descriptionFr": "Légères et lestes, les lames jumelles de cette Arme d'Hast balaieront et trancheront au travers des masses d'ennemis endurcis.",
+    "localImage": null
   },
   {
     "name": "Caustacyst",
+    "nameFr": "Caustacyste",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfEmbolistScythe/InfestedScythe"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfEmbolistScythe/InfestedScythe",
+    "imageName": "caustacyst-a2b014c8d4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/caustacyst-a2b014c8d4.png",
+    "descriptionFr": "Les Attaques Lourdes de cette Faux projettent une vague d'acide qui mutile les ennemis et laisse une traînée de boue corrosive.",
+    "localImage": null
   },
   {
     "name": "Ceramic Dagger",
+    "nameFr": "Dague en Céramique",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/CeramicDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/CeramicDagger",
+    "imageName": "ceramic-dagger-d35a3d97fc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ceramic-dagger-d35a3d97fc.png",
+    "descriptionFr": "Cette lame courte est fabriquée en céramique. Elle a une Portée limitée, mais se dégaine rapidement.",
+    "localImage": null
   },
   {
     "name": "Cerata",
+    "nameFr": "Cerata",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/Glaives/PunctureGlaive/PunctureGlaiveWeapon"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Glaives/PunctureGlaive/PunctureGlaiveWeapon",
+    "imageName": "cerata-91a28a3937.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cerata-91a28a3937.png",
+    "descriptionFr": "Déformé et torturé par son exposition à l'Infestation, ce glaive peut devenir un prédateur absolu entre les mains du bon Tenno.",
+    "localImage": null
   },
   {
     "name": "Ceti Lacera",
+    "nameFr": "Lacera Ceti",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/OperationsLacera"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/OperationsLacera",
+    "imageName": "ceti-lacera-c4a570c9b8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ceti-lacera-c4a570c9b8.png",
+    "descriptionFr": "Forgé pour les vétérans du conflit Incursion Écarlate, ce Lacera a été modifié pour améliorer l'agilité et la létalité.",
+    "localImage": null
   },
   {
     "name": "Cobra & Crane",
+    "nameFr": "Cobra & Crane",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PacifistShieldAndSword/PacifistShieldSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PacifistShieldAndSword/PacifistShieldSword",
+    "imageName": "cobra-&-crane-cf2d6b1c36.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cobra-&-crane-cf2d6b1c36.png",
+    "descriptionFr": "Les armes favorites de Baruuk: une Épée, symbole de châtiment, et un Bouclier, symbole de contrainte. Dans les mains de Baruuk, et de Baruuk uniquement, la première frappe d'un combo avec Cobra rend l'ennemi inconscient.",
+    "localImage": null
   },
   {
     "name": "Cobra & Crane Prime",
+    "nameFr": "Cobra & Crane Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PrimeCobraAndCrane/PrimeCobraAndCraneWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/PrimeCobraAndCrane/PrimeCobraAndCraneWeapon",
+    "imageName": "cobra-&-crane-prime-bbca3fff77.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cobra-&-crane-prime-bbca3fff77.png",
+    "descriptionFr": "Punissez ceux qui testent votre retenue. La première frappe d'un combo étourdit les ennemis lorsque Baruuk utilise l'arme.",
+    "localImage": null
   },
   {
     "name": "Coda Caustacyst",
+    "nameFr": "Caustacyste Coda",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst"
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaCaustacyst/CodaCaustacyst",
+    "imageName": "coda-caustacyst-171c39f067.png",
+    "imageUrl": "https://cdn.warframestat.us/img/coda-caustacyst-171c39f067.png",
+    "descriptionFr": "La Faux Caustacyste Coda est une force avec laquelle il faut compter, le virus Technocyte l'affutant avec des Dégâts, une Chance de Statut et des Dégâts Critiques améliorés, ainsi que des réserves d'acide avec une durée accrue.",
+    "localImage": null
   },
   {
     "name": "Coda Hirudo",
+    "nameFr": "Hirudo Coda",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaHirudo"
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaHirudo",
+    "imageName": "coda-hirudo-73fbceca3a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/coda-hirudo-73fbceca3a.png",
+    "descriptionFr": "Déchirez vos ennemis avec le Hirudo Coda. Dégâts, Chances de Statut, Chances de Critique et Multip. Critique améliorés.",
+    "localImage": null
   },
   {
     "name": "Coda Mire",
+    "nameFr": "Mire Coda",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaMire"
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaMire",
+    "imageName": "coda-mire-f96b19fd27.png",
+    "imageUrl": "https://cdn.warframestat.us/img/coda-mire-f96b19fd27.png",
+    "descriptionFr": "L'année maudite de 1999 ne sera plus jamais la même. Grâce à un Multip. Critiques, des Chances de Critique et des Chances de Statut améliorés, le virus Technocyte a transformé le Mire Coda en une lame véritablement terrifiante.",
+    "localImage": null
   },
   {
     "name": "Coda Motovore",
+    "nameFr": "Motovore Coda",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon"
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/InfestedHammer/InfLichHammerWeapon",
+    "imageName": "coda-motovore-d83db3cb18.png",
+    "imageUrl": "https://cdn.warframestat.us/img/coda-motovore-d83db3cb18.png",
+    "descriptionFr": "Faites disparaître la douleur avec ce marteau issu d'un assemblage de scooter. La forme de la roue change et gagne un bonus unique pour s'adapter au type de Dégâts physiques pour lequel elle a été Moddée.",
+    "localImage": null
   },
   {
     "name": "Coda Pathocyst",
+    "nameFr": "Pathocyste Coda",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaPathocyst/CodaPathocyst"
+    "uniqueName": "/Lotus/Weapons/Infested/InfestedLich/Melee/CodaPathocyst/CodaPathocyst",
+    "imageName": "coda-pathocyst-44d3400c0d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/coda-pathocyst-44d3400c0d.png",
+    "descriptionFr": "Amélioré par les mutations des Technocytes, le Pathocyste Coda bénéficie de Dégâts, de Chances de Critique, de Multip. Critique et de Chances de Statut accrus. En vol ou en contact avec l'ennemi, il fera occasionnellement apparaître des Miasmites améliorées qui recherchent les ennemis.",
+    "localImage": null
   },
   {
     "name": "Corufell",
+    "nameFr": "Corufell",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Archwing/Melee/ExaltedArchScythe/ExaltedAWScytheWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Archwing/Melee/ExaltedArchScythe/ExaltedAWScytheWeapon",
+    "imageName": "corufell-d74a908016.png",
+    "imageUrl": "https://cdn.warframestat.us/img/corufell-d74a908016.png",
+    "descriptionFr": "Les Attaques Lourdes transforment brièvement le Corufell en Pistolame. Après le tir du Pistolame, le Corufell revient à son état de Faux Lourde. Sa transformation est plus rapide entre les mains de Citrine.",
+    "localImage": null
   },
   {
     "name": "Cronus",
+    "nameFr": "Cronus",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/CronusSword/CronusLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/CronusSword/CronusLongSword",
+    "imageName": "cronus-f3879e63fb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/cronus-f3879e63fb.png",
+    "descriptionFr": "Une lame solide forgée dans la céramique.",
+    "localImage": "/images/melee/cronus.webp"
   },
   {
     "name": "Dakra Prime",
+    "nameFr": "Dakra Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/CronusSword/PrimeCronusLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/CronusSword/PrimeCronusLongSword",
+    "imageName": "dakra-prime-69b3818b88.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dakra-prime-69b3818b88.png",
+    "descriptionFr": "La Dakra Prime est une arme Tenno, forgée à l'époque des Orokins. Elle est réputée pour sa vitesse, sa puissance et sa capacité à toucher plusieurs cibles à la fois.",
+    "localImage": "/images/melee/dakra-prime.webp"
   },
   {
     "name": "Dark Dagger",
+    "nameFr": "Dague Sombre",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/DarkDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/DarkDagger",
+    "imageName": "dark-dagger-34cfc06ddf.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dark-dagger-34cfc06ddf.png",
+    "descriptionFr": "Cette petite lame forgée dans des métaux des ténèbres a une Portée limitée, mais se dégaine rapidement.",
+    "localImage": "/images/melee/dark-dagger.webp"
   },
   {
     "name": "Dark Split-Sword",
+    "nameFr": "Épées Versatiles Sombres",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkSwordDaggerHybridWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkSwordDaggerHybridWeapon",
+    "imageName": "dark-split-sword-5830682765.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dark-split-sword-5830682765.png",
+    "descriptionFr": "Utilisez-les comme une Épée Lourde dévastatrice ou équipez une Posture de Doubles Épées et séparez l'arme en deux lames féroces.",
+    "localImage": "/images/melee/dark-split-sword.webp"
   },
   {
     "name": "Dark Sword",
+    "nameFr": "Épée Sombre",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DarkSword/DarkLongSword",
+    "imageName": "dark-sword-a8742e91fa.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dark-sword-a8742e91fa.png",
+    "descriptionFr": "Une lame forgée en utilisant des métaux sombres, capable d'infliger des Dégâts de <DT_RADIATION_COLOR>Radiations avec ses attaques.",
+    "localImage": "/images/melee/dark-sword.webp"
   },
   {
     "name": "Destreza",
+    "nameFr": "Destreza",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnoRapier/TnoRapier"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnoRapier/TnoRapier",
+    "imageName": "destreza-237f0a5096.png",
+    "imageUrl": "https://cdn.warframestat.us/img/destreza-237f0a5096.png",
+    "descriptionFr": "Élevez le combat martial en une forme d'art avec cette Rapière Tenno.",
+    "localImage": "/images/melee/destreza.webp"
   },
   {
     "name": "Destreza Prime",
+    "nameFr": "Destreza Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PRapier/DestrezaPrime"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PRapier/DestrezaPrime",
+    "imageName": "destreza-prime-603ac6abce.png",
+    "imageUrl": "https://cdn.warframestat.us/img/destreza-prime-603ac6abce.png",
+    "descriptionFr": "Portez votre maîtrise à un nouveau degré avec cette Rapière Prime.",
+    "localImage": "/images/melee/destreza-prime.webp"
   },
   {
     "name": "Dex Dakra",
+    "nameFr": "Dex Dakra",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DexTheSecond/DexTheSecond"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DexTheSecond/DexTheSecond",
+    "imageName": "dex-dakra-f39c2617fc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dex-dakra-f39c2617fc.png",
+    "descriptionFr": "Un présent de la part du Lotus pour commémorer l'anniversaire du premier Tenno sorti de cryostase.",
+    "localImage": "/images/melee/dex-dakra.webp"
   },
   {
     "name": "Dex Nikana",
+    "nameFr": "Dex Nikana",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Dex2023Nikana/Dex2023Nikana"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Dex2023Nikana/Dex2023Nikana",
+    "imageName": "dex-nikana-79f95a718c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dex-nikana-79f95a718c.png",
+    "descriptionFr": "Un présent du Lotus pour commémorer le onzième anniversaire du réveil du premier Tenno.",
+    "localImage": "/images/melee/dex-nikana.webp"
   },
   {
     "name": "Dorrclave",
+    "nameFr": "Dorrclave",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnDagathBladeWhip/TnDagathBladeWhip"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnDagathBladeWhip/TnDagathBladeWhip",
+    "imageName": "dorrclave-44e8a639e2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dorrclave-44e8a639e2.png",
+    "descriptionFr": "Après 10 éliminations ou éliminations assistées, le Dorrclave entre dans un état spectral qui double l'Enchaînement de l'arme et garantit des Effets de Statut pour les 10 prochaines attaques. Entre les mains de Dagath, chaque Effet de Statut actif la soigne légèrement.",
+    "localImage": "/images/melee/dorrclave.webp"
   },
   {
     "name": "Dragon Nikana",
+    "nameFr": "Nikana Dragon",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/LowKatana"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/LowKatana",
+    "imageName": "dragon-nikana-df8b6ef90a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dragon-nikana-df8b6ef90a.png",
+    "descriptionFr": "Le Nikana Dragon est forgé à partir d'un ancien acier Tenno. C'est une arme de maître, seul le plus digne des Tennos peut la manier.",
+    "localImage": "/images/melee/dragon-nikana.webp"
   },
   {
     "name": "Dual Cleavers",
+    "nameFr": "Doubles Hachoirs",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/DualCleaverWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/DualCleaverWeapon",
+    "imageName": "dual-cleavers-7e804807c4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-cleavers-7e804807c4.png",
+    "descriptionFr": "Massacrez vos ennemis avec une de ces lames puissantes dans chaque main.",
+    "localImage": "/images/melee/dual-cleavers.webp"
   },
   {
     "name": "Dual Ether",
+    "nameFr": "Doubles Ethers",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualEtherSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualEtherSword",
+    "imageName": "dual-ether-70463837b6.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-ether-70463837b6.png",
+    "descriptionFr": "Vitesse et précision. Les Doubles Ethers sont si tranchantes que les Tennos les considèrent comme les armes les plus 'humaines' pour abréger les souffrances des alliés Infestés. Capables de toucher plusieurs cibles.",
+    "localImage": "/images/melee/dual-ether.webp"
   },
   {
     "name": "Dual Heat Swords",
+    "nameFr": "Doubles Épées de Chaleur",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualHeatSwords"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualHeatSwords",
+    "imageName": "dual-heat-swords-0e3c95de91.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-heat-swords-0e3c95de91.png",
+    "descriptionFr": "Avec une Épée de Chaleur dans chaque main, les ennemis connaissent une fin deux fois plus rapide. Peuvent toucher plusieurs cibles à la fois.",
+    "localImage": "/images/melee/dual-heat-swords.webp"
   },
   {
     "name": "Dual Ichor",
+    "nameFr": "Doubles Ichors",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/DualInfestedAxesWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/DualInfestedAxesWeapon",
+    "imageName": "dual-ichor-5c17bf66ce.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-ichor-5c17bf66ce.png",
+    "descriptionFr": "Rapides et brutales, les Doubles Haches Ichors tranchent rapidement les ennemis avec une haute probabilité d'infliger des Dégâts Critiques.",
+    "localImage": "/images/melee/dual-ichor.webp"
   },
   {
     "name": "Dual Kamas",
+    "nameFr": "Doubles Kamas",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualKamas/DualKamas"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualKamas/DualKamas",
+    "imageName": "dual-kamas-11a09f8cb1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-kamas-11a09f8cb1.png",
+    "descriptionFr": "Manier un Kama dans chaque main apporte une quantité brutale de Dégâts <DT_SLASH_COLOR>Tranchants à porter contre vos ennemis.",
+    "localImage": "/images/melee/dual-kamas.webp"
   },
   {
     "name": "Dual Kamas Prime",
+    "nameFr": "Doubles Kamas Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeDualKamas/PrimeDualKamas"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeDualKamas/PrimeDualKamas",
+    "imageName": "dual-kamas-prime-5f36995f5c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-kamas-prime-5f36995f5c.png",
+    "descriptionFr": "Les courbures sensuelles de ces Kamas dorés ont longtemps été célébrées comme étant un chef-d'œuvre de la métallurgie Tenno.",
+    "localImage": "/images/melee/dual-kamas-prime.webp"
   },
   {
     "name": "Dual Keres",
+    "nameFr": "Doubles Keres",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/QuillSword/QuillDualSwords"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/QuillSword/QuillDualSwords",
+    "imageName": "dual-keres-b112e659a1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-keres-b112e659a1.png",
+    "descriptionFr": "Déchirez n'importe quelle cible avec ces lames vicieuses en forme de griffes. Ce sont les Épées favorites de Khora.",
+    "localImage": "/images/melee/dual-keres.webp"
   },
   {
     "name": "Dual Keres Prime",
+    "nameFr": "Doubles Keres Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeDualKeres/PrimeDualKeresWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeDualKeres/PrimeDualKeresWeapon",
+    "imageName": "dual-keres-prime-7665aa8acb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-keres-prime-7665aa8acb.png",
+    "descriptionFr": "La proie connaîtra une fin rapide grâce aux Épées emblématiques de Khora Prime. L'Efficacité des Attaques Lourdes est améliorée lorsque ces armes sont utilisées par Khora.",
+    "localImage": "/images/melee/dual-keres-prime.webp"
   },
   {
     "name": "Dual Raza",
+    "nameFr": "Doubles Razas",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Soma/SomaDualKamas"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Soma/SomaDualKamas",
+    "imageName": "dual-raza-d9c1b54e7e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-raza-d9c1b54e7e.png",
+    "descriptionFr": "Hachettes de combat aiguisées comme des rasoirs, conçues pour imiter le design du Soma.",
+    "localImage": "/images/melee/dual-raza.webp"
   },
   {
     "name": "Dual Skana",
+    "nameFr": "Doubles Skanas",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualShortSword/DualShortSword",
+    "imageName": "dual-skana-b1cf4bf47b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-skana-b1cf4bf47b.png",
+    "descriptionFr": "Un Skana plus court dans chaque main. Peuvent toucher plusieurs cibles à la fois.",
+    "localImage": "/images/melee/dual-skana.webp"
   },
   {
     "name": "Dual Viciss",
+    "nameFr": "Doubles Viciss",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon"
+    "uniqueName": "/Lotus/Weapons/Lasria/LasGooSickle/LasGooSicklePlayerWeapon",
+    "imageName": "dual-viciss-f3876a2528.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-viciss-f3876a2528.png",
+    "descriptionFr": "Récoltez ce que le Techrot a semé avec cette vicieuse paire de Faux à main Scaldra.",
+    "localImage": null
   },
   {
     "name": "Dual Zoren",
+    "nameFr": "Doubles Zorens",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/DualAxeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/DualAxeWeapon",
+    "imageName": "dual-zoren-bcbd4a2836.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-zoren-bcbd4a2836.png",
+    "descriptionFr": "Une Hache courte dans chaque main. Vitesse d'attaque élevée et frappe simultanée de plusieurs cibles. Offre un pourcentage élevé de Coups Critiques.",
+    "localImage": "/images/melee/dual-zoren.webp"
   },
   {
     "name": "Dual Zoren Prime",
+    "nameFr": "Doubles Zorens Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeZoren/PrimeZorenAxeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeZoren/PrimeZorenAxeWeapon",
+    "imageName": "dual-zoren-prime-e2bddd9954.png",
+    "imageUrl": "https://cdn.warframestat.us/img/dual-zoren-prime-e2bddd9954.png",
+    "descriptionFr": "Des haches dignes d'un bourreau, raffinées selon la perfection Orokin.",
+    "localImage": "/images/melee/dual-zoren-prime.webp"
   },
   {
     "name": "Edun",
+    "nameFr": "Edun",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/DaxDuviriPolearm/DaxDuviriPolearmWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/DaxDuviriPolearm/DaxDuviriPolearmWeapon",
+    "imageName": "edun-2204da8ba8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/edun-2204da8ba8.png",
+    "descriptionFr": "L'Edun convient à un guerrier adroit. Utilisez l'Attaque Lourde pour lancer l'Edun. Une fois planté dans un ennemi, l'Edun explose.",
+    "localImage": "/images/melee/edun.webp"
   },
   {
     "name": "Ekhein",
+    "nameFr": "Ekhein",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Thanotech/EntSphereHammer/EntSphereHammer"
+    "uniqueName": "/Lotus/Weapons/Thanotech/EntSphereHammer/EntSphereHammer",
+    "imageName": "ekhein-abeaf39f7b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ekhein-abeaf39f7b.png",
+    "descriptionFr": "Maniez le pouvoir intemporel de ce puissant marteau. Les Attaques Lourdes effectuées avec l'Ekhein augmentent temporairement ses Dégâts et sa Vitesse d'attaque.",
+    "localImage": "/images/melee/ekhein.webp"
   },
   {
     "name": "Endura",
+    "nameFr": "Endura",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/ThreeLeaf/ThreeLeaf"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/ThreeLeaf/ThreeLeaf",
+    "imageName": "endura-4831c42fc3.png",
+    "imageUrl": "https://cdn.warframestat.us/img/endura-4831c42fc3.png",
+    "descriptionFr": "L'apparence délicate de cette Rapière Tenno dissimule sa férocité et sa résistance.",
+    "localImage": "/images/melee/endura.webp"
   },
   {
     "name": "Ether Daggers",
+    "nameFr": "Dagues Ether",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualEtherDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualEtherDagger",
+    "imageName": "ether-daggers-a10b7f667c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ether-daggers-a10b7f667c.png",
+    "descriptionFr": "Une version plus courte de la Lame Ether qui permet des attaques plus concentrées sur une seule cible.",
+    "localImage": "/images/melee/ether-daggers.webp"
   },
   {
     "name": "Ether Reaper",
+    "nameFr": "Reaper Ether",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/EtherScytheWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/EtherScytheWeapon",
+    "imageName": "ether-reaper-543ac0f467.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ether-reaper-543ac0f467.png",
+    "descriptionFr": "Avec une lame faite des mêmes matériaux que l'Épée Ether, le Reaper Ether offre une mort rapide à ses victimes.",
+    "localImage": "/images/melee/ether-reaper.webp"
   },
   {
     "name": "Ether Sword",
+    "nameFr": "Épée Ether",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/EtherSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/EtherSword",
+    "imageName": "ether-sword-fb1067b033.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ether-sword-fb1067b033.png",
+    "descriptionFr": "Une lame unique pour plus de précision. L'Épée Ether tranche si proprement qu'elle fut considérée par les Tennos comme une arme plus humaine pour 'purifier' les alliés infestés.",
+    "localImage": "/images/melee/ether-sword.webp"
   },
   {
     "name": "Falcor",
+    "nameFr": "Falcor",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGlaive/CrpGlaive"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGlaive/CrpGlaive",
+    "imageName": "falcor-c9a665bc11.png",
+    "imageUrl": "https://cdn.warframestat.us/img/falcor-c9a665bc11.png",
+    "descriptionFr": "Tailladez vos ennemis avec une précision chirurgicale en maniant ce glaive utilisant la technologie Corpus.",
+    "localImage": "/images/melee/falcor.webp"
   },
   {
     "name": "Fang",
+    "nameFr": "Fang",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/DualDagger",
+    "imageName": "fang-db915abbe2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/fang-db915abbe2.png",
+    "descriptionFr": "Cette paire de stylets a une vitesse d'attaque augmentée et peut porter une volée de frappes.",
+    "localImage": "/images/melee/fang.webp"
   },
   {
     "name": "Fang Prime",
+    "nameFr": "Fang Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/FangPrimeDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualDagger/FangPrimeDagger",
+    "imageName": "fang-prime-95fac4ad11.png",
+    "imageUrl": "https://cdn.warframestat.us/img/fang-prime-95fac4ad11.png",
+    "descriptionFr": "Les Fang Prime sont un ensemble de Dagues cérémonielles de l'ère Orokin qui résonnent violemment quand elles frappent. Ceci leur permet de percer les matériaux renforcés des Armures avec aisance.",
+    "localImage": "/images/melee/fang-prime.webp"
   },
   {
     "name": "Fragor",
+    "nameFr": "Fragor",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/HammerWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/HammerWeapon",
+    "imageName": "fragor-584740dddb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/fragor-584740dddb.png",
+    "descriptionFr": "Un grand Marteau à deux mains, le Fragor requiert une grande force pour être manié, mais les impacts sont suffisamment puissants pour renverser des groupes d'ennemis.",
+    "localImage": "/images/melee/fragor.webp"
   },
   {
     "name": "Fragor Prime",
+    "nameFr": "Fragor Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeFragor/PrimeFragor",
+    "imageName": "fragor-prime-1cc2b31786.png",
+    "imageUrl": "https://cdn.warframestat.us/img/fragor-prime-1cc2b31786.png",
+    "descriptionFr": "Un instrument de dévastation merveilleusement forgé.",
+    "localImage": "/images/melee/fragor-prime.webp"
   },
   {
     "name": "Furax",
+    "nameFr": "Furax",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Fist/Fist"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Fist/Fist",
+    "imageName": "furax-32b27ce63d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/furax-32b27ce63d.png",
+    "descriptionFr": "Ces gantelets n'ont pas la portée de la plupart des autres armes de Mêlée, mais les Furax sont incroyablement dévastateurs en combat plus rapproché.",
+    "localImage": "/images/melee/furax.webp"
   },
   {
     "name": "Furax Wraith",
+    "nameFr": "Furax Wraith",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Fist/FuraxWraith",
+    "imageName": "furax-wraith-feaf9ec875.png",
+    "imageUrl": "https://cdn.warframestat.us/img/furax-wraith-feaf9ec875.png",
+    "descriptionFr": "Ces gantelets Wraith ont été augmentés pour être plus puissants.",
+    "localImage": "/images/melee/furax-wraith.webp"
   },
   {
     "name": "Galatine",
+    "nameFr": "Galatine",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/GreatSword/TennoGreatSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/GreatSword/TennoGreatSword",
+    "imageName": "galatine-c2eeaf70f4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/galatine-c2eeaf70f4.png",
+    "descriptionFr": "Avec une immense puissance de charge et une capacité à frapper jusqu'à cinq ennemis en un seul coup, l'Épée Galatine est l'artillerie lourde des Armes de Mêlée.",
+    "localImage": "/images/melee/galatine.webp"
   },
   {
     "name": "Galatine Prime",
+    "nameFr": "Galatine Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGalatine/PrimeGalatine"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGalatine/PrimeGalatine",
+    "imageName": "galatine-prime-2d040c4b48.png",
+    "imageUrl": "https://cdn.warframestat.us/img/galatine-prime-2d040c4b48.png",
+    "descriptionFr": "Seuls les Tennos étaient assez forts pour manier cette arme gigantesque.",
+    "localImage": "/images/melee/galatine-prime.webp"
   },
   {
     "name": "Galvacord",
+    "nameFr": "Galvacord",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Whips/CrpShockGrip/CrpShockGripWhipWeapon"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Whips/CrpShockGrip/CrpShockGripWhipWeapon",
+    "imageName": "galvacord-1685f13acf.png",
+    "imageUrl": "https://cdn.warframestat.us/img/galvacord-1685f13acf.png",
+    "descriptionFr": "Électrocutez et mutilez avec ce fouet lourd rétractable.",
+    "localImage": "/images/melee/galvacord.webp"
   },
   {
     "name": "Gazal Machete",
+    "nameFr": "Machette Gazal",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PersianMachete/DjinnMachete"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PersianMachete/DjinnMachete",
+    "imageName": "gazal-machete-212e91edaa.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gazal-machete-212e91edaa.png",
+    "descriptionFr": "Chaque élimination avec cette lame fendante ajoute des Dégâts supplémentaires au prochain lancement d'Attraction Fatale de la Sentinelle Djinn. En retour, chaque Attraction Fatale de la Sentinelle confère à l'arme une période de Dégâts <DT_CORROSIVE_COLOR>Corrosifs.",
+    "localImage": "/images/melee/gazal-machete.webp"
   },
   {
     "name": "Ghoulsaw",
+    "nameFr": "Scie de Goule",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnGhoulSaw/GrnGhoulSawPlayer"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnGhoulSaw/GrnGhoulSawPlayer",
+    "imageName": "ghoulsaw-62d778b801.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ghoulsaw-62d778b801.png",
+    "descriptionFr": "La plus cruelle des armes construites pour les plus grossiers des soldats Grineers. Déchire le métal comme la chair, et la chair comme du pudding.",
+    "localImage": "/images/melee/ghoulsaw.webp"
   },
   {
     "name": "Glaive",
+    "nameFr": "Glaive",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/LightGlaive/LightGlaiveWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/LightGlaive/LightGlaiveWeapon",
+    "imageName": "glaive-7b19031fa7.png",
+    "imageUrl": "https://cdn.warframestat.us/img/glaive-7b19031fa7.png",
+    "descriptionFr": "Datant du temps des premiers Tennos, le Glaive est une arme d’une dangerosité unique. Ce disque à plusieurs lames n'est pas seulement efficace pour le combat en Mêlée, il peut également être lancé comme un boomerang afin de trancher les ennemis à distance.",
+    "localImage": "/images/melee/glaive.webp"
   },
   {
     "name": "Glaive Prime",
+    "nameFr": "Glaive Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/PrimeGlaive/PrimeGlaiveWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/PrimeGlaive/PrimeGlaiveWeapon",
+    "imageName": "glaive-prime-170ccb6e9a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/glaive-prime-170ccb6e9a.png",
+    "descriptionFr": "Le Glaive Prime est une belle et mortelle arme de l'ère Orokin. Ses lames sont aussi efficaces en combat rapproché qu'une fois lancées sur des ennemis éloignés.",
+    "localImage": "/images/melee/glaive-prime.webp"
   },
   {
     "name": "Gram",
+    "nameFr": "Gram",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/GreatSword/GreatSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/GreatSword/GreatSword",
+    "imageName": "gram-65f8494f8b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gram-65f8494f8b.png",
+    "descriptionFr": "L'Épée Lourde à deux mains nommée Gram requiert une grande force pour être maniée, mais elle est reconnue pour sa capacité à fendre les ennemis. Elle peut frapper plusieurs ennemis à chaque coup.",
+    "localImage": "/images/melee/gram.webp"
   },
   {
     "name": "Gram Prime",
+    "nameFr": "Gram Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGram/PrimeGram"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeGram/PrimeGram",
+    "imageName": "gram-prime-b1c38c96e9.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gram-prime-b1c38c96e9.png",
+    "descriptionFr": "Renaissant une fois de plus, la lame originelle fait son retour.",
+    "localImage": "/images/melee/gram-prime.webp"
   },
   {
     "name": "Guandao",
+    "nameFr": "Guandao",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/TnGuandaoPolearm/TnGuandaoPolearmWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/TnGuandaoPolearm/TnGuandaoPolearmWeapon",
+    "imageName": "guandao-5afe05707e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/guandao-5afe05707e.png",
+    "descriptionFr": "Fauchez vos ennemis avec cette Arme d'Hast imposante.",
+    "localImage": "/images/melee/guandao.webp"
   },
   {
     "name": "Guandao Prime",
+    "nameFr": "Guandao Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PrimeGuandao/PrimeGuandaoWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PrimeGuandao/PrimeGuandaoWeapon",
+    "imageName": "guandao-prime-e89da97c23.png",
+    "imageUrl": "https://cdn.warframestat.us/img/guandao-prime-e89da97c23.png",
+    "descriptionFr": "Qu'un dieu puisse récolter une moisson de vies.",
+    "localImage": "/images/melee/guandao-prime.webp"
   },
   {
     "name": "Gunsen",
+    "nameFr": "Gunsen",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/WarfanWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/WarfanWeapon",
+    "imageName": "gunsen-dea3aaced2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gunsen-dea3aaced2.png",
+    "descriptionFr": "Lacérez les attaquants avec deux éventails de guerre acérés.",
+    "localImage": "/images/melee/gunsen.webp"
   },
   {
     "name": "Gunsen Prime",
+    "nameFr": "Gunsen Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeGunsen/PrimeGunsenWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeGunsen/PrimeGunsenWeapon",
+    "imageName": "gunsen-prime-c221b261c4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/gunsen-prime-c221b261c4.png",
+    "descriptionFr": "Profitez de la beauté et de la létalité de ces Éventails de guerre finement travaillés.",
+    "localImage": "/images/melee/gunsen-prime.webp"
   },
   {
     "name": "Halikar",
+    "nameFr": "Halikar",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/GrnBoomerang"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/GrnBoomerang",
+    "imageName": "halikar-18416282db.png",
+    "imageUrl": "https://cdn.warframestat.us/img/halikar-18416282db.png",
+    "descriptionFr": "Cette masse de lancer Grineer, propulsée par un moteur à réaction, revient toujours à son maître et est même capable de désarmer des cibles.",
+    "localImage": "/images/melee/halikar.webp"
   },
   {
     "name": "Halikar Wraith",
+    "nameFr": "Halikar Wraith",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/HalikarWraithWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnBoomerang/HalikarWraithWeapon",
+    "imageName": "halikar-wraith-b7e582d4c7.png",
+    "imageUrl": "https://cdn.warframestat.us/img/halikar-wraith-b7e582d4c7.png",
+    "descriptionFr": "Variante d'une masse de lancer commune, l'Halikar Wraith possède un style unique.",
+    "localImage": "/images/melee/halikar-wraith.webp"
   },
   {
     "name": "Harmony",
+    "nameFr": "Harmonie",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/TnChoirScythe/TnChoirScythe"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/TnChoirScythe/TnChoirScythe",
+    "imageName": "harmony-b5d6864210.png",
+    "imageUrl": "https://cdn.warframestat.us/img/harmony-b5d6864210.png",
+    "descriptionFr": "L'Harmonie triomphe de la haine. Les Attaques Lourdes condensent les Dégâts des Effets de Statut en une seule instance. Les éliminations par Attaque Lourde renforcent les alliés avec une Durée de Statut accrue.\n\nDécouvrez la véritable puissance de l'Ensemble de Jade lorsque Vêpres, Cantare et Harmonie chantent ensemble.",
+    "localImage": "/images/melee/harmony.webp"
   },
   {
     "name": "Hate",
+    "nameFr": "Hate",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/StalkerScytheWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/StalkerScytheWeapon",
+    "imageName": "hate-6a58027bc5.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hate-6a58027bc5.png",
+    "descriptionFr": "La Hate est une lame cruelle maniée par le Stalker.",
+    "localImage": "/images/melee/hate.webp"
   },
   {
     "name": "Heat Dagger",
+    "nameFr": "Dague de Chaleur",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/Dagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Dagger/Dagger",
+    "imageName": "heat-dagger-8c95ffceea.png",
+    "imageUrl": "https://cdn.warframestat.us/img/heat-dagger-8c95ffceea.png",
+    "descriptionFr": "Cette lame courte possède une Portée limitée, mais peut être dégainée rapidement et infliger des Dégâts de Feu.",
+    "localImage": "/images/melee/heat-dagger.webp"
   },
   {
     "name": "Heat Sword",
+    "nameFr": "Épée de Chaleur",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/HeatSword/HeatLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/HeatSword/HeatLongSword",
+    "imageName": "heat-sword-63b607c569.png",
+    "imageUrl": "https://cdn.warframestat.us/img/heat-sword-63b607c569.png",
+    "descriptionFr": "Une lame solide capable d'infliger des Dégâts <DT_SLASH_COLOR>Tranchants à ses ennemis.",
+    "localImage": "/images/melee/heat-sword.webp"
   },
   {
     "name": "Heliocor",
+    "nameFr": "Heliocor",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Cephalon/Melee/Hammer/CephHammerWeapon"
+    "uniqueName": "/Lotus/Weapons/Cephalon/Melee/Hammer/CephHammerWeapon",
+    "imageName": "heliocor-fa93b66510.png",
+    "imageUrl": "https://cdn.warframestat.us/img/heliocor-fa93b66510.png",
+    "descriptionFr": "Soyez éclairés grâce à ce Marteau massif qui effectue un scan pour le Codex à chaque coup fatal. Les scans requièrent des Scanneurs du Codex équipés et disponibles dans votre Matériel.",
+    "localImage": "/images/melee/heliocor.webp"
   },
   {
     "name": "Hespar",
+    "nameFr": "Hespar",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/HeavyScythe/DuviriScythe/DuviriHeavyScytheWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/HeavyScythe/DuviriScythe/DuviriHeavyScytheWeapon",
+    "imageName": "hespar-a6d08a02b3.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hespar-a6d08a02b3.png",
+    "descriptionFr": "Cette Faux Lourde fait écho aux batailles d'un autre temps. C'est bien plus une arme de force pure qu'une arme de finesse.",
+    "localImage": "/images/melee/hespar.webp"
   },
   {
     "name": "Hirudo",
+    "nameFr": "Hirudo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogake"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfWFAccompanyingSparring/InfestedKogake",
+    "imageName": "hirudo-d7675353e1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/hirudo-d7675353e1.png",
+    "descriptionFr": "Déchirez vos ennemis avec des poings de cartilage tranchants comme des rasoirs. Vole de la Santé à chaque coup critique.",
+    "localImage": "/images/melee/hirudo.webp"
   },
   {
     "name": "Innodem",
+    "nameFr": "Innodem",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Melee/Dagger/ZarimanDaggerWeapon",
+    "imageName": "innodem-1a489bdc0e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/innodem-1a489bdc0e.png",
+    "descriptionFr": "Au début de l'Empire Orokin, les élites portaient l'Innodem comme un rappel symbolique de leur devoir de défendre les plus faibles. La tradition est tombée en désuétude, mais les élites nostalgiques ont ravivé ce sentiment en l'offrant en cadeau. Le Néant amplifie cet idéal. L'Énergie du Néant renforce les attaques aériennes planées et l'utilisateur devient de plus en plus résistant lorsqu'il effectue des Coups de Grâce avec la forme Incarnon.",
+    "localImage": "/images/melee/innodem.webp"
   },
   {
     "name": "Jat Kittag",
+    "nameFr": "Jat Kittag",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerJetPoweredPolearm/GrineerJetPolearm"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerJetPoweredPolearm/GrineerJetPolearm",
+    "imageName": "jat-kittag-fbaa83e63d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/jat-kittag-fbaa83e63d.png",
+    "descriptionFr": "Assénez des coups écrasants avec cette masse à propulsion de conception Grineer.",
+    "localImage": "/images/melee/jat-kittag.webp"
   },
   {
     "name": "Jat Kusar",
+    "nameFr": "Jat Kusar",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnKusarigama/GrnKusarigamaWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnKusarigama/GrnKusarigamaWeapon",
+    "imageName": "jat-kusar-ff6110cbdc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/jat-kusar-ff6110cbdc.png",
+    "descriptionFr": "Dominez vos ennemis avec cette faucille et chaîne barbelée à propulsion. Les attaques chargées provoquent une explosion à distance.",
+    "localImage": "/images/melee/jat-kusar.webp"
   },
   {
     "name": "Jaw Sword",
+    "nameFr": "Épée Jaw",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/JawSword/JawLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/JawSword/JawLongSword",
+    "imageName": "jaw-sword-89eacb7922.png",
+    "imageUrl": "https://cdn.warframestat.us/img/jaw-sword-89eacb7922.png",
+    "descriptionFr": "Une lame au bord dentelé qui inflige des attaques puissantes et rapides.",
+    "localImage": "/images/melee/jaw-sword.webp"
   },
   {
     "name": "Kama",
+    "nameFr": "Kama",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualKamas/SingleKama"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/DualKamas/SingleKama",
+    "imageName": "kama-357d6bfd57.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kama-357d6bfd57.png",
+    "descriptionFr": "Kama est une Hachette de style Tenno, capable de ne faire qu'une bouchée de n'importe quel ennemi.",
+    "localImage": "/images/melee/kama.webp"
   },
   {
     "name": "Karyst",
+    "nameFr": "Karyst",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KrisDagger/KrisDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KrisDagger/KrisDagger",
+    "imageName": "karyst-cad187990c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/karyst-cad187990c.png",
+    "descriptionFr": "Autrefois lame de choix pour un ordre exclusif d'assassins Tennos, le poignard Karyst a évolué jusqu'à devenir un symbole de l'honneur et du devoir pour tous les Tennos.",
+    "localImage": "/images/melee/karyst.webp"
   },
   {
     "name": "Karyst Prime",
+    "nameFr": "Karyst Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKaryst/PrimeKrisDagger"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKaryst/PrimeKrisDagger",
+    "imageName": "karyst-prime-230341b33d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/karyst-prime-230341b33d.png",
+    "descriptionFr": "Cette lame magistrale est la version plus lourde, surdimensionnée et beaucoup plus meurtrière de l'arme emblématique d'un ancien ordre d'assassins Tennos.",
+    "localImage": "/images/melee/karyst-prime.webp"
   },
   {
     "name": "Keratinos",
+    "nameFr": "Keratinos",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfTransformClaw/InfTransformClawsWeapon"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfTransformClaw/InfTransformClawsWeapon",
+    "imageName": "keratinos-5879a3bd4d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/keratinos-5879a3bd4d.png",
+    "descriptionFr": "Laissez votre marque avec ces griffes infectées qui offrent une portée d'Attaque Lourde Accrue. Faites une Attaque Lourde au combo max pour garder la portée et le rayon de Frappe au Sol étendus pendant 3 minutes.",
+    "localImage": "/images/melee/keratinos.webp"
   },
   {
     "name": "Kesheg",
+    "nameFr": "Kesheg",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerHalberd/GrnHalberd"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerHalberd/GrnHalberd",
+    "imageName": "kesheg-e418e25c28.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kesheg-e418e25c28.png",
+    "descriptionFr": "Tranchez à travers les foules d'ennemis indisciplinés avec cette féroce hallebarde ; l'arme de prédilection des Gardiennes Kuva.",
+    "localImage": "/images/melee/kesheg.webp"
   },
   {
     "name": "Kestrel",
+    "nameFr": "Kestrel",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/Boomerang/BoomerangWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/Boomerang/BoomerangWeapon",
+    "imageName": "kestrel-983bafcc46.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kestrel-983bafcc46.png",
+    "descriptionFr": "Le boomerang Kestrel est une arme de jet lourde qui peut renverser les ennemis à distance.",
+    "localImage": "/images/melee/kestrel.webp"
   },
   {
     "name": "Kogake",
+    "nameFr": "Kogake",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/BrassKnuckles/BrassKnuckles"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/BrassKnuckles/BrassKnuckles",
+    "imageName": "kogake-06d8934498.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kogake-06d8934498.png",
+    "descriptionFr": "Ces protections pour les mains et les pieds permettent des attaques de haute voltige dévastatrices sans risquer de blesser l'utilisateur.",
+    "localImage": "/images/melee/kogake.webp"
   },
   {
     "name": "Kogake Prime",
+    "nameFr": "Kogake Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeKogake/KogakePrimeKnuckles"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeKogake/KogakePrimeKnuckles",
+    "imageName": "kogake-prime-f7272c7662.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kogake-prime-f7272c7662.png",
+    "descriptionFr": "Frappez vos ennemis d'un bon coup doré avec ces Armes de Mêlée prime.",
+    "localImage": "/images/melee/kogake-prime.webp"
   },
   {
     "name": "Korrudo",
+    "nameFr": "Korrudo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnSparring/GrnSpiderSparring/GrnSpiderSparring"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnSparring/GrnSpiderSparring/GrnSpiderSparring",
+    "imageName": "korrudo-a4cef6c307.png",
+    "imageUrl": "https://cdn.warframestat.us/img/korrudo-a4cef6c307.png",
+    "descriptionFr": "N'ayez pas les pieds et poings liés. Des couvre-poings et couvre-pieds pneumatiques qui amplifient chaque coup. Quatre vecteurs pour infliger deux fois plus de douleur.",
+    "localImage": "/images/melee/korrudo.webp"
   },
   {
     "name": "Korumm",
+    "nameFr": "Korumm",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Archon/Melee/Trident/ArchonTridentPlayerWep"
+    "uniqueName": "/Lotus/Weapons/Archon/Melee/Trident/ArchonTridentPlayerWep",
+    "imageName": "korumm-b9aef456d4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/korumm-b9aef456d4.png",
+    "descriptionFr": "Le Trident emblématique de l'Archonte Boréal. Enfoncez le Korumm dans le sol avec un Combo Tactique, puis arrachez-le pour générer une pluie électrique.",
+    "localImage": "/images/melee/korumm.webp"
   },
   {
     "name": "Kreska",
+    "nameFr": "Kreska",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpVenusHatchet/CrpVenusHatchet"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpVenusHatchet/CrpVenusHatchet",
+    "imageName": "kreska-27eae4fcab.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kreska-27eae4fcab.png",
+    "descriptionFr": "Cet outil de survie rudimentaire Corpus fait exactement ce pour quoi il a été conçu: trancher et découper tout ce qui se tient sur sa route.",
+    "localImage": "/images/melee/kreska.webp"
   },
   {
     "name": "Krohkur",
+    "nameFr": "Krohkur",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/GrnEgyptSwdWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/GrnEgyptSwdWeapon",
+    "imageName": "krohkur-a0244d9499.png",
+    "imageUrl": "https://cdn.warframestat.us/img/krohkur-a0244d9499.png",
+    "descriptionFr": "Cette lame crochet récompense les coups critiques de ceux qui sont suffisamment habiles pour frapper avec finesse.",
+    "localImage": "/images/melee/krohkur.webp"
   },
   {
     "name": "Kronen",
+    "nameFr": "Kronen",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinner/TennoTonfa"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinner/TennoTonfa",
+    "imageName": "kronen-ce428ae61d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kronen-ce428ae61d.png",
+    "descriptionFr": "Le Kronen ressuscite un style de combat mortel pensé perdu depuis des siècles.",
+    "localImage": "/images/melee/kronen.webp"
   },
   {
     "name": "Kronen Prime",
+    "nameFr": "Kronen Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinnerPrime/TonfaContestWinnerPrimeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Tonfa/TonfaContestWinnerPrime/TonfaContestWinnerPrimeWeapon",
+    "imageName": "kronen-prime-255e32dd58.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kronen-prime-255e32dd58.png",
+    "descriptionFr": "Des lames anciennes, perfectionnées pour le combat d'aujourd'hui.",
+    "localImage": "/images/melee/kronen-prime.webp"
   },
   {
     "name": "Kuva Shildeg",
+    "nameFr": "Shildeg Kuva",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnKuvaLichScythe/GrnKuvaLichScytheWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnKuvaLichScythe/GrnKuvaLichScytheWeapon",
+    "imageName": "kuva-shildeg-38c4910519.png",
+    "imageUrl": "https://cdn.warframestat.us/img/kuva-shildeg-38c4910519.png",
+    "descriptionFr": "Un marteau-pilon écrasant, mortel et propulsé par une fusée. Grineer, naturellement.",
+    "localImage": "/images/melee/kuva-shildeg.webp"
   },
   {
     "name": "Lacera",
+    "nameFr": "Lacera",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/StalkerMios"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerMios/StalkerMios",
+    "imageName": "lacera-021f738271.png",
+    "imageUrl": "https://cdn.warframestat.us/img/lacera-021f738271.png",
+    "descriptionFr": "Entre les mains d'un maître, cette Lame et Fouet devient une arme de destruction massive.",
+    "localImage": "/images/melee/lacera.webp"
   },
   {
     "name": "Lecta",
+    "nameFr": "Lecta",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Whip/CorpusWhipWeapon"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Whip/CorpusWhipWeapon",
+    "imageName": "lecta-ab40fef450.png",
+    "imageUrl": "https://cdn.warframestat.us/img/lecta-ab40fef450.png",
+    "descriptionFr": "Moitié taser, moitié fouet. Le Lecta Corpus inflige un choc mortel à tout ce qu'il touche.",
+    "localImage": "/images/melee/lecta.webp"
   },
   {
     "name": "Lesion",
+    "nameFr": "Lesion",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/TipedoStaff/InfTipedoStaff"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/TipedoStaff/InfTipedoStaff",
+    "imageName": "lesion-f89ffbd07a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/lesion-f89ffbd07a.png",
+    "descriptionFr": "Un instrument de torture implacable. Si Lesion goûte le sang, elle se revigore avec une Vitesse d'Attaque plus élevée et des Dégâts de <DT_POISON_COLOR>Poison accrus.",
+    "localImage": "/images/melee/lesion.webp"
   },
   {
     "name": "Machete",
+    "nameFr": "Machette",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/Machete"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/Machete",
+    "imageName": "machete-ce2a4a32d3.png",
+    "imageUrl": "https://cdn.warframestat.us/img/machete-ce2a4a32d3.png",
+    "descriptionFr": "Une arme de Mêlée féroce fabriquée par les Grineers et portée par leurs forces d'infanterie d'élite.",
+    "localImage": "/images/melee/machete.webp"
   },
   {
     "name": "Machete Wraith",
+    "nameFr": "Machette Wraith",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/WraithMacheteWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/WraithMacheteWeapon",
+    "imageName": "machete-wraith-e2877da313.png",
+    "imageUrl": "https://cdn.warframestat.us/img/machete-wraith-e2877da313.png",
+    "descriptionFr": "Variante d'un couteau de combat familier, la Machette Wraith a un style unique.",
+    "localImage": "/images/melee/machete-wraith.webp"
   },
   {
     "name": "Magistar",
+    "nameFr": "Magistar",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Maces/PaladinMace/PaladinMaceWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Maces/PaladinMace/PaladinMaceWeapon",
+    "imageName": "magistar-6f00b4eedd.png",
+    "imageUrl": "https://cdn.warframestat.us/img/magistar-6f00b4eedd.png",
+    "descriptionFr": "La Masse Magistar exerce la justice et la vérité sous la forme de coups écrasant les os.",
+    "localImage": "/images/melee/magistar.webp"
   },
   {
     "name": "Masseter",
+    "nameFr": "Masseter",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnChiselKanabo/TnChiselKanabo"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnChiselKanabo/TnChiselKanabo",
+    "imageName": "masseter-f54958d33d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/masseter-f54958d33d.png",
+    "descriptionFr": "Déchiquetez et mastiquez vos ennemis avec cette Épée à deux mains inspirée du vilebrequin. Quand portée par Grendel, il est immunisé aux étourdissements et aux renversements lors d'Attaques Lourdes.",
+    "localImage": "/images/melee/masseter.webp"
   },
   {
     "name": "Masseter Prime",
+    "nameFr": "Masseter Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeMasseter/PrimeMasseter"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeMasseter/PrimeMasseter",
+    "imageName": "masseter-prime-f6e79a49d7.png",
+    "imageUrl": "https://cdn.warframestat.us/img/masseter-prime-f6e79a49d7.png",
+    "descriptionFr": "Une épée à deux mains pour ceux qui ont une soif insatiable de victoire. Grendel est immunisé contre le contrôle des foules lorsqu'il effectue des Attaques Lourdes avec cette arme.",
+    "localImage": "/images/melee/masseter-prime.webp"
   },
   {
     "name": "Mios",
+    "nameFr": "Mios",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/Swords/Mios/Mios"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Swords/Mios/Mios",
+    "imageName": "mios-a9b0c46732.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mios-a9b0c46732.png",
+    "descriptionFr": "Cette épée d'os forgé possède un fouet-tendon qui distrait et mutile l'ennemi.",
+    "localImage": "/images/melee/mios.webp"
   },
   {
     "name": "Mire",
+    "nameFr": "Mire",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/Swords/Mire/MireSword"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Swords/Mire/MireSword",
+    "imageName": "mire-dee1f2e457.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mire-dee1f2e457.png",
+    "descriptionFr": "Une relique de la Grande Peste, l'Épée Infestée Mire est une arme brutale. Elle découpe non seulement ses ennemis, mais elle infecte aussi leurs blessures avec une neurotoxine. Elle inflige des Dégâts de <DT_POISON_COLOR>Poison avec les Frappes au Sol.",
+    "localImage": "/images/melee/mire.webp"
   },
   {
     "name": "Mk1-Bo",
+    "nameFr": "MK1-Bo",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Bo"
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Bo",
+    "imageName": "mk1-bo-e603b58f1f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mk1-bo-e603b58f1f.png",
+    "descriptionFr": "Le MK1-Bo est le Bâton standard pour tous les Tennos.",
+    "localImage": "/images/melee/mk1-bo.webp"
   },
   {
     "name": "Mk1-Furax",
+    "nameFr": "MK1-Furax",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Furax"
+    "uniqueName": "/Lotus/Weapons/MK1Series/MK1Furax",
+    "imageName": "mk1-furax-14ba754126.png",
+    "imageUrl": "https://cdn.warframestat.us/img/mk1-furax-14ba754126.png",
+    "descriptionFr": "Le MK1-Furax est l'arme de Poing standard pour tous les Tennos.",
+    "localImage": "/images/melee/mk1-furax.webp"
   },
   {
     "name": "Nami Skyla",
+    "nameFr": "Nami Skyla",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/CutlassPoignardSwords"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/CutlassPoignardSwords",
+    "imageName": "nami-skyla-331c35c7af.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nami-skyla-331c35c7af.png",
+    "descriptionFr": "Comme le déferlement et la percussion des vagues orageuses, un maître du Coutelas Nami et de la Dague Skyla transforme ces deux armes séparées en une attaque fluide.",
+    "localImage": "/images/melee/nami-skyla.webp"
   },
   {
     "name": "Nami Skyla Prime",
+    "nameFr": "Nami Skyla Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeNamiSkyla/PrimeNamiSkyla"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeNamiSkyla/PrimeNamiSkyla",
+    "imageName": "nami-skyla-prime-e0304be319.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nami-skyla-prime-e0304be319.png",
+    "descriptionFr": "Forgées par un maître artisan d'antan, ces lames magnifiques sont un trésor issu d'un âge d'or ayant pris fin il y a bien longtemps.",
+    "localImage": "/images/melee/nami-skyla-prime.webp"
   },
   {
     "name": "Nami Solo",
+    "nameFr": "Nami Solo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/TennoCutlass"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CutlassAndPoignard/TennoCutlass",
+    "imageName": "nami-solo-7d77796d46.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nami-solo-7d77796d46.png",
+    "descriptionFr": "Évoquant les océans de la Terre, ce coutelas exquis est une œuvre d'art des plus mortelles.",
+    "localImage": "/images/melee/nami-solo.webp"
   },
   {
     "name": "Nepheri",
+    "nameFr": "Nepheri",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Archon/Melee/DualDaggers/ArchonDualDaggersPlayerWep"
+    "uniqueName": "/Lotus/Weapons/Archon/Melee/DualDaggers/ArchonDualDaggersPlayerWep",
+    "imageName": "nepheri-1eec92c78e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nepheri-1eec92c78e.png",
+    "descriptionFr": "Les doubles crocs enflammés de l'Archonte Amar. Ils possèdent un Combo Neutre unique qui projette quatre boules de feu à courte portée.",
+    "localImage": "/images/melee/nepheri.webp"
   },
   {
     "name": "Nikana",
+    "nameFr": "Nikana",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/KatanaAndWakizashi/Katana",
+    "imageName": "nikana-f266948d7b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nikana-f266948d7b.png",
+    "descriptionFr": "Le katana Nikana réintroduit une lame Tenno perdue et avec elle, un autre fragment des temps anciens.",
+    "localImage": "/images/melee/nikana.webp"
   },
   {
     "name": "Nikana Prime",
+    "nameFr": "Nikana Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeKatana/PrimeNikana",
+    "imageName": "nikana-prime-b28a0c7525.png",
+    "imageUrl": "https://cdn.warframestat.us/img/nikana-prime-b28a0c7525.png",
+    "descriptionFr": "Une ancienne épée datant d'avant la chute de l'Empire Orokin ayant été forgée à l'aide de techniques perdues depuis des siècles. Son fil est beaucoup plus aiguisé qu'un Nikana moderne.",
+    "localImage": "/images/melee/nikana-prime.webp"
   },
   {
     "name": "Ninkondi",
+    "nameFr": "Ninkondi",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Nunchaku/Nunchaku/Nunchaku"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Nunchaku/Nunchaku/Nunchaku",
+    "imageName": "ninkondi-7756cbe3f1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ninkondi-7756cbe3f1.png",
+    "descriptionFr": "Avec ses frappes aussi rapides que l'éclair, le Ninkondi rend hommage aux manières d'antan.",
+    "localImage": "/images/melee/ninkondi.webp"
   },
   {
     "name": "Ninkondi Prime",
+    "nameFr": "Ninkondi Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeNinkondi/PrimeNikondi"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeNinkondi/PrimeNikondi",
+    "imageName": "ninkondi-prime-9876965440.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ninkondi-prime-9876965440.png",
+    "descriptionFr": "Une arme ancienne imprégnée d'une vérité nouvelle.",
+    "localImage": "/images/melee/ninkondi-prime.webp"
   },
   {
     "name": "Obex",
+    "nameFr": "Obex",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/KickAndPunch/KickPunchWeapon"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/KickAndPunch/KickPunchWeapon",
+    "imageName": "obex-583d443f31.png",
+    "imageUrl": "https://cdn.warframestat.us/img/obex-583d443f31.png",
+    "descriptionFr": "Le système Obex multiplie l'énergie cinétique des coups de pied et de poing d'un Tenno, permettant de donner des coups dévastateurs à n'importe quelle cible.",
+    "localImage": "/images/melee/obex.webp"
   },
   {
     "name": "Ohma",
+    "nameFr": "Ohma",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpTonfa"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpTonfa",
+    "imageName": "ohma-41d6cc505b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ohma-41d6cc505b.png",
+    "descriptionFr": "Mettez l'ennemi à genoux avec cette paire de tonfas électriques.",
+    "localImage": "/images/melee/ohma.webp"
   },
   {
     "name": "Okina",
+    "nameFr": "Okina",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TennoSai/TennoSais"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TennoSai/TennoSais",
+    "imageName": "okina-ea7342e4e6.png",
+    "imageUrl": "https://cdn.warframestat.us/img/okina-ea7342e4e6.png",
+    "descriptionFr": "Perforez vos ennemis avec ces deux saï pointus comme des aiguilles.",
+    "localImage": "/images/melee/okina.webp"
   },
   {
     "name": "Okina Prime",
+    "nameFr": "Okina Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeOkina/PrimeOkina"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeOkina/PrimeOkina",
+    "imageName": "okina-prime-e65052d7fd.png",
+    "imageUrl": "https://cdn.warframestat.us/img/okina-prime-e65052d7fd.png",
+    "descriptionFr": "Affirmez votre autorité avec ces lames effilées.",
+    "localImage": "/images/melee/okina-prime.webp"
   },
   {
     "name": "Orthos",
+    "nameFr": "Orthos",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PolearmWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PolearmWeapon",
+    "imageName": "orthos-f05ec1cb86.png",
+    "imageUrl": "https://cdn.warframestat.us/img/orthos-f05ec1cb86.png",
+    "descriptionFr": "L'Orthos est une rare Arme d'Hast à deux lames de fabrication Tenno. Ceux qui prennent le temps de la maîtriser parlent de son impressionnante portée et de sa faculté à toucher plusieurs cibles à la fois.",
+    "localImage": "/images/melee/orthos.webp"
   },
   {
     "name": "Orthos Prime",
+    "nameFr": "Orthos Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PrimePolearmWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/PrimePolearmWeapon",
+    "imageName": "orthos-prime-7045c30205.png",
+    "imageUrl": "https://cdn.warframestat.us/img/orthos-prime-7045c30205.png",
+    "descriptionFr": "L'Orthos Prime est une arme martiale Orokin forgée à partir du Rubedo le plus pur lui valant son poids extrêmement léger.",
+    "localImage": "/images/melee/orthos-prime.webp"
   },
   {
     "name": "Orvius",
+    "nameFr": "Orvius",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/TeshinGlaive/TnTeshinGlaiveWep"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Glaives/TeshinGlaive/TnTeshinGlaiveWep",
+    "imageName": "orvius-6d590f2633.png",
+    "imageUrl": "https://cdn.warframestat.us/img/orvius-6d590f2633.png",
+    "descriptionFr": "Tranformez vos adversaires en pantins avec ce disque de lancer polyvalent de Teshin.",
+    "localImage": "/images/melee/orvius.webp"
   },
   {
     "name": "Pangolin Prime",
+    "nameFr": "Pangolin Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimePangolinSword/PrimePangolinSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimePangolinSword/PrimePangolinSword",
+    "imageName": "pangolin-prime-92db7d4fde.png",
+    "imageUrl": "https://cdn.warframestat.us/img/pangolin-prime-92db7d4fde.png",
+    "descriptionFr": "Une lame Tenno classique, repensée de manière sublime.",
+    "localImage": "/images/melee/pangolin-prime.webp"
   },
   {
     "name": "Pangolin Sword",
+    "nameFr": "Épée Pangolin",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PangolinSword/PangolinLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PangolinSword/PangolinLongSword",
+    "imageName": "pangolin-sword-11f0f4b147.png",
+    "imageUrl": "https://cdn.warframestat.us/img/pangolin-sword-11f0f4b147.png",
+    "descriptionFr": "Une lame sans égal utilisée par un Clan Tenno ancien.",
+    "localImage": "/images/melee/pangolin-sword.webp"
   },
   {
     "name": "Paracesis",
+    "nameFr": "Paracesis",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon"
+    "uniqueName": "/Lotus/Weapons/Orokin/BallasSword/BallasSwordWeapon",
+    "imageName": "paracesis-5537fcd640.png",
+    "imageUrl": "https://cdn.warframestat.us/img/paracesis-5537fcd640.png",
+    "descriptionFr": "Le pourfendeur de Sentients, donné par Ballas.",
+    "localImage": "/images/melee/paracesis.webp"
   },
   {
     "name": "Pathocyst",
+    "nameFr": "Pathocyste",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfBoomerang/InfBoomerangWeapon"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/InfBoomerang/InfBoomerangWeapon",
+    "imageName": "pathocyst-7c3a6d4c28.png",
+    "imageUrl": "https://cdn.warframestat.us/img/pathocyst-7c3a6d4c28.png",
+    "descriptionFr": "Chaque frappe de ce glaive infesté contamine sa cible avec des agents pathogènes viraux. De temps en temps il relâche des spores d'asticots enragés à la recherche d'ennemis, que ce soit dans les airs ou au contact de l'ennemi.",
+    "localImage": null
   },
   {
     "name": "Pennant",
+    "nameFr": "Pennant",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnRailjackGreatKatana/TnRailJackGreatKatanaWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnRailjackGreatKatana/TnRailJackGreatKatanaWeapon",
+    "imageName": "pennant-b99390e91a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/pennant-b99390e91a.png",
+    "descriptionFr": "Étendard de fer des équipages de Railjack de l'Ancienne Guerre, le Pennant n'avait aucun égal pour repousser les assaillants. Pour chaque élimination en Attaque Lourde, la vitesse d'attaque du Pennant augmente.",
+    "localImage": "/images/melee/pennant.webp"
   },
   {
     "name": "Plasma Sword",
+    "nameFr": "Épée à Plasma",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PlasmaSword/PlasmaLongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PlasmaSword/PlasmaLongSword",
+    "imageName": "plasma-sword-1c0e836f2e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/plasma-sword-1c0e836f2e.png",
+    "descriptionFr": "Une lame à la pointe de la technologie qui offre des attaques chargées aux Dégâts élevés. Offre un pourcentage élevé de Coups Critiques.",
+    "localImage": "/images/melee/plasma-sword.webp"
   },
   {
     "name": "Praedos",
+    "nameFr": "Praedos",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Zariman/Melee/Tonfas/ZarimanTonfaWeapon",
+    "imageName": "praedos-d131d8b126.png",
+    "imageUrl": "https://cdn.warframestat.us/img/praedos-d131d8b126.png",
+    "descriptionFr": "Les élites Orokins admiraient les agriculteurs des régions conquises, car ils avaient appris à se battre avec des outils agricoles modifiés malgré l'interdiction de posséder des armes. Pour leur voyage, les colons du Zariman ont reçu le Praedos en reconnaissance de la ténacité du Zariman. Le Néant augmente la force de l'individu intrépide en renforçant le Praedos.",
+    "localImage": "/images/melee/praedos.webp"
   },
   {
     "name": "Prisma Dual Cleavers",
+    "nameFr": "Doubles Hachoirs Prisma",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaDualCleavers"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaDualCleavers",
+    "imageName": "prisma-dual-cleavers-275283f4ff.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-dual-cleavers-275283f4ff.png",
+    "descriptionFr": "Les lames imprégnées de cristal prisma rendent ces hachoirs ornementaux aussi tranchants qu'ils en ont l'air.",
+    "localImage": "/images/melee/prisma-dual-cleavers.webp"
   },
   {
     "name": "Prisma Machete",
+    "nameFr": "Machette Prisma",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaMachete"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerMachetteAndCleaver/PrismaMachete",
+    "imageName": "prisma-machete-815878e5c8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-machete-815878e5c8.png",
+    "descriptionFr": "L'ajout d'un Cristal Prisma permet à cette arme normalement barbare de tailler élégamment en pièces tout ennemi.",
+    "localImage": "/images/melee/prisma-machete.webp"
   },
   {
     "name": "Prisma Obex",
+    "nameFr": "Obex Prisma",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/KickAndPunch/PrismaObex"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/KickAndPunch/PrismaObex",
+    "imageName": "prisma-obex-81fbc543a1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-obex-81fbc543a1.png",
+    "descriptionFr": "Éblouissez, surprenez et détruisez avec ces armes composées de pur cristal prisma.",
+    "localImage": "/images/melee/prisma-obex.webp"
   },
   {
     "name": "Prisma Ohma",
+    "nameFr": "Ohma Prisma",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpPrismaTonfa"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpTonfa/CrpPrismaTonfa",
+    "imageName": "prisma-ohma-269be62484.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-ohma-269be62484.png",
+    "descriptionFr": "Des cristaux Prisma scintillent dans ces tonfas électrifiés.",
+    "localImage": "/images/melee/prisma-ohma.webp"
   },
   {
     "name": "Prisma Skana",
+    "nameFr": "Skana Prisma",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/VoidTrader/PrismaSkana"
+    "uniqueName": "/Lotus/Weapons/VoidTrader/PrismaSkana",
+    "imageName": "prisma-skana-b262830d29.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prisma-skana-b262830d29.png",
+    "descriptionFr": "Forgé à partir de cristaux prisma bruts et imprégné d'Énergie du Néant, le fil cristallin de cette lame est affûté comme le tranchant d'un rasoir pour éventrer même les plus dangereux des adversaires.",
+    "localImage": "/images/melee/prisma-skana.webp"
   },
   {
     "name": "Prova",
+    "nameFr": "Prova",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/ElectroProd"
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/ElectroProd",
+    "imageName": "prova-ecaec2190d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prova-ecaec2190d.png",
+    "descriptionFr": "Le Prova est une arme de Mêlée qui inflige un choc intense à sa victime.",
+    "localImage": "/images/melee/prova.webp"
   },
   {
     "name": "Prova Vandal",
+    "nameFr": "Prova Vandal",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/VandalElectroProd"
+    "uniqueName": "/Lotus/Weapons/ClanTech/Energy/VandalElectroProd",
+    "imageName": "prova-vandal-b447c088c1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/prova-vandal-b447c088c1.png",
+    "descriptionFr": "Une version personnalisée du vicieux Prova, avec finition métallique et l'emblème du Lotus.",
+    "localImage": "/images/melee/prova-vandal.webp"
   },
   {
     "name": "Pulmonars",
+    "nameFr": "Bursite",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/Nunchaku/InfNunchuck/InfNunchuck"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Nunchaku/InfNunchuck/InfNunchuck",
+    "imageName": "pulmonars-69ee1580b8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/pulmonars-69ee1580b8.png",
+    "descriptionFr": "Frappez et infectez avec ces deux morceaux de chair palpitants reliés par un ligament. Prenez en main l'évolution malsaine d'une ancienne arme martiale.",
+    "localImage": "/images/melee/pulmonars.webp"
   },
   {
     "name": "Pupacyst",
+    "nameFr": "Pupacyste",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/Staff/InfStaff/InfStaff"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Staff/InfStaff/InfStaff",
+    "imageName": "pupacyst-43e085006d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/pupacyst-43e085006d.png",
+    "descriptionFr": "Une attaque en deux temps: le cocon muni d'os à l'extrémité de cette Arme d'Hast déchire la chair tandis que la masse virale vivant à l'intérieur se répand via les blessures de chacune de ses victimes.",
+    "localImage": "/images/melee/pupacyst.webp"
   },
   {
     "name": "Quassus",
+    "nameFr": "Quassus",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnBrokenFrameWarfan/TnBrokenFrameWarfanWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnBrokenFrameWarfan/TnBrokenFrameWarfanWeapon",
+    "imageName": "quassus-7cdb09221f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/quassus-7cdb09221f.png",
+    "descriptionFr": "Repoussez l'ennemi avec ce lourd Éventail de guerre. Le Quassus disperse des dagues éthérées qui sont encore plus mortellement précises quand il est manié par Xaku.",
+    "localImage": "/images/melee/quassus.webp"
   },
   {
     "name": "Quassus Prime",
+    "nameFr": "Quassus Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeQuassus/PrimeQuassusWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/PrimeQuassus/PrimeQuassusWeapon",
+    "imageName": "quassus-prime-f00d65b0fc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/quassus-prime-f00d65b0fc.png",
+    "descriptionFr": "Maniez l'élégant éventail de Xaku Prime, avec ses bords dorés conçus pour la précision et le prestige.",
+    "localImage": null
   },
   {
     "name": "Rakta Dark Dagger",
+    "nameFr": "Dague Sombre Rakta",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Syndicates/RedVeil/Melee/RVDarkDagger"
+    "uniqueName": "/Lotus/Weapons/Syndicates/RedVeil/Melee/RVDarkDagger",
+    "imageName": "rakta-dark-dagger-e9aed7b23f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/rakta-dark-dagger-e9aed7b23f.png",
+    "descriptionFr": "Infiltrez-vous sans vous faire détecter; réduit votre visibilité lorsque tenue. Frappez ensuite avec confiance; frapper des cibles irradiées restaure les Boucliers et crée des Exoboucliers.",
+    "localImage": "/images/melee/rakta-dark-dagger.webp"
   },
   {
     "name": "Reaper Prime",
+    "nameFr": "Reaper Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/ReaperWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Scythe/ReaperWeapon",
+    "imageName": "reaper-prime-7029342b85.png",
+    "imageUrl": "https://cdn.warframestat.us/img/reaper-prime-7029342b85.png",
+    "descriptionFr": "Le Reaper Prime est une Faux ornementale dont la lame fut forgée à partir de Rubedo trempé.",
+    "localImage": "/images/melee/reaper-prime.webp"
   },
   {
     "name": "Redeemer",
+    "nameFr": "Redeemer",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/TnoGunblade"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/TnoGunblade",
+    "imageName": "redeemer-9fc3eb744a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/redeemer-9fc3eb744a.png",
+    "descriptionFr": "Après avoir frappé avec ses deux énormes lames jumelles, le Redeemer termine le travail avec un tir dévastateur de son Fusil à Pompe intégré.",
+    "localImage": "/images/melee/redeemer.webp"
   },
   {
     "name": "Redeemer Prime",
+    "nameFr": "Redeemer Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/RedeemerPrime/RedeemerPrimeWep"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/RedeemerPrime/RedeemerPrimeWep",
+    "imageName": "redeemer-prime-7dacec830a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/redeemer-prime-7dacec830a.png",
+    "descriptionFr": "Deux fois plus de dégâts avec ce Pistolame Prime.",
+    "localImage": "/images/melee/redeemer-prime.webp"
   },
   {
     "name": "Ripkas",
+    "nameFr": "Ripkas",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerClaws/GrnClaws"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerClaws/GrnClaws",
+    "imageName": "ripkas-c03790fe4d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ripkas-c03790fe4d.png",
+    "descriptionFr": "Une arme griffe faite d'une scie motorisée.",
+    "localImage": "/images/melee/ripkas.webp"
   },
   {
     "name": "Rumblejack",
+    "nameFr": "Rumblejack",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep"
+    "uniqueName": "/Lotus/Weapons/Operator/Melee/DrifterTazer/DrifterTazerPlayerWep",
+    "imageName": "rumblejack-35af025562.png",
+    "imageUrl": "https://cdn.warframestat.us/img/rumblejack-35af025562.png",
+    "descriptionFr": "Une arme électrique faite de ferraille pour des éliminations rapides en Mêlée. Parfaite pour les adversaires peu méfiants.",
+    "localImage": "/images/melee/rumblejack.webp"
   },
   {
     "name": "Ruvox",
+    "nameFr": "Ruvox",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon"
+    "uniqueName": "/Lotus/Weapons/Thanotech/EntFistIncarnon/EntFistIncarnon",
+    "imageName": "ruvox-a985d9faa1.png",
+    "imageUrl": "https://cdn.warframestat.us/img/ruvox-a985d9faa1.png",
+    "descriptionFr": "Les expériences d'Albrecht dans le Néant ont révélé le véritable potentiel destructeur de cette arme de poing. Sous forme Incarnon, effectuez des Frappes au Sol Lourdes pour empaler les ennemis proches avec des piques.",
+    "localImage": "/images/melee/ruvox.webp"
   },
   {
     "name": "Sampotes",
+    "nameFr": "Sampotes",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxDuviriHammer/DaxDuviriHammerWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/DaxDuviriHammer/DaxDuviriHammerWeapon",
+    "imageName": "sampotes-d2e3a43678.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sampotes-d2e3a43678.png",
+    "descriptionFr": "Un guerrier qui préfère la force brute tirera le meilleur parti du Sampotes. Ses Frappes au Sol et Frappes au Sol Lourdes ont une zone d'effet étendue.",
+    "localImage": "/images/melee/sampotes.webp"
   },
   {
     "name": "Sancti Magistar",
+    "nameFr": "Magistar Sancti",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Syndicates/NewLoka/Melee/NLMagistar"
+    "uniqueName": "/Lotus/Weapons/Syndicates/NewLoka/Melee/NLMagistar",
+    "imageName": "sancti-magistar-2910f0ef82.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sancti-magistar-2910f0ef82.png",
+    "descriptionFr": "Chaque attaque chargée transforme la douleur des ennemis en une impulsion de soin qui guérit les alliés. Crée aussi une résistance aux Effets de Statut lorsque tenue.",
+    "localImage": "/images/melee/sancti-magistar.webp"
   },
   {
     "name": "Sarofang",
+    "nameFr": "Sarofang",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/WolfFrameAxeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/WolfFrameAxeWeapon",
+    "imageName": "sarofang-53e9dcd58d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sarofang-53e9dcd58d.png",
+    "descriptionFr": "Infligez la douleur aiguë de la justice. Les Frappes au sol Lourdes créent un vortex qui attire les ennemis soulevés lorsque le multiplicateur de Combo du Sarofang atteint 8. Entre les mains de Voruna, le Sarofang n'a besoin que d'un multiplicateur de Combo de 5 pour invoquer le vortex.",
+    "localImage": "/images/melee/sarofang.webp"
   },
   {
     "name": "Sarpa",
+    "nameFr": "Sarpa",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/GunbladeAutomatic/TnoGunbladeAutomatic"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gunblade/GunbladeAutomatic/TnoGunbladeAutomatic",
+    "imageName": "sarpa-59e780991b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sarpa-59e780991b.png",
+    "descriptionFr": "Réalise des coupes larges ponctuées de lourdes rafales de tirs.",
+    "localImage": "/images/melee/sarpa.webp"
   },
   {
     "name": "Scindo",
+    "nameFr": "Scindo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/AxeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/AxeWeapon",
+    "imageName": "scindo-b0dbd8a58b.png",
+    "imageUrl": "https://cdn.warframestat.us/img/scindo-b0dbd8a58b.png",
+    "descriptionFr": "La Scindo est une Hache de guerre lourde de conception Tenno. Peu maniable et peu rapide, elle est toutefois capable de frappes dévastatrices sur plusieurs cibles à la fois.",
+    "localImage": "/images/melee/scindo.webp"
   },
   {
     "name": "Scindo Prime",
+    "nameFr": "Scindo Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeScindo/PrimeScindoWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Axe/PrimeScindo/PrimeScindoWeapon",
+    "imageName": "scindo-prime-a415b305a5.png",
+    "imageUrl": "https://cdn.warframestat.us/img/scindo-prime-a415b305a5.png",
+    "descriptionFr": "Une ancienne arme de bourreau. L'honneur d'être décapité par le Scindo Prime n'était réservé qu'aux ennemis les plus respectés des Orokins.",
+    "localImage": "/images/melee/scindo-prime.webp"
   },
   {
     "name": "Scoliac",
+    "nameFr": "Scoliac",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Infested/Melee/Whip/InfestedWhip/InfestedWhipWeapon"
+    "uniqueName": "/Lotus/Weapons/Infested/Melee/Whip/InfestedWhip/InfestedWhipWeapon",
+    "imageName": "scoliac-a565f241e7.png",
+    "imageUrl": "https://cdn.warframestat.us/img/scoliac-a565f241e7.png",
+    "descriptionFr": "Le fouet Scoliac est une extension parasitaire purulente de cartilage et d'os qui peut transmettre un <DT_POISON_COLOR>Poison neurotoxique par ses attaques.",
+    "localImage": "/images/melee/scoliac.webp"
   },
   {
     "name": "Secura Lecta",
+    "nameFr": "Lecta Secura",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Syndicates/PerrinSequence/Melee/PSLecta"
+    "uniqueName": "/Lotus/Weapons/Syndicates/PerrinSequence/Melee/PSLecta",
+    "imageName": "secura-lecta-ca3385188e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/secura-lecta-ca3385188e.png",
+    "descriptionFr": "Allégez les ennemis de leurs gains mal acquis; le double de Crédits est laissé lorsqu'un ennemi est éliminé.",
+    "localImage": "/images/melee/secura-lecta.webp"
   },
   {
     "name": "Serro",
+    "nameFr": "Serro",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Polearm/CorpusPolearm01/CorpusPolearmWeapon"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Polearm/CorpusPolearm01/CorpusPolearmWeapon",
+    "imageName": "serro-4c2604b68a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/serro-4c2604b68a.png",
+    "descriptionFr": "Conçu en tant que scie à énergie pour découper des vaisseaux désuets, cet outil fut rapidement banni lorsque des rebelles dans la région de Sedna ont découvert que cette scie pouvait être utilisée comme une arme très puissante.",
+    "localImage": "/images/melee/serro.webp"
   },
   {
     "name": "Shaku",
+    "nameFr": "Shaku",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Nunchaku/TnoNunchaku/TnoNunchaku"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Nunchaku/TnoNunchaku/TnoNunchaku",
+    "imageName": "shaku-dda85463f5.png",
+    "imageUrl": "https://cdn.warframestat.us/img/shaku-dda85463f5.png",
+    "descriptionFr": "Avec ces nunchakus à la vitesse fulgurante, les ennemis ne sauront jamais ce qui les a frappés.",
+    "localImage": "/images/melee/shaku.webp"
   },
   {
     "name": "Sheev",
+    "nameFr": "Sheev",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerCombatKnife/GrineerCombatKnife"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrineerCombatKnife/GrineerCombatKnife",
+    "imageName": "sheev-3606abced4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sheev-3606abced4.png",
+    "descriptionFr": "Conçue pour le combat rapproché, la lame plasma du Sheev découpe la chair et les Armures avec la même aisance.",
+    "localImage": "/images/melee/sheev.webp"
   },
   {
     "name": "Sibear",
+    "nameFr": "Sibear",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/IceHammer/IceHammer"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/IceHammer/IceHammer",
+    "imageName": "sibear-395d9a6418.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sibear-395d9a6418.png",
+    "descriptionFr": "La glace en mouvement peut écraser des montagnes, ce Marteau glacial en est également capable.",
+    "localImage": "/images/melee/sibear.webp"
   },
   {
     "name": "Sigma & Octantis",
+    "nameFr": "Sigma & Octantis",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/SundialSwordBoard/SundialBoardSword",
+    "imageName": "sigma-&-octantis-d0799061fb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sigma-&-octantis-d0799061fb.png",
+    "descriptionFr": "Les coups de taille mortels de l'Épée Sigma ne sont égalés que par la force du Bouclier Octantis lorsqu'il est lancé depuis les airs.",
+    "localImage": null
   },
   {
     "name": "Silva & Aegis",
+    "nameFr": "Silva & Aegis",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/MeleeContestWinnerOne/TennoSwordShield"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SwordsAndBoards/MeleeContestWinnerOne/TennoSwordShield",
+    "imageName": "silva-&-aegis-fefad3c272.png",
+    "imageUrl": "https://cdn.warframestat.us/img/silva-&-aegis-fefad3c272.png",
+    "descriptionFr": "Cette combinaison entre Épée et Bouclier enflammés perfectionne les prouesses offensives et défensives d'un Tenno. Dans les mains d'un Maître, même un outil défensif comme un Bouclier peut être utilisé comme une arme.",
+    "localImage": null
   },
   {
     "name": "Silva & Aegis Prime",
+    "nameFr": "Silva & Aegis Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeSilvaAegis/PrimeSilvaAegis"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeSilvaAegis/PrimeSilvaAegis",
+    "imageName": "silva-&-aegis-prime-9a734db766.png",
+    "imageUrl": "https://cdn.warframestat.us/img/silva-&-aegis-prime-9a734db766.png",
+    "descriptionFr": "Un couplage parfaitement conçu, cette combinaison de masse et de bouclier est sculptée pour être exposée, mais est équilibrée pour le champ de bataille.",
+    "localImage": null
   },
   {
     "name": "Skana",
+    "nameFr": "Skana",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/LongSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/LongSword",
+    "imageName": "skana-ea97e089d8.png",
+    "imageUrl": "https://cdn.warframestat.us/img/skana-ea97e089d8.png",
+    "descriptionFr": "Les Tennos maîtrisent le Skana mieux que toute autre arme. Cette lame simple devient extrêmement puissante entre les mains d'un maître. Chez les Tennos, c’est la base de leur style de combat et un pilier de leur culture.",
+    "localImage": null
   },
   {
     "name": "Skana Prime",
+    "nameFr": "Skana Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/SkanaPrime"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/LongSword/SkanaPrime",
+    "imageName": "skana-prime-4afd3953b5.png",
+    "imageUrl": "https://cdn.warframestat.us/img/skana-prime-4afd3953b5.png",
+    "descriptionFr": "Une lame basique connue sous le nom de Skana, fréquemment utilisée par les Tennos. Le modèle Prime inflige des Dégâts légèrement supérieurs.",
+    "localImage": null
   },
   {
     "name": "Skiajati",
+    "nameFr": "Skiajati",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/UmbraKatana/UmbraKatana"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/UmbraKatana/UmbraKatana",
+    "imageName": "skiajati-c2a66032fe.png",
+    "imageUrl": "https://cdn.warframestat.us/img/skiajati-c2a66032fe.png",
+    "descriptionFr": "Forgé en acier récolté à partir de la chair d'Umbra, ce Nikana élégant s'unit à sa Warframe pour former un seul être enragé.",
+    "localImage": null
   },
   {
     "name": "Slaytra",
+    "nameFr": "Slaytra",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnSharbola/GrnSharbolaWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnSharbola/GrnSharbolaWeapon",
+    "imageName": "slaytra-10d5c4cc28.png",
+    "imageUrl": "https://cdn.warframestat.us/img/slaytra-10d5c4cc28.png",
+    "descriptionFr": "Le Slaytra est une réitération puissante de la Machette Grineer traditionnelle qui double la durée des Effets de Statut <DT_SLASH_COLOR>Tranchants.",
+    "localImage": null
   },
   {
     "name": "Stropha",
+    "nameFr": "Stropha",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Gunblade/CrpGunBlade/CrpGunbladeWeapon"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Gunblade/CrpGunBlade/CrpGunbladeWeapon",
+    "imageName": "stropha-7e14214568.png",
+    "imageUrl": "https://cdn.warframestat.us/img/stropha-7e14214568.png",
+    "descriptionFr": "Une arme de mêlée à lame courte ayant plus d'un tour dans son sac. Envoyez valser les ennemis proches d'une puissante onde de choc à courte portée.",
+    "localImage": null
   },
   {
     "name": "Sun & Moon",
+    "nameFr": "Soleil & Lune",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Types/Friendly/PlayerControllable/Weapons/DuviriDualSwordsWeapon"
+    "uniqueName": "/Lotus/Types/Friendly/PlayerControllable/Weapons/DuviriDualSwordsWeapon",
+    "imageName": "sun-&-moon-c729935257.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sun-&-moon-c729935257.png",
+    "descriptionFr": "Les lames jumelles de Teshin.",
+    "localImage": null
   },
   {
     "name": "Syam",
+    "nameFr": "Syam",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriKatana/DaxDuviriKatanaWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/DaxDuviriKatana/DaxDuviriKatanaWeapon",
+    "imageName": "syam-d7ba378dae.png",
+    "imageUrl": "https://cdn.warframestat.us/img/syam-d7ba378dae.png",
+    "descriptionFr": "Le Syam est fait pour être entre les mains d'un guerrier concentré. Ses Attaques Lourdes génèrent des ondes de choc.",
+    "localImage": null
   },
   {
     "name": "Sydon",
+    "nameFr": "Sydon",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnTrident/GrnTridentWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnTrident/GrnTridentWeapon",
+    "imageName": "sydon-c0df9213ea.png",
+    "imageUrl": "https://cdn.warframestat.us/img/sydon-c0df9213ea.png",
+    "descriptionFr": "Infligez une dévastation maximale grâce à ce trident Grineer particulièrement massif.",
+    "localImage": null
   },
   {
     "name": "Synoid Heliocor",
+    "nameFr": "Heliocor Synoid",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor"
+    "uniqueName": "/Lotus/Weapons/Syndicates/CephalonSuda/Melee/CSHeliocor",
+    "imageName": "synoid-heliocor-647b470e3d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/synoid-heliocor-647b470e3d.png",
+    "descriptionFr": "Ce Marteau intelligent prend un ennemi éliminé par une Attaque Lourde et le recompose en tant qu'allié. Chaque coup fatal avec cette arme effectue un scan pour le Codex.",
+    "localImage": null
   },
   {
     "name": "Tatsu",
+    "nameFr": "Tatsu",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnTwoHandedKatana/TnTwoHandedKatana"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/TnTwoHandedKatana/TnTwoHandedKatana",
+    "imageName": "tatsu-7f0f58e9f0.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tatsu-7f0f58e9f0.png",
+    "descriptionFr": "Noble, redoutable et élégant, ce Nikana à deux mains fera la fierté de n'importe quel Arsenal. Les éliminations octroient des charges et des projectiles autoguidés sont libérés à l'aide d'une Attaque Glissée afin de trouver et étourdir les ennemis ne s'y attendant pas. Dans les mains de Revenant, le maximum de charges est augmenté.",
+    "localImage": null
   },
   {
     "name": "Tatsu Prime",
+    "nameFr": "Tatsu Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeTatsu/PrimeTatsuWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/PrimeTatsu/PrimeTatsuWeapon",
+    "imageName": "tatsu-prime-3b2ad97000.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tatsu-prime-3b2ad97000.png",
+    "descriptionFr": "Le Tatsu Prime brille d'une splendeur spectrale. Il devient plus puissant à la mort de chaque ennemi, en particulier lorsqu'il est utilisé par Revenant.",
+    "localImage": null
   },
   {
     "name": "Tekko",
+    "nameFr": "Tekko",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/BrawlerKnuckles/BrawlerKnuckles"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Gauntlet/BrawlerKnuckles/BrawlerKnuckles",
+    "imageName": "tekko-2ceed95a9f.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tekko-2ceed95a9f.png",
+    "descriptionFr": "Pouvoir déchirer les ennemis sans efforts fait de ces poings de fer les armes de prédilection d'Atlas. Lorsque portés par Atlas, ces poings reçoivent une augmentation des Chances de Statut.",
+    "localImage": null
   },
   {
     "name": "Tekko Prime",
+    "nameFr": "Tekko Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeTekko/PrimeTekko"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeTekko/PrimeTekko",
+    "imageName": "tekko-prime-9fbefbb1e5.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tekko-prime-9fbefbb1e5.png",
+    "descriptionFr": "Aussi impitoyable et indestructible qu'Atlas Prime lui-même, le Tekko Prime écrase et déchire avec une force tectonique.",
+    "localImage": null
   },
   {
     "name": "Telos Boltace",
+    "nameFr": "Boltace Telos",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Melee/AHBoltace"
+    "uniqueName": "/Lotus/Weapons/Syndicates/ArbitersOfHexis/Melee/AHBoltace",
+    "imageName": "telos-boltace-61b5d71708.png",
+    "imageUrl": "https://cdn.warframestat.us/img/telos-boltace-61b5d71708.png",
+    "descriptionFr": "Les attaques tournoyantes libèrent le Cyclone, une tempête de chaos projetant tout ennemi qui est sur son chemin.",
+    "localImage": null
   },
   {
     "name": "Tenet Agendus",
+    "nameFr": "Agendus - Principe",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/ShieldAndSword/CrpHammerShield/CrpHammerShield"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/ShieldAndSword/CrpHammerShield/CrpHammerShield",
+    "imageName": "tenet-agendus-cb4920171a.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-agendus-cb4920171a.png",
+    "descriptionFr": "Allez droit au but avec ce marteau à impact massif. Les Attaques Lourdes lancent des disques d'énergie dévastateurs.",
+    "localImage": null
   },
   {
     "name": "Tenet Exec",
+    "nameFr": "Exec - Principe",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CrpBigSlash/CrpBigSlash"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/CrpBigSlash/CrpBigSlash",
+    "imageName": "tenet-exec-e8fac523ed.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-exec-e8fac523ed.png",
+    "descriptionFr": "Tirez parti de la technologie de pointe Granum avec cette lame massive et lourde. Les Frappes au Sol envoient une cascade de trois ondes de choc, tandis que les Frappes au Sol Lourdes déclenchent une série d'ondes de choc.",
+    "localImage": null
   },
   {
     "name": "Tenet Grigori",
+    "nameFr": "Grigori - Principe",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcaseScythe/CrpBriefcaseScythe"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcaseScythe/CrpBriefcaseScythe",
+    "imageName": "tenet-grigori-651d8ef65d.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-grigori-651d8ef65d.png",
+    "descriptionFr": "Sur Attaque Glissée Lourde, cette faux Corpus lance un disque d'énergie en rotation qui ricoche sur le champ de bataille. Sa durée de vie est dérivée de la taille du Compteur de Combos. Remarque: le système 'Attaché Granum' met le compte à rebours des combos en pause lorsque l'arme est rangée dans son étui.",
+    "localImage": null
   },
   {
     "name": "Tenet Livia",
+    "nameFr": "Livia - Principe",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcase2HKatana/CrpBriefcase2HKatana"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/CrpBriefcase2HKatana/CrpBriefcase2HKatana",
+    "imageName": "tenet-livia-fe7274bd29.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tenet-livia-fe7274bd29.png",
+    "descriptionFr": "Les lignes épurées de cette mallette 'Attaché Granum' dissimulent une lame à deux mains infiniment tranchante. Les attaques bloquées ont une chance d'augmenter l'angle de blocage. Note: le système 'Attaché Granum' met le compte à rebours des combos en pause lorsque l'arme est rangée dans son étui.",
+    "localImage": null
   },
   {
     "name": "Tipedo",
+    "nameFr": "Tipedo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/TnoMonkStaff"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/MonkSpade/TnoMonkStaff",
+    "imageName": "tipedo-939711dac4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tipedo-939711dac4.png",
+    "descriptionFr": "Avec ses lames en forme de croissant virevoltant en grands arcs et frappant à une vitesse incroyable, le Tipedo requiert beaucoup de concentration pour déployer son plein potentiel.",
+    "localImage": null
   },
   {
     "name": "Tipedo Prime",
+    "nameFr": "Tipedo Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/TipedoPrime/TipedoPrimeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Staff/TipedoPrime/TipedoPrimeWeapon",
+    "imageName": "tipedo-prime-d092468d18.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tipedo-prime-d092468d18.png",
+    "descriptionFr": "Dans un dernier soupir, ils lèvent les yeux au ciel et disparaissent.",
+    "localImage": null
   },
   {
     "name": "Tonbo",
+    "nameFr": "Tonbo",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/FlowerPowerPolearm/FlowerPowerPolearmWep"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Polearms/FlowerPowerPolearm/FlowerPowerPolearmWep",
+    "imageName": "tonbo-fabec5b429.png",
+    "imageUrl": "https://cdn.warframestat.us/img/tonbo-fabec5b429.png",
+    "descriptionFr": "Durant les jours les plus sanglants de l'Ancienne Guerre, beaucoup de Tennos ne comptaient que sur leur Tonbo pour rester en vie.",
+    "localImage": null
   },
   {
     "name": "Twin Basolk",
+    "nameFr": "Basolk Jumeaux",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnDualFireAxe/GrnDualFireAxe"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnDualFireAxe/GrnDualFireAxe",
+    "imageName": "twin-basolk-f27c8536d2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/twin-basolk-f27c8536d2.png",
+    "descriptionFr": "Ces méchantes petites Haches coupent à travers l'acier comme si de rien n'était.",
+    "localImage": null
   },
   {
     "name": "Twin Krohkur",
+    "nameFr": "Krohkur Jumeaux",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/DualGrnEgyptSwdWeapon"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GrnEgyptSwd/DualGrnEgyptSwdWeapon",
+    "imageName": "twin-krohkur-144b945fb3.png",
+    "imageUrl": "https://cdn.warframestat.us/img/twin-krohkur-144b945fb3.png",
+    "descriptionFr": "La boucherie du champ de bataille devient beaucoup trop simple avec une lame de Krohkur dans chaque main.",
+    "localImage": null
   },
   {
     "name": "Vastilok",
+    "nameFr": "Vastilok",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GunBlade/GrnGunBlade/GrnGunblade"
+    "uniqueName": "/Lotus/Weapons/Grineer/Melee/GunBlade/GrnGunBlade/GrnGunblade",
+    "imageName": "vastilok-9dadf9c436.png",
+    "imageUrl": "https://cdn.warframestat.us/img/vastilok-9dadf9c436.png",
+    "descriptionFr": "Mettez en pièces et réduisez vos ennemis en morceaux avec ce Pistolame brutal de conception Grineer. Combine des Dégâts tranchants avec les attaques lourdes d'un Fusil à pompe.",
+    "localImage": null
   },
   {
     "name": "Vaykor Sydon",
+    "nameFr": "Sydon Vaykor",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Syndicates/SteelMeridian/Melee/SMSydon"
+    "uniqueName": "/Lotus/Weapons/Syndicates/SteelMeridian/Melee/SMSydon",
+    "imageName": "vaykor-sydon-e298fb49c4.png",
+    "imageUrl": "https://cdn.warframestat.us/img/vaykor-sydon-e298fb49c4.png",
+    "descriptionFr": "La justice aveugle. Bloquez des coups pour charger Aveuglement Radial, puis déclenchez-le en activant le Blocage combiné avec une Attaque Lourde.",
+    "localImage": null
   },
   {
     "name": "Venato",
+    "nameFr": "Venato",
     "type": "Rifle",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon"
+    "uniqueName": "/Lotus/Weapons/Sentients/SentJointedScythe/SentJointedScytheWeapon",
+    "imageName": "venato-54532048ec.png",
+    "imageUrl": "https://cdn.warframestat.us/img/venato-54532048ec.png",
+    "descriptionFr": "La Faux emblématique de Caliban, forgée à partir d'un membre arraché à un Eidolon tombé il y a des siècles. 50% de chances d'augmenter le Compteur de Combo supplémentaires quand elle est utilisée par Caliban.",
+    "localImage": null
   },
   {
     "name": "Venka",
+    "nameFr": "Venka",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Claws/TennoClaws"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Claws/TennoClaws",
+    "imageName": "venka-a750520352.png",
+    "imageUrl": "https://cdn.warframestat.us/img/venka-a750520352.png",
+    "descriptionFr": "Avec l'aide d'une nouvelle Posture de combat, cette arme Tenno transforme les poings en griffes et les ennemis en de salissants tas de viande et de ferraille.",
+    "localImage": null
   },
   {
     "name": "Venka Prime",
+    "nameFr": "Venka Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeVenKa/PrimeVenkaClaws"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeVenKa/PrimeVenkaClaws",
+    "imageName": "venka-prime-fbb661cdcf.png",
+    "imageUrl": "https://cdn.warframestat.us/img/venka-prime-fbb661cdcf.png",
+    "descriptionFr": "Des lames étincelant de blanc dessinent des lignes de sang du rouge le plus profond.",
+    "localImage": null
   },
   {
     "name": "Verdilac",
+    "nameFr": "Verdilac",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Archon/Melee/Whip/ArchonWhipPlayerWep"
+    "uniqueName": "/Lotus/Weapons/Archon/Melee/Whip/ArchonWhipPlayerWep",
+    "imageName": "verdilac-fba86852fc.png",
+    "imageUrl": "https://cdn.warframestat.us/img/verdilac-fba86852fc.png",
+    "descriptionFr": "Le Fouet fracassant de l'Archonte Nira. Il possède un Combo Tactique unique qui dégage une large vague d'énergie à chaque coup.",
+    "localImage": null
   },
   {
     "name": "Vericres",
+    "nameFr": "Vericres",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnMoonWarfan/MoonWarfanWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Warfan/TnMoonWarfan/MoonWarfanWeapon",
+    "imageName": "vericres-30b79546fe.png",
+    "imageUrl": "https://cdn.warframestat.us/img/vericres-30b79546fe.png",
+    "descriptionFr": "Déployez cet Éventail de Guerre tel un croissant de lune mortel.",
+    "localImage": null
   },
   {
     "name": "Vitrica",
+    "nameFr": "Vitrica",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/NWIIIOrokinSword/NWOrokinSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/NWIIIOrokinSword/NWOrokinSword",
+    "imageName": "vitrica-d0a2b456bd.png",
+    "imageUrl": "https://cdn.warframestat.us/img/vitrica-d0a2b456bd.png",
+    "descriptionFr": "L'Épée que le légendaire bourreau Orokin Nihil utilisait pour vitrifier les condamnés. Frappez pendant une Visée Planée pour vitrifier vos ennemis. Une Frappe au Sol écrasera les ennemis vitrifiés à proximité, tout en envoyant une onde de choc qui brisera les ennemis plus éloignés. Une Frappe au Sol Lourde enverra une onde de choc plus large avec une plus grande force.",
+    "localImage": null
   },
   {
     "name": "Volnus",
+    "nameFr": "Volnus",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/GlassHammer/GlassHammer"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/GlassHammer/GlassHammer",
+    "imageName": "volnus-54a591af3c.png",
+    "imageUrl": "https://cdn.warframestat.us/img/volnus-54a591af3c.png",
+    "descriptionFr": "Déchirez et mutilez avec cet agile Marteau en verre léger. Dans les mains de Gara, son arme de Mêlée de prédilection reçoit un bonus de Rayon des Dégâts de Frappe au Sol.",
+    "localImage": null
   },
   {
     "name": "Volnus Prime",
+    "nameFr": "Volnus Prime",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeVolnus/VolnusPrimeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/PrimeVolnus/VolnusPrimeWeapon",
+    "imageName": "volnus-prime-9c82528e61.png",
+    "imageUrl": "https://cdn.warframestat.us/img/volnus-prime-9c82528e61.png",
+    "descriptionFr": "La glorieuse conception Orokin originale du Marteau en verre emblématique de Gara. D'apparence légère et rapide, tout en restant mortellement efficace.",
+    "localImage": null
   },
   {
     "name": "War",
+    "nameFr": "War",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword",
+    "imageName": "war-369ff36cf2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/war-369ff36cf2.png",
+    "descriptionFr": "L'Épée du Stalker lui a été confiée par le Sentient Hunhow.",
+    "localImage": "/images/melee/war.webp"
   },
   {
     "name": "Wolf Sledge",
+    "nameFr": "Marteau du Loup",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer",
+    "imageName": "wolf-sledge-3534a194eb.png",
+    "imageUrl": "https://cdn.warframestat.us/img/wolf-sledge-3534a194eb.png",
+    "descriptionFr": "L'arme emblématique du seul aliéné assez courageux pour s'échapper du Pénitencier de haute sécurité de Saturne Six. Une fois libéré, ce Marteau de lancer formidable revient toujours vers son propriétaire.",
+    "localImage": "/images/melee/wolf-sledge.webp"
   },
   {
     "name": "Xoris",
+    "nameFr": "Xoris",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGhostCatcherGlaive/CrpGhostCatcherGlaive"
+    "uniqueName": "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGhostCatcherGlaive/CrpGhostCatcherGlaive",
+    "imageName": "xoris-92a3a5c63e.png",
+    "imageUrl": "https://cdn.warframestat.us/img/xoris-92a3a5c63e.png",
+    "descriptionFr": "Glaive obscur d'origine Corpus, intrinsèquement lié à la technologie des Spectres. Le Xoris frappe rapidement et inflige des dégâts importants. Peut enchaîner les Combos indéfiniment.",
+    "localImage": "/images/melee/xoris.webp"
   },
   {
     "name": "Zenistar",
+    "nameFr": "Zenistar",
     "type": "Melee",
     "category": "Melee",
-    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon"
+    "uniqueName": "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon",
+    "imageName": "zenistar-cbda6e59e2.png",
+    "imageUrl": "https://cdn.warframestat.us/img/zenistar-cbda6e59e2.png",
+    "descriptionFr": "Brûlez vos ennemis avec des tirs ardents, ou bien incendiez-les avec le disque volant de feu.",
+    "localImage": "/images/melee/zenistar.webp"
   }
 ]

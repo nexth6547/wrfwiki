@@ -1,145 +1,147 @@
-name,type,category,uniqueName
-Acrid,Pistol,Secondary,/Lotus/Weapons/ClanTech/Bio/AcidDartPistol
-Aegrit,Throwing,Secondary,/Lotus/Weapons/Grineer/ThrowingWeapons/GrnVorStickyBomb/GrnVorStickyBomb
-Afuris,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboAutoPistols
-Afuris Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAfuris/PrimeAFurisWeapon
-Akarius,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SapientPistol/SapientPistol
-Akarius Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkarius/PrimeAkariusWeapon
-Akbolto,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboBolto
-Akbolto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkbolto/PrimeAkBoltoWeapon
-Akbronco,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboShotGun
-Akbronco Prime,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/PrimeAkimboShotGun
-Akjagara,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TigrisRedeemerSetPistol/TnoBladedPistols
-Akjagara Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkjagara/AkJagaraPrime
-Aklato,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboPistol
-Aklex,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkLexPistols
-Aklex Prime,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkLexPrimePistols
-Akmagnus,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/DualMagnus
-Akmagnus Prime,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/DualMagnusPrime
-Aksomati,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SomaSidearm/AkimboSomaPistols
-Aksomati Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAksomati/PrimeAksomati
-Akstiletto,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TennoUzi/TennoUzi
-Akstiletto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkstiletto/PrimeAkstiletto
-Akvasto,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/DualVastos
-Akvasto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeVasto/AkPrimeVasto/AkPrimeVastoPistol
-Akzani,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/HarlequinGun/HarlequinPistols
-Angstrum,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpHandRL/CorpusHandRocketLauncher
-Arca Scisco,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/SniperPistol/CrpScopeGun
-Athodai,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnJetTurbine/TnJetTurbinePistolWeapon
-Atomos,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/HeatGun/GrnHeatGun
-Azima,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SundialGun/SundialPistol
-Ballistica,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/AutomaticHandCrossbow/AutoCrossBow
-Ballistica Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeBallistica/PrimeBallistica
-Bolto,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/CrossBow
-Brakk,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerHandShotgun/GrineerHandCannon
-Bronco,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/HandShotGun
-Bronco Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/BroncoPrime
-Cantare,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/TnChoirframeKunai/TnChoirframeKunai
-Castanas,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/StickyBomb/StickyBombs
-Catabolyst,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfBeamPistol/InfBeamPistol
-Cestra,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/CorpusMinigun
-Coda Catabolyst,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaCatabolyst
-Coda Pox,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaPox
-Coda Tysis,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaTysis
-Cyanex,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpSentAmalgPistol/CrpSentAmalgPistol
-Cycron,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpChargeGun/CrpChargeGun
-Despair,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/StalkerKunai
-Detron,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusHandShotgun/CorpusHandCannon
-Dex Furis,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/DexFuris/DexFuris
-Dual Cestra,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/DualCorpusMinigun
-Dual Coda Torxica,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/1999InfSporePistol/1999InfSporePistolWeapon
-Dual Toxocyst,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfVomitGun/InfVomitGunWep
-Efv-8 Mars,Pistol,Secondary,/Lotus/Weapons/Lasria/LasGooPistol/LasGooPistolPlayerWeapon
-Embolist,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfestedPistol
-Epitaph,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon
-Epitaph Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon
-Euphona Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/AllNew1hSG/AllNew1hSG
-Furis,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/AutoPistol
-Fusilai,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/GlassKunai/GlassKunaiWeapon
-Gammacor,Pistol,Secondary,/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSDroidArray
-Grimoire,Rifle,Secondary,/Lotus/Weapons/Tenno/Grimoire/TnDoppelgangerGrimoire
-Grimoire,Rifle,Secondary,/Lotus/Weapons/Tenno/Grimoire/TnGrimoire
-Hikou,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/TennoStars
-Hikou Prime,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/PrimeThrowingStar/PrimeHikou
-Hystrix,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/QuillDartgun/QuillDartGunWeapon
-Hystrix Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeHystrix/PrimeHystrixWeapon
-Knell,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnPriestPistolScope/TnPriestPistolWeapon
-Knell Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeKnell/PrimeKnellWeapon
-Kohmak,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnKohmPistol/GrnKohmPistol
-Kompressa,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnYareliPistol/TnYareliPistolWeapon
-Kraken,Pistol,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrnHeavyPistol
-Kulstar,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnTorpedoPistol/GrnTorpedoPistol
-Kunai,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/Kunai
-Kuva Brakk,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Brakk/KuvaBrakk
-Kuva Kraken,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Kraken/KuvaKraken
-Kuva Nukor,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Nukor/KuvaNukor
-Kuva Seer,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Seer/KuvaSeer
-Kuva Twin Stubbas,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Stubba/KuvaStubba
-Laetum,Pistol,Secondary,/Lotus/Weapons/Tenno/Zariman/Pistols/HeavyPistol/ZarimanHeavyPistol
-Lato,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/Pistol
-Lato Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/LatoPrime
-Lato Vandal,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/LatoVandal
-Lex,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/HeavyPistol
-Lex Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeLex/PrimeLex
-Magnus,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/Magnum/Magnum
-Magnus Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeMagnus/PrimeMagnusWeapon
-Mara Detron,Rifle,Secondary,/Lotus/Weapons/VoidTrader/VTDetron
-Marelok,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerLeverActionPistol/GLAPistol
-Mk1-Furis,Rifle,Secondary,/Lotus/Weapons/MK1Series/MK1Furis
-Mk1-Kunai,Rifle,Secondary,/Lotus/Weapons/MK1Series/MK1Kunai
-Nukor,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerMicrowavegun/GrnMicrowavePistol
-Ocucor,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpSentExperimentPistol/CrpSentExperimentPistol
-Onos,Rifle,Secondary,/Lotus/Weapons/Thanotech/EntratiWristGun/EntratiWristGunWeapon
-Pandero,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnBardPistol/TnBardPistolGun
-Pandero Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimePandero/PanderoPrimeWeapon
-Plinx,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpSonificBlastor/CrpBlastorWeapon
-Pox,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfProximityStars/InfProximityStars
-Prisma Angstrum,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpHandRL/PrismaAngstrum
-Prisma Twin Gremlins,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerBulbousSMG/Prisma/PrismaTwinGremlinsWeapon
-Pyrana,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SawnOffShotgun/TennoHandShotgun
-Pyrana Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimePyrana/PrimePyranaPistol
-Quatz,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnAmphisPistol/GrnAmphisPistol
-Rakta Ballistica,Pistol,Secondary,/Lotus/Weapons/Syndicates/RedVeil/Pistols/RVBallistica
-Riot-848,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/1999EntHybridPistolWeapon/1999EntHybridPistolWeapon
-Sancti Castanas,Pistol,Secondary,/Lotus/Weapons/Syndicates/NewLoka/Pistols/NLCastanas
-Secura Dual Cestra,Pistol,Secondary,/Lotus/Weapons/Syndicates/PerrinSequence/Pistols/PSDualCestra
-Seer,Pistol,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrnScopedPistolPlayer
-Sepulcrum,Pistol,Secondary,/Lotus/Weapons/Thanotech/ThanoPistol/ThanotechPistol
-Sicarus,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/BurstPistol
-Sicarus Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeSicarus/PrimeSicarusPistol
-Sonicor,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpAirPistol/CrpAirPistolArray
-Spectra,Pistol,Secondary,/Lotus/Weapons/ClanTech/Energy/CrpLaserPistol
-Spectra Vandal,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusModularPistol/Vandal/CrpLaserPistolVandal
-Spira,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/LiDagger/LiDagger
-Spira Prime,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/PrimeLiDagger/PrimeLiDagger
-Staticor,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpElectroMag/CrpElectroMag
-Stubba,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnUzi/GrnUziWeapon
-Stug,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerCrossbow/GrineerGooGun
-Synoid Gammacor,Pistol,Secondary,/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSSynoidGammacor
-Talons,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/U18ThrowingKnives/U18throwingknives
-Telos Akbolto,Pistol,Secondary,/Lotus/Weapons/Syndicates/ArbitersOfHexis/Pistols/AHAkbolto
-Tenet Cycron,Pistol,Secondary,/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBECycron/CrpBECycron
-Tenet Detron,Pistol,Secondary,/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEDetron/CrpBEDetron
-Tenet Diplos,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpBriefcaseAkimbo/CrpBriefcaseAkimboPistol
-Tenet Plinx,Pistol,Secondary,/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEPlinx/CrpBEPlinxWeapon
-Tenet Spirex,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpIgniterPistol/CrpIgniterPistol
-Twin Grakatas,Rifle,Secondary,/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/TwinGrakatas
-Twin Gremlins,Dual Pistols,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrineerAkimboPistol
-Twin Kohmak,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnDWUniques/GrnTwinKohmaks
-Twin Rogga,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnQueenGuardDualPistol/GrnQueenGuardDualPistols
-Twin Vipers,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboViperPistols
-Twin Vipers Wraith,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/WraithTwinVipers/WraithTwinVipers
-Tysis,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfestedDartPistol/InfestedDartPistol
-Vasto,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/RevolverPistol
-Vasto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeVasto/PrimeVastoPistol
-Vaykor Marelok,Pistol,Secondary,/Lotus/Weapons/Syndicates/SteelMeridian/Pistols/SMMarelok
-Velox,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnOdaliskSmg/TnOdaliskSmgPistol
-Velox Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeVelox/PrimeVeloxPistol
-Vesper 77,Pistol,Secondary,/Lotus/Weapons/Lasria/LasSilencedPistol/LasSilencedPistolWeapon
-Viper,Pistol,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol
-Viper Wraith,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/WraithSingleViper/WraithSingleViper
-Zakti,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnGuandoPistol/TnGuandoPistolGun
-Zakti Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeZakti/PrimeZaktiPistol
-Zylok,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol
-Zylok Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeZylok/ZylokPrimePistol
-Zymos,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfUzi/InfUziWeapon
+name,nameFr,type,category,uniqueName,descriptionFr
+Acrid,Acrid,Pistol,Secondary,/Lotus/Weapons/ClanTech/Bio/AcidDartPistol,Acrid tire une aiguille remplie d'acide.
+Aegrit,Aegrit,Throwing,Secondary,/Lotus/Weapons/Grineer/ThrowingWeapons/GrnVorStickyBomb/GrnVorStickyBomb,"Ce que l'Aegrit n'a pas en finesse, il le compense en puissance destructrice. Lancez l'Aegrit sur la position de votre ennemi puis déclenchez l'explosion à distance au bon moment pour un effet destructeur maximum."
+Afuris,Afuris,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboAutoPistols,"Un Pistolet Furis dans chaque main. La quantité de munitions est doublée et la cadence de tir légèrement supérieure, le tout au détriment de la précision et de la vitesse de rechargement."
+Afuris Prime,Afuris Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAfuris/PrimeAFurisWeapon,Éliminez le chaos avec une double puissance de feu.
+Akarius,Akarius,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SapientPistol/SapientPistol,"Engagez des légions d'ennemis avec des roquettes à tête chercheuse. Ces lanceurs doubles se rechargent plus facilement en sprintant, surtout dans les mains de Gauss. Les missiles s'arment après une distance de sécurité."
+Akarius Prime,Akarius Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkarius/PrimeAkariusWeapon,Maniez une paire de lance-roquettes dorés. Sprintez pour les recharger plus rapidement. Ils rechargent plus rapidement encore lorsqu'ils sont utilisés par Gauss.
+Akbolto,Akbolto,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboBolto,"Un Bolto dans chaque main. La quantité de munitions est doublée et la cadence de tir légèrement supérieure. Par contre, la précision est moindre et le temps de rechargement est doublé."
+Akbolto Prime,Akbolto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkbolto/PrimeAkBoltoWeapon,Des rails dorés embellissent ces deux dangereux Pistolets lanceurs de carreaux.
+Akbronco,Akbronco,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboShotGun,Un Bronco équipé dans chaque main.
+Akbronco Prime,Akbronco Prime,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/PrimeAkimboShotGun,"Utilisés ensemble, ces Pistolets Orokins se renforcent mutuellement, infligeant plus de Dégâts avec une chance accrue d'ajouter un Effet de Statut élémentaire aux cibles."
+Akjagara,Akjagara,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TigrisRedeemerSetPistol/TnoBladedPistols,La conception de ces deux Pistolets est un mélange d'éléments organiques et métalliques.
+Akjagara Prime,Akjagara Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkjagara/AkJagaraPrime,Des Doubles Pistolets d'une précision mathématique. Prime et prêts à frapper.
+Aklato,Aklato,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboPistol,"Un Lato équipé dans chaque main. Double la capacité de chargeur et la cadence de tir, mais le rechargement est deux fois plus long et la précision réduite."
+Aklex,Aklex,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkLexPistols,"Les deux Pistolets Lex doublent la quantité de plomb de haut calibre que vous pouvez tirer sur l'ennemi, mais la précision et le temps de rechargement en souffrent."
+Aklex Prime,Aklex Prime,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkLexPrimePistols,Attaquez vos ennemis avec un Lex Prime dans chaque main.
+Akmagnus,Akmagnus,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/DualMagnus,Le double des munitions et de la puissance d'arrêt d'un Magnus seul.
+Akmagnus Prime,Akmagnus Prime,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/DualMagnusPrime,Armez vos poings de formidables canons dorés. Cette conception raffinée permet une manipulation plus rapide et des Chances de Critique plus élevées.
+Aksomati,Aksomati,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SomaSidearm/AkimboSomaPistols,La puissance dévastatrice du Fusil Soma miniaturisée dans deux élégants Pistolets.
+Aksomati Prime,Aksomati Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAksomati/PrimeAksomati,"Aksomati élégant, retravaillé avec minutie pour une représentation suprême."
+Akstiletto,Akstiletto,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TennoUzi/TennoUzi,Ces minuscules mitraillettes à rafale Stilettos sont juste à la bonne taille pour être doubles sans sacrifier la précision.
+Akstiletto Prime,Akstiletto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeAkstiletto/PrimeAkstiletto,"Stylés, discrets et précis, parfaits pour les Tennos distingués."
+Akvasto,Akvasto,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/DualVastos,Un revolver Vasto équipé dans chaque main.
+Akvasto Prime,Akvasto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeVasto/AkPrimeVasto/AkPrimeVastoPistol,"Le savoir-faire Orokin marié à une puissance de feu supérieure. Akvasto, Prime et prêt à frapper."
+Akzani,Akzani,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/HarlequinGun/HarlequinPistols,"L'arme de choix de Mirage, ces Doubles Pistolets à tir rapide accomplissent des performances dévastatrices."
+Angstrum,Angstrum,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpHandRL/CorpusHandRocketLauncher,La capacité de l'Angstrum à lancer plusieurs roquettes à la fois fait de cette arme un instrument de destruction de poche.
+Arca Scisco,Arca Scisco,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/SniperPistol/CrpScopeGun,Ce Pistolet à lunette analyse les coups et apprend à maximiser ses Dégâts sur sa cible. Vous tirerez parti des Dégâts maximaux de l'arme après avoir touché une cible cinq fois de suite.
+Athodai,Athodai,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnJetTurbine/TnJetTurbinePistolWeapon,"Produit de la rétro-ingénierie de la technologie de propulsion, ce Canon portatif promet un recul mémorable. Les Tirs à la Tête mortels déclenchent une Surcharge qui désactive ses fonctions secondaires tout en maximisant pendant une courte durée sa Cadence de tir et l'Efficacité des Munitions."
+Atomos,Atomos,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/HeatGun/GrnHeatGun,"Ce Canon à particules génère un rayon condensé de plasma surchauffé conçu pour fondre la roche et en extraire les minerais, ou transformer vos ennemis en tas de scorie en fusion."
+Azima,Azima,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SundialGun/SundialPistol,"Ce Pistolet automatique complexe est capable de tirer son chargeur qui tournoiera dans les airs pendant un court instant, tirant des lasers sur les ennemis proches."
+Ballistica,Ballistica,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/AutomaticHandCrossbow/AutoCrossBow,"L'Arbalète Ballistica dispose d'un mécanisme unique de double mise à feu, choisissez entre une volée de quatre carreaux ou d'un tir chargé d'une précision mortelle."
+Ballistica Prime,Ballistica Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeBallistica/PrimeBallistica,La beauté de cette luxueuse Arbalète dorée n'entrave aucunement son efficacité mortelle.
+Bolto,Bolto,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/CrossBow,Le Bolto tire des carreaux lents et lourds capables de clouer les ennemis aux murs.
+Brakk,Brakk,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerHandShotgun/GrineerHandCannon,Simple mais puissant. Le Canon à main semi-automatique Brakk offre beaucoup de puissance dans un petit format.
+Bronco,Bronco,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/HandShotGun,"Le Bronco est un Fusil à Pompe de petite taille pouvant être manié à une main. Efficace uniquement à courte portée, il est d'ailleurs limité par la petite taille de son chargeur."
+Bronco Prime,Bronco Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/BroncoPrime,Le Bronco Prime est une arme très efficace enrichie d'alliages Orokins rares. Le chargeur et les dégâts améliorés sont contrebalancés par une cadence de tir plus faible.
+Cantare,Cantare,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/TnChoirframeKunai/TnChoirframeKunai,"Dans les moments de désespoir, laissez la bataille résonner de chants. Les lames du Cantare se logent sur le champ de bataille et reviennent lors du rechargement. Lorsque les lames qui reviennent frappent de nombreux ennemis, le Cantare confère aux alliés une Vitesse de Rechargement accrue.
+
+Découvrez la véritable puissance de l'Ensemble de Jade lorsque Vêpres, Cantare et Harmonie chantent ensemble."
+Castanas,Castanas,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/StickyBomb/StickyBombs,Le Castanas déclenché à distance inflige une décharge électrique mortelle aux ennemis peu méfiants.
+Catabolyst,Catabolyste,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfBeamPistol/InfBeamPistol,"Éclaboussez les ennemis avec un jet de bile corrosive à courte portée, puis lancez la vessie à munitions comme une grenade lors du rechargement. Plus la vessie à munitions du Pistolet est vide, plus ses Dégâts sont puissants. Une vessie complètement vide garantit un effet maximal."
+Cestra,Cestra,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/CorpusMinigun,"Compact et mortel, le Cestra tire des carreaux d'énergie à un rythme de plus en plus rapide."
+Coda Catabolyst,Catabolyste Coda,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaCatabolyst,"Lorsque le chargeur est vide et rechargé manuellement, le Catabolyste Coda lance non pas une, mais trois grenades puissantes. Ses Chances de Statut, ses Dégâts et sa Taille de Chargeur sont également plus élevés."
+Coda Pox,Pox Coda,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaPox,"Ces projectiles de gaz purulents et ondulants ont été améliorés avec une meilleure Taille de Chargeur, des Chances de Critique, un Multip. Critique, des Chances de Statut et des Dégâts."
+Coda Tysis,Tysis Coda,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/CodaTysis,"Le virus Technocyte a transformé ce Tysis en une arme encore plus mortelle. Avec des Dégâts, des Chances de Critique, un Multiplicateur de Critique et une Capacité de Chargeur accrus."
+Cyanex,Cyanex,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpSentAmalgPistol/CrpSentAmalgPistol,"Un puissant Pistolet à tir automatique issu d'un mariage entre la technologie Sentient et la conception Corpus. Tire des projectiles à tête chercheuse qui ricochent et qui relâchent des petits nuages de <DT_GAS_COLOR>Gaz à l'impact. Le tir secondaire permet de vider le chargeur entier en une seule rafale, mais les projectiles ne seront pas guidés."
+Cycron,Cycron,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpChargeGun/CrpChargeGun,Dites adieu aux munitions grâce au disque d'énergie autosuffisant de ce Pistolet à plasma.
+Despair,Despair,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/StalkerKunai,"Utilisées par le Stalker, les Lames Lancées Despair ont un tranchant monofilament pouvant pénétrer une Warframe."
+Detron,Detron,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusHandShotgun/CorpusHandCannon,Les lignes épurées du Detron dissimulent sa nature féroce. Le Canon à main semi-automatique met à terre les ennemis avec rapidité et efficacité.
+Dex Furis,Dex Furis,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/DexFuris/DexFuris,Un présent de la part du Lotus pour commémorer l'anniversaire du premier Tenno sorti de cryostase.
+Dual Cestra,Doubles Cestras,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusMinigun/DualCorpusMinigun,Maniez deux Cestras afin de déclencher un double torrent de puissants carreaux d'énergie.
+Dual Coda Torxica,Doubles Torxicas Coda,Pistol,Secondary,/Lotus/Weapons/Infested/InfestedLich/Pistols/1999InfSporePistol/1999InfSporePistolWeapon,"Faites le travail correctement avec une paire d'outils de terreur qui lancent des spores. Inflige une spore qui se propage aux ennemis proches à sa mort, provoquant un Effet de Statut de <DT_FREEZE_COLOR>Glace et une vulnérabilité accrue aux Dégâts du Torxica."
+Dual Toxocyst,Doubles Toxocystes,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfVomitGun/InfVomitGunWep,"Des stimuli cérébraux excitent cette arme biologique, lui faisant cracher rapidement des projectiles toxiques."
+Efv-8 Mars,EFV-8 Mars,Pistol,Secondary,/Lotus/Weapons/Lasria/LasGooPistol/LasGooPistolPlayerWeapon,"Le projecteur personnel standard Efervon, porté par tous les soldats de la Scaldra."
+Embolist,Emboliste,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfestedPistol,"Une arme vivante, le Pistolet Infesté Emboliste tue ses victimes grâce à un gaz acide venimeux."
+Epitaph,Épitaphe,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnWraitheSidearm/TnWraitheSidearmWeapon,L'arme que Sevagoth porte au poignet tire des balles de glace à faible vitesse pour ralentir les ennemis et faciliter le ciblage. Chargez le tir pour envoyer un projectile avec de bonnes Chances de Critique à grande vitesse qui perce les obstacles. Inflige des Dégâts supplémentaires par tir à la tête entre les mains de Sevagoth.
+Epitaph Prime,Épitaphe Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeEpitaph/PrimeEpitaphSidearmWeapon,"Donnez des frissons à vos ennemis avec cette arme secondaire portée sur le poignet. En tant qu'arme emblématique de Sevagoth Prime, elle inflige des Dégâts supplémentaires sur Tir à la Tête lorsqu'il l'utilise."
+Euphona Prime,Euphona Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/AllNew1hSG/AllNew1hSG,L'arme de prédilection de Banshee Prime est un instrument de dévastation tirant des coups concentrés et larges.
+Furis,Furis,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/AutoPistol,Le Furis inflige de gros Dégâts en peu de temps grâce à sa cadence de tir élevée.
+Fusilai,Fusilai,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/GlassKunai/GlassKunaiWeapon,"Lacérez silencieusement les ennemis avec les couteaux de lancer de prédilection de Gara. Dans les mains de Gara elle-même, la Vitesse de Déplacement des Projectiles est augmentée."
+Gammacor,Gammacor,Pistol,Secondary,/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSDroidArray,"Créé afin de vaporiser les minéraux pour analyser leur composition, les ingénieurs se sont rendu compte que le faisceau laser était aussi utile comme outil que comme arme."
+Grimoire,Grimoire,Rifle,Secondary,/Lotus/Weapons/Tenno/Grimoire/TnDoppelgangerGrimoire,Maîtrisez le pouvoir des connaissances d'Albrecht Entrati. Personnalisez le Grimoire avec des Mods de Volume qui améliorent les Pouvoirs de Warframe et récompensent le combat stratégique. Son attaque secondaire libère un orbe voltaïque avec un Effet de Statut <DT_ELECTRICITY_COLOR>Électrique garanti.
+Grimoire,Grimoire,Rifle,Secondary,/Lotus/Weapons/Tenno/Grimoire/TnGrimoire,Maîtrisez le pouvoir des connaissances d'Albrecht Entrati. Personnalisez le Grimoire avec des Mods de Volume qui améliorent les Pouvoirs de Warframe et récompensent le combat stratégique. Son attaque secondaire libère un orbe voltaïque avec un Effet de Statut <DT_ELECTRICITY_COLOR>Électrique garanti.
+Hikou,Hikou,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/TennoStars,"En tant qu'alternative aux Kunai, ces étoiles de lancer Tennos font moins de dégâts, mais ont une plus grande capacité de munitions et une cadence de tir plus élevée."
+Hikou Prime,Hikou Prime,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/PrimeThrowingStar/PrimeHikou,"Aussi mortelles que n'importe quelle balle, sans le raffut que causent ces dernières."
+Hystrix,Hystrix,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/QuillDartgun/QuillDartGunWeapon,"Feu, glace, électricité ou poison: choisissez un élément et déchaînez une rafale de dards mortels. Cette arme polyvalente est l'arme Secondaire favorite de Khora, et a une chance de se recharger instantanément après un Tir à la Tête lorsqu'elle l'utilise."
+Hystrix Prime,Hystrix Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeHystrix/PrimeHystrixWeapon,"Une arme versatile complète les chasseurs les plus aguerris. Le pistolet favori de Khora alterne entre dards empoisonnés, électriques, de feu ou de glace. Lorsqu'il est équipé sur Khora, l'Hystrix Prime a une chance de se recharger instantanément après un tir à la tête."
+Knell,Knell,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnPriestPistolScope/TnPriestPistolWeapon,"Sonnez le glas! Chaque Tir à la tête transforme ce Pistolet à lunette en une machine de mort à haute cadence de tir faisant des Dégâts Critiques et ne nécessitant pas de munition. Dans les mains de Harrow, le chargeur du Knell contient 2 munitions."
+Knell Prime,Knell Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeKnell/PrimeKnellWeapon,Jouez l'absoute sur les crânes des ennemis avec le Pistolet emblématique de Harrow Prime.
+Kohmak,Kohmak,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnKohmPistol/GrnKohmPistol,Un mini-Kohm. Ce Pistolet à grenaille double sa cadence de tir avec chaque coup successif.
+Kompressa,Kompressa,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnYareliPistol/TnYareliPistolWeapon,Lance une volée de bulles d'eau dangereuses et hyper-pressurisées qui enveloppent les cibles et explosent avec une force torrentielle. Le pistolet emblématique de Yareli.
+Kraken,Kraken,Pistol,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrnHeavyPistol,Le Kraken est un Pistolet lourd de conception Grineer qui tire 2 coups rapides à chaque pression sur la détente. Les tireurs d'élite doués apprécieront la valeur de cette arme à la précision fatale.
+Kulstar,Kulstar,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnTorpedoPistol/GrnTorpedoPistol,Faites pleuvoir le feu avec ce lance-roquettes portable.
+Kunai,Kunai,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/Kunai,Les Dagues de lancer Kunai offrent une alternative silencieuse aux armes de poing traditionnelles. Parfaites pour les assassins.
+Kuva Brakk,Brakk Kuva,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Brakk/KuvaBrakk,"La variante Liche semi-auto de ce Pistolet embarque un sacré punch malgré sa petite taille. Cadence de tir améliorée, capacité de chargeur plus importante et meilleure vitesse de rechargement. "
+Kuva Kraken,Kraken Kuva,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Kraken/KuvaKraken,"Une variante personnalisée qui tire rapidement trois fois d'un seul coup de gâchette. Son tir alternatif peut également vider son chargeur d'un seul tir. A une plus grande Cadence de tir, un Chargeur élargi et une meilleure Vitesse de Rechargement."
+Kuva Nukor,Nukor Kuva,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Nukor/KuvaNukor,Un Nukor hautement optimisé qui permet au champ de micro-ondes de l'arme d'atteindre jusqu'à deux cibles supplémentaires.
+Kuva Seer,Seer Kuva,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Seer/KuvaSeer,Cette variante a une plus grande cadence de tir et un chargeur élargi. Comprend des capacités améliorées au niveau du zoom et des projectiles corrosifs.
+Kuva Twin Stubbas,Stubbas Jumeaux Kuva,Rifle,Secondary,/Lotus/Weapons/Grineer/KuvaLich/Secondaries/Stubba/KuvaStubba,Doublement douloureux avec ses tirs de rafales rapides grâce à cette variante jumelle de la mitraillette Grineer. Plus grande cadence de tir et meilleure capacité de chargeur.
+Laetum,Laetum,Pistol,Secondary,/Lotus/Weapons/Tenno/Zariman/Pistols/HeavyPistol/ZarimanHeavyPistol,"Pendant les défilés et les marches de la victoire, le Laetum tirait des munitions colorées et inoffensives qui pleuvaient sur les foules festives. Les Orokins ont envoyé le Laetum avec le Zariman afin qu'ils puissent célébrer correctement leur voyage inaugural à Tau. Il n'y eut jamais une telle célébration, mais le Néant a imprégné le Laetum d'une capacité beaucoup plus explosive."
+Lato,Lato,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/Pistol,"Le Lato est un Pistolet très précis, il est largement employé par les Tennos."
+Lato Prime,Lato Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/LatoPrime,"Le Lato est un Pistolet très précis, il est utilisé un peu partout par les Tennos. Le modèle Prime inflige légèrement plus de Dégâts."
+Lato Vandal,Lato Vandal,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/LatoVandal,"Une version spéciale du Pistolet Lato standard disposant d'une cadence de tir plus faible, mais offrant une précision et des Dégâts plus élevés. Le Lato Vandal a été personnalisé par les Tennos avec une finition métal bleu-vert et la marque du Lotus sur la crosse."
+Lex,Lex,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/HeavyPistol,"Bien que le Lex possède une faible cadence de tir et un chargeur de petite taille, il est très précis et offre une puissance de feu dévastatrice. Très efficace à longue portée."
+Lex Prime,Lex Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeLex/PrimeLex,Le Lex Prime est un Pistolet précis et puissant possédant une faible cadence de tir et un petit chargeur. Très efficace à longue portée.
+Magnus,Magnus,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/Magnum/Magnum,Le revolver polyvalent Magnus est une arme secondaire mortelle pour n'importe quel Tenno.
+Magnus Prime,Magnus Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeMagnus/PrimeMagnusWeapon,L'élégance Orokin rencontre une formidable puissance d'arrêt avec ce revolver exquis. Les coups au but ont une chance de maximiser l'Efficacité des Munitions pendant quelques secondes.
+Mara Detron,Detron Mara,Rifle,Secondary,/Lotus/Weapons/VoidTrader/VTDetron,"Pour les contrebandiers de l'ère Orokin, ce Fusil à Pompe portatif redoutable était une solution répandue pour 'résoudre un désaccord'."
+Marelok,Marelok,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerLeverActionPistol/GLAPistol,Le Marelok combine la force brute d'un Fusil avec la portabilité d'un Pistolet.
+Mk1-Furis,MK1-Furis,Rifle,Secondary,/Lotus/Weapons/MK1Series/MK1Furis,Le MK1-Furis est le Pistolet automatique standard pour tous les Tennos.
+Mk1-Kunai,MK1-Kunai,Rifle,Secondary,/Lotus/Weapons/MK1Series/MK1Kunai,Le MK1-Kunai est le Couteau de Lancer standard de tous les Tennos.
+Nukor,Nukor,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerMicrowavegun/GrnMicrowavePistol,"Crée un champ focalisé de micro-ondes à haute fréquence, cuisant littéralement la cible de l'intérieur."
+Ocucor,Ocucor,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpSentExperimentPistol/CrpSentExperimentPistol,"Une arme passant déjà à sa prochaine victime alors même qu'elle achève sa cible actuelle. À chaque élimination, ce Pistolet fait apparaître un filament d'énergie à la recherche d'une cible aux alentours."
+Onos,Onos,Rifle,Secondary,/Lotus/Weapons/Thanotech/EntratiWristGun/EntratiWristGunWeapon,"Les expériences d'Albrecht dans le Néant ont révélé le véritable potentiel destructeur de cette arme. Sous forme Incarnon, concentrez la puissance ambiante pour infliger des Dégâts constamment accrus aux ennemis. À pleine puissance, libère une explosion de <DT_FIRE_COLOR>Feu."
+Pandero,Pandero,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnBardPistol/TnBardPistolGun,"Le Pistolet d'Octavia martèle ses ennemis avec des tirs puissants ou des volées de balles. Dans les mains d'Octavia elle-même, les Tirs à la Tête du tir alternatif augmentent la vitesse de rechargement."
+Pandero Prime,Pandero Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimePandero/PanderoPrimeWeapon,Marquez le rythme de la danse de la mort avec le Pistolet Prime emblématique d'Octavia.
+Plinx,Plinx,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpSonificBlastor/CrpBlastorWeapon,Ne sous-estimez pas ce Pistolet électrique sur la base de son apparence simple. Le Plinx récompense la confiance et l'attention du sage.
+Pox,Pox,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfProximityStars/InfProximityStars,Ce purulent sac de pus et de gaz explose violemment à l'impact.
+Prisma Angstrum,Angstrum Prisma,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpHandRL/PrismaAngstrum,"Imprégné des plus fins cristaux Prisma, cet Angstrum raffiné possède une vitesse de charge et de rechargement améliorée."
+Prisma Twin Gremlins,Gremlins Jumeaux Prisma,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerBulbousSMG/Prisma/PrismaTwinGremlinsWeapon,"Fusionnés avec des cristaux prisma, ces Pistolets Grineers immaculés intimideront sûrement tout adversaire."
+Pyrana,Pyrana,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/SawnOffShotgun/TennoHandShotgun,Taillez-vous un chemin au travers de vos ennemis avec ce vicieux Fusil à Pompe compact automatique.
+Pyrana Prime,Pyrana Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimePyrana/PrimePyranaPistol,Trois éliminations rapides en série pour faire apparaître un second Pyrana Éther pour des tirs doublement mortels.
+Quatz,Quatz,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnAmphisPistol/GrnAmphisPistol,Un modèle compact à quatre canons comprenant un condensateur autonome qui envoie une décharge à chaque rechargement. Le tir à la hanche est automatique tandis que le tir visé semi-automatique décoche une rafale de 4 coups.
+Rakta Ballistica,Ballistica Rakta,Pistol,Secondary,/Lotus/Weapons/Syndicates/RedVeil/Pistols/RVBallistica,Cette Ballistica modifiée est l'arme de choix des assassins du Voile Rouge pour se débarrasser des cibles prioritaires.
+Riot-848,Riot-848,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/1999EntHybridPistolWeapon/1999EntHybridPistolWeapon,"Ne cessez jamais de vous battre, ne soyez jamais à court de munitions. Le pistolet-mitrailleur emblématique de Temple a été modifié par Albrecht Entrati pour renvoyer les balles tirées dans le chargeur lors du rechargement."
+Sancti Castanas,Castanas Sancti,Pistol,Secondary,/Lotus/Weapons/Syndicates/NewLoka/Pistols/NLCastanas,Ce piège déclenchable à distance est utilisé par les dévots du Nouveau Loka pour protéger leurs temples et sanctuaires.
+Secura Dual Cestra,Doubles Cestras Secura,Pistol,Secondary,/Lotus/Weapons/Syndicates/PerrinSequence/Pistols/PSDualCestra,"Armes de prédilection des cadres de la Séquence Perrin, ces Pistolets ont été modifiés pour en améliorer l'efficacité et la dangerosité."
+Seer,Seer,Pistol,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrnScopedPistolPlayer,"Ce Pistolet hybride Orokin-Grineer prisé du Capitaine Vor a une cadence de tir moyenne, mais ses Dégâts sont supérieurs et sa capacité de zoom supérieure."
+Sepulcrum,Sepulcrum,Pistol,Secondary,/Lotus/Weapons/Thanotech/ThanoPistol/ThanotechPistol,"Une arme ancienne conçue par les Entrati. Le tir principal draine l'essence vitale de la cible pour alimenter un tir secondaire dévastateur. Ce grand et lourd Pistolet à double canon tire deux projectiles qui ne rigolent pas et qui explosent à l'impact. Le tir secondaire met l'arme en mode verrouillage. Essayez de vous verrouiller sur plusieurs cibles, puis tirez pour relâcher des projectiles à tête chercheuse."
+Sicarus,Sicarus,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/BurstPistol,"Le Sicarus tire en courtes rafales de 3 balles, offrant ainsi un compromis entre la létalité d'un Pistolet automatique et la précision d'un semi-automatique."
+Sicarus Prime,Sicarus Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeSicarus/PrimeSicarusPistol,"Le Sicarus Prime est une arme ornementale qui tire des balles en rafales rapides, offrant un équilibre entre la létalité des Pistolets automatiques et la précision des Pistolets semi-automatiques."
+Sonicor,Sonicor,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpAirPistol/CrpAirPistolArray,Frappe ses cibles avec une décharge massive d'énergie sonique. Ceux qui s'en sont servis disent que cette arme est 'très satisfaisante'.
+Spectra,Spectra,Pistol,Secondary,/Lotus/Weapons/ClanTech/Energy/CrpLaserPistol,"Conçu à l’origine pour la construction dans l’espace, le faisceau laser concentré du Spectra est très efficace contre les ennemis organiques et synthétiques."
+Spectra Vandal,Spectra Vandal,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CorpusModularPistol/Vandal/CrpLaserPistolVandal,Un outil de découpe Corpus réservé aux spécialistes. Il est caractérisé par un revêtement distinctif en azurite et par un cristal de mise au point de haute précision.
+Spira,Spira,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/LiDagger/LiDagger,"Un ruban rouge vif, telle est la dernière chose que la plupart des victimes de ces couteaux de lancer ont le temps de voir."
+Spira Prime,Spira Prime,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/PrimeLiDagger/PrimeLiDagger,"Ces dagues de lancer rares, tressées, étaient les outils favoris d'assassins Orokins de haut rang."
+Staticor,Staticor,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpElectroMag/CrpElectroMag,Envoyez une charge massive d'énergie sur vos cibles
+Stubba,Stubba,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnUzi/GrnUziWeapon,Infligez des rafales de tirs rapides mais néanmoins douloureux grâce à cette mitraillette Grineer.
+Stug,Stug,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrineerCrossbow/GrineerGooGun,"Tirant un composé collant, toxique et explosif, l'arme à gel Stug offre de multiples modes de tir, offrant un maximum de dégâts pour toutes les situations."
+Synoid Gammacor,Gammacor Synoid,Pistol,Secondary,/Lotus/Weapons/Syndicates/CephalonSuda/Pistols/CSSynoidGammacor,"Déployé par le Céphalon Suda, ce terrible dispositif d'analyse de données vaporise ses nanotechnologies pour extraire et/ou détruire des données cruciales."
+Talons,Talons,Throwing,Secondary,/Lotus/Weapons/Tenno/ThrowingWeapons/U18ThrowingKnives/U18throwingknives,Les griffes de ces bombes tactiques creusent dans la cible et explosent sur commande.
+Telos Akbolto,Akbolto Telos,Pistol,Secondary,/Lotus/Weapons/Syndicates/ArbitersOfHexis/Pistols/AHAkbolto,"Pour les Arbitres de Hexis, ces Pistolets sont plus que de simples armes; ils sont symboles de vérité et de discipline."
+Tenet Cycron,Cycron - Principe,Pistol,Secondary,/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBECycron/CrpBECycron,Ce Cycron repensé dispose d'un disque d'énergie à réfraction qui peut se diviser pour frapper jusqu'à 2 cibles supplémentaires à proximité de la cible principale.
+Tenet Detron,Detron - Principe,Pistol,Secondary,/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEDetron/CrpBEDetron,Les ingénieurs de Parvos Granum ont rendu ce canon à main déjà féroce encore plus mortel avec l'ajout d'un mode de tir alternatif qui vide complètement le chargeur en une rafale dévastatrice.
+Tenet Diplos,Diplos - Principe,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpBriefcaseAkimbo/CrpBriefcaseAkimboPistol,Mettez vos plans à exécution avec cette paire de pistolets à projectiles à tête chercheuse se verrouillant automatiquement. Les tirs à la hanche permettent une expérience de pistolet plus conventionnelle. Le système breveté 'Attaché Granum' recharge l'arme lorsqu'elle est rangée.
+Tenet Plinx,Plinx - Principe,Pistol,Secondary,/Lotus/Weapons/Corpus/BoardExec/Secondary/CrpBEPlinx/CrpBEPlinxWeapon,"Le Tir alternatif de ce Plinx repensé tire un projectile qui attire les ennemis à proximité, puis explose. Son temps de recharge augmente après l'explosion pour répondre aux besoins énergétiques de la batterie."
+Tenet Spirex,Spirex - Principe,Pistol,Secondary,/Lotus/Weapons/Corpus/Pistols/CrpIgniterPistol/CrpIgniterPistol,Dominez vos rivaux avec des munitions rapides comme l'éclair. Les tirs à la tête accélèrent la vitesse de rechargement.
+Twin Grakatas,Grakatas Jumeaux,Rifle,Secondary,/Lotus/Weapons/Grineer/LongGuns/GrineerAssaultRifle/TwinGrakatas,"Lorsqu'un Grakata n'est pas suffisant, apportez-en un autre pour plus de puissance de feu."
+Twin Gremlins,Gremlins Jumeaux,Dual Pistols,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrineerAkimboPistol,"Conçues en tant que paire, ces armes de poing de conception Grineer tirent des projectiles avec une cadence réduite, mais avec plus de force et de précision."
+Twin Kohmak,Kohmaks Jumeaux,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnDWUniques/GrnTwinKohmaks,"Doublant leur volée avec chaque tir réussi, les Kohmaks Jumeaux déciment les ennemis en quelques secondes."
+Twin Rogga,Roggas Jumeaux,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/GrnQueenGuardDualPistol/GrnQueenGuardDualPistols,Ces canons jumeaux destructeurs sont les Pistolets de prédilection des Gardiennes Kuva.
+Twin Vipers,Vipers Jumeaux,Dual Pistols,Secondary,/Lotus/Weapons/Tenno/Akimbo/AkimboViperPistols,"Un Viper équipé dans chaque main. Double la capacité de chargeur et la cadence de tir, mais le rechargement est deux fois plus long et la précision réduite."
+Twin Vipers Wraith,Vipers Jumeaux Wraith,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/WraithTwinVipers/WraithTwinVipers,Les Vipers Jumeaux Wraith stylisés de façon unique sont une puissante variante du duo standard de Pistolets automatiques.
+Tysis,Tysis,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfestedDartPistol/InfestedDartPistol,Le Pistolet Tysis tire des fléchettes caustiques qui corrodent leurs victimes de l'intérieur.
+Vasto,Vasto,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistol/RevolverPistol,"Stable et fiable, le revolver Vasto combine vitesse et puissance pour des sensations de duelliste classique."
+Vasto Prime,Vasto Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeVasto/PrimeVastoPistol,Cet élégant revolver à tir rapide est la preuve même de l'expertise supérieure des Orokins.
+Vaykor Marelok,Marelok Vaykor,Pistol,Secondary,/Lotus/Weapons/Syndicates/SteelMeridian/Pistols/SMMarelok,Marelok récupéré sur un commandant Grineer vaincu et remonté pour une efficacité et une fiabilité accrues.
+Velox,Velox,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnOdaliskSmg/TnOdaliskSmgPistol,"Avec une cadence de tir élevée, des munitions efficaces et un rechargement rapide, cette arme de poing inhabituelle deviendra vite synonyme de carnage. L'efficacité des munitions est améliorée lorsque Protea utilise cette arme de prédilection."
+Velox Prime,Velox Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeVelox/PrimeVeloxPistol,La conception circulaire de cette arme évoque la perception du temps de Protea Prime.
+Vesper 77,Vesper 77,Pistol,Secondary,/Lotus/Weapons/Lasria/LasSilencedPistol/LasSilencedPistolWeapon,"Véritable chef-d'œuvre d'ingénierie Höllvanienne, le viseur laser avancé du Vesper 77 met en évidence les Points Faibles de l'ennemi avec précision. Viser augmente son Multiplicateur de Dégâts Critiques."
+Viper,Viper,Pistol,Secondary,/Lotus/Weapons/Grineer/GrineerPistol/GrineerLightPistol,"Un Pistolet automatique connu pour être le plus compact et le plus léger de l'Arsenal Grineer. Bien qu'il ait un petit chargeur, le Viper a une très haute cadence de tir et un temps de rechargement rapide grâce à la conception simplifiée de son chargeur."
+Viper Wraith,Viper Wraith,Pistol,Secondary,/Lotus/Weapons/Grineer/Pistols/WraithSingleViper/WraithSingleViper,Ce Viper Wraith stylisé de façon unique est une puissante variation du modèle standard de ce Pistolet automatique.
+Zakti,Zakti,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/TnGuandoPistol/TnGuandoPistolGun,Lance des dards aiguisés comme des lames de rasoir et qui s'ancrent sur leur cible avant de relâcher un panache de fumée toxique.
+Zakti Prime,Zakti Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeZakti/PrimeZaktiPistol,"Mille souffrances, avant leur fin."
+Zylok,Zylok,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/ConclaveLeverPistol/ConclaveLeverPistol,"Martelez les ennemis avec cette arme à la structure légère dotée d'une puissance d'arrêt hors norme. Possède une détente à double action, tire rapidement et fait très mal."
+Zylok Prime,Zylok Prime,Pistol,Secondary,/Lotus/Weapons/Tenno/Pistols/PrimeZylok/ZylokPrimePistol,Une arme légère qui a un punch digne de son aspect doré.
+Zymos,Zymos,Pistol,Secondary,/Lotus/Weapons/Infested/Pistols/InfUzi/InfUziWeapon,"Infectez vos ennemis avec ce Pistolet diffuseur de spores. Les tirs à la tête pénètrent et explosent, libérant des nuages de spores qui recherchent les ennemis proches."

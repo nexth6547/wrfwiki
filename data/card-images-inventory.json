@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T19:44:08.249Z",
+  "note": "cardImageFr is populated only for verified local French official-card assets.",
+  "mods": {
+    "total": 1733,
+    "en": 1575,
+    "fr": 1
+  },
+  "arcanes": {
+    "total": 172,
+    "en": 165,
+    "fr": 0
+  }
+}

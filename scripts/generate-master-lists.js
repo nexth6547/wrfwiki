@@ -34,9 +34,14 @@ function normalize(items, extra = () => ({})) {
     seen.add(item.uniqueName);
     normalized.push({
       name: item.name,
+      nameFr: item.name,
       type: item.type || null,
       category: item.category || null,
       uniqueName: item.uniqueName,
+      imageName: item.imageName || null,
+      imageUrl: item.imageName
+        ? `https://cdn.warframestat.us/img/${item.imageName}`
+        : item.wikiaThumbnail || null,
       ...extra(item),
     });
   }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T19:35:36.065Z",
+  "polarities": {
+    "madurai": "/assets/polarities/madurai.svg",
+    "vazarin": "/assets/polarities/vazarin.svg",
+    "naramon": "/assets/polarities/naramon.svg",
+    "zenurik": "/assets/polarities/zenurik.svg",
+    "unairu": "/assets/polarities/unairu.svg"
+  },
+  "gameCoverage": {
+    "warframes": 98,
+    "primaries": 174,
+    "secondaries": 141,
+    "melee": 156
+  }
+}
