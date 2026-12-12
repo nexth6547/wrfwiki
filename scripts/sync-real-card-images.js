@@ -30,6 +30,8 @@ function syncCategory(category) {
     const frCandidates = [
       path.join(dir, `${id}-fr.webp`),
       path.join(dir, `${id}-fr.png`),
+      path.join(root, "public", "images", "mods-fr", `${id}-fr.webp`),
+      path.join(root, "public", "images", "mods-fr", `${id}-fr.png`),
     ];
 
     const enFile = enCandidates.find((candidate) => fs.existsSync(candidate));

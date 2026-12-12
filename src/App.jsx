@@ -395,14 +395,8 @@ function ItemDetail({ item, kind, language, onBack }) {
     language === "fr" && item.levelStatsFr?.length
       ? item.levelStatsFr
       : item.levelStats || [];
-  const enCard =
-    item.cardImageEn ||
-    item.localImageEn ||
-    null;
-  const frCard =
-    item.cardImageFr ||
-    item.localImageFr ||
-    null;
+  const enCard = item.cardImageEn || null;
+  const frCard = item.cardImageFr || null;
 
   function RealCard({ locale, expanded = false }) {
     const card = locale === "fr" ? frCard : enCard;
@@ -485,14 +479,7 @@ function ItemDetail({ item, kind, language, onBack }) {
             onClick={() => setImageExpanded(true)}
             aria-label={language === "fr" ? "Agrandir la carte" : "Expand card"}
           >
-            {language === "both" ? (
-              <>
-                <RealCard locale="en" />
-                <RealCard locale="fr" />
-              </>
-            ) : (
-              <RealCard locale={language === "fr" ? "fr" : "en"} />
-            )}
+            <RealCard locale={language === "fr" ? "fr" : "en"} />
             <span className="zoom-hint">↗</span>
           </button>
         )}
@@ -507,14 +494,7 @@ function ItemDetail({ item, kind, language, onBack }) {
         >
           <span className="lightbox-backdrop" />
           <figure className="card-lightbox-content" onClick={(event) => event.stopPropagation()}>
-            {language === "both" ? (
-              <>
-                <RealCard locale="en" expanded />
-                <RealCard locale="fr" expanded />
-              </>
-            ) : (
-              <RealCard locale={language === "fr" ? "fr" : "en"} expanded />
-            )}
+            <RealCard locale={language === "fr" ? "fr" : "en"} expanded />
           </figure>
           <button
             className="lightbox-close"

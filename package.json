@@ -14,6 +14,8 @@
     "generate:french": "node scripts/generate-french-master-data.js",
     "generate:assets": "node scripts/download-ui-assets.js",
     "sync:card-images": "node scripts/sync-real-card-images.js",
+    "download:french-mod-cards": "node scripts/download-french-mod-cards.js",
+    "index:french-mod-cards": "node scripts/index-local-french-mod-cards.js",
     "test": "npm run generate:masters && npm run generate:mod-arcanes && npm run generate:translations && npm run generate:french"
   },
   "repository": {
