@@ -22,3 +22,7 @@ npm run generate:masters
 
 Zaw components are excluded from the melee weapon master list because they are
 crafting components rather than complete wieldable melee weapons.
+
+## Detailed records
+
+- `warframes/mesa.json`: Mesa and Mesa Prime complete first-pass record.

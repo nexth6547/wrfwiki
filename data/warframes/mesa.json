@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 1,
+  "id": "mesa",
+  "name": "Mesa",
+  "variants": [
+    "Mesa",
+    "Mesa Prime"
+  ],
+  "category": "Warframe",
+  "role": [
+    "DPS",
+    "Elimination",
+    "Crowd Control"
+  ],
+  "acquisition": {
+    "mesa": {
+      "mainBlueprint": {
+        "method": "Purchase in the in-game Market",
+        "costCredits": 30000
+      },
+      "components": [
+        {
+          "name": "Neuroptics",
+          "sources": [
+            "Mutalist Alad V Assassination on Eris",
+            "The Circuit after completing The Duviri Paradox (Tier 2)"
+          ],
+          "chance": "38.72%"
+        },
+        {
+          "name": "Chassis",
+          "sources": [
+            "Mutalist Alad V Assassination on Eris",
+            "The Circuit after completing The Duviri Paradox (Tier 5)"
+          ],
+          "chance": "38.72%"
+        },
+        {
+          "name": "Systems",
+          "sources": [
+            "Mutalist Alad V Assassination on Eris",
+            "The Circuit after completing The Duviri Paradox (Tier 8)"
+          ],
+          "chance": "22.56%"
+        }
+      ],
+      "mainComponentFromCircuitTier": 10,
+      "questRequirementForBossKey": "Patient Zero",
+      "bossKey": "Mutalist Alad V Assassinate Key",
+      "bossKeyCraftingSource": "Mutalist Alad V Nav Coordinates earned from Infested Invasions",
+      "crafting": {
+        "credits": 25000,
+        "orokinCells": 1,
+        "buildTime": "72 hours",
+        "rushPlatinum": 50
+      }
+    },
+    "mesaPrime": {
+      "status": "Vaulted",
+      "method": "Unvaulting or trading for the Prime parts",
+      "components": [
+        {
+          "name": "Blueprint",
+          "rarity": "Uncommon",
+          "relics": [
+            "Lith C6",
+            "Lith D1",
+            "Lith N9",
+            "Lith P7",
+            "Meso P3",
+            "Meso R2",
+            "Neo Z2",
+            "Neo Z3"
+          ]
+        },
+        {
+          "name": "Chassis",
+          "rarity": "Uncommon",
+          "relics": [
+            "Axi H4",
+            "Axi M1",
+            "Lith R1",
+            "Lith S10",
+            "Meso C4",
+            "Meso L2",
+            "Neo A3",
+            "Neo C1",
+            "Neo R4"
+          ]
+        },
+        {
+          "name": "Neuroptics",
+          "rarity": "Rare",
+          "relics": [
+            "Axi M3",
+            "Axi M4",
+            "Lith M3",
+            "Lith M4",
+            "Lith M5"
+          ]
+        },
+        {
+          "name": "Systems",
+          "rarity": "Rare",
+          "relics": [
+            "Lith M6",
+            "Neo M2",
+            "Neo M3"
+          ],
+          "additionalRelics": [
+            "Lith D5",
+            "Neo H3"
+          ]
+        }
+      ],
+      "crafting": {
+        "orokinCells": 5,
+        "buildTime": "3 days",
+        "platformAvailability": "Void Relic availability depends on the current Prime Vault and Unvaulting rotation"
+      }
+    }
+  },
+  "description": "Mesa is a gunslinger Warframe centered on rapid secondary damage. Peacemaker provides a powerful Exalted dual-pistol channel, supported by Shooting Gallery, weapon damage buffs, crowd control and gunfire-oriented defense.",
+  "strengths": [
+    "Exceptional sustained and burst damage through Peacemaker",
+    "Strong passive benefits for sidearms",
+    "Shooting Gallery adds weapon damage and weakens nearby ranged threats",
+    "Shatter Shield provides strong defense against hitscan and projectile gunfire",
+    "Mesa Prime has better health, armor and energy capacity"
+  ],
+  "weaknesses": [
+    "Peacemaker is stationary unless Mesa's Waltz is equipped",
+    "Performance depends heavily on Ability Strength and energy efficiency",
+    "Shatter Shield does not protect against explosions, melee attacks or radial damage",
+    "Shooting Gallery does not control flying enemies or units with Overguard",
+    "Mesa's passive sidearm bonuses do not directly improve Peacemaker"
+  ],
+  "statPriority": [
+    {
+      "rank": 1,
+      "stat": "Strength",
+      "reason": "Improves Shooting Gallery's damage bonus, Shatter Shield's damage reduction and the bonus damage and ramp behavior of Peacemaker."
+    },
+    {
+      "rank": 2,
+      "stat": "Efficiency",
+      "reason": "Reduces the cost of Shatter Shield and Peacemaker's channeling, allowing longer and more reliable upkeep."
+    },
+    {
+      "rank": 3,
+      "stat": "Duration",
+      "reason": "Extends Shooting Gallery and especially Shatter Shield uptime."
+    },
+    {
+      "rank": 4,
+      "stat": "Range",
+      "reason": "Useful for Shooting Gallery and Shatter Shield's redirection radius, but generally less important than Strength, Efficiency and Duration."
+    }
+  ],
+  "passive": {
+    "name": "Gunslinger",
+    "description": "Mesa shoots with dual-wielded sidearms 15% faster and reloads single-handed sidearms 25% faster. She also gains 50 bonus health while not using a melee weapon.",
+    "verified": true
+  },
+  "abilities": [
+    {
+      "name": "Ballistic Battery",
+      "type": "1",
+      "description": "Stores a percentage of damage dealt by primary and secondary weapons, up to a ranked and Strength-scaled cap, then adds the stored damage to the next gunshot.",
+      "strength": "40%/50%/60%/70% conversion; 20/50/90/140 damage per instance; 2000/3000/4000/5000 stored cap",
+      "duration": null,
+      "range": null,
+      "notes": [
+        "Stored damage is not split across multishot projectiles.",
+        "Can contribute to and discharge through Peacemaker's Regulators.",
+        "Recasting cancels the stored damage."
+      ]
+    },
+    {
+      "name": "Shooting Gallery",
+      "type": "2",
+      "description": "Grants Mesa and a squad member a weapon damage bonus while jamming or stunning nearby threats.",
+      "strength": "10%/15%/20%/25% weapon damage",
+      "duration": "15/20/25/30 seconds",
+      "range": "10/12/14/16 meters",
+      "notes": [
+        "The bonus affects melee and ranged weapons.",
+        "It does not affect Operator Amps.",
+        "Subsumable to the Helminth."
+      ]
+    },
+    {
+      "name": "Shatter Shield",
+      "type": "3",
+      "description": "Creates a gunfire barrier that reduces incoming ranged damage and reflects or redirects attacks.",
+      "strength": "50%/60%/70%/80% damage reduction",
+      "duration": "10/15/20/25 seconds",
+      "range": "5/7/9/11 meters for redirected gunfire",
+      "notes": [
+        "Damage reduction is capped at 95%, reached at 119% Ability Strength.",
+        "Does not protect against explosions or melee attacks.",
+        "Hitscan shots reflect back; projectiles are redirected."
+      ]
+    },
+    {
+      "name": "Peacemaker",
+      "type": "4",
+      "description": "Mesa equips the Regulators, an auto-targeting Exalted secondary weapon, and fires rapid bursts at enemies in the focus ring.",
+      "strength": "+100%/+115%/+133%/+150% innate bonus to fixed 50 base damage",
+      "duration": null,
+      "range": "50-meter maximum distance; 15-degree minimum focus field",
+      "notes": [
+        "Channeled while held or active.",
+        "Damage and fire rate ramp up over consecutive bursts.",
+        "Mesa's Waltz allows reduced-speed movement while channeling.",
+        "Most casting bonuses snapshot at activation."
+      ]
+    }
+  ],
+  "builds": {
+    "general": {
+      "summary": "A Strength-led Peacemaker build with enough Efficiency for sustained channeling, and Duration for Shatter Shield/Shooting Gallery uptime.",
+      "recommendedMods": [
+        "Intensify",
+        "Archon Intensify",
+        "Umbral Intensify",
+        "Transient Fortitude",
+        "Streamline",
+        "Primed Flow",
+        "Continuity",
+        "Augur Secrets",
+        "Mesa's Waltz",
+        "Growing Power"
+      ],
+      "notes": [
+        "Mesa's Waltz is strongly recommended for practical Peacemaker movement.",
+        "A precision secondary or a meta companion setup can provide supplemental damage.",
+        "Shatter Shield reaches 95% ranged damage reduction at 119% Ability Strength."
+      ]
+    }
+  },
+  "arcanes": {
+    "warframe": [
+      {
+        "name": "Molt Augmented",
+        "role": "Ability Strength scaling",
+        "recommendation": "Alternative"
+      },
+      {
+        "name": "Arcane Energize",
+        "role": "Energy sustain",
+        "recommendation": "Recommended"
+      },
+      {
+        "name": "Molt Efficiency",
+        "role": "Duration for channeled abilities",
+        "recommendation": "Recommended"
+      },
+      {
+        "name": "Arcane Aegis",
+        "role": "Shield recovery",
+        "recommendation": "Situational"
+      }
+    ],
+    "operator": [
+      "Madurai for higher damage and Strength-supporting benefits",
+      "Naramon for general mobility and Operator sustain"
+    ]
+  },
+  "synergies": {
+    "focusSchool": [
+      "Madurai",
+      "Naramon"
+    ],
+    "helminth": [
+      "Shooting Gallery is Mesa's default subsumable ability",
+      "Shatter Shield is Mesa's tactical ability",
+      "Use Helminth utilities if the current mission does not benefit from Shooting Gallery"
+    ]
+  },
+  "variantsData": [
+    {
+      "name": "Mesa",
+      "rank30": {
+        "health": 465,
+        "shield": 280,
+        "armor": 105,
+        "energy": 150
+      },
+      "base": {
+        "health": 365,
+        "shield": 180,
+        "armor": 105,
+        "energy": 100,
+        "startingEnergy": 50,
+        "sprintSpeed": 1.1
+      },
+      "auraPolarity": "Madurai",
+      "polarities": [
+        "Naramon",
+        "Naramon"
+      ],
+      "exilusPolarity": null,
+      "releaseDate": "2014-11-27",
+      "sellPriceCredits": 10000
+    },
+    {
+      "name": "Mesa Prime",
+      "rank30": {
+        "health": 500,
+        "shield": 280,
+        "armor": 135,
+        "energy": 190
+      },
+      "base": {
+        "health": 400,
+        "shield": 180,
+        "armor": 135,
+        "energy": 140,
+        "startingEnergy": 65,
+        "sprintSpeed": 1.1
+      },
+      "auraPolarity": "Madurai",
+      "polarities": [
+        "Naramon",
+        "Naramon",
+        "Vazarin",
+        "Madurai"
+      ],
+      "exilusPolarity": null,
+      "releaseDate": "2018-12-18",
+      "sellPriceCredits": 25000,
+      "vaulted": true
+    }
+  ],
+  "exaltedWeapon": {
+    "name": "Regulators / Regulators Prime",
+    "description": "Mesa's Peacemaker Exalted secondary weapon.",
+    "baseDamage": 50,
+    "damageDistribution": {
+      "impact": 0.5,
+      "puncture": 0.25,
+      "slash": 0.25
+    },
+    "critChance": 0.25,
+    "critMultiplier": 3,
+    "statusChance": 0.1,
+    "fireRate": 14.8,
+    "range": 50,
+    "trigger": "Auto",
+    "shotType": "Hitscan"
+  },
+  "sources": [
+    {
+      "name": "Official Warframe Wiki - Mesa",
+      "url": "https://wiki.warframe.com/w/Mesa",
+      "usedFor": "Stats, passive, base acquisition, abilities and variants"
+    },
+    {
+      "name": "Official Warframe Wiki - Mesa Prime",
+      "url": "https://wiki.warframe.com/w/Mesa/Prime",
+      "usedFor": "Prime stats, polarities, release and acquisition"
+    },
+    {
+      "name": "Official Warframe Wiki - Mesa abilities",
+      "url": "https://wiki.warframe.com/w/Mesa/Abilities",
+      "usedFor": "Ability mechanics"
+    },
+    {
+      "name": "WFCD warframe-items",
+      "url": "https://www.npmjs.com/package/warframe-items",
+      "usedFor": "Machine-readable Mesa and Mesa Prime dataset, component names and base fields"
+    }
+  ],
+  "reviewStatus": "draft",
+  "verifiedAt": "2026-12-12"
+}
