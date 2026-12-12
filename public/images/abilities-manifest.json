@@ -1,0 +1,2474 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T23:24:40.476Z",
+  "downloaded": 439,
+  "existing": 0,
+  "missing": 10,
+  "warframes": {
+    "Ash": [
+      {
+        "name": "Shuriken",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlaiveAbility",
+        "localImage": "/images/abilities/ash-shuriken.webp"
+      },
+      {
+        "name": "Smoke Screen",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SmokeScreenAbility",
+        "localImage": "/images/abilities/ash-smoke-screen.webp"
+      },
+      {
+        "name": "Teleport",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TeleportToAbility",
+        "localImage": "/images/abilities/ash-teleport.webp"
+      },
+      {
+        "name": "Blade Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NinjaStormAbility",
+        "localImage": "/images/abilities/ash-blade-storm.webp"
+      }
+    ],
+    "Ash Prime": [
+      {
+        "name": "Shuriken",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlaiveAbility",
+        "localImage": "/images/abilities/ash-prime-shuriken.webp"
+      },
+      {
+        "name": "Smoke Screen",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SmokeScreenAbility",
+        "localImage": "/images/abilities/ash-prime-smoke-screen.webp"
+      },
+      {
+        "name": "Teleport",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TeleportToAbility",
+        "localImage": "/images/abilities/ash-prime-teleport.webp"
+      },
+      {
+        "name": "Blade Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NinjaStormAbility",
+        "localImage": "/images/abilities/ash-prime-blade-storm.webp"
+      }
+    ],
+    "Atlas": [
+      {
+        "name": "Landslide",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerPunchAbility",
+        "localImage": "/images/abilities/atlas-landslide.webp"
+      },
+      {
+        "name": "Tectonics",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerBarrierAbility",
+        "localImage": "/images/abilities/atlas-tectonics.webp"
+      },
+      {
+        "name": "Petrify",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerGazeAbility",
+        "localImage": "/images/abilities/atlas-petrify.webp"
+      },
+      {
+        "name": "Rumblers",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerSummonAbility",
+        "localImage": "/images/abilities/atlas-rumblers.webp"
+      }
+    ],
+    "Atlas Prime": [
+      {
+        "name": "Landslide",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerPunchAbility",
+        "localImage": "/images/abilities/atlas-prime-landslide.webp"
+      },
+      {
+        "name": "Tectonics",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerBarrierAbility",
+        "localImage": "/images/abilities/atlas-prime-tectonics.webp"
+      },
+      {
+        "name": "Petrify",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerGazeAbility",
+        "localImage": "/images/abilities/atlas-prime-petrify.webp"
+      },
+      {
+        "name": "Rumblers",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrawlerSummonAbility",
+        "localImage": "/images/abilities/atlas-prime-rumblers.webp"
+      }
+    ],
+    "Banshee": [
+      {
+        "name": "Sonic Boom",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PushAbility",
+        "localImage": "/images/abilities/banshee-sonic-boom.webp"
+      },
+      {
+        "name": "Sonar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SonarAbility",
+        "localImage": "/images/abilities/banshee-sonar.webp"
+      },
+      {
+        "name": "Silence",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SilenceAbility",
+        "localImage": "/images/abilities/banshee-silence.webp"
+      },
+      {
+        "name": "Sound Quake",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SonicEarthQuakeAbility",
+        "localImage": "/images/abilities/banshee-sound-quake.webp"
+      }
+    ],
+    "Banshee Prime": [
+      {
+        "name": "Sonic Boom",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PushAbility",
+        "localImage": "/images/abilities/banshee-prime-sonic-boom.webp"
+      },
+      {
+        "name": "Sonar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SonarAbility",
+        "localImage": "/images/abilities/banshee-prime-sonar.webp"
+      },
+      {
+        "name": "Silence",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SilenceAbility",
+        "localImage": "/images/abilities/banshee-prime-silence.webp"
+      },
+      {
+        "name": "Sound Quake",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SonicEarthQuakeAbility",
+        "localImage": "/images/abilities/banshee-prime-sound-quake.webp"
+      }
+    ],
+    "Baruuk": [
+      {
+        "name": "Elude",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistDodgeAbility",
+        "localImage": "/images/abilities/baruuk-elude.webp"
+      },
+      {
+        "name": "Lull",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistWaveAbility",
+        "localImage": "/images/abilities/baruuk-lull.webp"
+      },
+      {
+        "name": "Desolate Hands",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistDisarmAbility",
+        "localImage": "/images/abilities/baruuk-desolate-hands.webp"
+      },
+      {
+        "name": "Serene Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistFistAbility",
+        "localImage": "/images/abilities/baruuk-serene-storm.webp"
+      }
+    ],
+    "Baruuk Prime": [
+      {
+        "name": "Elude",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistDodgeAbility",
+        "localImage": "/images/abilities/baruuk-prime-elude.webp"
+      },
+      {
+        "name": "Lull",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistWaveAbility",
+        "localImage": "/images/abilities/baruuk-prime-lull.webp"
+      },
+      {
+        "name": "Desolate Hands",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistDisarmAbility",
+        "localImage": "/images/abilities/baruuk-prime-desolate-hands.webp"
+      },
+      {
+        "name": "Serene Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PacifistFistAbility",
+        "localImage": "/images/abilities/baruuk-prime-serene-storm.webp"
+      }
+    ],
+    "Bonewidow": [
+      {
+        "name": "Meathook",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechGrabAbility",
+        "localImage": "/images/abilities/bonewidow-meathook.webp"
+      },
+      {
+        "name": "Shield Maiden",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechRiotShieldAbility",
+        "localImage": "/images/abilities/bonewidow-shield-maiden.webp"
+      },
+      {
+        "name": "Firing Line",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechRepulseAbility",
+        "localImage": "/images/abilities/bonewidow-firing-line.webp"
+      },
+      {
+        "name": "Exalted Ironbride",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechSwordAbility",
+        "localImage": "/images/abilities/bonewidow-exalted-ironbride.webp"
+      }
+    ],
+    "Caliban": [
+      {
+        "name": "Razor Gyre",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SentientWhirlwindAbility",
+        "localImage": "/images/abilities/caliban-razor-gyre.webp"
+      },
+      {
+        "name": "Sentient Wrath",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SentientStompAbility",
+        "localImage": "/images/abilities/caliban-sentient-wrath.webp"
+      },
+      {
+        "name": "Lethal Progeny",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SentientSummonAbility",
+        "localImage": "/images/abilities/caliban-lethal-progeny.webp"
+      },
+      {
+        "name": "Fusion Strike",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SentientBlastAbility",
+        "localImage": "/images/abilities/caliban-fusion-strike.webp"
+      }
+    ],
+    "Chroma": [
+      {
+        "name": "Spectral Scream",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonBreathAbility",
+        "localImage": "/images/abilities/chroma-spectral-scream.webp"
+      },
+      {
+        "name": "Elemental Ward",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonLuckAbility",
+        "localImage": "/images/abilities/chroma-elemental-ward.webp"
+      },
+      {
+        "name": "Vex Armor",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonScalesAbility",
+        "localImage": "/images/abilities/chroma-vex-armor.webp"
+      },
+      {
+        "name": "Effigy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonPeltAbility",
+        "localImage": "/images/abilities/chroma-effigy.webp"
+      }
+    ],
+    "Chroma Prime": [
+      {
+        "name": "Spectral Scream",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonBreathAbility",
+        "localImage": "/images/abilities/chroma-prime-spectral-scream.webp"
+      },
+      {
+        "name": "Elemental Ward",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonLuckAbility",
+        "localImage": "/images/abilities/chroma-prime-elemental-ward.webp"
+      },
+      {
+        "name": "Vex Armor",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonScalesAbility",
+        "localImage": "/images/abilities/chroma-prime-vex-armor.webp"
+      },
+      {
+        "name": "Effigy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DragonPeltAbility",
+        "localImage": "/images/abilities/chroma-prime-effigy.webp"
+      }
+    ],
+    "Citrine": [
+      {
+        "name": "Fractured Blast",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GeodeShardsAbility",
+        "localImage": "/images/abilities/citrine-fractured-blast.webp"
+      },
+      {
+        "name": "Preserving Shell",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GeodeShellAbility",
+        "localImage": "/images/abilities/citrine-preserving-shell.webp"
+      },
+      {
+        "name": "Prismatic Gem",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GeodeCrystalAbility",
+        "localImage": "/images/abilities/citrine-prismatic-gem.webp"
+      },
+      {
+        "name": "Crystallize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GeodeGrowthsAbility",
+        "localImage": "/images/abilities/citrine-crystallize.webp"
+      }
+    ],
+    "Cyte-09": [
+      {
+        "name": "Seek",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FrumentariusScanAbility",
+        "localImage": "/images/abilities/cyte-09-seek.webp"
+      },
+      {
+        "name": "Resupply",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FrumentariusAmmoAbility",
+        "localImage": "/images/abilities/cyte-09-resupply.webp"
+      },
+      {
+        "name": "Evade",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FrumentariusCloakAbility",
+        "localImage": "/images/abilities/cyte-09-evade.webp"
+      },
+      {
+        "name": "Neutralize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FrumentariusSniperAbility",
+        "localImage": "/images/abilities/cyte-09-neutralize.webp"
+      }
+    ],
+    "Dagath": [
+      {
+        "name": "Wyrd Scythes",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DagathVolleyAbility",
+        "localImage": "/images/abilities/dagath-wyrd-scythes.webp"
+      },
+      {
+        "name": "Doom",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DagathCurseAbility",
+        "localImage": "/images/abilities/dagath-doom.webp"
+      },
+      {
+        "name": "Grave Spirit",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DagathApparitionAbility",
+        "localImage": "/images/abilities/dagath-grave-spirit.webp"
+      },
+      {
+        "name": "Rakhali’S Cavalry",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DagathHorseAbility",
+        "localImage": "/images/abilities/dagath-rakhali-s-cavalry.webp"
+      }
+    ],
+    "Dante": [
+      {
+        "name": "Noctua",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PagemasterBookAbility",
+        "localImage": "/images/abilities/dante-noctua.webp"
+      },
+      {
+        "name": "Light Verse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PagemasterLifeAbility",
+        "localImage": "/images/abilities/dante-light-verse.webp"
+      },
+      {
+        "name": "Dark Verse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PagemasterDeathAbility",
+        "localImage": "/images/abilities/dante-dark-verse.webp"
+      },
+      {
+        "name": "Final Verse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PagemasterFinalChapterAbility",
+        "localImage": "/images/abilities/dante-final-verse.webp"
+      }
+    ],
+    "Ember": [
+      {
+        "name": "Fireball",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FireBallAbility",
+        "localImage": "/images/abilities/ember-fireball.webp"
+      },
+      {
+        "name": "Immolation",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EmberImmolationAbility",
+        "localImage": "/images/abilities/ember-immolation.webp"
+      },
+      {
+        "name": "Fire Blast",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FireBlastAbility",
+        "localImage": "/images/abilities/ember-fire-blast.webp"
+      },
+      {
+        "name": "Inferno",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EmberInfernoAbility",
+        "localImage": "/images/abilities/ember-inferno.webp"
+      }
+    ],
+    "Ember Prime": [
+      {
+        "name": "Fireball",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FireBallAbility",
+        "localImage": "/images/abilities/ember-prime-fireball.webp"
+      },
+      {
+        "name": "Immolation",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EmberImmolationAbility",
+        "localImage": "/images/abilities/ember-prime-immolation.webp"
+      },
+      {
+        "name": "Fire Blast",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FireBlastAbility",
+        "localImage": "/images/abilities/ember-prime-fire-blast.webp"
+      },
+      {
+        "name": "Inferno",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EmberInfernoAbility",
+        "localImage": "/images/abilities/ember-prime-inferno.webp"
+      }
+    ],
+    "Equinox": [
+      {
+        "name": "Metamorphosis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangSwitchAbility",
+        "localImage": "/images/abilities/equinox-metamorphosis.webp"
+      },
+      {
+        "name": "Rest & Rage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangTargetAbility",
+        "localImage": "/images/abilities/equinox-rest-rage.webp"
+      },
+      {
+        "name": "Pacify & Provoke",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangAuraAbility",
+        "localImage": "/images/abilities/equinox-pacify-provoke.webp"
+      },
+      {
+        "name": "Mend & Maim",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangBurstAbility",
+        "localImage": "/images/abilities/equinox-mend-maim.webp"
+      }
+    ],
+    "Equinox Prime": [
+      {
+        "name": "Metamorphosis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangSwitchAbility",
+        "localImage": "/images/abilities/equinox-prime-metamorphosis.webp"
+      },
+      {
+        "name": "Rest & Rage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangTargetAbility",
+        "localImage": "/images/abilities/equinox-prime-rest-rage.webp"
+      },
+      {
+        "name": "Pacify & Provoke",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangAuraAbility",
+        "localImage": "/images/abilities/equinox-prime-pacify-provoke.webp"
+      },
+      {
+        "name": "Mend & Maim",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YinYangBurstAbility",
+        "localImage": "/images/abilities/equinox-prime-mend-maim.webp"
+      }
+    ],
+    "Excalibur": [
+      {
+        "name": "Slash Dash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SlashDashNewAbility",
+        "localImage": "/images/abilities/excalibur-slash-dash.webp"
+      },
+      {
+        "name": "Radial Blind",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RadialBlindAbility",
+        "localImage": "/images/abilities/excalibur-radial-blind.webp"
+      },
+      {
+        "name": "Radial Javelin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RadialJavelinAbility",
+        "localImage": "/images/abilities/excalibur-radial-javelin.webp"
+      },
+      {
+        "name": "Exalted Blade",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SwordOfDoomAbility",
+        "localImage": "/images/abilities/excalibur-exalted-blade.webp"
+      }
+    ],
+    "Excalibur Prime": [
+      {
+        "name": "Slash Dash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SlashDashNewAbility",
+        "localImage": "/images/abilities/excalibur-prime-slash-dash.webp"
+      },
+      {
+        "name": "Radial Blind",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RadialBlindAbility",
+        "localImage": "/images/abilities/excalibur-prime-radial-blind.webp"
+      },
+      {
+        "name": "Radial Javelin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RadialJavelinAbility",
+        "localImage": "/images/abilities/excalibur-prime-radial-javelin.webp"
+      },
+      {
+        "name": "Exalted Blade",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SwordOfDoomAbility",
+        "localImage": "/images/abilities/excalibur-prime-exalted-blade.webp"
+      }
+    ],
+    "Excalibur Umbra": [
+      {
+        "name": "Slash Dash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/UmbraSlashDashNewAbility",
+        "localImage": "/images/abilities/excalibur-umbra-slash-dash.webp"
+      },
+      {
+        "name": "Radial Howl",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/UmbraRadialRoarAbility",
+        "localImage": "/images/abilities/excalibur-umbra-radial-howl.webp"
+      },
+      {
+        "name": "Radial Javelin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/UmbraRadialJavelinAbility",
+        "localImage": "/images/abilities/excalibur-umbra-radial-javelin.webp"
+      },
+      {
+        "name": "Exalted Blade",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/UmbraSwordOfDoomAbility",
+        "localImage": "/images/abilities/excalibur-umbra-exalted-blade.webp"
+      }
+    ],
+    "Frost": [
+      {
+        "name": "Freeze",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IcicleAbility",
+        "localImage": "/images/abilities/frost-freeze.webp"
+      },
+      {
+        "name": "Ice Wave",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IceSpikeAbility",
+        "localImage": "/images/abilities/frost-ice-wave.webp"
+      },
+      {
+        "name": "Snow Globe",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IceShieldAbility",
+        "localImage": "/images/abilities/frost-snow-globe.webp"
+      },
+      {
+        "name": "Avalanche",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AvalancheAbility",
+        "localImage": "/images/abilities/frost-avalanche.webp"
+      }
+    ],
+    "Frost Prime": [
+      {
+        "name": "Freeze",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IcicleAbility",
+        "localImage": "/images/abilities/frost-prime-freeze.webp"
+      },
+      {
+        "name": "Ice Wave",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IceSpikeAbility",
+        "localImage": "/images/abilities/frost-prime-ice-wave.webp"
+      },
+      {
+        "name": "Snow Globe",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IceShieldAbility",
+        "localImage": "/images/abilities/frost-prime-snow-globe.webp"
+      },
+      {
+        "name": "Avalanche",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AvalancheAbility",
+        "localImage": "/images/abilities/frost-prime-avalanche.webp"
+      }
+    ],
+    "Gara": [
+      {
+        "name": "Shattered Lash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassShankAbility",
+        "localImage": "/images/abilities/gara-shattered-lash.webp"
+      },
+      {
+        "name": "Splinter Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassShatterAbility",
+        "localImage": "/images/abilities/gara-splinter-storm.webp"
+      },
+      {
+        "name": "Spectrorage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassFragmentAbility",
+        "localImage": "/images/abilities/gara-spectrorage.webp"
+      },
+      {
+        "name": "Mass Vitrify",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassRingAbility",
+        "localImage": "/images/abilities/gara-mass-vitrify.webp"
+      }
+    ],
+    "Gara Prime": [
+      {
+        "name": "Shattered Lash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassShankAbility",
+        "localImage": "/images/abilities/gara-prime-shattered-lash.webp"
+      },
+      {
+        "name": "Splinter Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassShatterAbility",
+        "localImage": "/images/abilities/gara-prime-splinter-storm.webp"
+      },
+      {
+        "name": "Spectrorage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassFragmentAbility",
+        "localImage": "/images/abilities/gara-prime-spectrorage.webp"
+      },
+      {
+        "name": "Mass Vitrify",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GlassRingAbility",
+        "localImage": "/images/abilities/gara-prime-mass-vitrify.webp"
+      }
+    ],
+    "Garuda": [
+      {
+        "name": "Dread Mirror",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaShieldAbility",
+        "localImage": "/images/abilities/garuda-dread-mirror.webp"
+      },
+      {
+        "name": "Blood Altar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaSiphonAbility",
+        "localImage": "/images/abilities/garuda-blood-altar.webp"
+      },
+      {
+        "name": "Bloodletting",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaBloodAbility",
+        "localImage": "/images/abilities/garuda-bloodletting.webp"
+      },
+      {
+        "name": "Seeking Talons",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaUnstoppableAbility",
+        "localImage": "/images/abilities/garuda-seeking-talons.webp"
+      }
+    ],
+    "Garuda Prime": [
+      {
+        "name": "Dread Mirror",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaShieldAbility",
+        "localImage": "/images/abilities/garuda-prime-dread-mirror.webp"
+      },
+      {
+        "name": "Blood Altar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaSiphonAbility",
+        "localImage": "/images/abilities/garuda-prime-blood-altar.webp"
+      },
+      {
+        "name": "Bloodletting",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaBloodAbility",
+        "localImage": "/images/abilities/garuda-prime-bloodletting.webp"
+      },
+      {
+        "name": "Seeking Talons",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GarudaUnstoppableAbility",
+        "localImage": "/images/abilities/garuda-prime-seeking-talons.webp"
+      }
+    ],
+    "Gauss": [
+      {
+        "name": "Mach Rush",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerRushAbility",
+        "localImage": "/images/abilities/gauss-mach-rush.webp"
+      },
+      {
+        "name": "Kinetic Plating",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerPlatingAbility",
+        "localImage": "/images/abilities/gauss-kinetic-plating.webp"
+      },
+      {
+        "name": "Thermal Sunder",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerTransferAbility",
+        "localImage": "/images/abilities/gauss-thermal-sunder.webp"
+      },
+      {
+        "name": "Redline",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerRedlineAbility",
+        "localImage": "/images/abilities/gauss-redline.webp"
+      }
+    ],
+    "Gauss Prime": [
+      {
+        "name": "Mach Rush",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerRushAbility",
+        "localImage": "/images/abilities/gauss-prime-mach-rush.webp"
+      },
+      {
+        "name": "Kinetic Plating",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerPlatingAbility",
+        "localImage": "/images/abilities/gauss-prime-kinetic-plating.webp"
+      },
+      {
+        "name": "Thermal Sunder",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerTransferAbility",
+        "localImage": "/images/abilities/gauss-prime-thermal-sunder.webp"
+      },
+      {
+        "name": "Redline",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RunnerRedlineAbility",
+        "localImage": "/images/abilities/gauss-prime-redline.webp"
+      }
+    ],
+    "Grendel": [
+      {
+        "name": "Feast",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerDevourAbility",
+        "localImage": "/images/abilities/grendel-feast.webp"
+      },
+      {
+        "name": "Nourish",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerConsumeAbility",
+        "localImage": "/images/abilities/grendel-nourish.webp"
+      },
+      {
+        "name": "Pulverize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerBowlAbility",
+        "localImage": "/images/abilities/grendel-pulverize.webp"
+      },
+      {
+        "name": "Regurgitate",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerRegurgitateAbility",
+        "localImage": "/images/abilities/grendel-regurgitate.webp"
+      }
+    ],
+    "Grendel Prime": [
+      {
+        "name": "Feast",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerDevourAbility",
+        "localImage": "/images/abilities/grendel-prime-feast.webp"
+      },
+      {
+        "name": "Nourish",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerConsumeAbility",
+        "localImage": "/images/abilities/grendel-prime-nourish.webp"
+      },
+      {
+        "name": "Pulverize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerBowlAbility",
+        "localImage": "/images/abilities/grendel-prime-pulverize.webp"
+      },
+      {
+        "name": "Regurgitate",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DevourerRegurgitateAbility",
+        "localImage": "/images/abilities/grendel-prime-regurgitate.webp"
+      }
+    ],
+    "Gyre": [
+      {
+        "name": "Arcsphere",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GyrePulseAbility",
+        "localImage": "/images/abilities/gyre-arcsphere.webp"
+      },
+      {
+        "name": "Coil Horizon",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GyreSphereAbility",
+        "localImage": "/images/abilities/gyre-coil-horizon.webp"
+      },
+      {
+        "name": "Cathode Grace",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GyreEnergizedAbility",
+        "localImage": "/images/abilities/gyre-cathode-grace.webp"
+      },
+      {
+        "name": "Rotorswell",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GyreOverchargedAbility",
+        "localImage": "/images/abilities/gyre-rotorswell.webp"
+      }
+    ],
+    "Harrow": [
+      {
+        "name": "Condemn",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestCondemnAbility",
+        "localImage": "/images/abilities/harrow-condemn.webp"
+      },
+      {
+        "name": "Penance",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestPenanceAbility",
+        "localImage": "/images/abilities/harrow-penance.webp"
+      },
+      {
+        "name": "Thurible",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestRavageAbility",
+        "localImage": "/images/abilities/harrow-thurible.webp"
+      },
+      {
+        "name": "Covenant",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestPactAbility",
+        "localImage": "/images/abilities/harrow-covenant.webp"
+      }
+    ],
+    "Harrow Prime": [
+      {
+        "name": "Condemn",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestCondemnAbility",
+        "localImage": "/images/abilities/harrow-prime-condemn.webp"
+      },
+      {
+        "name": "Penance",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestPenanceAbility",
+        "localImage": "/images/abilities/harrow-prime-penance.webp"
+      },
+      {
+        "name": "Thurible",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestRavageAbility",
+        "localImage": "/images/abilities/harrow-prime-thurible.webp"
+      },
+      {
+        "name": "Covenant",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PriestPactAbility",
+        "localImage": "/images/abilities/harrow-prime-covenant.webp"
+      }
+    ],
+    "Helminth": [
+      {
+        "name": "Energized Munitions",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthEfficiencyAbility",
+        "localImage": "/images/abilities/helminth-energized-munitions.webp"
+      },
+      {
+        "name": "Master's Summons",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthCompanionAbility",
+        "localImage": "/images/abilities/helminth-master-s-summons.webp"
+      },
+      {
+        "name": "Voracious Metastasis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthEnergyShareAbility",
+        "localImage": "/images/abilities/helminth-voracious-metastasis.webp"
+      },
+      {
+        "name": "Perspicacity",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthHackAbility",
+        "localImage": "/images/abilities/helminth-perspicacity.webp"
+      },
+      {
+        "name": "Sickening Pulse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthMaxStatusAbility",
+        "localImage": "/images/abilities/helminth-sickening-pulse.webp"
+      },
+      {
+        "name": "Hideous Resistance",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthProcBlockAbility",
+        "localImage": "/images/abilities/helminth-hideous-resistance.webp"
+      },
+      {
+        "name": "Parasitic Armor",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthShieldArmorAbility",
+        "localImage": "/images/abilities/helminth-parasitic-armor.webp"
+      },
+      {
+        "name": "Rebuild Shields",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthShieldsAbility",
+        "localImage": "/images/abilities/helminth-rebuild-shields.webp"
+      },
+      {
+        "name": "Infested Mobility",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthSpeedAbility",
+        "localImage": "/images/abilities/helminth-infested-mobility.webp"
+      },
+      {
+        "name": "Expedite Suffering",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthStatusAbility",
+        "localImage": "/images/abilities/helminth-expedite-suffering.webp"
+      },
+      {
+        "name": "Empower",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthStrengthAbility",
+        "localImage": "/images/abilities/helminth-empower.webp"
+      },
+      {
+        "name": "Marked For Death",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthStunAbility",
+        "localImage": "/images/abilities/helminth-marked-for-death.webp"
+      },
+      {
+        "name": "Golden Instinct",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HelminthTreasureAbility",
+        "localImage": "/images/abilities/helminth-golden-instinct.webp"
+      }
+    ],
+    "Hildryn": [
+      {
+        "name": "Balefire",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameBlastAbility",
+        "localImage": "/images/abilities/hildryn-balefire.webp"
+      },
+      {
+        "name": "Pillage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameStripAbility",
+        "localImage": "/images/abilities/hildryn-pillage.webp"
+      },
+      {
+        "name": "Haven",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameAuraAbility",
+        "localImage": "/images/abilities/hildryn-haven.webp"
+      },
+      {
+        "name": "Aegis Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameEruptionAbility",
+        "localImage": "/images/abilities/hildryn-aegis-storm.webp"
+      }
+    ],
+    "Hildryn Prime": [
+      {
+        "name": "Balefire",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameBlastAbility",
+        "localImage": "/images/abilities/hildryn-prime-balefire.webp"
+      },
+      {
+        "name": "Pillage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameStripAbility",
+        "localImage": "/images/abilities/hildryn-prime-pillage.webp"
+      },
+      {
+        "name": "Haven",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameAuraAbility",
+        "localImage": "/images/abilities/hildryn-prime-haven.webp"
+      },
+      {
+        "name": "Aegis Storm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronFrameEruptionAbility",
+        "localImage": "/images/abilities/hildryn-prime-aegis-storm.webp"
+      }
+    ],
+    "Hydroid": [
+      {
+        "name": "Tempest Barrage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/CannonBarrageAbility",
+        "localImage": "/images/abilities/hydroid-tempest-barrage.webp"
+      },
+      {
+        "name": "Tidal Surge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TidalWaveAbility",
+        "localImage": "/images/abilities/hydroid-tidal-surge.webp"
+      },
+      {
+        "name": "Plunder",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PirateArmourAbility",
+        "localImage": "/images/abilities/hydroid-plunder.webp"
+      },
+      {
+        "name": "Tentacle Swarm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KrakenAbility",
+        "localImage": "/images/abilities/hydroid-tentacle-swarm.webp"
+      }
+    ],
+    "Hydroid Prime": [
+      {
+        "name": "Tempest Barrage",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/CannonBarrageAbility",
+        "localImage": "/images/abilities/hydroid-prime-tempest-barrage.webp"
+      },
+      {
+        "name": "Tidal Surge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TidalWaveAbility",
+        "localImage": "/images/abilities/hydroid-prime-tidal-surge.webp"
+      },
+      {
+        "name": "Plunder",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PirateArmourAbility",
+        "localImage": "/images/abilities/hydroid-prime-plunder.webp"
+      },
+      {
+        "name": "Tentacle Swarm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KrakenAbility",
+        "localImage": "/images/abilities/hydroid-prime-tentacle-swarm.webp"
+      }
+    ],
+    "Inaros": [
+      {
+        "name": "Desiccation",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanBlastAbility",
+        "localImage": "/images/abilities/inaros-desiccation.webp"
+      },
+      {
+        "name": "Sandstorm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanStormAbility",
+        "localImage": "/images/abilities/inaros-sandstorm.webp"
+      },
+      {
+        "name": "Scarab Shell",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanArmorAbility",
+        "localImage": "/images/abilities/inaros-scarab-shell.webp"
+      },
+      {
+        "name": "Scarab Swarm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanSwarmAbility",
+        "localImage": "/images/abilities/inaros-scarab-swarm.webp"
+      }
+    ],
+    "Inaros Prime": [
+      {
+        "name": "Desiccation",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanBlastAbility",
+        "localImage": "/images/abilities/inaros-prime-desiccation.webp"
+      },
+      {
+        "name": "Sandstorm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanStormAbility",
+        "localImage": "/images/abilities/inaros-prime-sandstorm.webp"
+      },
+      {
+        "name": "Scarab Shell",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanArmorAbility",
+        "localImage": "/images/abilities/inaros-prime-scarab-shell.webp"
+      },
+      {
+        "name": "Scarab Swarm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SandmanSwarmAbility",
+        "localImage": "/images/abilities/inaros-prime-scarab-swarm.webp"
+      }
+    ],
+    "Ivara": [
+      {
+        "name": "Quiver",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerQuiverAbility",
+        "localImage": "/images/abilities/ivara-quiver.webp"
+      },
+      {
+        "name": "Navigator",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerControlAbility",
+        "localImage": "/images/abilities/ivara-navigator.webp"
+      },
+      {
+        "name": "Prowl",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerStealAbility",
+        "localImage": "/images/abilities/ivara-prowl.webp"
+      },
+      {
+        "name": "Artemis Bow",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerBowAbility",
+        "localImage": "/images/abilities/ivara-artemis-bow.webp"
+      }
+    ],
+    "Ivara Prime": [
+      {
+        "name": "Quiver",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerQuiverAbility",
+        "localImage": "/images/abilities/ivara-prime-quiver.webp"
+      },
+      {
+        "name": "Navigator",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerControlAbility",
+        "localImage": "/images/abilities/ivara-prime-navigator.webp"
+      },
+      {
+        "name": "Prowl",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerStealAbility",
+        "localImage": "/images/abilities/ivara-prime-prowl.webp"
+      },
+      {
+        "name": "Artemis Bow",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RangerBowAbility",
+        "localImage": "/images/abilities/ivara-prime-artemis-bow.webp"
+      }
+    ],
+    "Jade": [
+      {
+        "name": "Light's Judgment",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ChoirPoolAbility",
+        "localImage": "/images/abilities/jade-light-s-judgment.webp"
+      },
+      {
+        "name": "Symphony Of Mercy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ChoirChorusAbility",
+        "localImage": "/images/abilities/jade-symphony-of-mercy.webp"
+      },
+      {
+        "name": "Ophanim Eyes",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ChoirEyesAbility",
+        "localImage": "/images/abilities/jade-ophanim-eyes.webp"
+      },
+      {
+        "name": "Glory On High",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ChoirEruptAbility",
+        "localImage": "/images/abilities/jade-glory-on-high.webp"
+      }
+    ],
+    "Khora": [
+      {
+        "name": "Whipclaw",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraCrackAbility",
+        "localImage": "/images/abilities/khora-whipclaw.webp"
+      },
+      {
+        "name": "Ensnare",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraTwirlAbility",
+        "localImage": "/images/abilities/khora-ensnare.webp"
+      },
+      {
+        "name": "Venari",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraKavatAbility",
+        "localImage": "/images/abilities/khora-venari.webp"
+      },
+      {
+        "name": "Strangledome",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraCageAbility",
+        "localImage": "/images/abilities/khora-strangledome.webp"
+      }
+    ],
+    "Khora Prime": [
+      {
+        "name": "Whipclaw",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraCrackAbility",
+        "localImage": "/images/abilities/khora-prime-whipclaw.webp"
+      },
+      {
+        "name": "Ensnare",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraTwirlAbility",
+        "localImage": "/images/abilities/khora-prime-ensnare.webp"
+      },
+      {
+        "name": "Venari",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraKavatAbility",
+        "localImage": "/images/abilities/khora-prime-venari.webp"
+      },
+      {
+        "name": "Strangledome",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KhoraCageAbility",
+        "localImage": "/images/abilities/khora-prime-strangledome.webp"
+      }
+    ],
+    "Koumei": [
+      {
+        "name": "Kumihimo",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KoumeiStringsAbility",
+        "localImage": "/images/abilities/koumei-kumihimo.webp"
+      },
+      {
+        "name": "Omikuji",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KoumeiFortuneAbility",
+        "localImage": "/images/abilities/koumei-omikuji.webp"
+      },
+      {
+        "name": "Omamori",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KoumeiBlockAbility",
+        "localImage": "/images/abilities/koumei-omamori.webp"
+      },
+      {
+        "name": "Bunraku",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/KoumeiPuppetAbility",
+        "localImage": "/images/abilities/koumei-bunraku.webp"
+      }
+    ],
+    "Kullervo": [
+      {
+        "name": "Wrathful Advance",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PaxTeleportAbility",
+        "localImage": "/images/abilities/kullervo-wrathful-advance.webp"
+      },
+      {
+        "name": "Recompense",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PaxBladesAbility",
+        "localImage": "/images/abilities/kullervo-recompense.webp"
+      },
+      {
+        "name": "Collective Curse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PaxLinkAbility",
+        "localImage": "/images/abilities/kullervo-collective-curse.webp"
+      },
+      {
+        "name": "Storm Of Ukko",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PaxFieldAbility",
+        "localImage": "/images/abilities/kullervo-storm-of-ukko.webp"
+      }
+    ],
+    "Lavos": [
+      {
+        "name": "Ophidian Bite",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistSerpentAbility",
+        "localImage": "/images/abilities/lavos-ophidian-bite.webp"
+      },
+      {
+        "name": "Vial Rush",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistVialAbility",
+        "localImage": "/images/abilities/lavos-vial-rush.webp"
+      },
+      {
+        "name": "Transmutation Probe",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistTransmuteAbility",
+        "localImage": "/images/abilities/lavos-transmutation-probe.webp"
+      },
+      {
+        "name": "Catalyze",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistDistillAbility",
+        "localImage": "/images/abilities/lavos-catalyze.webp"
+      }
+    ],
+    "Lavos Prime": [
+      {
+        "name": "Ophidian Bite",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistSerpentAbility",
+        "localImage": "/images/abilities/lavos-prime-ophidian-bite.webp"
+      },
+      {
+        "name": "Vial Rush",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistVialAbility",
+        "localImage": "/images/abilities/lavos-prime-vial-rush.webp"
+      },
+      {
+        "name": "Transmutation Probe",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistTransmuteAbility",
+        "localImage": "/images/abilities/lavos-prime-transmutation-probe.webp"
+      },
+      {
+        "name": "Catalyze",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AlchemistDistillAbility",
+        "localImage": "/images/abilities/lavos-prime-catalyze.webp"
+      }
+    ],
+    "Limbo": [
+      {
+        "name": "Banish",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BanishAbility",
+        "localImage": "/images/abilities/limbo-banish.webp"
+      },
+      {
+        "name": "Stasis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MagicianStasisAbility",
+        "localImage": "/images/abilities/limbo-stasis.webp"
+      },
+      {
+        "name": "Rift Surge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/VolatileAbility",
+        "localImage": "/images/abilities/limbo-rift-surge.webp"
+      },
+      {
+        "name": "Cataclysm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TearInSpaceAbility",
+        "localImage": "/images/abilities/limbo-cataclysm.webp"
+      }
+    ],
+    "Limbo Prime": [
+      {
+        "name": "Banish",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BanishAbility",
+        "localImage": "/images/abilities/limbo-prime-banish.webp"
+      },
+      {
+        "name": "Stasis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MagicianStasisAbility",
+        "localImage": "/images/abilities/limbo-prime-stasis.webp"
+      },
+      {
+        "name": "Rift Surge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/VolatileAbility",
+        "localImage": "/images/abilities/limbo-prime-rift-surge.webp"
+      },
+      {
+        "name": "Cataclysm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TearInSpaceAbility",
+        "localImage": "/images/abilities/limbo-prime-cataclysm.webp"
+      }
+    ],
+    "Loki": [
+      {
+        "name": "Decoy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DecoyAbility",
+        "localImage": "/images/abilities/loki-decoy.webp"
+      },
+      {
+        "name": "Invisibility",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InvisibilityAbility",
+        "localImage": "/images/abilities/loki-invisibility.webp"
+      },
+      {
+        "name": "Switch Teleport",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SwitchTeleportAbility",
+        "localImage": "/images/abilities/loki-switch-teleport.webp"
+      },
+      {
+        "name": "Radial Disarm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RadialDisarmAbility",
+        "localImage": "/images/abilities/loki-radial-disarm.webp"
+      }
+    ],
+    "Loki Prime": [
+      {
+        "name": "Decoy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DecoyAbility",
+        "localImage": "/images/abilities/loki-prime-decoy.webp"
+      },
+      {
+        "name": "Invisibility",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InvisibilityAbility",
+        "localImage": "/images/abilities/loki-prime-invisibility.webp"
+      },
+      {
+        "name": "Switch Teleport",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SwitchTeleportAbility",
+        "localImage": "/images/abilities/loki-prime-switch-teleport.webp"
+      },
+      {
+        "name": "Radial Disarm",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RadialDisarmAbility",
+        "localImage": "/images/abilities/loki-prime-radial-disarm.webp"
+      }
+    ],
+    "Mag": [
+      {
+        "name": "Pull",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PullAbility",
+        "localImage": "/images/abilities/mag-pull.webp"
+      },
+      {
+        "name": "Magnetize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BulletAttractorAbility",
+        "localImage": "/images/abilities/mag-magnetize.webp"
+      },
+      {
+        "name": "Polarize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShieldRegenAbility",
+        "localImage": "/images/abilities/mag-polarize.webp"
+      },
+      {
+        "name": "Crush",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/CrushAbility",
+        "localImage": "/images/abilities/mag-crush.webp"
+      }
+    ],
+    "Mag Prime": [
+      {
+        "name": "Pull",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PullAbility",
+        "localImage": "/images/abilities/mag-prime-pull.webp"
+      },
+      {
+        "name": "Magnetize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BulletAttractorAbility",
+        "localImage": "/images/abilities/mag-prime-magnetize.webp"
+      },
+      {
+        "name": "Polarize",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShieldRegenAbility",
+        "localImage": "/images/abilities/mag-prime-polarize.webp"
+      },
+      {
+        "name": "Crush",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/CrushAbility",
+        "localImage": "/images/abilities/mag-prime-crush.webp"
+      }
+    ],
+    "Mesa": [
+      {
+        "name": "Ballistic Battery",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BallisticBatteryAbility",
+        "localImage": "/images/abilities/mesa-ballistic-battery.webp"
+      },
+      {
+        "name": "Shooting Gallery",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RussianRouletteAbility",
+        "localImage": "/images/abilities/mesa-shooting-gallery.webp"
+      },
+      {
+        "name": "Shatter Shield",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RicochetArmorAbility",
+        "localImage": "/images/abilities/mesa-shatter-shield.webp"
+      },
+      {
+        "name": "Peacemaker",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GunFuAbility",
+        "localImage": "/images/abilities/mesa-peacemaker.webp"
+      }
+    ],
+    "Mesa Prime": [
+      {
+        "name": "Ballistic Battery",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BallisticBatteryAbility",
+        "localImage": "/images/abilities/mesa-prime-ballistic-battery.webp"
+      },
+      {
+        "name": "Shooting Gallery",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RussianRouletteAbility",
+        "localImage": "/images/abilities/mesa-prime-shooting-gallery.webp"
+      },
+      {
+        "name": "Shatter Shield",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RicochetArmorAbility",
+        "localImage": "/images/abilities/mesa-prime-shatter-shield.webp"
+      },
+      {
+        "name": "Peacemaker",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GunFuAbility",
+        "localImage": "/images/abilities/mesa-prime-peacemaker.webp"
+      }
+    ],
+    "Mirage": [
+      {
+        "name": "Hall Of Mirrors",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IllusionAbility",
+        "localImage": "/images/abilities/mirage-hall-of-mirrors.webp"
+      },
+      {
+        "name": "Sleight Of Hand",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HarlequinObjectChangeAbility",
+        "localImage": "/images/abilities/mirage-sleight-of-hand.webp"
+      },
+      {
+        "name": "Eclipse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LightAbility",
+        "localImage": "/images/abilities/mirage-eclipse.webp"
+      },
+      {
+        "name": "Prism",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/Prism",
+        "localImage": "/images/abilities/mirage-prism.webp"
+      }
+    ],
+    "Mirage Prime": [
+      {
+        "name": "Hall Of Mirrors",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IllusionAbility",
+        "localImage": "/images/abilities/mirage-prime-hall-of-mirrors.webp"
+      },
+      {
+        "name": "Sleight Of Hand",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HarlequinObjectChangeAbility",
+        "localImage": "/images/abilities/mirage-prime-sleight-of-hand.webp"
+      },
+      {
+        "name": "Eclipse",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LightAbility",
+        "localImage": "/images/abilities/mirage-prime-eclipse.webp"
+      },
+      {
+        "name": "Prism",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/Prism",
+        "localImage": "/images/abilities/mirage-prime-prism.webp"
+      }
+    ],
+    "Nekros": [
+      {
+        "name": "Soul Punch",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SoulPunchAbility",
+        "localImage": "/images/abilities/nekros-soul-punch.webp"
+      },
+      {
+        "name": "Terrify",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TerrorTotemAbility",
+        "localImage": "/images/abilities/nekros-terrify.webp"
+      },
+      {
+        "name": "Desecrate",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SearchTheDeadAbility",
+        "localImage": "/images/abilities/nekros-desecrate.webp"
+      },
+      {
+        "name": "Shadows Of The Dead",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/CloneTheDeadAbility",
+        "localImage": "/images/abilities/nekros-shadows-of-the-dead.webp"
+      }
+    ],
+    "Nekros Prime": [
+      {
+        "name": "Soul Punch",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SoulPunchAbility",
+        "localImage": "/images/abilities/nekros-prime-soul-punch.webp"
+      },
+      {
+        "name": "Terrify",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TerrorTotemAbility",
+        "localImage": "/images/abilities/nekros-prime-terrify.webp"
+      },
+      {
+        "name": "Desecrate",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SearchTheDeadAbility",
+        "localImage": "/images/abilities/nekros-prime-desecrate.webp"
+      },
+      {
+        "name": "Shadows Of The Dead",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/CloneTheDeadAbility",
+        "localImage": "/images/abilities/nekros-prime-shadows-of-the-dead.webp"
+      }
+    ],
+    "Nezha": [
+      {
+        "name": "Fire Walker",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaTrailAbility",
+        "localImage": "/images/abilities/nezha-fire-walker.webp"
+      },
+      {
+        "name": "Blazing Chakram",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaRingAbility",
+        "localImage": "/images/abilities/nezha-blazing-chakram.webp"
+      },
+      {
+        "name": "Warding Halo",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaSashAbility",
+        "localImage": "/images/abilities/nezha-warding-halo.webp"
+      },
+      {
+        "name": "Divine Spears",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaSpearAbility",
+        "localImage": "/images/abilities/nezha-divine-spears.webp"
+      }
+    ],
+    "Nezha Prime": [
+      {
+        "name": "Fire Walker",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaTrailAbility",
+        "localImage": "/images/abilities/nezha-prime-fire-walker.webp"
+      },
+      {
+        "name": "Blazing Chakram",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaRingAbility",
+        "localImage": "/images/abilities/nezha-prime-blazing-chakram.webp"
+      },
+      {
+        "name": "Warding Halo",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaSashAbility",
+        "localImage": "/images/abilities/nezha-prime-warding-halo.webp"
+      },
+      {
+        "name": "Divine Spears",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NezhaSpearAbility",
+        "localImage": "/images/abilities/nezha-prime-divine-spears.webp"
+      }
+    ],
+    "Nidus": [
+      {
+        "name": "Virulence",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestRuptureAbility",
+        "localImage": "/images/abilities/nidus-virulence.webp"
+      },
+      {
+        "name": "Larva",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestTendrilsAbility",
+        "localImage": "/images/abilities/nidus-larva.webp"
+      },
+      {
+        "name": "Parasitic Link",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestLinkAbility",
+        "localImage": "/images/abilities/nidus-parasitic-link.webp"
+      },
+      {
+        "name": "Ravenous",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestPodsAbility",
+        "localImage": "/images/abilities/nidus-ravenous.webp"
+      }
+    ],
+    "Nidus Prime": [
+      {
+        "name": "Virulence",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestRuptureAbility",
+        "localImage": "/images/abilities/nidus-prime-virulence.webp"
+      },
+      {
+        "name": "Larva",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestTendrilsAbility",
+        "localImage": "/images/abilities/nidus-prime-larva.webp"
+      },
+      {
+        "name": "Parasitic Link",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestLinkAbility",
+        "localImage": "/images/abilities/nidus-prime-parasitic-link.webp"
+      },
+      {
+        "name": "Ravenous",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/InfestPodsAbility",
+        "localImage": "/images/abilities/nidus-prime-ravenous.webp"
+      }
+    ],
+    "Nova": [
+      {
+        "name": "Null Star",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NullStarAbility",
+        "localImage": "/images/abilities/nova-null-star.webp"
+      },
+      {
+        "name": "Antimatter Drop",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AntiMatterDrop",
+        "localImage": "/images/abilities/nova-antimatter-drop.webp"
+      },
+      {
+        "name": "Wormhole",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WormHoleAbility",
+        "localImage": "/images/abilities/nova-wormhole.webp"
+      },
+      {
+        "name": "Molecular Prime",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MolecularPrimeAbility",
+        "localImage": "/images/abilities/nova-molecular-prime.webp"
+      }
+    ],
+    "Nova Prime": [
+      {
+        "name": "Null Star",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/NullStarAbility",
+        "localImage": "/images/abilities/nova-prime-null-star.webp"
+      },
+      {
+        "name": "Antimatter Drop",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/AntiMatterDrop",
+        "localImage": "/images/abilities/nova-prime-antimatter-drop.webp"
+      },
+      {
+        "name": "Wormhole",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WormHoleAbility",
+        "localImage": "/images/abilities/nova-prime-wormhole.webp"
+      },
+      {
+        "name": "Molecular Prime",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MolecularPrimeAbility",
+        "localImage": "/images/abilities/nova-prime-molecular-prime.webp"
+      }
+    ],
+    "Nyx": [
+      {
+        "name": "Mind Control",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MindControlAbility",
+        "localImage": "/images/abilities/nyx-mind-control.webp"
+      },
+      {
+        "name": "Psychic Bolts",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DaggerAbility",
+        "localImage": "/images/abilities/nyx-psychic-bolts.webp"
+      },
+      {
+        "name": "Chaos",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ChaosAbility",
+        "localImage": "/images/abilities/nyx-chaos.webp"
+      },
+      {
+        "name": "Absorb",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SelfBulletAttractorAbility",
+        "localImage": "/images/abilities/nyx-absorb.webp"
+      }
+    ],
+    "Nyx Prime": [
+      {
+        "name": "Mind Control",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MindControlAbility",
+        "localImage": "/images/abilities/nyx-prime-mind-control.webp"
+      },
+      {
+        "name": "Psychic Bolts",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/DaggerAbility",
+        "localImage": "/images/abilities/nyx-prime-psychic-bolts.webp"
+      },
+      {
+        "name": "Chaos",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ChaosAbility",
+        "localImage": "/images/abilities/nyx-prime-chaos.webp"
+      },
+      {
+        "name": "Absorb",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SelfBulletAttractorAbility",
+        "localImage": "/images/abilities/nyx-prime-absorb.webp"
+      }
+    ],
+    "Oberon": [
+      {
+        "name": "Smite",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SmiteAbility",
+        "localImage": "/images/abilities/oberon-smite.webp"
+      },
+      {
+        "name": "Hallowed Ground",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/StairwayToHeavenAbility",
+        "localImage": "/images/abilities/oberon-hallowed-ground.webp"
+      },
+      {
+        "name": "Renewal",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RegenerationAbility",
+        "localImage": "/images/abilities/oberon-renewal.webp"
+      },
+      {
+        "name": "Reckoning",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ReckoningAbility",
+        "localImage": "/images/abilities/oberon-reckoning.webp"
+      }
+    ],
+    "Oberon Prime": [
+      {
+        "name": "Smite",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SmiteAbility",
+        "localImage": "/images/abilities/oberon-prime-smite.webp"
+      },
+      {
+        "name": "Hallowed Ground",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/StairwayToHeavenAbility",
+        "localImage": "/images/abilities/oberon-prime-hallowed-ground.webp"
+      },
+      {
+        "name": "Renewal",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RegenerationAbility",
+        "localImage": "/images/abilities/oberon-prime-renewal.webp"
+      },
+      {
+        "name": "Reckoning",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ReckoningAbility",
+        "localImage": "/images/abilities/oberon-prime-reckoning.webp"
+      }
+    ],
+    "Octavia": [
+      {
+        "name": "Mallet",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardMusicAbility",
+        "localImage": "/images/abilities/octavia-mallet.webp"
+      },
+      {
+        "name": "Resonator",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardCharmAbility",
+        "localImage": "/images/abilities/octavia-resonator.webp"
+      },
+      {
+        "name": "Metronome",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardJamAbility",
+        "localImage": "/images/abilities/octavia-metronome.webp"
+      },
+      {
+        "name": "Amp",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardAmplifyAbility",
+        "localImage": "/images/abilities/octavia-amp.webp"
+      }
+    ],
+    "Octavia Prime": [
+      {
+        "name": "Mallet",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardMusicAbility",
+        "localImage": "/images/abilities/octavia-prime-mallet.webp"
+      },
+      {
+        "name": "Resonator",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardCharmAbility",
+        "localImage": "/images/abilities/octavia-prime-resonator.webp"
+      },
+      {
+        "name": "Metronome",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardJamAbility",
+        "localImage": "/images/abilities/octavia-prime-metronome.webp"
+      },
+      {
+        "name": "Amp",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BardAmplifyAbility",
+        "localImage": "/images/abilities/octavia-prime-amp.webp"
+      }
+    ],
+    "Protea": [
+      {
+        "name": "Grenade Fan",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskFanAbility",
+        "localImage": "/images/abilities/protea-grenade-fan.webp"
+      },
+      {
+        "name": "Blaze Artillery",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskBFGAbility",
+        "localImage": "/images/abilities/protea-blaze-artillery.webp"
+      },
+      {
+        "name": "Dispensary",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskDispensaryAbility",
+        "localImage": "/images/abilities/protea-dispensary.webp"
+      },
+      {
+        "name": "Temporal Anchor",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskAnchorAbility",
+        "localImage": "/images/abilities/protea-temporal-anchor.webp"
+      }
+    ],
+    "Protea Prime": [
+      {
+        "name": "Grenade Fan",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskFanAbility",
+        "localImage": "/images/abilities/protea-prime-grenade-fan.webp"
+      },
+      {
+        "name": "Blaze Artillery",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskBFGAbility",
+        "localImage": "/images/abilities/protea-prime-blaze-artillery.webp"
+      },
+      {
+        "name": "Dispensary",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskDispensaryAbility",
+        "localImage": "/images/abilities/protea-prime-dispensary.webp"
+      },
+      {
+        "name": "Temporal Anchor",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OdaliskAnchorAbility",
+        "localImage": "/images/abilities/protea-prime-temporal-anchor.webp"
+      }
+    ],
+    "Qorvex": [
+      {
+        "name": "Chyrinka Pillar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ConcretePillarAbility",
+        "localImage": "/images/abilities/qorvex-chyrinka-pillar.webp"
+      },
+      {
+        "name": "Containment Wall",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ConcreteWallAbility",
+        "localImage": "/images/abilities/qorvex-containment-wall.webp"
+      },
+      {
+        "name": "Disometric Guard",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ConcreteAuraAbility",
+        "localImage": "/images/abilities/qorvex-disometric-guard.webp"
+      },
+      {
+        "name": "Crucible Blast",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ConcreteLaserAbility",
+        "localImage": "/images/abilities/qorvex-crucible-blast.webp"
+      }
+    ],
+    "Revenant": [
+      {
+        "name": "Enthrall",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantMarkAbility",
+        "localImage": "/images/abilities/revenant-enthrall.webp"
+      },
+      {
+        "name": "Mesmer Skin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantSentientAbility",
+        "localImage": "/images/abilities/revenant-mesmer-skin.webp"
+      },
+      {
+        "name": "Reave",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantAfflictionAbility",
+        "localImage": "/images/abilities/revenant-reave.webp"
+      },
+      {
+        "name": "Danse Macabre",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantRebornAbility",
+        "localImage": "/images/abilities/revenant-danse-macabre.webp"
+      }
+    ],
+    "Revenant Prime": [
+      {
+        "name": "Enthrall",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantMarkAbility",
+        "localImage": "/images/abilities/revenant-prime-enthrall.webp"
+      },
+      {
+        "name": "Mesmer Skin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantSentientAbility",
+        "localImage": "/images/abilities/revenant-prime-mesmer-skin.webp"
+      },
+      {
+        "name": "Reave",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantAfflictionAbility",
+        "localImage": "/images/abilities/revenant-prime-reave.webp"
+      },
+      {
+        "name": "Danse Macabre",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RevenantRebornAbility",
+        "localImage": "/images/abilities/revenant-prime-danse-macabre.webp"
+      }
+    ],
+    "Rhino": [
+      {
+        "name": "Rhino Charge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RhinoChargeAbility",
+        "localImage": "/images/abilities/rhino-rhino-charge.webp"
+      },
+      {
+        "name": "Iron Skin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronSkinAbility",
+        "localImage": "/images/abilities/rhino-iron-skin.webp"
+      },
+      {
+        "name": "Roar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RhinoRoarAbility",
+        "localImage": "/images/abilities/rhino-roar.webp"
+      },
+      {
+        "name": "Rhino Stomp",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RhinoStompAbility",
+        "localImage": "/images/abilities/rhino-rhino-stomp.webp"
+      }
+    ],
+    "Rhino Prime": [
+      {
+        "name": "Rhino Charge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RhinoChargeAbility",
+        "localImage": "/images/abilities/rhino-prime-rhino-charge.webp"
+      },
+      {
+        "name": "Iron Skin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/IronSkinAbility",
+        "localImage": "/images/abilities/rhino-prime-iron-skin.webp"
+      },
+      {
+        "name": "Roar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RhinoRoarAbility",
+        "localImage": "/images/abilities/rhino-prime-roar.webp"
+      },
+      {
+        "name": "Rhino Stomp",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/RhinoStompAbility",
+        "localImage": "/images/abilities/rhino-prime-rhino-stomp.webp"
+      }
+    ],
+    "Saryn": [
+      {
+        "name": "Spores",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PoisonAbility",
+        "localImage": "/images/abilities/saryn-spores.webp"
+      },
+      {
+        "name": "Molt",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShedAbility",
+        "localImage": "/images/abilities/saryn-molt.webp"
+      },
+      {
+        "name": "Toxic Lash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WeaponPoisonAbility",
+        "localImage": "/images/abilities/saryn-toxic-lash.webp"
+      },
+      {
+        "name": "Miasma",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ExplosiveDissolveAbility",
+        "localImage": "/images/abilities/saryn-miasma.webp"
+      }
+    ],
+    "Saryn Prime": [
+      {
+        "name": "Spores",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/PoisonAbility",
+        "localImage": "/images/abilities/saryn-prime-spores.webp"
+      },
+      {
+        "name": "Molt",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShedAbility",
+        "localImage": "/images/abilities/saryn-prime-molt.webp"
+      },
+      {
+        "name": "Toxic Lash",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WeaponPoisonAbility",
+        "localImage": "/images/abilities/saryn-prime-toxic-lash.webp"
+      },
+      {
+        "name": "Miasma",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ExplosiveDissolveAbility",
+        "localImage": "/images/abilities/saryn-prime-miasma.webp"
+      }
+    ],
+    "Sevagoth": [
+      {
+        "name": "Reap",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithReapAbility",
+        "localImage": "/images/abilities/sevagoth-reap.webp"
+      },
+      {
+        "name": "Sow",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithSowAbility",
+        "localImage": "/images/abilities/sevagoth-sow.webp"
+      },
+      {
+        "name": "Gloom",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithGloomAbility",
+        "localImage": "/images/abilities/sevagoth-gloom.webp"
+      },
+      {
+        "name": "Exalted Shadow",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithReaperAbility",
+        "localImage": "/images/abilities/sevagoth-exalted-shadow.webp"
+      }
+    ],
+    "Sevagoth Prime": [
+      {
+        "name": "Reap",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithReapAbility",
+        "localImage": "/images/abilities/sevagoth-prime-reap.webp"
+      },
+      {
+        "name": "Sow",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithSowAbility",
+        "localImage": "/images/abilities/sevagoth-prime-sow.webp"
+      },
+      {
+        "name": "Gloom",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithGloomAbility",
+        "localImage": "/images/abilities/sevagoth-prime-gloom.webp"
+      },
+      {
+        "name": "Exalted Shadow",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WraithReaperAbility",
+        "localImage": "/images/abilities/sevagoth-prime-exalted-shadow.webp"
+      }
+    ],
+    "Styanax": [
+      {
+        "name": "Axios Javelin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HopliteImpaleAbility",
+        "localImage": "/images/abilities/styanax-axios-javelin.webp"
+      },
+      {
+        "name": "Tharros Strike",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HopliteBashAbility",
+        "localImage": "/images/abilities/styanax-tharros-strike.webp"
+      },
+      {
+        "name": "Rally Point",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HopliteRallyAbility",
+        "localImage": "/images/abilities/styanax-rally-point.webp"
+      },
+      {
+        "name": "Final Stand",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/HopliteArmyAbility",
+        "localImage": "/images/abilities/styanax-final-stand.webp"
+      }
+    ],
+    "Temple": [
+      {
+        "name": "Pyrotechnics",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TempleShredAbility",
+        "localImage": "/images/abilities/temple-pyrotechnics.webp"
+      },
+      {
+        "name": "Overdrive",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TempleSpeakersAbility",
+        "localImage": "/images/abilities/temple-overdrive.webp"
+      },
+      {
+        "name": "Ripper's Wail",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TempleSoloAbility",
+        "localImage": "/images/abilities/temple-ripper-s-wail.webp"
+      },
+      {
+        "name": "Exalted Solo",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TempleGuitarAbility",
+        "localImage": "/images/abilities/temple-exalted-solo.webp"
+      }
+    ],
+    "Titania": [
+      {
+        "name": "Spellbind",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairyDustAbility",
+        "localImage": "/images/abilities/titania-spellbind.webp"
+      },
+      {
+        "name": "Tribute",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairySoulAbility",
+        "localImage": "/images/abilities/titania-tribute.webp"
+      },
+      {
+        "name": "Lantern",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairyLightAbility",
+        "localImage": "/images/abilities/titania-lantern.webp"
+      },
+      {
+        "name": "Razorwing",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairyFlightAbility",
+        "localImage": "/images/abilities/titania-razorwing.webp"
+      }
+    ],
+    "Titania Prime": [
+      {
+        "name": "Spellbind",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairyDustAbility",
+        "localImage": "/images/abilities/titania-prime-spellbind.webp"
+      },
+      {
+        "name": "Tribute",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairySoulAbility",
+        "localImage": "/images/abilities/titania-prime-tribute.webp"
+      },
+      {
+        "name": "Lantern",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairyLightAbility",
+        "localImage": "/images/abilities/titania-prime-lantern.webp"
+      },
+      {
+        "name": "Razorwing",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/FairyFlightAbility",
+        "localImage": "/images/abilities/titania-prime-razorwing.webp"
+      }
+    ],
+    "Trinity": [
+      {
+        "name": "Well Of Life",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WellOfLifeAbility",
+        "localImage": "/images/abilities/trinity-well-of-life.webp"
+      },
+      {
+        "name": "Energy Vampire",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EnergyVampireAbility",
+        "localImage": "/images/abilities/trinity-energy-vampire.webp"
+      },
+      {
+        "name": "Link",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LinkAbility",
+        "localImage": "/images/abilities/trinity-link.webp"
+      },
+      {
+        "name": "Blessing",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BlessingAbility",
+        "localImage": "/images/abilities/trinity-blessing.webp"
+      }
+    ],
+    "Trinity Prime": [
+      {
+        "name": "Well Of Life",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WellOfLifeAbility",
+        "localImage": "/images/abilities/trinity-prime-well-of-life.webp"
+      },
+      {
+        "name": "Energy Vampire",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EnergyVampireAbility",
+        "localImage": "/images/abilities/trinity-prime-energy-vampire.webp"
+      },
+      {
+        "name": "Link",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LinkAbility",
+        "localImage": "/images/abilities/trinity-prime-link.webp"
+      },
+      {
+        "name": "Blessing",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BlessingAbility",
+        "localImage": "/images/abilities/trinity-prime-blessing.webp"
+      }
+    ],
+    "Valkyr": [
+      {
+        "name": "Rip Line",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GrappleHookAbility",
+        "localImage": "/images/abilities/valkyr-rip-line.webp"
+      },
+      {
+        "name": "Warcry",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BerserkerScreamAbility",
+        "localImage": "/images/abilities/valkyr-warcry.webp"
+      },
+      {
+        "name": "Paralysis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShieldBashAbility",
+        "localImage": "/images/abilities/valkyr-paralysis.webp"
+      },
+      {
+        "name": "Hysteria",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LastStandAbility",
+        "localImage": "/images/abilities/valkyr-hysteria.webp"
+      }
+    ],
+    "Valkyr Prime": [
+      {
+        "name": "Rip Line",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/GrappleHookAbility",
+        "localImage": "/images/abilities/valkyr-prime-rip-line.webp"
+      },
+      {
+        "name": "Warcry",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BerserkerScreamAbility",
+        "localImage": "/images/abilities/valkyr-prime-warcry.webp"
+      },
+      {
+        "name": "Paralysis",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShieldBashAbility",
+        "localImage": "/images/abilities/valkyr-prime-paralysis.webp"
+      },
+      {
+        "name": "Hysteria",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LastStandAbility",
+        "localImage": "/images/abilities/valkyr-prime-hysteria.webp"
+      }
+    ],
+    "Vauban": [
+      {
+        "name": "Tesla Nervos",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ZapTrapAbility",
+        "localImage": "/images/abilities/vauban-tesla-nervos.webp"
+      },
+      {
+        "name": "Minelayer",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TrapperMultinadeAbility",
+        "localImage": "/images/abilities/vauban-minelayer.webp"
+      },
+      {
+        "name": "Photon Strike",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TrapperStrikeAbility",
+        "localImage": "/images/abilities/vauban-photon-strike.webp"
+      },
+      {
+        "name": "Bastille",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LevTrapAbility",
+        "localImage": "/images/abilities/vauban-bastille.webp"
+      }
+    ],
+    "Vauban Prime": [
+      {
+        "name": "Tesla Nervos",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ZapTrapAbility",
+        "localImage": "/images/abilities/vauban-prime-tesla-nervos.webp"
+      },
+      {
+        "name": "Minelayer",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TrapperMultinadeAbility",
+        "localImage": "/images/abilities/vauban-prime-minelayer.webp"
+      },
+      {
+        "name": "Photon Strike",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TrapperStrikeAbility",
+        "localImage": "/images/abilities/vauban-prime-photon-strike.webp"
+      },
+      {
+        "name": "Bastille",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/LevTrapAbility",
+        "localImage": "/images/abilities/vauban-prime-bastille.webp"
+      }
+    ],
+    "Voidrig": [
+      {
+        "name": "Necraweb",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechOilGrenadeAbility",
+        "localImage": "/images/abilities/voidrig-necraweb.webp"
+      },
+      {
+        "name": "Storm Shroud",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechShockingIronAbility",
+        "localImage": "/images/abilities/voidrig-storm-shroud.webp"
+      },
+      {
+        "name": "Gravemines",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechMinefieldAbility",
+        "localImage": "/images/abilities/voidrig-gravemines.webp"
+      },
+      {
+        "name": "Guard Mode",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/EntratiMechTurretModeAbility",
+        "localImage": "/images/abilities/voidrig-guard-mode.webp"
+      }
+    ],
+    "Volt": [
+      {
+        "name": "Shock",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShockAbility",
+        "localImage": "/images/abilities/volt-shock.webp"
+      },
+      {
+        "name": "Speed",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SpeedAbility",
+        "localImage": "/images/abilities/volt-speed.webp"
+      },
+      {
+        "name": "Electric Shield",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShieldAbility",
+        "localImage": "/images/abilities/volt-electric-shield.webp"
+      },
+      {
+        "name": "Discharge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OverLoadAbility",
+        "localImage": "/images/abilities/volt-discharge.webp"
+      }
+    ],
+    "Volt Prime": [
+      {
+        "name": "Shock",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShockAbility",
+        "localImage": "/images/abilities/volt-prime-shock.webp"
+      },
+      {
+        "name": "Speed",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/SpeedAbility",
+        "localImage": "/images/abilities/volt-prime-speed.webp"
+      },
+      {
+        "name": "Electric Shield",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/ShieldAbility",
+        "localImage": "/images/abilities/volt-prime-electric-shield.webp"
+      },
+      {
+        "name": "Discharge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/OverLoadAbility",
+        "localImage": "/images/abilities/volt-prime-discharge.webp"
+      }
+    ],
+    "Voruna": [
+      {
+        "name": "Shroud Of Dynar",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WerewolfShroudAbility",
+        "localImage": "/images/abilities/voruna-shroud-of-dynar.webp"
+      },
+      {
+        "name": "Fangs Of Raksh",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WerewolfBiteAbility",
+        "localImage": "/images/abilities/voruna-fangs-of-raksh.webp"
+      },
+      {
+        "name": "Lycath's Hunt",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WerewolfLeapAbility",
+        "localImage": "/images/abilities/voruna-lycath-s-hunt.webp"
+      },
+      {
+        "name": "Ulfrun's Descent",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WerewolfHowlAbility",
+        "localImage": "/images/abilities/voruna-ulfrun-s-descent.webp"
+      }
+    ],
+    "Wisp": [
+      {
+        "name": "Reservoirs",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispReservoirAbility",
+        "localImage": "/images/abilities/wisp-reservoirs.webp"
+      },
+      {
+        "name": "Wil-O-Wisp",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispLightAbility",
+        "localImage": "/images/abilities/wisp-wil-o-wisp.webp"
+      },
+      {
+        "name": "Breach Surge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispHarnessAbility",
+        "localImage": "/images/abilities/wisp-breach-surge.webp"
+      },
+      {
+        "name": "Sol Gate",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispSunAbility",
+        "localImage": "/images/abilities/wisp-sol-gate.webp"
+      }
+    ],
+    "Wisp Prime": [
+      {
+        "name": "Reservoirs",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispReservoirAbility",
+        "localImage": "/images/abilities/wisp-prime-reservoirs.webp"
+      },
+      {
+        "name": "Wil-O-Wisp",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispLightAbility",
+        "localImage": "/images/abilities/wisp-prime-wil-o-wisp.webp"
+      },
+      {
+        "name": "Breach Surge",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispHarnessAbility",
+        "localImage": "/images/abilities/wisp-prime-breach-surge.webp"
+      },
+      {
+        "name": "Sol Gate",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/WispSunAbility",
+        "localImage": "/images/abilities/wisp-prime-sol-gate.webp"
+      }
+    ],
+    "Wukong": [
+      {
+        "name": "Celestial Twin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyHairAbility",
+        "localImage": "/images/abilities/wukong-celestial-twin.webp"
+      },
+      {
+        "name": "Cloud Walker",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyCloudAbility",
+        "localImage": "/images/abilities/wukong-cloud-walker.webp"
+      },
+      {
+        "name": "Defy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyDeathNewAbility",
+        "localImage": "/images/abilities/wukong-defy.webp"
+      },
+      {
+        "name": "Primal Fury",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyStaffAbility",
+        "localImage": "/images/abilities/wukong-primal-fury.webp"
+      }
+    ],
+    "Wukong Prime": [
+      {
+        "name": "Celestial Twin",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyHairAbility",
+        "localImage": "/images/abilities/wukong-prime-celestial-twin.webp"
+      },
+      {
+        "name": "Cloud Walker",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyCloudAbility",
+        "localImage": "/images/abilities/wukong-prime-cloud-walker.webp"
+      },
+      {
+        "name": "Defy",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyDeathNewAbility",
+        "localImage": "/images/abilities/wukong-prime-defy.webp"
+      },
+      {
+        "name": "Primal Fury",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/MonkeyStaffAbility",
+        "localImage": "/images/abilities/wukong-prime-primal-fury.webp"
+      }
+    ],
+    "Xaku": [
+      {
+        "name": "Xata's Whisper",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenRotAbility",
+        "localImage": "/images/abilities/xaku-xata-s-whisper.webp"
+      },
+      {
+        "name": "Grasp Of Lohk",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenGraspAbility",
+        "localImage": "/images/abilities/xaku-grasp-of-lohk.webp"
+      },
+      {
+        "name": "The Lost",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenEmbraceAbility",
+        "localImage": "/images/abilities/xaku-the-lost.webp"
+      },
+      {
+        "name": "The Vast Untime",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenDestructAbility",
+        "localImage": "/images/abilities/xaku-the-vast-untime.webp"
+      }
+    ],
+    "Xaku Prime": [
+      {
+        "name": "Xata's Whisper",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenRotAbility",
+        "localImage": "/images/abilities/xaku-prime-xata-s-whisper.webp"
+      },
+      {
+        "name": "Grasp Of Lohk",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenGraspAbility",
+        "localImage": "/images/abilities/xaku-prime-grasp-of-lohk.webp"
+      },
+      {
+        "name": "The Lost",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenEmbraceAbility",
+        "localImage": "/images/abilities/xaku-prime-the-lost.webp"
+      },
+      {
+        "name": "The Vast Untime",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/BrokenDestructAbility",
+        "localImage": "/images/abilities/xaku-prime-the-vast-untime.webp"
+      }
+    ],
+    "Yareli": [
+      {
+        "name": "Sea Snares",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YareliBubbleAbility",
+        "localImage": "/images/abilities/yareli-sea-snares.webp"
+      },
+      {
+        "name": "Merulina",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YareliBoardAbility",
+        "localImage": "/images/abilities/yareli-merulina.webp"
+      },
+      {
+        "name": "Aquablades",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YareliDisksAbility",
+        "localImage": "/images/abilities/yareli-aquablades.webp"
+      },
+      {
+        "name": "Riptide",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/YareliSpoutAbility",
+        "localImage": "/images/abilities/yareli-riptide.webp"
+      }
+    ],
+    "Zephyr": [
+      {
+        "name": "Tail Wind",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TailWindAbility",
+        "localImage": "/images/abilities/zephyr-tail-wind.webp"
+      },
+      {
+        "name": "Airburst",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TenguBurstAbility",
+        "localImage": "/images/abilities/zephyr-airburst.webp"
+      },
+      {
+        "name": "Turbulence",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TurbulenceAbility",
+        "localImage": "/images/abilities/zephyr-turbulence.webp"
+      },
+      {
+        "name": "Tornado",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TornadoAbility",
+        "localImage": "/images/abilities/zephyr-tornado.webp"
+      }
+    ],
+    "Zephyr Prime": [
+      {
+        "name": "Tail Wind",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TailWindAbility",
+        "localImage": "/images/abilities/zephyr-prime-tail-wind.webp"
+      },
+      {
+        "name": "Airburst",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TenguBurstAbility",
+        "localImage": "/images/abilities/zephyr-prime-airburst.webp"
+      },
+      {
+        "name": "Turbulence",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TurbulenceAbility",
+        "localImage": "/images/abilities/zephyr-prime-turbulence.webp"
+      },
+      {
+        "name": "Tornado",
+        "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/TornadoAbility",
+        "localImage": "/images/abilities/zephyr-prime-tornado.webp"
+      }
+    ]
+  }
+}

@@ -3,15 +3,28 @@
   "id": "saryn",
   "name": "Saryn",
   "nameFr": "Saryn",
-  "variants": ["Saryn", "Saryn Prime"],
+  "variants": [
+    "Saryn",
+    "Saryn Prime"
+  ],
   "category": "Warframe",
-  "role": ["DPS", "Elimination", "DoT", "Crowd Control"],
+  "role": [
+    "DPS",
+    "Elimination",
+    "DoT",
+    "Crowd Control"
+  ],
   "localized": {
     "fr": {
-      "description": "Saryn est une Warframe spécialisée dans la propagation de Spores, les dégâts sur la durée et l'élimination rapide de grands groupes. Elle combine dégâts corrosifs, toxiques et viraux pour déchiqueter les armures, infecter les ennemis et nettoyer rapidement les foules.",
-      "role": ["DPS", "Élimination", "Dégâts sur la durée", "Contrôle de foule"],
+      "description": "La toxicité est la force de Saryn. Ses pouvoirs serpentins infligent de lourds Dégâts. Pour Saryn, le venin est une vertu.",
+      "role": [
+        "DPS",
+        "Élimination",
+        "Dégâts sur la durée",
+        "Contrôle de foule"
+      ],
       "passiveName": "Toxine",
-      "passiveDescription": "Les Effets de Statut infligés aux ennemis durent 25 % plus longtemps.",
+      "passiveDescription": "Les Effets de Statut infligés aux ennemis durent 25% plus longtemps.",
       "strengths": [
         "Excellente propagation de spores et dégâts sur la durée",
         "Très forte élimination de foules",
@@ -33,11 +46,20 @@
         "4. Efficacité — réduit les coûts des quatre capacités pour soutenir les rotations"
       ],
       "buildSummary": "Privilégiez la Puissance et assez de Durée pour Toxic Lash. Ajoutez de la Portée pour la propagation de Spores/Miasme, puis l'Efficacité nécessaire à votre niveau de contenu.",
-      "focusSchools": ["Madurai", "Naramon"]
+      "focusSchools": [
+        "Madurai",
+        "Naramon"
+      ],
+      "name": "Saryn"
     },
     "en": {
       "description": "Saryn is a disease-focused Warframe built around spreading spores, status duration, and rapid area damage.",
-      "role": ["DPS", "Elimination", "DoT", "Crowd Control"],
+      "role": [
+        "DPS",
+        "Elimination",
+        "DoT",
+        "Crowd Control"
+      ],
       "passiveName": "Toxin",
       "passiveDescription": "Status Effects inflicted upon enemies last 25% longer.",
       "statPriority": [
@@ -46,7 +68,10 @@
         "3. Range",
         "4. Efficiency"
       ],
-      "focusSchools": ["Madurai", "Naramon"]
+      "focusSchools": [
+        "Madurai",
+        "Naramon"
+      ]
     }
   },
   "description": "Saryn is a disease-focused Warframe built around spreading spores, status duration, and rapid area damage.",
@@ -83,7 +108,7 @@
     {
       "rank": 4,
       "stat": "Efficiency",
-      "reason": "Reduces the cost of frequent ability rotations; important but less valuable once Damage and coverage are sufficient."
+      "reason": "Reduces the cost of frequent ability rotations. À haut niveau, l'Efficacité peut être ignorée ou laissée basse grâce à Arcane Énergétique, Équilibre, Zenurik et la régénération d'Énergie en escouade."
     }
   ],
   "passive": {
@@ -99,7 +124,7 @@
       "nameFr": "Spores",
       "type": "1",
       "description": "Inflicts enemies with Corrosive spores that spread when burst, killed or triggered by Saryn's other abilities.",
-      "descriptionFr": "Infecte une cible avec des Spores Corrosives qui se propagent lorsqu'elles sont brisées, lorsque l'ennemi est tué ou par les autres pouvoirs de Saryn.",
+      "descriptionFr": "Afflige une cible d'une infection de spores <DT_CORROSIVE_COLOR>Corrosives. Propagez-les en leur infligeant des Dégâts ou en éliminant leurs hôtes. Plus les spores se propageront, plus leurs Dégâts augmenteront.",
       "strength": "6/8/8/10 initial damage; 1/1.25/1.5/2 growth per enemy",
       "duration": "Infinite; 10% damage decay per enemy spread cycle",
       "range": "30/40/50/60 m cast; 10/12/14/16 m spread",
@@ -114,7 +139,7 @@
       "nameFr": "Mue",
       "type": "2",
       "description": "Sheds Saryn's skin, cleanses statuses and gains Movement Speed while leaving a decoy that absorbs fire and explodes.",
-      "descriptionFr": "Saryn perd sa peau, élimine les Effets de Statut et gagne de la vitesse de course pendant que un leurre attire les tirs puis explose.",
+      "descriptionFr": "Muant comme un serpent, Saryn laisse un leurre derrière elle pour attirer les tirs ennemis.",
       "strength": "150/300/400/500 health; 240/300/350/400 Toxin explosion",
       "duration": "14/24/32/40 s decoy; 3.5/4/4.5/5 s speed buff",
       "range": "5/6/7/10 m explosion",
@@ -126,10 +151,10 @@
     },
     {
       "name": "Toxic Lash",
-      "nameFr": "Frénésie Toxique",
+      "nameFr": "Revers Toxique",
       "type": "3",
       "description": "Adds Toxin damage to every weapon hit, doubled for melee, guaranteeing Toxin procs and bursting infected spores.",
-      "descriptionFr": "Ajoute des Dégâts de Toxine à chaque coup, avec un bonus doublé en mêlée, et applique toujours un Effet de Toxine tout en faisant éclater les Spores.",
+      "descriptionFr": "Tant qu'il est actif, les attaques infligent des Dégâts de <DT_POISON_COLOR>Poison supplémentaires ; cet effet est doublé pour les attaques de Mêlée. Éclate instantanément les spores en attaquant les ennemis affligés.",
       "strength": "20/24/26/30% ranged extra hit; 40/48/52/60% melee extra hit",
       "duration": "20/25/35/45 s",
       "range": "N/A",
@@ -144,7 +169,7 @@
       "nameFr": "Miasme",
       "type": "4",
       "description": "Releases Viral sickness in an area, stunning enemies and dealing severe damage amplified by existing Spores.",
-      "descriptionFr": "Libère une brume Virale qui étourdit les ennemis et inflige des Dégâts amplifiés sur les cibles déjà infectées par les Spores.",
+      "descriptionFr": "Relâche un miasme empoisonné qui inflige des Dégâts <DT_VIRAL_COLOR>Viraux aux ennemis à portée. Les ennemis affectés par les Spores sont davantage vulnérables à la brume.",
       "strength": "110/125/135/150 Viral damage per second; 400% damage on spored enemies",
       "duration": "6 s sickness",
       "range": "10/12/16/20 m",
@@ -224,9 +249,19 @@
     ]
   },
   "synergies": {
-    "focusSchool": ["Madurai", "Naramon"],
-    "focusSchoolFr": ["Madurai", "Naramon"],
-    "recommendedArcanes": ["Molt Augmented", "Molt Efficiency", "Arcane Energize"],
+    "focusSchool": [
+      "Madurai",
+      "Naramon"
+    ],
+    "focusSchoolFr": [
+      "Madurai",
+      "Naramon"
+    ],
+    "recommendedArcanes": [
+      "Molt Augmented",
+      "Molt Efficiency",
+      "Arcane Energize"
+    ],
     "helminth": [
       "Molt is subsumable for defense/slow utility.",
       "Molt can be replaced if the squad already handles cleansing or if you prefer a utility Helminth ability."
@@ -239,20 +274,51 @@
   "variantsData": [
     {
       "name": "Saryn",
-      "rank30": { "health": 465, "shield": 370, "armor": 240, "energy": 225 },
-      "base": { "health": 365, "shield": 270, "armor": 240, "energy": 175, "startingEnergy": 50, "sprintSpeed": 0.95 },
+      "rank30": {
+        "health": 465,
+        "shield": 370,
+        "armor": 240,
+        "energy": 225
+      },
+      "base": {
+        "health": 365,
+        "shield": 270,
+        "armor": 240,
+        "energy": 175,
+        "startingEnergy": 50,
+        "sprintSpeed": 0.95
+      },
       "auraPolarity": "Vazarin",
-      "polarities": ["Naramon", "Vazarin"],
+      "polarities": [
+        "Naramon",
+        "Vazarin"
+      ],
       "exilusPolarity": null,
       "releaseDate": "2013-03-18",
       "sellPriceCredits": 10000
     },
     {
       "name": "Saryn Prime",
-      "rank30": { "health": 465, "shield": 370, "armor": 315, "energy": 300 },
-      "base": { "health": 365, "shield": 270, "armor": 315, "energy": 200, "startingEnergy": 100, "sprintSpeed": 1.0 },
+      "rank30": {
+        "health": 465,
+        "shield": 370,
+        "armor": 315,
+        "energy": 300
+      },
+      "base": {
+        "health": 365,
+        "shield": 270,
+        "armor": 315,
+        "energy": 200,
+        "startingEnergy": 100,
+        "sprintSpeed": 1
+      },
       "auraPolarity": "Vazarin",
-      "polarities": ["Naramon", "Vazarin", "Madurai"],
+      "polarities": [
+        "Naramon",
+        "Vazarin",
+        "Madurai"
+      ],
       "exilusPolarity": null,
       "releaseDate": "2016-02-16",
       "sellPriceCredits": 25000,
@@ -267,13 +333,36 @@
         "costCredits": 30000
       },
       "components": [
-        { "name": "Neuroptics", "nameFr": "Neuroptiques", "source": "Kela De Thaym on Merrow, Sedna", "sourceFr": "Kela De Thaym sur Merrow, Sedna", "chance": "38.72%" },
-        { "name": "Chassis", "nameFr": "Châssis", "source": "Kela De Thaym on Merrow, Sedna", "sourceFr": "Kela De Thaym sur Merrow, Sedna", "chance": "38.72%" },
-        { "name": "Systems", "nameFr": "Systèmes", "source": "Kela De Thaym on Merrow, Sedna", "sourceFr": "Kela De Thaym sur Merrow, Sedna", "chance": "22.56%" }
+        {
+          "name": "Neuroptics",
+          "nameFr": "Neuroptiques",
+          "source": "Kela De Thaym on Merrow, Sedna",
+          "sourceFr": "Kela De Thaym sur Merrow, Sedna",
+          "chance": "38.72%"
+        },
+        {
+          "name": "Chassis",
+          "nameFr": "Châssis",
+          "source": "Kela De Thaym on Merrow, Sedna",
+          "sourceFr": "Kela De Thaym sur Merrow, Sedna",
+          "chance": "38.72%"
+        },
+        {
+          "name": "Systems",
+          "nameFr": "Systèmes",
+          "source": "Kela De Thaym on Merrow, Sedna",
+          "sourceFr": "Kela De Thaym sur Merrow, Sedna",
+          "chance": "22.56%"
+        }
       ],
       "circuit": "After The Duviri Paradox, blueprints can appear in The Circuit.",
       "circuitFr": "Après The Duviri Paradox, les plans peuvent être obtenus dans Le Circuit.",
-      "circuitTiers": { "Neuroptics": 2, "Chassis": 5, "Systems": 8, "Main": 10 }
+      "circuitTiers": {
+        "Neuroptics": 2,
+        "Chassis": 5,
+        "Systems": 8,
+        "Main": 10
+      }
     },
     "sarynPrime": {
       "status": "Vaulted",
@@ -282,19 +371,55 @@
       "methodFr": "Reliques du Néant pendant Prime Resurgence ou échange des composants",
       "vaulted": true,
       "components": [
-        { "name": "Blueprint", "nameFr": "Plan principal", "relicHint": "Lith S4, Meso S4, Neo S1" },
-        { "name": "Chassis", "nameFr": "Châssis", "relicHint": "Lith S17, Meso S2, Neo S10/S13/S2" },
-        { "name": "Neuroptics", "nameFr": "Neuroptiques", "relicHint": "Lith A1, Meso S5/S9, Neo S19/V4" },
-        { "name": "Systems", "nameFr": "Systèmes", "relicHint": "Axi G1/S5/T1, Lith H1, Meso C1/F1/M5/N4" }
+        {
+          "name": "Blueprint",
+          "nameFr": "Plan principal",
+          "relicHint": "Lith S4, Meso S4, Neo S1"
+        },
+        {
+          "name": "Chassis",
+          "nameFr": "Châssis",
+          "relicHint": "Lith S17, Meso S2, Neo S10/S13/S2"
+        },
+        {
+          "name": "Neuroptics",
+          "nameFr": "Neuroptiques",
+          "relicHint": "Lith A1, Meso S5/S9, Neo S19/V4"
+        },
+        {
+          "name": "Systems",
+          "nameFr": "Systèmes",
+          "relicHint": "Axi G1/S5/T1, Lith H1, Meso C1/F1/M5/N4"
+        }
       ],
-      "crafting": { "orokinCells": 5, "buildTime": "3 days", "buildTimeFr": "3 jours" }
+      "crafting": {
+        "orokinCells": 5,
+        "buildTime": "3 days",
+        "buildTimeFr": "3 jours"
+      }
     }
   },
   "sources": [
-    { "name": "Official Warframe Wiki - Saryn", "url": "https://wiki.warframe.com/w/Saryn", "usedFor": "Stats, passive, abilities and base acquisition" },
-    { "name": "Official Warframe Wiki - Saryn Prime", "url": "https://wiki.warframe.com/w/Saryn/Prime", "usedFor": "Prime stats, polarities and Vault status" },
-    { "name": "Official Warframe Wiki - Saryn abilities", "url": "https://wiki.warframe.com/w/Spores", "usedFor": "Ability mechanics" },
-    { "name": "WFCD warframe-items", "url": "https://www.npmjs.com/package/warframe-items", "usedFor": "Machine-readable stats and components" }
+    {
+      "name": "Official Warframe Wiki - Saryn",
+      "url": "https://wiki.warframe.com/w/Saryn",
+      "usedFor": "Stats, passive, abilities and base acquisition"
+    },
+    {
+      "name": "Official Warframe Wiki - Saryn Prime",
+      "url": "https://wiki.warframe.com/w/Saryn/Prime",
+      "usedFor": "Prime stats, polarities and Vault status"
+    },
+    {
+      "name": "Official Warframe Wiki - Saryn abilities",
+      "url": "https://wiki.warframe.com/w/Spores",
+      "usedFor": "Ability mechanics"
+    },
+    {
+      "name": "WFCD warframe-items",
+      "url": "https://www.npmjs.com/package/warframe-items",
+      "usedFor": "Machine-readable stats and components"
+    }
   ],
   "reviewStatus": "draft",
   "verifiedAt": "2026-12-12"

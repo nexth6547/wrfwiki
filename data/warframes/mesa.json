@@ -15,14 +15,14 @@
   "localized": {
     "fr": {
       "name": "Mesa",
-      "description": "Mesa est une Warframe de type flingueuse spécialisée dans les Dégâts rapides avec les armes secondaires. Baliste (Peacemaker) fournit un canal puissant avec des Régulateurs exaltés, soutenu par Galerie de Tir, un bonus aux armes, le contrôle de foule et une défense contre les tirs.",
+      "description": "La flingueuse a des mains qui ne tremblent jamais. Chaque tir inflige des Dégâts importants. Mesa est la tireuse le plus rapide du royaume.",
       "role": [
         "DPS",
         "Élimination",
         "Contrôle de foule"
       ],
       "passiveName": "Tireuse",
-      "passiveDescription": "Mesa tire 15 % plus vite avec deux armes secondaires et recharge 25 % plus vite une arme secondaire à une main. Elle gagne aussi 50 points de Santé bonus lorsqu'elle n'équipe aucune arme de mêlée.",
+      "passiveDescription": "Tire |SPEED|% plus vite avec les armes Secondaires doubles et recharge |RELOAD|% plus rapidement les armes Secondaires à une main. Ne pas avoir d'arme de Mêlée donne un Bonus de Santé de |HEALTH|.",
       "strengths": [
         "Dégâts soutenus et d'explosion exceptionnels avec Baliste",
         "Passif très avantageux pour les armes secondaires",
@@ -44,14 +44,24 @@
         "4. Portée — utile pour le contrôle et la redirection, mais secondaire"
       ],
       "buildSummary": "Privilégiez la Puissance, complétez avec l'Efficacité pour maintenir Baliste, puis la Durée pour les autres capacités.",
-      "focusSchools": ["Madurai", "Naramon"]
+      "focusSchools": [
+        "Madurai",
+        "Naramon"
+      ]
     },
     "en": {
       "name": "Mesa",
       "description": "Mesa is a gunslinger Warframe centered on rapid secondary damage.",
-      "role": ["DPS", "Elimination", "Crowd Control"],
+      "role": [
+        "DPS",
+        "Elimination",
+        "Crowd Control"
+      ],
       "passiveName": "Gunslinger",
-      "focusSchools": ["Madurai", "Naramon"]
+      "focusSchools": [
+        "Madurai",
+        "Naramon"
+      ]
     }
   },
   "acquisition": {
@@ -186,7 +196,7 @@
     {
       "rank": 2,
       "stat": "Efficiency",
-      "reason": "Reduces the cost of Shatter Shield and Peacemaker's channeling, allowing longer and more reliable upkeep."
+      "reason": "Reduces the cost of Shatter Shield and Peacemaker's channeling. À haut niveau, la Puissance peut être priorisée et l'Efficacité laissée basse, car l'Énergie est compensée en escouade ou via Arcane Énergétique, Équilibre, Zenurik et les autres sources de régénération."
     },
     {
       "rank": 3,
@@ -216,7 +226,9 @@
         "Stored damage is not split across multishot projectiles.",
         "Can contribute to and discharge through Peacemaker's Regulators.",
         "Recasting cancels the stored damage."
-      ]
+      ],
+      "nameFr": "Batterie Balistique",
+      "descriptionFr": "Lorsque actif, ce Pouvoir stocke les dégâts par armes à feu. Lorsque déclenché à nouveau, ces dégâts seront canalisés dans le prochain tir."
     },
     {
       "name": "Shooting Gallery",
@@ -229,7 +241,9 @@
         "The bonus affects melee and ranged weapons.",
         "It does not affect Operator Amps.",
         "Subsumable to the Helminth."
-      ]
+      ],
+      "nameFr": "Salle de Tir",
+      "descriptionFr": "Augmente les dégâts alliés tout en enrayant les armes des ennemis proches. Ce Pouvoir se transmet entre les alliés."
     },
     {
       "name": "Shatter Shield",
@@ -242,7 +256,9 @@
         "Damage reduction is capped at 95%, reached at 119% Ability Strength.",
         "Does not protect against explosions or melee attacks.",
         "Hitscan shots reflect back; projectiles are redirected."
-      ]
+      ],
+      "nameFr": "Bouclier Scélérat",
+      "descriptionFr": "Enveloppe Mesa d'une barrière d'énergie, laquelle réduit considérablement les dégâts des projectiles légers en les faisant rebondir vers les attaquants."
     },
     {
       "name": "Peacemaker",
@@ -256,7 +272,9 @@
         "Damage and fire rate ramp up over consecutive bursts.",
         "Mesa's Waltz allows reduced-speed movement while channeling.",
         "Most casting bonuses snapshot at activation."
-      ]
+      ],
+      "nameFr": "Pacificateurs",
+      "descriptionFr": "Extrêmement concentrée, Mesa dégaine ses Régulateurs, abattant ses ennemis plus vite que son ombre."
     }
   ],
   "builds": {

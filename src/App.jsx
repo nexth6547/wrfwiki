@@ -9,6 +9,8 @@ import arcanes from "../data/master/arcanes.json";
 import enrichedMods from "../data/enriched/mods.json";
 import enrichedArcanes from "../data/enriched/arcanes.json";
 import mesa from "../data/warframes/mesa.json";
+import saryn from "../data/warframes/saryn.json";
+import abilityManifest from "../public/images/abilities-manifest.json";
 import warframeTranslations from "../data/translations/warframes.json";
 import primaryTranslations from "../data/translations/primaries.json";
 import secondaryTranslations from "../data/translations/secondaries.json";
@@ -221,6 +223,7 @@ function App() {
             onBack={() => setSection("catalog")}
           />
         )}
+        {section === "saryn" && <SarynDetail language={language} />}
       </main>
     </div>
   );
@@ -236,6 +239,10 @@ function Home({ onOpenMesa, onOpenCatalog, language }) {
 
       <section className="hero">
         <div className="hero-grid" />
+        <div className="hero-banner">
+          <span>WARFRAME</span>
+          <strong>TAU</strong>
+        </div>
         <div className="hero-copy">
           <span className="eyebrow">{appText(language, "encyclopedia")}</span>
           <h1>{language === "both" ? (
@@ -424,6 +431,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
   const openItem = (item) => {
     const isMesa = catalog.id === "warframes" && item.name === "Mesa";
     if (isMesa) return onOpenMesa();
+    if (catalog.id === "warframes" && item.name === "Saryn") return setSection("saryn");
     if (catalog.id === "mods" || catalog.id === "arcanes") {
       return onOpenDetail(item, catalog.id === "arcanes" ? "arcane" : "mod");
     }
@@ -765,6 +773,222 @@ function ItemDetail({ item, kind, language, onBack }) {
   );
 }
 
+function WarframeArsenal({ frameName, language, recommendedModNames = [], recommendedArcanes = [] }) {
+  const modItems = recommendedModNames
+    .map((name) => enrichedMods.find((item) => item.name === name || item.nameFr === name))
+    .filter(Boolean)
+    .slice(0, 8);
+
+  while (modItems.length < 8) modItems.push(null);
+
+  const auraBonus = 14;
+  const exilusBonus = 7;
+  const baseCapacity = 60;
+  let used = 0;
+  for (const mod of modItems) {
+    if (!mod) continue;
+    const drain = mod.baseDrain || 0;
+    used += drain;
+  }
+
+  const capacity = baseCapacity + auraBonus + exilusBonus;
+  const remaining = capacity - used;
+
+  const renderMod = (mod, index) => {
+    if (!mod) {
+      return (
+        <div className="arsenal-slot empty" key={`empty-${index}`}>
+          <span>MOD</span>
+        </div>
+      );
+    }
+    const card = language === "fr" ? mod.cardImageFr : mod.cardImageEn;
+    const name = language === "fr"
+      ? mod.nameFr || mod.translations?.fr?.name || mod.name
+      : mod.name;
+    return (
+      <div className="arsenal-slot mod" key={mod.uniqueName}>
+        {card ? <img src={card} alt={name} loading="lazy" /> : <span>M</span>}
+        <strong>{name}</strong>
+        <small>{mod.baseDrain || 0}</small>
+      </div>
+    );
+  };
+
+  return (
+    <section className="arsenal-section">
+      <div className="arsenal-heading">
+        <div>
+          <span className="kicker">ARSenal / BUILD</span>
+          <h2>{language === "fr" ? "Configuration proposée" : "Suggested build"}</h2>
+        </div>
+        <div className="capacity-meter">
+          <span>{language === "fr" ? "Capacité" : "Capacity"}</span>
+          <strong>{used} / {capacity}</strong>
+          <small>{remaining >= 0 ? `${remaining} disponibles` : "Dépassement"}</small>
+        </div>
+      </div>
+      <div className="arsenal-grid">
+        <div className="arsenal-special">
+          <div className="arsenal-slot aura"><span>AURA</span><strong>+14</strong></div>
+          <div className="arsenal-slot exilus"><span>EXILUS</span><strong>+7</strong></div>
+        </div>
+        <div className="arsenal-mods">
+          {modItems.map((mod, index) => renderMod(mod, index))}
+        </div>
+        <div className="arsenal-arcanes">
+          {Array.from({ length: 2 }, (_, index) => {
+            const arcaneName = recommendedArcanes[index];
+            const arcane = arcaneName
+              ? enrichedArcanes.find((item) => item.name === arcaneName)
+              : null;
+            return (
+              <div className="arsenal-slot arcane" key={`arcane-${index}`}>
+                {arcane?.cardImageEn
+                  ? <img src={arcane.cardImageEn} alt={arcane.name} loading="lazy" />
+                  : <span>A</span>}
+                <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+      <p className="arsenal-note">
+        {language === "fr"
+          ? "Capacité calculée avec le Réacteur/Catalyseur standard, bonus Aura et bonus Exilus. Une polarité correspondante réduit de moitié le coût des Mods."
+          : "Capacity calculated with a standard Reactor/Catalyst, Aura and Exilus bonuses. Matching polarity halves a Mod's cost."}
+      </p>
+    </section>
+  );
+}
+
+function SarynDetail({ language }) {
+  const base = saryn.variantsData[0];
+  const prime = saryn.variantsData[1];
+  const localized = saryn.localized?.fr;
+  return (
+    <div className="page detail-page">
+      <header className="topbar">
+        <div className="crumb"><span>Warframes</span><b>/</b><strong>Saryn</strong></div>
+        <span className="phase verified-phase">✓ Fiche vérifiée</span>
+      </header>
+      <section className="detail-hero">
+        <div className="detail-identity">
+          <span className="kicker">WARFRAME · DPS · DÉGÂTS SUR LA DURÉE</span>
+          <h1>{language === "fr" ? "Saryn" : "Saryn"}</h1>
+          <p>{language === "fr" ? localized?.description : saryn.description}</p>
+          <div className="role-tags">
+            {(language === "fr" ? localized?.role : saryn.role)?.map((role) => <span key={role}>{role}</span>)}
+          </div>
+        </div>
+        <div className="detail-sigil"><img src="/images/warframes/saryn.webp" alt="Saryn" /></div>
+      </section>
+      <div className="detail-layout">
+        <article className="detail-main">
+          <section className="content-section">
+            <div className="section-label">PASSIF</div>
+            <div className="passive-card">
+              <span className="ability-number">P</span>
+              <div>
+                <h3>{language === "fr" ? saryn.passive.nameFr : saryn.passive.name}</h3>
+                <p>{language === "fr" ? saryn.passive.descriptionFr : saryn.passive.description}</p>
+              </div>
+            </div>
+          </section>
+          <section className="content-section">
+            <div className="section-label">CAPACITÉS</div>
+            <div className="abilities">
+              {saryn.abilities.map((ability) => (
+                <div className="ability-card" key={ability.name}>
+                  {(() => {
+                    const icon = abilityManifest.warframes?.Saryn?.find((entry) =>
+                      entry.name === ability.name,
+                    )?.localImage;
+                    return icon
+                      ? <img className="ability-icon" src={icon} alt="" />
+                      : <span className="ability-number">{ability.type}</span>;
+                  })()}
+                  <div>
+                    <h3>{language === "fr" ? ability.nameFr : ability.name}</h3>
+                    <p>{language === "fr" ? ability.descriptionFr : ability.description}</p>
+                    <div className="ability-stats">
+                      {ability.strength && <span><b>{language === "fr" ? "Puissance" : "Strength"}</b> {ability.strength}</span>}
+                      {ability.duration && <span><b>{language === "fr" ? "Durée" : "Duration"}</b> {ability.duration}</span>}
+                      {ability.range && <span><b>{language === "fr" ? "Portée" : "Range"}</b> {ability.range}</span>}
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+          <section className="content-section">
+            <div className="section-label">ACQUISITION</div>
+            <div className="acquisition-grid">
+              <div className="acquisition-card">
+                <span className="variant-label">SARYN</span>
+                <h3>{language === "fr" ? "Assassinat & Circuit" : "Assassination & Circuit"}</h3>
+                {saryn.acquisition.saryn.components.map((component) => (
+                  <div className="component-row" key={component.name}>
+                    <strong>{language === "fr" ? component.nameFr : component.name}</strong>
+                    <span>{component.chance}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="acquisition-card">
+                <span className="variant-label prime">SARYN PRIME · {language === "fr" ? saryn.acquisition.sarynPrime.statusFr : saryn.acquisition.sarynPrime.status}</span>
+                <h3>{language === "fr" ? "Reliques du Néant" : "Void Relics"}</h3>
+                {saryn.acquisition.sarynPrime.components.map((component) => (
+                  <div className="relic-row" key={component.name}>
+                    <strong>{language === "fr" ? component.nameFr : component.name}</strong>
+                    <span>{component.relicHint}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+        </article>
+        <aside className="detail-aside">
+          <section className="aside-card">
+            <div className="aside-title">{language === "fr" ? "STATISTIQUES" : "STATISTICS"}</div>
+            <div className="variant-tabs"><span className="active">Saryn</span><span>Saryn Prime</span></div>
+            <StatBar label={language === "fr" ? "Santé" : "Health"} value={base.base.health / 5} />
+            <StatBar label={language === "fr" ? "Boucliers" : "Shield"} value={base.base.shield / 5} />
+            <StatBar label={language === "fr" ? "Armure" : "Armor"} value={base.base.armor / 2} />
+            <StatBar label={language === "fr" ? "Énergie" : "Energy"} value={base.base.energy} accent />
+            <div className="variant-compare">
+              <span>Prime</span>
+              <b>+{prime.base.armor - base.base.armor} {language === "fr" ? "armure" : "armor"}</b>
+              <b>+{prime.base.energy - base.base.energy} {language === "fr" ? "énergie" : "energy"}</b>
+            </div>
+          </section>
+          <section className="aside-card">
+            <div className="aside-title">{language === "fr" ? "PRIORITÉ DES STATS" : "STAT PRIORITY"}</div>
+            {saryn.localized?.fr?.statPriority?.map((text, index) => (
+              <div className="priority-row" key={text}>
+                <span>{index + 1}</span>
+                <div><strong>{language === "fr" ? ["Puissance","Durée","Portée","Efficacité"][index] : ["Strength","Duration","Range","Efficiency"][index]}</strong><p>{language === "fr" ? text : saryn.statPriority[index]?.reason}</p></div>
+              </div>
+            ))}
+          </section>
+          <section className="aside-card">
+            <div className="aside-title">{language === "fr" ? "SYNERGIES" : "SYNERGY"}</div>
+            <div className="tag-list">
+              {saryn.synergies.focusSchool.map((school) => <span key={school}>{school}</span>)}
+              {saryn.arcanes.warframe.slice(0, 3).map((arcane) => <span key={arcane.name}>{language === "fr" ? arcane.name : arcane.name}</span>)}
+            </div>
+          </section>
+        </aside>
+      </div>
+      <WarframeArsenal
+        frameName="Saryn"
+        language={language}
+        recommendedModNames={saryn.builds?.general?.recommendedMods || []}
+        recommendedArcanes={saryn.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
+      />
+    </div>
+  );
+}
+
 function MesaDetail({ language }) {
   const base = mesa.variantsData[0];
   const prime = mesa.variantsData[1];
@@ -794,9 +1018,7 @@ function MesaDetail({ language }) {
             {mesa.role.map((role) => <span key={role}>{role}</span>)}
           </div>
         </div>
-        <div className="detail-sigil">
-          <span>M</span>
-        </div>
+        <div className="detail-sigil"><img src="/images/warframes/mesa.webp" alt="Mesa" /></div>
       </section>
 
       <div className="detail-layout">
@@ -806,8 +1028,8 @@ function MesaDetail({ language }) {
             <div className="passive-card">
               <span className="ability-number">P</span>
               <div>
-                <h3>{mesa.passive.name}</h3>
-                <p>{mesa.passive.description}</p>
+                <h3>{language === "fr" ? mesa.localized?.fr?.passiveName || "Tireuse" : mesa.passive.name}</h3>
+                <p>{language === "fr" ? mesa.localized?.fr?.passiveDescription || mesa.passive.description : mesa.passive.description}</p>
               </div>
             </div>
           </section>
@@ -817,10 +1039,17 @@ function MesaDetail({ language }) {
             <div className="abilities">
               {mesa.abilities.map((ability) => (
                 <div className="ability-card" key={ability.name}>
-                  <span className="ability-number">{ability.type}</span>
+                  {(() => {
+                    const icon = abilityManifest.warframes?.Mesa?.find((entry) =>
+                      entry.name === ability.name,
+                    )?.localImage;
+                    return icon
+                      ? <img className="ability-icon" src={icon} alt="" />
+                      : <span className="ability-number">{ability.type}</span>;
+                  })()}
                   <div>
-                    <h3>{ability.name}</h3>
-                    <p>{ability.description}</p>
+                    <h3>{language === "fr" ? ability.nameFr || ability.name : ability.name}</h3>
+                    <p>{language === "fr" ? ability.descriptionFr || ability.description : ability.description}</p>
                     <div className="ability-stats">
                       {ability.strength && <span><b>Puissance</b> {ability.strength}</span>}
                       {ability.duration && <span><b>Durée</b> {ability.duration}</span>}
@@ -882,7 +1111,15 @@ function MesaDetail({ language }) {
             {mesa.statPriority.map((priority) => (
               <div className="priority-row" key={priority.stat}>
                 <span>{priority.rank}</span>
-                <div><strong>{priority.stat}</strong><p>{priority.reason}</p></div>
+                <div>
+                  <strong>{language === "fr" ? ({
+                    Strength: "Puissance",
+                    Efficiency: "Efficacité",
+                    Duration: "Durée",
+                    Range: "Portée",
+                  })[priority.stat] : priority.stat}</strong>
+                  <p>{priority.reason}</p>
+                </div>
               </div>
             ))}
           </section>
@@ -896,6 +1133,12 @@ function MesaDetail({ language }) {
           </section>
         </aside>
       </div>
+      <WarframeArsenal
+        frameName="Mesa"
+        language={language}
+        recommendedModNames={mesa.builds?.general?.recommendedMods || []}
+        recommendedArcanes={mesa.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
+      />
     </div>
   );
 }

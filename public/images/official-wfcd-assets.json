@@ -1,0 +1,32 @@
+{
+  "generatedAt": "2026-12-12T23:22:31.230Z",
+  "warframes": {
+    "total": 110,
+    "downloaded": 0,
+    "existing": 98,
+    "missing": 12
+  },
+  "primaries": {
+    "total": 184,
+    "downloaded": 0,
+    "existing": 174,
+    "missing": 10
+  },
+  "secondaries": {
+    "total": 144,
+    "downloaded": 0,
+    "existing": 142,
+    "missing": 2
+  },
+  "melee": {
+    "total": 257,
+    "downloaded": 0,
+    "existing": 162,
+    "missing": 95
+  },
+  "abilities": {
+    "downloaded": 439,
+    "existing": 0,
+    "missing": 10
+  }
+}
