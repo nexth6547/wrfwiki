@@ -352,7 +352,19 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
                       : undefined
                 }
               >
-                {item.localImage ? (
+                {detail ? (
+                  language === "fr" ? (
+                    detail.cardImageFr ? (
+                      <img className="table-item-thumb" src={detail.cardImageFr} alt="" loading="lazy" />
+                    ) : (
+                      <span className="table-item-glyph" aria-label="Carte française indisponible">—</span>
+                    )
+                  ) : detail.cardImageEn ? (
+                    <img className="table-item-thumb" src={detail.cardImageEn} alt="" loading="lazy" />
+                  ) : (
+                    <span className="table-item-glyph" aria-label="Carte anglaise indisponible">—</span>
+                  )
+                ) : item.localImage ? (
                   <img className="table-item-thumb" src={item.localImage} alt="" loading="lazy" />
                 ) : (
                   <span className="table-item-glyph">{item.nameFr?.charAt(0) || item.name.charAt(0)}</span>
@@ -479,7 +491,7 @@ function ItemDetail({ item, kind, language, onBack }) {
             aria-label={language === "fr" ? "Agrandir la carte" : "Expand card"}
           >
             <RealCard locale={language === "fr" ? "fr" : "en"} />
-            <span className="zoom-hint">↗</span>
+            {(language === "fr" ? frCard : enCard) && <span className="zoom-hint">↗</span>}
           </button>
         )}
       </section>

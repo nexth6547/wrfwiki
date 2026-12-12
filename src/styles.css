@@ -204,7 +204,7 @@ main { grid-column: 2; min-width: 0; background: #0a0d0f; }
 .catalog-page { padding: 38px 42px 70px; }.catalog-heading { display: flex; justify-content: space-between; align-items: end; }.catalog-heading h1 { margin: 8px 0 22px; font-family: Georgia, serif; font-size: 38px; }
 .search { width: 260px; height: 40px; display: flex; align-items: center; gap: 8px; border: 1px solid #293138; border-radius: 3px; padding: 0 12px; color: #69747b; }.search input { width: 100%; border: 0; outline: 0; background: transparent; color: #edf0f2; }.search input::placeholder { color: #59646b; }
 .catalog-table { border: 1px solid #23292e; border-radius: 4px; overflow: hidden; }.table-head, .table-row { display: grid; grid-template-columns: 52px 1fr 140px 260px; align-items: center; }.table-head { height: 38px; padding: 0 16px; color: #69747b; background: #101418; font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }.table-row { position: relative; width: 100%; min-height: 56px; border: 0; border-top: 1px solid #1e2428; background: #0d1113; color: #cbd1d3; padding: 0 16px; text-align: left; }.table-row:hover { background: #121719; }.table-row strong { font-size: 12px; }.table-row span { color: #89939a; font-size: 11px; }.table-row code { color: #626e74; font-size: 9px; overflow: hidden; text-overflow: ellipsis; }.mesa-badge { position: absolute; right: 16px; color: #cb9668; border: 1px solid #65482f; border-radius: 12px; padding: 3px 7px; font-size: 8px; }
-.table-item-thumb { width: 42px; height: 42px; object-fit: contain; border: 1px solid #293138; background: #101418; }
+.table-item-thumb { width: 44px; height: 62px; object-fit: contain; border: 1px solid #293138; background: #101418; }
 .table-item-glyph { width: 42px; height: 42px; display: grid; place-items: center; border: 1px solid #293138; color: #bd895d; background: #101418; font-family: Georgia, serif; font-size: 18px; }
 .item-name-fr { display: block; margin-top: 3px; color: #9a704f; font-size: 9px; font-weight: 500; }
 .back-link {
@@ -406,6 +406,11 @@ main { grid-column: 2; min-width: 0; background: #0a0d0f; }
   width: 150px; height: 220px; object-fit: contain;
   border: 1px solid #5b686e; border-radius: 5px;
   background: #101418; transition: transform .18s ease, box-shadow .18s ease;
+}
+.real-card-wrap.arcane-card-wrap,
+.real-card-wrap:has(.arcane-card),
+.real-card-wrap:has(.real-card-missing) .zoom-hint {
+  display: none;
 }
 .item-card-wrap:hover .real-card {
   transform: scale(1.55);
