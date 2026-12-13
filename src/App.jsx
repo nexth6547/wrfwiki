@@ -893,10 +893,10 @@ function WarframeArsenal({ frameName, language, onLanguageChange, recommendedMod
             return (
               <div className="arsenal-slot arcane" key={`arcane-${index}`}>
                 {(() => {
-                  const card = language === "fr" ? arcane?.cardImageFr : arcane?.cardImageEn;
+                  const card = arcane?.cardImageEn;
                   return card
                     ? <img src={card} alt={arcane.name} loading="lazy" />
-                    : <span className="arcane-placeholder">A</span>;
+                    : <span className="arcane-placeholder">—</span>;
                 })()}
                 <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
                 <small>{language === "fr" ? "Rang 5" : "Rank 5"}</small>
