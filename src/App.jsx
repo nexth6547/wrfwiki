@@ -200,7 +200,7 @@ function App() {
             language={language}
           />
         )}
-        {section === "mesa" && <MesaDetail language={language} />}
+        {section === "mesa" && <MesaDetail language={language} onLanguageChange={setLanguage} />}
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
@@ -223,7 +223,7 @@ function App() {
             onBack={() => setSection("catalog")}
           />
         )}
-        {section === "saryn" && <SarynDetail language={language} />}
+        {section === "saryn" && <SarynDetail language={language} onLanguageChange={setLanguage} />}
       </main>
     </div>
   );
@@ -773,11 +773,31 @@ function ItemDetail({ item, kind, language, onBack }) {
   );
 }
 
-function WarframeArsenal({ frameName, language, recommendedModNames = [], recommendedArcanes = [] }) {
-  const modItems = recommendedModNames
-    .map((name) => enrichedMods.find((item) => item.name === name || item.nameFr === name))
-    .filter(Boolean)
-    .slice(0, 8);
+function WarframeArsenal({ frameName, language, onLanguageChange, recommendedModNames = [], recommendedArcanes = [] }) {
+  const exclusiveFamilies = [
+    [/intensif|intensity/i, "intensite"],
+    [/continu|continuit/i, "continuite"],
+    [/flow|flux/i, "flux"],
+    [/range|portee|stretch|etend/i, "range"],
+    [/streamline|rational|fleeting/i, "efficiency"],
+    [/flow|flux/i, "flux"],
+  ];
+  const selectedFamilies = new Set();
+  const modItems = [];
+  for (const name of recommendedModNames) {
+    const mod = enrichedMods.find((item) =>
+      item.name === name ||
+      item.nameFr === name ||
+      item.translations?.fr?.name === name,
+    );
+    if (!mod) continue;
+    const haystack = `${mod.name} ${mod.nameFr || ""}`;
+    const family = exclusiveFamilies.find(([pattern]) => pattern.test(haystack))?.[1];
+    if (family && selectedFamilies.has(family)) continue;
+    if (family) selectedFamilies.add(family);
+    modItems.push(mod);
+    if (modItems.length === 8) break;
+  }
 
   while (modItems.length < 8) modItems.push(null);
 
@@ -793,6 +813,13 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
 
   const capacity = baseCapacity + auraBonus + exilusBonus;
   const remaining = capacity - used;
+
+  const auraMod = frameName === "Mesa"
+    ? enrichedMods.find((item) => item.name === "Growing Power")
+    : enrichedMods.find((item) => item.name === "Pistol Amp");
+  const exilusMod = frameName === "Mesa"
+    ? enrichedMods.find((item) => item.name === "Mesa's Waltz")
+    : enrichedMods.find((item) => item.name === "Cunning Drift");
 
   const renderMod = (mod, index) => {
     if (!mod) {
@@ -824,8 +851,8 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
         </div>
         <div className="arsenal-tools">
           <div className="arsenal-language">
-            <button className={language === "fr" ? "active" : ""}>FR</button>
-            <button className={language === "en" ? "active" : ""}>EN</button>
+            <button className={language === "fr" ? "active" : ""} onClick={() => onLanguageChange?.("fr")}>FR</button>
+            <button className={language === "en" ? "active" : ""} onClick={() => onLanguageChange?.("en")}>EN</button>
           </div>
           <div className="capacity-meter">
             <span>{language === "fr" ? "Capacité" : "Capacity"}</span>
@@ -839,11 +866,17 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
           <div className="arsenal-special">
             <div className="arsenal-slot aura">
               <span className="slot-label">AURA</span>
-              <strong>+14</strong>
+              {auraMod?.cardImageFr || auraMod?.cardImageEn
+                ? <img src={language === "fr" ? auraMod.cardImageFr || auraMod.cardImageEn : auraMod.cardImageEn} alt="" loading="lazy" />
+                : <span className="slot-placeholder">AURA · FR/EN indisponible</span>}
+              <strong>{language === "fr" ? auraMod?.nameFr || auraMod?.name || "+14" : auraMod?.name || "+14"}</strong>
             </div>
             <div className="arsenal-slot exilus">
               <span className="slot-label">EXILUS</span>
-              <strong>+7</strong>
+              {exilusMod?.cardImageFr || exilusMod?.cardImageEn
+                ? <img src={language === "fr" ? exilusMod.cardImageFr || exilusMod.cardImageEn : exilusMod.cardImageEn} alt="" loading="lazy" />
+                : <span className="slot-placeholder">EXILUS · FR/EN indisponible</span>}
+              <strong>{language === "fr" ? exilusMod?.nameFr || exilusMod?.name || "+7" : exilusMod?.name || "+7"}</strong>
             </div>
           </div>
           <div className="arsenal-mods">
@@ -858,9 +891,12 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
               : null;
             return (
               <div className="arsenal-slot arcane" key={`arcane-${index}`}>
-                {arcane?.cardImageEn
-                  ? <img src={arcane.cardImageEn} alt={arcane.name} loading="lazy" />
-                  : <span className="arcane-placeholder">A</span>}
+                {(() => {
+                  const card = language === "fr" ? arcane?.cardImageFr : arcane?.cardImageEn;
+                  return card
+                    ? <img src={card} alt={arcane.name} loading="lazy" />
+                    : <span className="arcane-placeholder">A</span>;
+                })()}
                 <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
                 <small>{language === "fr" ? "Rang 5" : "Rank 5"}</small>
               </div>
@@ -877,7 +913,7 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
   );
 }
 
-function SarynDetail({ language }) {
+function SarynDetail({ language, onLanguageChange }) {
   const base = saryn.variantsData[0];
   const prime = saryn.variantsData[1];
   const localized = saryn.localized?.fr;
@@ -997,6 +1033,7 @@ function SarynDetail({ language }) {
       <WarframeArsenal
         frameName="Saryn"
         language={language}
+        onLanguageChange={onLanguageChange}
         recommendedModNames={saryn.builds?.general?.recommendedMods || []}
         recommendedArcanes={saryn.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
       />
@@ -1004,7 +1041,7 @@ function SarynDetail({ language }) {
   );
 }
 
-function MesaDetail({ language }) {
+function MesaDetail({ language, onLanguageChange }) {
   const base = mesa.variantsData[0];
   const prime = mesa.variantsData[1];
   const mesaTranslation = warframeTranslations[
@@ -1081,8 +1118,10 @@ function MesaDetail({ language }) {
             <div className="acquisition-grid">
               <div className="acquisition-card">
                 <span className="variant-label">MESA</span>
-                <h3>Assassinat & Circuit</h3>
-                <p>Plan principal : {mesa.acquisition.mesa.mainBlueprint.method} · {mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("fr-FR")} crédits</p>
+                <h3>{language === "fr" ? "Assassinat & Circuit" : "Assassination & Circuit"}</h3>
+                <p>{language === "fr"
+                  ? `Plan principal : Acheter au Marché en jeu · ${mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("fr-FR")} crédits`
+                  : `Main blueprint: Purchase in the in-game Market · ${mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("en-US")} credits`}</p>
                 {mesa.acquisition.mesa.components.map((component) => (
                   <div className="component-row" key={component.name}>
                     <strong>{component.name}</strong>
@@ -1151,6 +1190,7 @@ function MesaDetail({ language }) {
       <WarframeArsenal
         frameName="Mesa"
         language={language}
+        onLanguageChange={onLanguageChange}
         recommendedModNames={mesa.builds?.general?.recommendedMods || []}
         recommendedArcanes={mesa.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
       />

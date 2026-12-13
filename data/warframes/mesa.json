@@ -22,7 +22,7 @@
         "Contrôle de foule"
       ],
       "passiveName": "Tireuse",
-      "passiveDescription": "Tire |SPEED|% plus vite avec les armes Secondaires doubles et recharge |RELOAD|% plus rapidement les armes Secondaires à une main. Ne pas avoir d'arme de Mêlée donne un Bonus de Santé de |HEALTH|.",
+      "passiveDescription": "Tire 15% plus vite avec les armes Secondaires doubles et recharge 25% plus rapidement les armes Secondaires à une main. Ne pas avoir d'arme de Mêlée donne un Bonus de Santé de 50.",
       "strengths": [
         "Dégâts soutenus et d'explosion exceptionnels avec Baliste",
         "Passif très avantageux pour les armes secondaires",
@@ -191,7 +191,7 @@
     {
       "rank": 1,
       "stat": "Strength",
-      "reason": "Improves Shooting Gallery's damage bonus, Shatter Shield's damage reduction and the bonus damage and ramp behavior of Peacemaker."
+      "reason": "Améliore le bonus aux armes de Salle de Tir, la réduction des dégâts de Bouclier Scélérat et les multiplicateurs de Pacificateurs."
     },
     {
       "rank": 2,
@@ -201,18 +201,19 @@
     {
       "rank": 3,
       "stat": "Duration",
-      "reason": "Extends Shooting Gallery and especially Shatter Shield uptime."
+      "reason": "Prolonge la durée de Salle de Tir et surtout celle de Bouclier Scélérat."
     },
     {
       "rank": 4,
       "stat": "Range",
-      "reason": "Useful for Shooting Gallery and Shatter Shield's redirection radius, but generally less important than Strength, Efficiency and Duration."
+      "reason": "Utile pour le rayon de contrôle de Salle de Tir et la redirection de Bouclier Scélérat, mais généralement moins importante que la Puissance, l'Efficacité et la Durée."
     }
   ],
   "passive": {
     "name": "Gunslinger",
     "description": "Mesa shoots with dual-wielded sidearms 15% faster and reloads single-handed sidearms 25% faster. She also gains 50 bonus health while not using a melee weapon.",
-    "verified": true
+    "verified": true,
+    "descriptionFr": ""
   },
   "abilities": [
     {
@@ -282,8 +283,6 @@
       "summary": "A Strength-led Peacemaker build with enough Efficiency for sustained channeling, and Duration for Shatter Shield/Shooting Gallery uptime.",
       "recommendedMods": [
         "Intensify",
-        "Archon Intensify",
-        "Umbral Intensify",
         "Transient Fortitude",
         "Streamline",
         "Primed Flow",

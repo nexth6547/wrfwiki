@@ -93,17 +93,17 @@
     {
       "rank": 1,
       "stat": "Strength",
-      "reason": "Scales the initial damage and growth of Spores, Toxic Lash, Miasma and Molt."
+      "reason": "Augmente les Dégâts initiaux et la croissance des Spores, du Revers Toxique, du Miasme et de la Mue."
     },
     {
       "rank": 2,
       "stat": "Duration",
-      "reason": "Keeps Toxic Lash and Molt uptime high and stacks well with Saryn's passive Status Duration."
+      "reason": "Prolonge Revers Toxique et la Mue tout en renforçant le passif de Durée des Effets de Statut."
     },
     {
       "rank": 3,
       "stat": "Range",
-      "reason": "Improves initial casting, Spore spread radius and Miasma coverage."
+      "reason": "Améliore le lancement initial, le rayon de propagation des Spores et la portée du Miasme."
     },
     {
       "rank": 4,
@@ -124,7 +124,7 @@
       "nameFr": "Spores",
       "type": "1",
       "description": "Inflicts enemies with Corrosive spores that spread when burst, killed or triggered by Saryn's other abilities.",
-      "descriptionFr": "Afflige une cible d'une infection de spores <DT_CORROSIVE_COLOR>Corrosives. Propagez-les en leur infligeant des Dégâts ou en éliminant leurs hôtes. Plus les spores se propageront, plus leurs Dégâts augmenteront.",
+      "descriptionFr": "Afflige une cible d'une infection de spores Corrosives. Propagez-les en leur infligeant des Dégâts ou en éliminant leurs hôtes. Plus les spores se propageront, plus leurs Dégâts augmenteront.",
       "strength": "6/8/8/10 initial damage; 1/1.25/1.5/2 growth per enemy",
       "duration": "Infinite; 10% damage decay per enemy spread cycle",
       "range": "30/40/50/60 m cast; 10/12/14/16 m spread",
@@ -154,7 +154,7 @@
       "nameFr": "Revers Toxique",
       "type": "3",
       "description": "Adds Toxin damage to every weapon hit, doubled for melee, guaranteeing Toxin procs and bursting infected spores.",
-      "descriptionFr": "Tant qu'il est actif, les attaques infligent des Dégâts de <DT_POISON_COLOR>Poison supplémentaires ; cet effet est doublé pour les attaques de Mêlée. Éclate instantanément les spores en attaquant les ennemis affligés.",
+      "descriptionFr": "Tant qu'il est actif, les attaques infligent des Dégâts de Poison supplémentaires ; cet effet est doublé pour les attaques de Mêlée. Éclate instantanément les spores en attaquant les ennemis affligés.",
       "strength": "20/24/26/30% ranged extra hit; 40/48/52/60% melee extra hit",
       "duration": "20/25/35/45 s",
       "range": "N/A",
@@ -169,7 +169,7 @@
       "nameFr": "Miasme",
       "type": "4",
       "description": "Releases Viral sickness in an area, stunning enemies and dealing severe damage amplified by existing Spores.",
-      "descriptionFr": "Relâche un miasme empoisonné qui inflige des Dégâts <DT_VIRAL_COLOR>Viraux aux ennemis à portée. Les ennemis affectés par les Spores sont davantage vulnérables à la brume.",
+      "descriptionFr": "Relâche un miasme empoisonné qui inflige des Dégâts Viraux aux ennemis à portée. Les ennemis affectés par les Spores sont davantage vulnérables à la brume.",
       "strength": "110/125/135/150 Viral damage per second; 400% damage on spored enemies",
       "duration": "6 s sickness",
       "range": "10/12/16/20 m",
@@ -188,17 +188,13 @@
       "summaryFr": "Build orienté Puissance avec une bonne Durée et une Portée suffisante, complété par l'Efficacité nécessaire pour les rotations Spores/Frénésie Toxique/Miasme.",
       "recommendedMods": [
         "Umbral Intensify",
-        "Archon Intensify",
+        "Primed Flow",
         "Continuity",
-        "Primed Continuity",
         "Overextended",
-        "Stretch",
         "Streamline",
-        "Fleeting Expertise",
         "Regenerative Molt",
-        "Contagion Cloud",
         "Venom Dose",
-        "Archon Shards"
+        "Adaptation"
       ],
       "notes": [
         "Overextended lowers Strength; compensate with Strength mods or accept a tradeoff.",
