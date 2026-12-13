@@ -282,14 +282,14 @@
     "general": {
       "summary": "A Strength-led Peacemaker build with enough Efficiency for sustained channeling, and Duration for Shatter Shield/Shooting Gallery uptime.",
       "recommendedMods": [
-        "Intensify",
+        "Precision Intensify",
         "Transient Fortitude",
         "Streamline",
         "Primed Flow",
-        "Continuity",
+        "Primed Continuity",
         "Augur Secrets",
-        "Mesa's Waltz",
-        "Growing Power"
+        "Blind Rage",
+        "Adaptation"
       ],
       "notes": [
         "Mesa's Waltz is strongly recommended for practical Peacemaker movement.",

@@ -791,6 +791,7 @@ function WarframeArsenal({ frameName, language, onLanguageChange, recommendedMod
       item.translations?.fr?.name === name,
     );
     if (!mod) continue;
+    if (mod.name === "Growing Power" || mod.name === "Mesa's Waltz" || mod.isUtility) continue;
     const haystack = `${mod.name} ${mod.nameFr || ""}`;
     const family = exclusiveFamilies.find(([pattern]) => pattern.test(haystack))?.[1];
     if (family && selectedFamilies.has(family)) continue;
