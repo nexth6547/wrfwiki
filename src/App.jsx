@@ -937,7 +937,7 @@ function SarynDetail({ language }) {
           <section className="content-section">
             <div className="section-label">PASSIF</div>
             <div className="passive-card">
-              <span className="ability-number">P</span>
+              <img className="ability-icon passive-icon" src="/images/abilities/passive-ability-icon.webp" alt="" />
               <div>
                 <h3>{language === "fr" ? saryn.passive.nameFr : saryn.passive.name}</h3>
                 <p>{language === "fr" ? saryn.passive.descriptionFr : saryn.passive.description}</p>
@@ -1088,7 +1088,7 @@ function MesaDetail({ language }) {
           <section className="content-section">
             <div className="section-label">PASSIF</div>
             <div className="passive-card">
-              <span className="ability-number">P</span>
+              <img className="ability-icon passive-icon" src="/images/abilities/passive-ability-icon.webp" alt="" />
               <div>
                 <h3>{language === "fr" ? mesa.localized?.fr?.passiveName || "Tireuse" : mesa.passive.name}</h3>
                 <p>{language === "fr" ? mesa.localized?.fr?.passiveDescription || mesa.passive.description : mesa.passive.description}</p>
