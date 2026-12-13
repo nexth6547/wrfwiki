@@ -296,6 +296,32 @@
         "A precision secondary or a meta companion setup can provide supplemental damage.",
         "Shatter Shield reaches 95% ranged damage reduction at 119% Ability Strength."
       ]
+    },
+    "variants": {
+      "Mesa": {
+        "recommendedMods": [
+          "Precision Intensify",
+          "Transient Fortitude",
+          "Streamline",
+          "Primed Flow",
+          "Primed Continuity",
+          "Augur Secrets",
+          "Blind Rage",
+          "Adaptation"
+        ]
+      },
+      "Mesa Prime": {
+        "recommendedMods": [
+          "Precision Intensify",
+          "Transient Fortitude",
+          "Streamline",
+          "Primed Flow",
+          "Primed Continuity",
+          "Augur Secrets",
+          "Blind Rage",
+          "Adaptation"
+        ]
+      }
     }
   },
   "arcanes": {

@@ -13,6 +13,7 @@
     "generate:local-images": "node scripts/download-local-images.js",
     "generate:french": "node scripts/generate-french-master-data.js",
     "generate:assets": "node scripts/download-ui-assets.js",
+    "download:catalog-images": "node scripts/download-catalog-images.js",
     "apply:french-warframes": "node scripts/apply-official-french-warframes.js",
     "download:wfcd-images": "node scripts/download-official-wfcd-images.js",
     "sync:card-images": "node scripts/sync-real-card-images.js",

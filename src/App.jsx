@@ -11,6 +11,7 @@ import enrichedArcanes from "../data/enriched/arcanes.json";
 import mesa from "../data/warframes/mesa.json";
 import saryn from "../data/warframes/saryn.json";
 import abilityManifest from "../public/images/abilities-manifest.json";
+import catalogImageManifest from "../public/images/catalog-images-manifest.json";
 import warframeTranslations from "../data/translations/warframes.json";
 import primaryTranslations from "../data/translations/primaries.json";
 import secondaryTranslations from "../data/translations/secondaries.json";
@@ -102,7 +103,7 @@ const catalogs = [
   { id: "arcanes", label: "Arcanes", items: arcanes, count: manifest.counts.arcanes },
 ];
 
-function StatBar({ label, value, accent = false }) {
+function StatBar({ label, value, fill = value, accent = false }) {
   return (
     <div className="stat-bar">
       <div className="stat-bar__head">
@@ -110,7 +111,7 @@ function StatBar({ label, value, accent = false }) {
         <strong>{value}</strong>
       </div>
       <div className="stat-bar__track">
-        <span className={accent ? "accent" : ""} style={{ width: `${value}%` }} />
+        <span className={accent ? "accent" : ""} style={{ width: `${Math.min(100, Math.max(0, fill))}%` }} />
       </div>
     </div>
   );
@@ -200,7 +201,7 @@ function App() {
             language={language}
           />
         )}
-        {section === "mesa" && <MesaDetail language={language} onLanguageChange={setLanguage} />}
+        {section === "mesa" && <MesaDetail language={language} />}
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
@@ -223,7 +224,7 @@ function App() {
             onBack={() => setSection("catalog")}
           />
         )}
-        {section === "saryn" && <SarynDetail language={language} onLanguageChange={setLanguage} />}
+        {section === "saryn" && <SarynDetail language={language} />}
       </main>
     </div>
   );
@@ -418,8 +419,9 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
         : <span className="catalog-card-missing">—</span>;
     }
     if (catalog.id !== "mods") {
-      return item.localImage
-        ? <img className="catalog-card-image" src={item.localImage} alt="" loading="lazy" />
+      const localImage = item.localImage || catalogImageManifest.images?.[item.uniqueName];
+      return localImage
+        ? <img className="catalog-card-image" src={localImage} alt="" loading="lazy" />
         : <span className="catalog-card-missing">—</span>;
     }
     const card = language === "fr" ? item.cardImageFr : item.cardImageEn;
@@ -773,7 +775,7 @@ function ItemDetail({ item, kind, language, onBack }) {
   );
 }
 
-function WarframeArsenal({ frameName, language, onLanguageChange, recommendedModNames = [], recommendedArcanes = [] }) {
+function WarframeArsenal({ frameName, language, recommendedModNames = [], recommendedArcanes = [] }) {
   const exclusiveFamilies = [
     [/intensif|intensity/i, "intensite"],
     [/continu|continuit/i, "continuite"],
@@ -851,10 +853,6 @@ function WarframeArsenal({ frameName, language, onLanguageChange, recommendedMod
           <h2>{frameName} — {language === "fr" ? "Configuration proposée" : "Suggested build"}</h2>
         </div>
         <div className="arsenal-tools">
-          <div className="arsenal-language">
-            <button className={language === "fr" ? "active" : ""} onClick={() => onLanguageChange?.("fr")}>FR</button>
-            <button className={language === "en" ? "active" : ""} onClick={() => onLanguageChange?.("en")}>EN</button>
-          </div>
           <div className="capacity-meter">
             <span>{language === "fr" ? "Capacité" : "Capacity"}</span>
             <strong>{used} / {capacity}</strong>
@@ -892,12 +890,11 @@ function WarframeArsenal({ frameName, language, onLanguageChange, recommendedMod
               : null;
             return (
               <div className="arsenal-slot arcane" key={`arcane-${index}`}>
-                {(() => {
-                  const card = arcane?.cardImageEn;
-                  return card
-                    ? <img src={card} alt={arcane.name} loading="lazy" />
-                    : <span className="arcane-placeholder">—</span>;
-                })()}
+                <div className="arcane-art">
+                  {arcane?.cardImageEn
+                    ? <img src={arcane.cardImageEn} alt={arcane.name} loading="lazy" />
+                    : <span className="arcane-placeholder">—</span>}
+                </div>
                 <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
                 <small>{language === "fr" ? "Rang 5" : "Rank 5"}</small>
               </div>
@@ -914,7 +911,7 @@ function WarframeArsenal({ frameName, language, onLanguageChange, recommendedMod
   );
 }
 
-function SarynDetail({ language, onLanguageChange }) {
+function SarynDetail({ language }) {
   const base = saryn.variantsData[0];
   const prime = saryn.variantsData[1];
   const localized = saryn.localized?.fr;
@@ -1034,7 +1031,6 @@ function SarynDetail({ language, onLanguageChange }) {
       <WarframeArsenal
         frameName="Saryn"
         language={language}
-        onLanguageChange={onLanguageChange}
         recommendedModNames={saryn.builds?.general?.recommendedMods || []}
         recommendedArcanes={saryn.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
       />
@@ -1042,9 +1038,22 @@ function SarynDetail({ language, onLanguageChange }) {
   );
 }
 
-function MesaDetail({ language, onLanguageChange }) {
+function MesaDetail({ language }) {
   const base = mesa.variantsData[0];
   const prime = mesa.variantsData[1];
+  const [selectedVariantName, setSelectedVariantName] = useState(base.name);
+  const selectedVariant = mesa.variantsData.find((variant) => variant.name === selectedVariantName) || base;
+  const comparisonVariant = selectedVariant.name === base.name ? prime : base;
+  const maxBaseStats = {
+    health: Math.max(base.base.health, prime.base.health),
+    shield: Math.max(base.base.shield, prime.base.shield),
+    armor: Math.max(base.base.armor, prime.base.armor),
+    energy: Math.max(base.base.energy, prime.base.energy),
+  };
+  const selectedBuild = mesa.builds.variants?.[selectedVariant.name] || mesa.builds.general;
+  const portrait = selectedVariant.name === prime.name
+    ? "/images/warframes/mesa-prime.webp"
+    : "/images/warframes/mesa.webp";
   const mesaTranslation = warframeTranslations[
     "/Lotus/Powersuits/Cowgirl/Cowgirl"
   ];
@@ -1052,14 +1061,14 @@ function MesaDetail({ language, onLanguageChange }) {
   return (
     <div className="page detail-page">
       <header className="topbar">
-        <div className="crumb"><span>Warframes</span><b>/</b><strong>Mesa</strong></div>
+        <div className="crumb"><span>Warframes</span><b>/</b><strong>{selectedVariant.name}</strong></div>
         <span className="phase verified-phase">✓ Fiche vérifiée</span>
       </header>
 
       <section className="detail-hero">
         <div className="detail-identity">
           <span className="kicker">WARFRAME · DPS · CONTRÔLE</span>
-          <h1>{language === "fr" ? "Mesa" : language === "both" ? "Mesa / Mesa" : "Mesa"}</h1>
+          <h1>{selectedVariant.name}</h1>
           {language === "en" ? (
             <p>{mesa.description}</p>
           ) : language === "fr" ? (
@@ -1071,7 +1080,7 @@ function MesaDetail({ language, onLanguageChange }) {
             {mesa.role.map((role) => <span key={role}>{role}</span>)}
           </div>
         </div>
-        <div className="detail-sigil"><img src="/images/warframes/mesa.webp" alt="Mesa" /></div>
+        <div className="detail-sigil"><img src={portrait} alt={selectedVariant.name} /></div>
       </section>
 
       <div className="detail-layout">
@@ -1148,16 +1157,45 @@ function MesaDetail({ language, onLanguageChange }) {
         <aside className="detail-aside">
           <section className="aside-card">
             <div className="aside-title">STATISTIQUES</div>
-            <div className="variant-tabs"><span className="active">Mesa</span><span>Mesa Prime</span></div>
-            <StatBar label="Santé" value={base.base.health / 5} />
-            <StatBar label="Boucliers" value={base.base.shield / 5} />
-            <StatBar label="Armure" value={base.base.armor / 2} />
-            <StatBar label="Énergie" value={base.base.energy} accent />
+            <div className="variant-tabs" role="group" aria-label="Variante de Mesa">
+              {mesa.variantsData.map((variant) => (
+                <button
+                  type="button"
+                  key={variant.name}
+                  className={selectedVariant.name === variant.name ? "active" : ""}
+                  aria-pressed={selectedVariant.name === variant.name}
+                  onClick={() => setSelectedVariantName(variant.name)}
+                >
+                  {variant.name}
+                </button>
+              ))}
+            </div>
+            <StatBar
+              label="Santé"
+              value={selectedVariant.base.health}
+              fill={selectedVariant.base.health / maxBaseStats.health * 100}
+            />
+            <StatBar
+              label="Boucliers"
+              value={selectedVariant.base.shield}
+              fill={selectedVariant.base.shield / maxBaseStats.shield * 100}
+            />
+            <StatBar
+              label="Armure"
+              value={selectedVariant.base.armor}
+              fill={selectedVariant.base.armor / maxBaseStats.armor * 100}
+            />
+            <StatBar
+              label="Énergie"
+              value={selectedVariant.base.energy}
+              fill={selectedVariant.base.energy / maxBaseStats.energy * 100}
+              accent
+            />
             <div className="variant-compare">
-              <span>Prime</span>
-              <b>+{prime.base.health - base.base.health} santé</b>
-              <b>+{prime.base.armor - base.base.armor} armure</b>
-              <b>+{prime.base.energy - base.base.energy} énergie</b>
+              <span>{comparisonVariant.name}</span>
+              <b>{comparisonVariant.base.health - selectedVariant.base.health > 0 ? "+" : ""}{comparisonVariant.base.health - selectedVariant.base.health} santé</b>
+              <b>{comparisonVariant.base.armor - selectedVariant.base.armor > 0 ? "+" : ""}{comparisonVariant.base.armor - selectedVariant.base.armor} armure</b>
+              <b>{comparisonVariant.base.energy - selectedVariant.base.energy > 0 ? "+" : ""}{comparisonVariant.base.energy - selectedVariant.base.energy} énergie</b>
             </div>
           </section>
 
@@ -1189,10 +1227,9 @@ function MesaDetail({ language, onLanguageChange }) {
         </aside>
       </div>
       <WarframeArsenal
-        frameName="Mesa"
+        frameName={selectedVariant.name}
         language={language}
-        onLanguageChange={onLanguageChange}
-        recommendedModNames={mesa.builds?.general?.recommendedMods || []}
+        recommendedModNames={selectedBuild.recommendedMods || []}
         recommendedArcanes={mesa.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
       />
     </div>
