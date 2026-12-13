@@ -498,13 +498,17 @@ body { font-size: 15px; }
 }
 
 .detail-hero { height: 230px; display: flex; align-items: center; justify-content: space-between; padding: 38px 6%; border-bottom: 1px solid #20262a; background: radial-gradient(circle at 82% 50%, rgba(164,98,48,.13), transparent 24%), #101418; }
-.detail-identity h1 { margin: 8px 0 10px; font-family: Georgia, serif; font-size: 58px; }.detail-identity p { max-width: 600px; margin: 0; color: #929da2; font-size: 12px; line-height: 1.7; }.role-tags { display: flex; gap: 6px; margin-top: 14px; }.role-tags span { color: #b0a08f; border: 1px solid #35312c; border-radius: 3px; padding: 5px 8px; font-size: 8px; text-transform: uppercase; letter-spacing: .08em; }
-.detail-sigil { width: 130px; height: 130px; display: grid; place-items: center; border: 1px solid #b87543; transform: rotate(45deg); }.detail-sigil span { transform: rotate(-45deg); color: #d59a64; font-family: Georgia, serif; font-size: 76px; }
-.detail-sigil { overflow: hidden; }
-.detail-sigil img { width: 170px; height: 170px; object-fit: contain; transform: rotate(-45deg) scale(.9); }
+.detail-identity h1 { margin: 10px 0 12px; font-family: Georgia, serif; font-size: 64px; }.detail-identity p { max-width: 680px; margin: 0; color: #adb6ba; font-size: 15px; line-height: 1.75; }.role-tags { display: flex; gap: 8px; margin-top: 16px; }.role-tags span { color: #c1b3a3; border: 1px solid #35312c; border-radius: 4px; padding: 7px 10px; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+.detail-sigil {
+  width: 180px; height: 180px; display: grid; place-items: center;
+  border: 1px solid #b87543; border-radius: 18px; overflow: hidden;
+  background: radial-gradient(circle, #26343a 0, #101418 72%);
+  box-shadow: 0 14px 34px rgba(0,0,0,.32);
+}
+.detail-sigil img { width: 176px; height: 176px; object-fit: contain; object-position: center 22%; }
 .detail-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 18px; padding: 28px 6%; }
-.detail-main, .detail-aside { min-width: 0; }.content-section { margin-bottom: 28px; }.section-label, .aside-title { color: #68747a; font-size: 8px; letter-spacing: .18em; border-bottom: 1px solid #22282d; padding-bottom: 10px; margin-bottom: 10px; }
-.passive-card, .ability-card { display: grid; grid-template-columns: 38px 1fr; gap: 12px; border: 1px solid #252b30; background: #101418; padding: 14px; }.passive-card h3, .ability-card h3 { margin: 2px 0 6px; font-size: 13px; }.passive-card p, .ability-card p { margin: 0; color: #969fa3; font-size: 11px; line-height: 1.55; }.ability-number { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid #9d704c; color: #d39a69; font-size: 10px; }
+.detail-main, .detail-aside { min-width: 0; }.content-section { margin-bottom: 32px; }.section-label, .aside-title { color: #89959a; font-size: 10px; letter-spacing: .18em; border-bottom: 1px solid #22282d; padding-bottom: 12px; margin-bottom: 12px; }
+.passive-card, .ability-card { display: grid; grid-template-columns: 44px 1fr; gap: 14px; border: 1px solid #252b30; background: #101418; padding: 18px; }.passive-card h3, .ability-card h3 { margin: 2px 0 8px; font-size: 16px; }.passive-card p, .ability-card p { margin: 0; color: #adb5b8; font-size: 13px; line-height: 1.7; }.ability-number { width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #9d704c; color: #d39a69; font-size: 12px; }
 .ability-icon { width: 44px; height: 44px; object-fit: contain; border: 1px solid #30383d; background: #101418; }
 .abilities { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }.ability-card { min-height: 155px; }.ability-stats { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 12px; }.ability-stats span { color: #7f898f; font-size: 9px; }.ability-stats b { color: #b58a66; margin-right: 4px; }
 .acquisition-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }.acquisition-card { border: 1px solid #252b30; background: #101418; padding: 14px; }.acquisition-card h3 { margin: 8px 0 10px; font-size: 13px; }.acquisition-card p { color: #929ca1; font-size: 10px; }.acquisition-card small { color: #69747a; }.variant-label { color: #9ba5a9; font-size: 8px; letter-spacing: .12em; }.variant-label.prime { color: #d09a6a; }.component-row, .relic-row { display: flex; justify-content: space-between; gap: 8px; border-top: 1px solid #20262a; padding: 8px 0; font-size: 9px; }.component-row strong, .relic-row strong { color: #c7cdcf; }.component-row span, .relic-row span { color: #7c878c; text-align: right; }
