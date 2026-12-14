@@ -413,20 +413,23 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
   const duplicateVariants = Object.values(duplicateCounts).filter((count) => count > 1).length;
 
   const renderCardImage = (item) => {
+    const imageClass = catalog.id === "warframes"
+      ? "catalog-card-image warframe-portrait"
+      : "catalog-card-image";
     if (catalog.id === "arcanes") {
       return item.cardImageEn
-        ? <img className="catalog-card-image" src={item.cardImageEn} alt="" loading="lazy" />
+        ? <img className={imageClass} src={item.cardImageEn} alt="" loading="lazy" />
         : <span className="catalog-card-missing">—</span>;
     }
     if (catalog.id !== "mods") {
       const localImage = item.localImage || catalogImageManifest.images?.[item.uniqueName];
       return localImage
-        ? <img className="catalog-card-image" src={localImage} alt="" loading="lazy" />
+        ? <img className={imageClass} src={localImage} alt="" loading="lazy" />
         : <span className="catalog-card-missing">—</span>;
     }
     const card = language === "fr" ? item.cardImageFr : item.cardImageEn;
     return card
-      ? <img className="catalog-card-image" src={card} alt="" loading="lazy" />
+      ? <img className={imageClass} src={card} alt="" loading="lazy" />
       : <span className="catalog-card-missing">—</span>;
   };
 

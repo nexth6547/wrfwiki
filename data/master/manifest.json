@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T23:02:24.417Z",
+  "generatedAt": "2026-12-14T10:49:07.168Z",
   "source": {
     "name": "warframe-items",
     "package": "warframe-items",
@@ -9,7 +9,7 @@
     "officialWiki": "https://wiki.warframe.com/"
   },
   "counts": {
-    "warframes": 110,
+    "warframes": 107,
     "primaries": 184,
     "secondaries": 144,
     "melee": 212,
@@ -18,5 +18,19 @@
   },
   "excludedFromMelee": [
     "Zaw Component"
+  ],
+  "excludedFromWarframes": [
+    {
+      "name": "Bonewidow",
+      "reason": "Necramech"
+    },
+    {
+      "name": "Voidrig",
+      "reason": "Necramech"
+    },
+    {
+      "name": "Excalibur Prime",
+      "reason": "Founders exclusive; unavailable"
+    }
   ]
 }

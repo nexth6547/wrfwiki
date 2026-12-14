@@ -5,6 +5,11 @@ const Items = require("warframe-items");
 const root = path.resolve(__dirname, "..");
 const outputDir = path.join(root, "data", "master");
 const retrievedAt = new Date().toISOString();
+const excludedWarframeUniqueNames = new Set([
+  "/Lotus/Powersuits/EntratiMech/ThanoTech",
+  "/Lotus/Powersuits/EntratiMech/NechroTech",
+  "/Lotus/Powersuits/Excalibur/ExcaliburPrime",
+]);
 const sourcePackage = JSON.parse(
   fs.readFileSync(
     path.join(root, "node_modules", "warframe-items", "package.json"),
@@ -74,7 +79,9 @@ function writeCsv(filename, items) {
   );
 }
 
-const warframes = normalize(load("Warframes"));
+const warframes = normalize(
+  load("Warframes").filter((item) => !excludedWarframeUniqueNames.has(item.uniqueName)),
+);
 const primaries = normalize(load("Primary"));
 const secondaries = normalize(load("Secondary"));
 const melee = normalize(
@@ -125,6 +132,11 @@ const manifest = {
     Object.entries(collections).map(([key, items]) => [key, items.length]),
   ),
   excludedFromMelee: ["Zaw Component"],
+  excludedFromWarframes: [
+    { name: "Bonewidow", reason: "Necramech" },
+    { name: "Voidrig", reason: "Necramech" },
+    { name: "Excalibur Prime", reason: "Founders exclusive; unavailable" },
+  ],
 };
 
 fs.writeFileSync(

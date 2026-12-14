@@ -72,15 +72,6 @@
     "imageUrl": "https://cdn.warframestat.us/img/baruuk-prime-7e1a50c877.png"
   },
   {
-    "name": "Bonewidow",
-    "nameFr": "Bonewidow",
-    "type": "Warframe",
-    "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/EntratiMech/ThanoTech",
-    "imageName": "bonewidow-e6080b9313.png",
-    "imageUrl": "https://cdn.warframestat.us/img/bonewidow-e6080b9313.png"
-  },
-  {
     "name": "Caliban",
     "nameFr": "Caliban",
     "type": "Warframe",
@@ -187,15 +178,6 @@
     "uniqueName": "/Lotus/Powersuits/Excalibur/Excalibur",
     "imageName": "excalibur-2621a69bfa.png",
     "imageUrl": "https://cdn.warframestat.us/img/excalibur-2621a69bfa.png"
-  },
-  {
-    "name": "Excalibur Prime",
-    "nameFr": "Excalibur Prime",
-    "type": "Warframe",
-    "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburPrime",
-    "imageName": "excalibur-prime-6d56b10bbf.png",
-    "imageUrl": "https://cdn.warframestat.us/img/excalibur-prime-6d56b10bbf.png"
   },
   {
     "name": "Excalibur Umbra",
@@ -871,15 +853,6 @@
     "uniqueName": "/Lotus/Powersuits/Trapper/TrapperPrime",
     "imageName": "vauban-prime-f9c539bdde.png",
     "imageUrl": "https://cdn.warframestat.us/img/vauban-prime-f9c539bdde.png"
-  },
-  {
-    "name": "Voidrig",
-    "nameFr": "Voidrig",
-    "type": "Warframe",
-    "category": "Warframes",
-    "uniqueName": "/Lotus/Powersuits/EntratiMech/NechroTech",
-    "imageName": "voidrig-51bc3a4b3c.png",
-    "imageUrl": "https://cdn.warframestat.us/img/voidrig-51bc3a4b3c.png"
   },
   {
     "name": "Volt",
