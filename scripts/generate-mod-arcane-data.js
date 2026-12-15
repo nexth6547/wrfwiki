@@ -164,6 +164,10 @@ function build(category) {
 
 const mods = build("Mods");
 const arcanes = build("Arcanes");
+const previousManifestPath = path.join(outputDir, "manifest.json");
+const previousManifest = fs.existsSync(previousManifestPath)
+  ? JSON.parse(fs.readFileSync(previousManifestPath, "utf8"))
+  : {};
 
 const manifest = {
   schemaVersion: 1,
@@ -178,6 +182,9 @@ const manifest = {
     mods: mods.length,
     arcanes: arcanes.length,
   },
+  ...(previousManifest.warframeCoverage
+    ? { warframeCoverage: previousManifest.warframeCoverage }
+    : {}),
   acquisitionCoverage: {
     modsWithSources: mods.filter((item) => item.acquisition.count > 0).length,
     modsWithoutReportedSources: mods.filter((item) => item.acquisition.count === 0).length,

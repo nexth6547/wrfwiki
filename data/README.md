@@ -7,6 +7,12 @@ This directory contains the master lists for the first project phase.
 - Primary dataset: `warframe-items`, maintained by the Warframe Community Developers (WFCD).
 - Official reference: [Warframe Wiki](https://wiki.warframe.com/).
 - Lists are machine-generated; do not edit generated JSON or CSV files directly.
+ Lists are machine-generated; do not edit generated JSON or CSV files directly.
+ Warframe entries missing from the package snapshot are maintained in
+ `master/warframes-supplemental.json` from verified Official Warframe Wiki pages.
+ The master generator excludes non-playable entries and merges those supplements.
+ npm run generate:masters
+ npm run download:warframe-supplemental-images
 
 ## Regenerate
 

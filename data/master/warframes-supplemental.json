@@ -1,0 +1,152 @@
+[
+  {
+    "name": "Brysko",
+    "nameFr": "Brysko",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+    "imageName": "Brysko.png",
+    "imageUrl": "https://wiki.warframe.com/images/Brysko.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Brysko"
+  },
+  {
+    "name": "Caliban Prime",
+    "nameFr": "Caliban Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Sentient/CalibanPrime",
+    "imageName": "CalibanPrime.png",
+    "imageUrl": "https://wiki.warframe.com/images/CalibanPrime.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Caliban/Prime"
+  },
+  {
+    "name": "Citrine Prime",
+    "nameFr": "Citrine Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Geode/CitrinePrime",
+    "imageName": "CitrinePrime.png",
+    "imageUrl": "https://wiki.warframe.com/images/CitrinePrime.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Citrine/Prime"
+  },
+  {
+    "name": "Follie",
+    "nameFr": "Follie",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Inkblot/Inkblot",
+    "imageName": "Follie.png",
+    "imageUrl": "https://wiki.warframe.com/images/Follie.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Follie"
+  },
+  {
+    "name": "Gyre Prime",
+    "nameFr": "Gyre Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Gyre/GyrePrime",
+    "imageName": "GyrePrime.png",
+    "imageUrl": "https://wiki.warframe.com/images/GyrePrime.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Gyre/Prime"
+  },
+  {
+    "name": "Kullervo Prime",
+    "nameFr": "Kullervo Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+    "imageName": "KullervoPrime_Thumb.png",
+    "imageUrl": "https://wiki.warframe.com/images/KullervoPrime_Thumb.png?f3dc6",
+    "sourceUrl": "https://wiki.warframe.com/w/Kullervo/Prime"
+  },
+  {
+    "name": "Narin",
+    "nameFr": "Narin",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Duelist/Duelist",
+    "imageName": "Narin.png",
+    "imageUrl": "https://wiki.warframe.com/images/Narin.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Narin"
+  },
+  {
+    "name": "Nokko",
+    "nameFr": "Nokko",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Nokko/Nokko",
+    "imageName": "Nokko.png",
+    "imageUrl": "https://wiki.warframe.com/images/Nokko.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Nokko"
+  },
+  {
+    "name": "Oraxia",
+    "nameFr": "Oraxia",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Oraxia/Oraxia",
+    "imageName": "Oraxia.png",
+    "imageUrl": "https://wiki.warframe.com/images/Oraxia.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Oraxia"
+  },
+  {
+    "name": "Sirius & Orion",
+    "nameFr": "Sirius & Orion",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/SiriusOrion/SiriusSuit",
+    "imageName": "S&O-Sirius.png",
+    "imageUrl": "https://wiki.warframe.com/images/S%26O-Sirius.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Sirius_%26_Orion"
+  },
+  {
+    "name": "Stalker",
+    "nameFr": "Stalker",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Stalker/Stalker",
+    "imageName": "Stalker.png",
+    "imageUrl": "https://wiki.warframe.com/images/Stalker.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Stalker_(Playable)"
+  },
+  {
+    "name": "Styanax Prime",
+    "nameFr": "Styanax Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Hoplite/StyanaxPrime",
+    "imageName": "StyanaxPrime.png",
+    "imageUrl": "https://wiki.warframe.com/images/StyanaxPrime.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Styanax/Prime"
+  },
+  {
+    "name": "Uriel",
+    "nameFr": "Uriel",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/DemonFrame/DemonFrame",
+    "imageName": "Uriel.png",
+    "imageUrl": "https://wiki.warframe.com/images/Uriel.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Uriel"
+  },
+  {
+    "name": "Voruna Prime",
+    "nameFr": "Voruna Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Werewolf/VorunaPrime",
+    "imageName": "VorunaPrime.png",
+    "imageUrl": "https://wiki.warframe.com/images/VorunaPrime.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Voruna/Prime"
+  },
+  {
+    "name": "Yareli Prime",
+    "nameFr": "Yareli Prime",
+    "type": "Warframe",
+    "category": "Warframes",
+    "uniqueName": "/Lotus/Powersuits/Yareli/YareliPrime",
+    "imageName": "YareliPrime.png",
+    "imageUrl": "https://wiki.warframe.com/images/YareliPrime.png",
+    "sourceUrl": "https://wiki.warframe.com/w/Yareli/Prime"
+  }
+]

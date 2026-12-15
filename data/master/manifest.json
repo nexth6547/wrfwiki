@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:49:07.168Z",
+  "generatedAt": "2026-12-14T10:59:22.921Z",
   "source": {
     "name": "warframe-items",
     "package": "warframe-items",
@@ -9,7 +9,7 @@
     "officialWiki": "https://wiki.warframe.com/"
   },
   "counts": {
-    "warframes": 107,
+    "warframes": 121,
     "primaries": 184,
     "secondaries": 144,
     "melee": 212,
@@ -22,15 +22,100 @@
   "excludedFromWarframes": [
     {
       "name": "Bonewidow",
-      "reason": "Necramech"
-    },
-    {
-      "name": "Voidrig",
+      "uniqueName": "/Lotus/Powersuits/EntratiMech/ThanoTech",
       "reason": "Necramech"
     },
     {
       "name": "Excalibur Prime",
+      "uniqueName": "/Lotus/Powersuits/Excalibur/ExcaliburPrime",
       "reason": "Founders exclusive; unavailable"
+    },
+    {
+      "name": "Helminth",
+      "uniqueName": "/Lotus/Powersuits/PowersuitAbilities/Helminth",
+      "reason": "Non-playable system"
+    },
+    {
+      "name": "Voidrig",
+      "uniqueName": "/Lotus/Powersuits/EntratiMech/NechroTech",
+      "reason": "Necramech"
+    }
+  ],
+  "supplementalFromOfficialWiki": [
+    {
+      "name": "Brysko",
+      "uniqueName": "/Lotus/Powersuits/Brysko/Brysko",
+      "sourceUrl": "https://wiki.warframe.com/w/Brysko"
+    },
+    {
+      "name": "Caliban Prime",
+      "uniqueName": "/Lotus/Powersuits/Sentient/CalibanPrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Caliban/Prime"
+    },
+    {
+      "name": "Citrine Prime",
+      "uniqueName": "/Lotus/Powersuits/Geode/CitrinePrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Citrine/Prime"
+    },
+    {
+      "name": "Follie",
+      "uniqueName": "/Lotus/Powersuits/Inkblot/Inkblot",
+      "sourceUrl": "https://wiki.warframe.com/w/Follie"
+    },
+    {
+      "name": "Gyre Prime",
+      "uniqueName": "/Lotus/Powersuits/Gyre/GyrePrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Gyre/Prime"
+    },
+    {
+      "name": "Kullervo Prime",
+      "uniqueName": "/Lotus/Powersuits/PaxDuviricus/KullervoPrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Kullervo/Prime"
+    },
+    {
+      "name": "Narin",
+      "uniqueName": "/Lotus/Powersuits/Duelist/Duelist",
+      "sourceUrl": "https://wiki.warframe.com/w/Narin"
+    },
+    {
+      "name": "Nokko",
+      "uniqueName": "/Lotus/Powersuits/Nokko/Nokko",
+      "sourceUrl": "https://wiki.warframe.com/w/Nokko"
+    },
+    {
+      "name": "Oraxia",
+      "uniqueName": "/Lotus/Powersuits/Oraxia/Oraxia",
+      "sourceUrl": "https://wiki.warframe.com/w/Oraxia"
+    },
+    {
+      "name": "Sirius & Orion",
+      "uniqueName": "/Lotus/Powersuits/SiriusOrion/SiriusSuit",
+      "sourceUrl": "https://wiki.warframe.com/w/Sirius_%26_Orion"
+    },
+    {
+      "name": "Stalker",
+      "uniqueName": "/Lotus/Powersuits/Stalker/Stalker",
+      "sourceUrl": "https://wiki.warframe.com/w/Stalker_(Playable)"
+    },
+    {
+      "name": "Styanax Prime",
+      "uniqueName": "/Lotus/Powersuits/Hoplite/StyanaxPrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Styanax/Prime"
+    },
+    {
+      "name": "Uriel",
+      "uniqueName": "/Lotus/Powersuits/DemonFrame/DemonFrame",
+      "sourceUrl": "https://wiki.warframe.com/w/Uriel"
+    },
+    {
+      "name": "Voruna Prime",
+      "uniqueName": "/Lotus/Powersuits/Werewolf/VorunaPrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Voruna/Prime"
+    },
+    {
+      "name": "Yareli Prime",
+      "uniqueName": "/Lotus/Powersuits/Yareli/YareliPrime",
+      "sourceUrl": "https://wiki.warframe.com/w/Yareli/Prime"
     }
   ]
 }

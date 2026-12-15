@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T01:15:58.783Z",
+  "generatedAt": "2026-12-14T10:59:17.217Z",
   "categories": {
     "warframes": {
-      "total": 110,
-      "existing": 98,
-      "downloaded": 12,
+      "total": 121,
+      "existing": 120,
+      "downloaded": 1,
       "missing": []
     },
     "primaries": {
@@ -677,6 +677,21 @@
     "/Lotus/Weapons/Tenno/Melee/Swords/StalkerTwo/StalkerTwoGreatSword": "/images/melee/war.webp",
     "/Lotus/Weapons/Tenno/Melee/Hammer/ThrowingHammer": "/images/melee/wolf-sledge.webp",
     "/Lotus/Weapons/Corpus/Melee/Glaive/CrpGhostCatcherGlaive/CrpGhostCatcherGlaive": "/images/melee/xoris.webp",
-    "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon": "/images/melee/zenistar.webp"
+    "/Lotus/Weapons/Tenno/Melee/SunDialAxe/SundialAxeWeapon": "/images/melee/zenistar.webp",
+    "/Lotus/Powersuits/Brysko/Brysko": "/images/warframes/brysko.webp",
+    "/Lotus/Powersuits/Sentient/CalibanPrime": "/images/warframes/caliban-prime.webp",
+    "/Lotus/Powersuits/Geode/CitrinePrime": "/images/warframes/citrine-prime.webp",
+    "/Lotus/Powersuits/Inkblot/Inkblot": "/images/warframes/follie.webp",
+    "/Lotus/Powersuits/Gyre/GyrePrime": "/images/warframes/gyre-prime.webp",
+    "/Lotus/Powersuits/Duelist/Duelist": "/images/warframes/narin.webp",
+    "/Lotus/Powersuits/Nokko/Nokko": "/images/warframes/nokko.webp",
+    "/Lotus/Powersuits/Oraxia/Oraxia": "/images/warframes/oraxia.webp",
+    "/Lotus/Powersuits/SiriusOrion/SiriusSuit": "/images/warframes/sirius-orion.webp",
+    "/Lotus/Powersuits/Stalker/Stalker": "/images/warframes/stalker.webp",
+    "/Lotus/Powersuits/Hoplite/StyanaxPrime": "/images/warframes/styanax-prime.webp",
+    "/Lotus/Powersuits/DemonFrame/DemonFrame": "/images/warframes/uriel.webp",
+    "/Lotus/Powersuits/Werewolf/VorunaPrime": "/images/warframes/voruna-prime.webp",
+    "/Lotus/Powersuits/Yareli/YareliPrime": "/images/warframes/yareli-prime.webp",
+    "/Lotus/Powersuits/PaxDuviricus/KullervoPrime": "/images/warframes/kullervo-prime.webp"
   }
 }

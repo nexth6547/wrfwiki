@@ -1,0 +1,11 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "git config": true,
+        "git verify-commit": true,
+        "printf": true,
+        "gh": true,
+        "command": true,
+        "true": true,
+        "/.codespaces/bin/gh-gpgsign": true
+    }
+}

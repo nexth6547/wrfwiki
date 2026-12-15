@@ -182,9 +182,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Akimbo_Slip_Shot",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/akimbo-slip-shot-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Acceleration",
@@ -387,9 +385,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Acceleration",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-acceleration-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Aegis",
@@ -544,9 +540,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Aegis",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-aegis-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Agility",
@@ -749,9 +743,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Agility",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-agility-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Arachne",
@@ -954,9 +946,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Arachne",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-arachne-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Avenger",
@@ -1159,9 +1149,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Avenger",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-avenger-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Awakening",
@@ -1364,9 +1352,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Awakening",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-awakening-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Barrier",
@@ -1509,9 +1495,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Barrier",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-barrier-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Battery",
@@ -1654,9 +1638,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Battery",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-battery-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Bellicose",
@@ -1847,9 +1829,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Bellicose",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-bellicose-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Blade Charger",
@@ -1992,9 +1972,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Blade_Charger",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-blade-charger-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Blessing",
@@ -2125,9 +2103,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Blessing",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-blessing-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Bodyguard",
@@ -2270,9 +2246,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Bodyguard",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-bodyguard-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Camisado",
@@ -2463,9 +2437,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Camisado",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-camisado-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Crepuscular",
@@ -2656,9 +2628,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Crepuscular",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-crepuscular-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Deflection",
@@ -2849,9 +2819,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Deflection",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-deflection-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Double Back",
@@ -2982,9 +2950,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Double_Back",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-double-back-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Energize",
@@ -3127,9 +3093,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Energize",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-energize-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Eruption",
@@ -3332,9 +3296,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Eruption",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-eruption-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Escapist",
@@ -3489,9 +3451,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Escapist",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-escapist-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Fury",
@@ -3694,9 +3654,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Fury",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-fury-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Grace",
@@ -3839,9 +3797,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Grace",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-grace-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Guardian",
@@ -4008,9 +3964,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Guardian",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-guardian-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Healing",
@@ -4201,9 +4155,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Healing",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-healing-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Hot Shot",
@@ -4358,9 +4310,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Hot_Shot",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-hot-shot-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Ice Storm",
@@ -4503,9 +4453,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Ice_Storm",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-ice-storm-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Impetus",
@@ -4696,9 +4644,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Impetus",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-impetus-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Intention",
@@ -4865,9 +4811,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Intention",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-intention-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Phantasm",
@@ -5070,9 +5014,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Phantasm",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-phantasm-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Pistoleer",
@@ -5215,9 +5157,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Pistoleer",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-pistoleer-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Power Ramp",
@@ -5408,9 +5348,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Power_Ramp",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-power-ramp-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Precision",
@@ -5613,9 +5551,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Precision",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-precision-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Primary Charger",
@@ -5758,9 +5694,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Primary_Charger",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-primary-charger-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Pulse",
@@ -5951,9 +5885,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Pulse",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-pulse-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Rage",
@@ -6156,9 +6088,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Rage",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-rage-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Reaper",
@@ -6325,9 +6255,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Reaper",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-reaper-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Resistance",
@@ -6530,9 +6458,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Resistance",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-resistance-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Rise",
@@ -6663,9 +6589,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Rise",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-rise-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Steadfast",
@@ -6796,9 +6720,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Steadfast",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-steadfast-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Strike",
@@ -7001,9 +6923,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Strike",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-strike-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Tanker",
@@ -7146,9 +7066,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Tanker",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-tanker-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Trickery",
@@ -7351,9 +7269,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Trickery",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-trickery-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Truculence",
@@ -7544,9 +7460,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Truculence",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-truculence-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Ultimatum",
@@ -7737,9 +7651,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Ultimatum",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-ultimatum-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Universal Fallout",
@@ -7894,9 +7806,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Universal_Fallout",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-universal-fallout-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Velocity",
@@ -8099,9 +8009,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Velocity",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-velocity-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Arcane Victory",
@@ -8292,9 +8200,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Arcane_Victory",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/arcane-victory-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Cascadia Accuracy",
@@ -8467,9 +8373,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Cascadia_Accuracy",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/cascadia-accuracy-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Cascadia Empowered",
@@ -8642,9 +8546,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Cascadia_Empowered",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/cascadia-empowered-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Cascadia Flare",
@@ -8817,9 +8719,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Cascadia_Flare",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/cascadia-flare-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Cascadia Overcharge",
@@ -8992,9 +8892,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Cascadia_Overcharge",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/cascadia-overcharge-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Conjunction Voltage",
@@ -9119,9 +9017,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Conjunction_Voltage",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/conjunction-voltage-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Emergence Dissipate",
@@ -9294,9 +9190,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Emergence_Dissipate",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/emergence-dissipate-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Emergence Renewed",
@@ -9469,9 +9363,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Emergence_Renewed",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/emergence-renewed-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Emergence Savior",
@@ -9644,9 +9536,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Emergence_Savior",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/emergence-savior-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Eternal Eradicate",
@@ -9819,9 +9709,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Eternal_Eradicate",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/eternal-eradicate-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Eternal Logistics",
@@ -9994,9 +9882,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Eternal_Logistics",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/eternal-logistics-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Eternal Onslaught",
@@ -10169,9 +10055,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Eternal_Onslaught",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/eternal-onslaught-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Brave",
@@ -10276,9 +10160,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Brave",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-brave-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Contagion",
@@ -10383,9 +10265,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Contagion",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-contagion-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Epidemic",
@@ -10490,9 +10370,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Epidemic",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-epidemic-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Force",
@@ -10597,9 +10475,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Force",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-force-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Hunt",
@@ -10704,9 +10580,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Hunt",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-hunt-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Might",
@@ -10811,9 +10685,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Might",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-might-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Triumph",
@@ -10918,9 +10790,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Triumph",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-triumph-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Exodia Valor",
@@ -11025,9 +10895,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Exodia_Valor",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/exodia-valor-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Fractalized Reset",
@@ -11200,9 +11068,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Fractalized_Reset",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/fractalized-reset-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Longbow Sharpshot",
@@ -11363,9 +11229,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Longbow_Sharpshot",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/longbow-sharpshot-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Aggress",
@@ -11526,9 +11390,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Aggress",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-aggress-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Cadence",
@@ -11653,9 +11515,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Cadence",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-cadence-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Cloud",
@@ -11780,9 +11640,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Cloud",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-cloud-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Destruct",
@@ -11907,9 +11765,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Destruct",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-destruct-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Elevate",
@@ -12034,9 +11890,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Elevate",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-elevate-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Glitch",
@@ -12161,9 +12015,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Glitch",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-glitch-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Lockdown",
@@ -12288,9 +12140,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Lockdown",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-lockdown-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Melt",
@@ -12415,9 +12265,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Melt",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-melt-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Nourish",
@@ -12542,9 +12390,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Nourish",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-nourish-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Repair",
@@ -12669,9 +12515,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Repair",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-repair-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Replenish",
@@ -12796,9 +12640,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Replenish",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-replenish-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Magus Revert",
@@ -12923,9 +12765,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Magus_Revert",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/magus-revert-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Afflictions",
@@ -13062,9 +12902,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Afflictions",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-afflictions-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Animosity",
@@ -13213,9 +13051,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Animosity",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-animosity-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Crescendo",
@@ -13377,9 +13213,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Crescendo",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-crescendo-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Doughty",
@@ -13564,9 +13398,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Doughty",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-doughty-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Duplicate",
@@ -13728,9 +13560,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Duplicate",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-duplicate-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Exposure",
@@ -13879,9 +13709,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Exposure",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-exposure-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Fortification",
@@ -14030,9 +13858,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Fortification",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-fortification-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Influence",
@@ -14181,9 +14007,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Influence",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-influence-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Retaliation",
@@ -14332,9 +14156,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Retaliation",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-retaliation-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Melee Vortex",
@@ -14483,9 +14305,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Melee_Vortex",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/melee-vortex-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Molt Augmented",
@@ -14664,9 +14484,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Molt_Augmented",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/molt-augmented-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Molt Efficiency",
@@ -14845,9 +14663,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Molt_Efficiency",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/molt-efficiency-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Molt Reconstruct",
@@ -15026,9 +14842,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Molt_Reconstruct",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/molt-reconstruct-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Molt Vigor",
@@ -15207,9 +15021,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Molt_Vigor",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/molt-vigor-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Pax Bolt",
@@ -15300,9 +15112,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Pax_Bolt",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/pax-bolt-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Pax Charge",
@@ -15393,9 +15203,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Pax_Charge",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/pax-charge-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Pax Seeker",
@@ -15500,9 +15308,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Pax_Seeker",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/pax-seeker-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Pax Soar",
@@ -15609,9 +15415,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Pax_Soar",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/pax-soar-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Blight",
@@ -15796,9 +15600,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Blight",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-blight-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Crux",
@@ -15983,9 +15785,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Crux",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-crux-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Deadhead",
@@ -16174,9 +15974,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Deadhead",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-deadhead-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Dexterity",
@@ -16363,9 +16161,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Dexterity",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-dexterity-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Exhilarate",
@@ -16526,9 +16322,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Exhilarate",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-exhilarate-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Frostbite",
@@ -16653,9 +16447,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Frostbite",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-frostbite-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Merciless",
@@ -16842,9 +16634,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Merciless",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-merciless-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Obstruct",
@@ -17005,9 +16795,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Obstruct",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-obstruct-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Primary Plated Round",
@@ -17132,9 +16920,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Primary_Plated_Round",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/primary-plated-round-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Residual Boils",
@@ -17371,9 +17157,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Residual_Boils",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/residual-boils-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Residual Malodor",
@@ -17610,9 +17394,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Residual_Malodor",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/residual-malodor-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Residual Shock",
@@ -17849,9 +17631,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Residual_Shock",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/residual-shock-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Residual Viremia",
@@ -18088,9 +17868,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Residual_Viremia",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/residual-viremia-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Deadhead",
@@ -18279,9 +18057,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Deadhead",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-deadhead-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Dexterity",
@@ -18468,9 +18244,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Dexterity",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-dexterity-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Encumber",
@@ -18595,9 +18369,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Encumber",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-encumber-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Enervate",
@@ -18782,9 +18554,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Enervate",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-enervate-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Fortifier",
@@ -18933,9 +18703,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Fortifier",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-fortifier-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Kinship",
@@ -19060,9 +18828,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Kinship",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-kinship-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Merciless",
@@ -19249,9 +19015,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Merciless",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-merciless-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Outburst",
@@ -19436,9 +19200,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Outburst",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-outburst-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Shiver",
@@ -19599,9 +19361,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Shiver",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-shiver-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Secondary Surge",
@@ -19738,9 +19498,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Secondary_Surge",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/secondary-surge-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Shotgun Vendetta",
@@ -19901,9 +19659,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Shotgun_Vendetta",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/shotgun-vendetta-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Theorem Contagion",
@@ -20346,9 +20102,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Theorem_Contagion",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/theorem-contagion-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Theorem Demulcent",
@@ -20611,9 +20365,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Theorem_Demulcent",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/theorem-demulcent-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Theorem Infection",
@@ -20876,9 +20628,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Theorem_Infection",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/theorem-infection-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Virtuos Forge",
@@ -20983,9 +20733,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Virtuos_Forge",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/virtuos-forge-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Virtuos Fury",
@@ -21090,9 +20838,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Virtuos_Fury",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/virtuos-fury-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Virtuos Ghost",
@@ -21197,9 +20943,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Virtuos_Ghost",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/virtuos-ghost-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Virtuos Shadow",
@@ -21304,9 +21048,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Virtuos_Shadow",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/virtuos-shadow-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Virtuos Strike",
@@ -21411,9 +21153,7 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Virtuos_Strike",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/virtuos-strike-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   },
   {
     "name": "Virtuos Trojan",
@@ -21518,8 +21258,6 @@
     "introduction": null,
     "releaseDate": null,
     "wikiUrl": "https://wiki.warframe.com/w/Virtuos_Trojan",
-    "wikiAvailable": false,
-    "cardImageEn": "/images/arcanes/virtuos-trojan-en.webp",
-    "cardImageFr": null
+    "wikiAvailable": false
   }
 ]
