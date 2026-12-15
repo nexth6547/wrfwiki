@@ -598,6 +598,11 @@ function ItemDetail({ item, kind, language, onBack }) {
       : item.levelStats || [];
   const enCard = item.cardImageEn || null;
   const frCard = item.cardImageFr || null;
+  const isFrench = language === "fr";
+  const rarityLabel = isFrench
+    ? ({ Common: "Commun", Uncommon: "Peu commun", Rare: "Rare", Legendary: "Légendaire" }[item.rarity] || item.rarity)
+    : item.rarity;
+  const acquisitionDrops = item.acquisition?.drops || [];
 
   function RealCard({ locale, expanded = false }) {
     const card = locale === "fr" ? frCard : enCard;
@@ -716,7 +721,11 @@ function ItemDetail({ item, kind, language, onBack }) {
             <div className="rank-stats">
               {displayedRankStats?.length ? displayedRankStats.map((rank, index) => (
                 <div className="rank-row" key={index}>
-                  <span>{index === displayedRankStats.length - 1 ? "MAX" : `R${index}`}</span>
+                  <span>
+                    {index === displayedRankStats.length - 1
+                      ? "Max"
+                      : `${isFrench ? "Rang" : "Rank"} ${index}`}
+                  </span>
                   <div>
                     {(rank.stats || []).map((stat, statIndex) => (
                       <p key={statIndex}>{stat}</p>
@@ -732,26 +741,26 @@ function ItemDetail({ item, kind, language, onBack }) {
           <section className="aside-card">
             <div className="aside-title">{language === "fr" ? "INFORMATIONS" : "INFORMATION"}</div>
             <dl className="item-properties">
-              {item.rarity && <div><dt>Rareté / Rarity</dt><dd>{item.rarity}</dd></div>}
+              {item.rarity && <div><dt>{isFrench ? "Rareté" : "Rarity"}</dt><dd>{rarityLabel}</dd></div>}
               {item.type && <div><dt>Type</dt><dd>{item.type}</dd></div>}
-              {item.polarity && <div><dt>Polarité / Polarity</dt><dd>{item.polarity}</dd></div>}
+              {item.polarity && <div><dt>{isFrench ? "Polarité" : "Polarity"}</dt><dd>{item.polarity}</dd></div>}
               {item.baseDrain !== null && <div><dt>Drain</dt><dd>{item.baseDrain}</dd></div>}
               {item.fusionLimit !== null && <div><dt>Fusion</dt><dd>{item.fusionLimit}</dd></div>}
               {item.tradable !== null && (
                 <div>
-                  <dt>Échangeable / Tradable</dt>
-                  <dd>{item.tradable ? "Oui / Yes" : "Non / No"}</dd>
+                  <dt>{isFrench ? "Échangeable" : "Tradable"}</dt>
+                  <dd>{item.tradable ? (isFrench ? "Oui" : "Yes") : (isFrench ? "Non" : "No")}</dd>
                 </div>
               )}
-              {item.releaseDate && <div><dt>Sortie / Release</dt><dd>{item.releaseDate}</dd></div>}
+              {item.releaseDate && <div><dt>{isFrench ? "Sortie" : "Release"}</dt><dd>{item.releaseDate}</dd></div>}
             </dl>
           </section>
 
           <section className="aside-card">
             <div className="aside-title">{language === "fr" ? "OBTENTION" : "ACQUISITION"}</div>
-            {item.acquisition?.drops?.length ? (
+            {acquisitionDrops.length ? (
               <div className="drop-list">
-                {item.acquisition.drops.slice(0, 12).map((drop, index) => (
+                {(kind === "arcane" ? acquisitionDrops : acquisitionDrops.slice(0, 12)).map((drop, index) => (
                   <div className="drop-row" key={`${drop.location}-${index}`}>
                     <strong>{drop.location}</strong>
                     {typeof drop.chance === "number" && (
@@ -759,13 +768,13 @@ function ItemDetail({ item, kind, language, onBack }) {
                     )}
                   </div>
                 ))}
-                {item.acquisition.drops.length > 12 && (
+                {kind !== "arcane" && acquisitionDrops.length > 12 && (
                   <small>+{item.acquisition.drops.length - 12} autres sources</small>
                 )}
               </div>
             ) : (
               <p className="empty-state">
-                Source non renseignée dans WFCD / Not reported by WFCD
+                {isFrench ? "Source non renseignée dans WFCD" : "Source not reported by WFCD"}
               </p>
             )}
           </section>

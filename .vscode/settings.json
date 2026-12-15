@@ -26,6 +26,19 @@
         "/^node -e 'const fs=require\\(\"node:fs\"\\),path=require\\(\"node:path\"\\); const a=JSON\\.parse\\(fs\\.readFileSync\\(\"data/enriched/arcanes\\.json\",\"utf8\"\\)\\),m=JSON\\.parse\\(fs\\.readFileSync\\(\"data/enriched/manifest\\.json\",\"utf8\"\\)\\); const missingCards=a\\.filter\\(x=>!x\\.cardImageEn\\|\\|!fs\\.existsSync\\(path\\.join\\(\"public\",x\\.cardImageEn\\)\\)\\); const frenchFallbacks=a\\.filter\\(x=>x\\.cardImageFr!==null\\); const noDrops=a\\.filter\\(x=>!x\\.acquisition\\.drops\\.length\\)\\.map\\(x=>x\\.name\\)\\.sort\\(\\); const vendorLocations=\\[\\.\\.\\.new Set\\(a\\.flatMap\\(x=>x\\.acquisition\\.vendor\\.map\\(d=>d\\.location\\)\\)\\)\\]\\.sort\\(\\); const entrati=a\\.flatMap\\(x=>x\\.acquisition\\.drops\\.filter\\(d=>/Entrati Netracell Coffer/\\.test\\(d\\.location\\)\\)\\.map\\(d=>\\(\\{name:x\\.name,vendor:x\\.acquisition\\.vendor\\.some\\(v=>v\\.location===d\\.location\\),mission:x\\.acquisition\\.missions\\.some\\(v=>v\\.location===d\\.location\\)\\}\\)\\)\\); const result=\\{count:a\\.length,manifestCount:m\\.counts\\.arcanes,enCardsMissingOrMissingFile:missingCards\\.length,frCardsNonNull:frenchFallbacks\\.length,noDrops,vendorLocations,entrati,modCount:m\\.counts\\.mods\\}; console\\.log\\(JSON\\.stringify\\(result,null,2\\)\\); if\\(a\\.length!==131\\|\\|missingCards\\.length\\|\\|frenchFallbacks\\.length\\|\\|noDrops\\.join\\(\"\\|\"\\)!==\\[\"Pax Bolt\",\"Pax Charge\",\"Pax Soar\"\\]\\.join\\(\"\\|\"\\)\\|\\|entrati\\.some\\(x=>x\\.vendor\\|\\|!x\\.mission\\)\\) process\\.exitCode=1;'$/": {
             "approve": true,
             "matchCommandLine": true
+        },
+        "/^node -e 'const fs=require\\(\"node:fs\"\\),a=JSON\\.parse\\(fs\\.readFileSync\\(\"data/enriched/arcanes\\.json\",\"utf8\"\\)\\); const x=a\\.find\\(x=>x\\.name===\"Melee Afflictions\"\\); console\\.log\\(JSON\\.stringify\\(\\{name:x\\.name,nameFr:x\\.nameFr,ranks:x\\.levelStats\\.length,frRanks:x\\.levelStatsFr\\.length,stats:x\\.levelStats\\.map\\(r=>r\\.stats\\),acquisitionCount:x\\.acquisition\\.count,drops:x\\.acquisition\\.drops\\.length,cardImageEn:x\\.cardImageEn,cardImageFr:x\\.cardImageFr\\},null,2\\)\\); console\\.log\\(\"maxArcaneDrops\",Math\\.max\\(\\.\\.\\.a\\.map\\(x=>x\\.acquisition\\.drops\\.length\\)\\)\\);'$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^node -e 'for \\(const name of \\[\"playwright\",\"@playwright/test\",\"puppeteer\"\\]\\) \\{ try \\{ console\\.log\\(name\\+\": \"\\+require\\.resolve\\(name\\)\\); \\} catch \\{\\} \\}' && command -v chromium \\|\\| command -v chromium-browser \\|\\| command -v google-chrome \\|\\| true$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "\"$BROWSER\"": true,
+        "/^node -e 'const fs=require\\(\"node:fs\"\\),path=require\\(\"node:path\"\\),a=JSON\\.parse\\(fs\\.readFileSync\\(\"data/enriched/arcanes\\.json\",\"utf8\"\\)\\); const bad=a\\.filter\\(x=>!x\\.cardImageEn\\|\\|x\\.cardImageEn!==x\\.cardImageFr\\|\\|!fs\\.existsSync\\(path\\.join\\(\"public\",x\\.cardImageEn\\)\\)\\); const m=a\\.find\\(x=>x\\.name===\"Melee Afflictions\"\\); const noDrops=a\\.filter\\(x=>!x\\.acquisition\\.drops\\.length\\)\\.map\\(x=>x\\.name\\)\\.sort\\(\\); console\\.log\\(JSON\\.stringify\\(\\{arcanes:a\\.length,cardsWithMissingOrDifferentLocaleAsset:bad\\.length,meleeAfflictions:\\{ranks:m\\.levelStats\\.length,frenchRanks:m\\.levelStatsFr\\.length,sources:m\\.acquisition\\.drops\\.length\\},maxAcquisitionSources:Math\\.max\\(\\.\\.\\.a\\.map\\(x=>x\\.acquisition\\.drops\\.length\\)\\),noReportedSources:noDrops\\},null,2\\)\\); if\\(a\\.length!==131\\|\\|bad\\.length\\|\\|!m\\|\\|m\\.levelStats\\.length!==6\\|\\|noDrops\\.join\\(\"\\|\"\\)!==\\[\"Pax Bolt\",\"Pax Charge\",\"Pax Soar\"\\]\\.join\\(\"\\|\"\\)\\) process\\.exitCode=1;'$/": {
+            "approve": true,
+            "matchCommandLine": true
         }
     }
 }

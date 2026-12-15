@@ -110,7 +110,7 @@ function normalizeItem(item) {
     ...(item.category === "Arcanes"
       ? {
           cardImageEn: getArcaneCardImage(item.name, "en"),
-          cardImageFr: getArcaneCardImage(item.name, "fr"),
+          cardImageFr: getArcaneCardImage(item.name, "en"),
         }
       : {}),
     translations: {
