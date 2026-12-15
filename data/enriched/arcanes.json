@@ -23,6 +23,8 @@
     "imageName": "akimbo-slip-shot-2b668cc242.png",
     "imageUrl": "https://wiki.warframe.com/images/AkimboSlipShot.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/akimbo-slip-shot-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Akimbo Slip Shot",
@@ -208,6 +210,8 @@
     "imageName": "arcane-acceleration-55ddddd57b.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneAcceleration.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-acceleration-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Acceleration",
@@ -411,6 +415,8 @@
     "imageName": "arcane-aegis-29a1aa402c.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneAegis.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-aegis-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Aegis",
@@ -566,6 +572,8 @@
     "imageName": "arcane-agility-ad41572e0e.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneAgility.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-agility-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Agility",
@@ -769,6 +777,8 @@
     "imageName": "arcane-arachne-f5da7c069e.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneArachne.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-arachne-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Arachne",
@@ -972,6 +982,8 @@
     "imageName": "arcane-avenger-16b7a3509d.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneAvenger.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-avenger-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Avenger",
@@ -1175,6 +1187,8 @@
     "imageName": "arcane-awakening-c7f13bda7b.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneAwakening.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-awakening-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Awakening",
@@ -1378,6 +1392,8 @@
     "imageName": "arcane-barrier-96d58a6f43.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneBarrier.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-barrier-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Barrier",
@@ -1521,6 +1537,8 @@
     "imageName": "arcane-battery-f06aeedb80.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneBattery.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-battery-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Battery",
@@ -1664,6 +1682,8 @@
     "imageName": "arcane-bellicose-525115aed7.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneBellicose.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-bellicose-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Bellicose",
@@ -1855,6 +1875,8 @@
     "imageName": "arcane-blade-charger-1473f63483.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneBladeCharger.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-blade-charger-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Blade Charger",
@@ -1998,6 +2020,8 @@
     "imageName": "arcane-blessing-3ce40eaf28.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneBlessing.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-blessing-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Blessing",
@@ -2129,6 +2153,8 @@
     "imageName": "arcane-bodyguard-1d56402c26.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneBodyguard.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-bodyguard-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Bodyguard",
@@ -2272,6 +2298,8 @@
     "imageName": "arcane-camisado-9a22b4b62e.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneCamisado.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-camisado-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Camisado",
@@ -2463,6 +2491,8 @@
     "imageName": "arcane-crepuscular-f326181403.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneCrepuscular.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-crepuscular-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Crepuscular",
@@ -2654,6 +2684,8 @@
     "imageName": "arcane-deflection-b5ed7ff588.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneDeflection.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-deflection-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Deflection",
@@ -2845,6 +2877,8 @@
     "imageName": "arcane-double-back-e3cac2a58c.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneDoubleBack.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-double-back-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Double Back",
@@ -2976,6 +3010,8 @@
     "imageName": "arcane-energize-0a955c2bcd.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneEnergize.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-energize-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Energize",
@@ -3119,6 +3155,8 @@
     "imageName": "arcane-eruption-8c1455576d.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneEruption.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-eruption-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Eruption",
@@ -3322,6 +3360,8 @@
     "imageName": "arcane-escapist-c82d67eff9.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneEscapist.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-escapist-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Escapist",
@@ -3477,6 +3517,8 @@
     "imageName": "arcane-fury-96782e15fe.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneFury.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-fury-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Fury",
@@ -3680,6 +3722,8 @@
     "imageName": "arcane-grace-b93128d0fe.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneGrace.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-grace-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Grace",
@@ -3823,6 +3867,8 @@
     "imageName": "arcane-guardian-e3a8d4cb18.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneGuardian.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-guardian-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Guardian",
@@ -3990,6 +4036,8 @@
     "imageName": "arcane-healing-b39a4b17b1.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneHealing.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-healing-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Healing",
@@ -4181,6 +4229,8 @@
     "imageName": "arcane-hot-shot-b41b75d96e.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneHotShot.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-hot-shot-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Hot Shot",
@@ -4336,6 +4386,8 @@
     "imageName": "arcane-ice-storm-e6fc32cbe0.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneIceStorm.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-ice-storm-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Ice Storm",
@@ -4479,6 +4531,8 @@
     "imageName": "arcane-impetus-0262299394.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneImpetus.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-impetus-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Impetus",
@@ -4670,6 +4724,8 @@
     "imageName": "arcane-intention-4e93152744.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneIntention.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-intention-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Intention",
@@ -4837,6 +4893,8 @@
     "imageName": "arcane-phantasm-e9318a9e42.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcanePhantasm.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-phantasm-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Phantasm",
@@ -5040,6 +5098,8 @@
     "imageName": "arcane-pistoleer-5126ae6bc6.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcanePistoleer.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-pistoleer-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Pistoleer",
@@ -5183,6 +5243,8 @@
     "imageName": "arcane-power-ramp-3fb19bde4d.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcanePowerRamp.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-power-ramp-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Power Ramp",
@@ -5374,6 +5436,8 @@
     "imageName": "arcane-precision-3679491726.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcanePrecision.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-precision-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Precision",
@@ -5577,6 +5641,8 @@
     "imageName": "arcane-primary-charger-5e33666e11.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcanePrimaryCharger.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-primary-charger-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Primary Charger",
@@ -5720,6 +5786,8 @@
     "imageName": "arcane-pulse-bc2db7f0f3.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcanePulse.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-pulse-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Pulse",
@@ -5911,6 +5979,8 @@
     "imageName": "arcane-rage-f05cd57b09.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneRage.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-rage-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Rage",
@@ -6114,6 +6184,8 @@
     "imageName": "arcane-reaper-4a6d3e1323.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneReaper.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-reaper-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Reaper",
@@ -6281,6 +6353,8 @@
     "imageName": "arcane-resistance-98b7ee0ea9.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneResistance.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-resistance-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Resistance",
@@ -6484,6 +6558,8 @@
     "imageName": "arcane-rise-bbb49fb2c1.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneRise.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-rise-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Rise",
@@ -6615,6 +6691,8 @@
     "imageName": "arcane-steadfast-4a3aff6ff8.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneSteadfast.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-steadfast-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Steadfast",
@@ -6746,6 +6824,8 @@
     "imageName": "arcane-strike-68cede4c21.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneStrike.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-strike-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Strike",
@@ -6949,6 +7029,8 @@
     "imageName": "arcane-tanker-ca7b106d7a.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneTanker.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-tanker-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Tanker",
@@ -7092,6 +7174,8 @@
     "imageName": "arcane-trickery-92489bb5ad.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneTrickery.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-trickery-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Trickery",
@@ -7295,6 +7379,8 @@
     "imageName": "arcane-truculence-6a619c18f4.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneTruculence.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-truculence-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Truculence",
@@ -7486,6 +7572,8 @@
     "imageName": "arcane-ultimatum-9cd6eba010.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneUltimatum.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-ultimatum-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Ultimatum",
@@ -7677,6 +7765,8 @@
     "imageName": "arcane-universal-fallout-5414315aab.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneUniversalFallout.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-universal-fallout-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Universal Fallout",
@@ -7832,6 +7922,8 @@
     "imageName": "arcane-velocity-b54e371b7d.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneVelocity.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-velocity-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Velocity",
@@ -8035,6 +8127,8 @@
     "imageName": "arcane-victory-930d966215.png",
     "imageUrl": "https://wiki.warframe.com/images/ArcaneVictory.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/arcane-victory-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Arcane Victory",
@@ -8226,6 +8320,8 @@
     "imageName": "cascadia-accuracy-f49da000f0.png",
     "imageUrl": "https://wiki.warframe.com/images/CascadiaAccuracy.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/cascadia-accuracy-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Cascadia Accuracy",
@@ -8334,7 +8430,14 @@
           "type": "Cascadia Accuracy"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Fallen",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Cascadia Accuracy"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -8358,12 +8461,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Cascadia Accuracy"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Fallen",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Cascadia Accuracy"
         }
       ],
@@ -8399,6 +8496,8 @@
     "imageName": "cascadia-empowered-dd06960971.png",
     "imageUrl": "https://wiki.warframe.com/images/CascadiaEmpowered.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/cascadia-empowered-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Cascadia Empowered",
@@ -8507,7 +8606,14 @@
           "type": "Cascadia Empowered"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Guardian",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Cascadia Empowered"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -8531,12 +8637,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Cascadia Empowered"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Guardian",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Cascadia Empowered"
         }
       ],
@@ -8572,6 +8672,8 @@
     "imageName": "cascadia-flare-73b8ccfc65.png",
     "imageUrl": "https://wiki.warframe.com/images/CascadiaFlare.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/cascadia-flare-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Cascadia Flare",
@@ -8680,7 +8782,14 @@
           "type": "Cascadia Flare"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Watcher",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Cascadia Flare"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -8704,12 +8813,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Cascadia Flare"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Watcher",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Cascadia Flare"
         }
       ],
@@ -8745,6 +8848,8 @@
     "imageName": "cascadia-overcharge-6f0fbf7666.png",
     "imageUrl": "https://wiki.warframe.com/images/CascadiaOvercharge.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/cascadia-overcharge-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Cascadia Overcharge",
@@ -8853,7 +8958,14 @@
           "type": "Cascadia Overcharge"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Angel",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Cascadia Overcharge"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -8877,12 +8989,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Cascadia Overcharge"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Angel",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Cascadia Overcharge"
         }
       ],
@@ -8918,6 +9024,8 @@
     "imageName": "conjunction-voltage-c1895d4a9c.png",
     "imageUrl": "https://wiki.warframe.com/images/ConjunctionVoltage.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/conjunction-voltage-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Conjunction Voltage",
@@ -9043,6 +9151,8 @@
     "imageName": "emergence-dissipate-070c70a351.png",
     "imageUrl": "https://wiki.warframe.com/images/EmergenceDissipate.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/emergence-dissipate-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Emergence Dissipate",
@@ -9151,7 +9261,14 @@
           "type": "Emergence Dissipate"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Angel",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Emergence Dissipate"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -9175,12 +9292,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Emergence Dissipate"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Angel",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Emergence Dissipate"
         }
       ],
@@ -9216,6 +9327,8 @@
     "imageName": "emergence-renewed-7525379af3.png",
     "imageUrl": "https://wiki.warframe.com/images/EmergenceRenewed.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/emergence-renewed-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Emergence Renewed",
@@ -9324,7 +9437,14 @@
           "type": "Emergence Renewed"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Guardian",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Emergence Renewed"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -9348,12 +9468,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Emergence Renewed"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Guardian",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Emergence Renewed"
         }
       ],
@@ -9389,6 +9503,8 @@
     "imageName": "emergence-savior-7e4a1b37ec.png",
     "imageUrl": "https://wiki.warframe.com/images/EmergenceSavior.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/emergence-savior-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Emergence Savior",
@@ -9497,7 +9613,14 @@
           "type": "Emergence Savior"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Fallen",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Emergence Savior"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -9521,12 +9644,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Emergence Savior"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Fallen",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Emergence Savior"
         }
       ],
@@ -9562,6 +9679,8 @@
     "imageName": "eternal-eradicate-9cd458953d.png",
     "imageUrl": "https://wiki.warframe.com/images/EternalEradicate.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/eternal-eradicate-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Eternal Eradicate",
@@ -9670,7 +9789,14 @@
           "type": "Eternal Eradicate"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Fallen",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Eternal Eradicate"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -9694,12 +9820,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Eternal Eradicate"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Fallen",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Eternal Eradicate"
         }
       ],
@@ -9735,6 +9855,8 @@
     "imageName": "eternal-logistics-9fc046977f.png",
     "imageUrl": "https://wiki.warframe.com/images/EternalLogistics.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/eternal-logistics-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Eternal Logistics",
@@ -9843,7 +9965,14 @@
           "type": "Eternal Logistics"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Seraph",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Eternal Logistics"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -9867,12 +9996,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Eternal Logistics"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Seraph",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Eternal Logistics"
         }
       ],
@@ -9908,6 +10031,8 @@
     "imageName": "eternal-onslaught-06f96d2008.png",
     "imageUrl": "https://wiki.warframe.com/images/EternalOnslaught.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/eternal-onslaught-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Eternal Onslaught",
@@ -10016,7 +10141,14 @@
           "type": "Eternal Onslaught"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Watcher",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Eternal Onslaught"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -10040,12 +10172,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Eternal Onslaught"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Watcher",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Eternal Onslaught"
         }
       ],
@@ -10081,6 +10207,8 @@
     "imageName": "exodia-brave-4b3507459f.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaBrave.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-brave-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Brave",
@@ -10145,8 +10273,7 @@
           "type": "Exodia Brave"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Ostron (Hok), Kin",
           "rarity": "Common",
@@ -10154,6 +10281,7 @@
           "type": "Exodia Brave"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -10186,6 +10314,8 @@
     "imageName": "exodia-contagion-2fbb91629e.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaContagion.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-contagion-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Contagion",
@@ -10291,6 +10421,8 @@
     "imageName": "exodia-epidemic-3d8ebce90a.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaEpidemic.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-epidemic-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Epidemic",
@@ -10396,6 +10528,8 @@
     "imageName": "exodia-force-3bf4dc31cc.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaForce.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-force-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Force",
@@ -10460,8 +10594,7 @@
           "type": "Exodia Force"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Ostron (Hok), Kin",
           "rarity": "Common",
@@ -10469,6 +10602,7 @@
           "type": "Exodia Force"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -10501,6 +10635,8 @@
     "imageName": "exodia-hunt-8c8708024a.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaHunt.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-hunt-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Hunt",
@@ -10565,8 +10701,7 @@
           "type": "Exodia Hunt"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Ostron (Hok), Kin",
           "rarity": "Common",
@@ -10574,6 +10709,7 @@
           "type": "Exodia Hunt"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -10606,6 +10742,8 @@
     "imageName": "exodia-might-e41c6c5827.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaMight.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-might-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Might",
@@ -10670,8 +10808,7 @@
           "type": "Exodia Might"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Ostron (Hok), Kin",
           "rarity": "Common",
@@ -10679,6 +10816,7 @@
           "type": "Exodia Might"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -10711,6 +10849,8 @@
     "imageName": "exodia-triumph-7237f74286.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaTriumph.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-triumph-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Triumph",
@@ -10775,8 +10915,7 @@
           "type": "Exodia Triumph"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Ostron (Hok), Kin",
           "rarity": "Common",
@@ -10784,6 +10923,7 @@
           "type": "Exodia Triumph"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -10816,6 +10956,8 @@
     "imageName": "exodia-valor-62d0587f6a.png",
     "imageUrl": "https://wiki.warframe.com/images/ExodiaValor.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/exodia-valor-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Exodia Valor",
@@ -10880,8 +11022,7 @@
           "type": "Exodia Valor"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Ostron (Hok), Kin",
           "rarity": "Common",
@@ -10889,6 +11030,7 @@
           "type": "Exodia Valor"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -10921,6 +11063,8 @@
     "imageName": "fractalized-reset-1bc42e00e1.png",
     "imageUrl": "https://wiki.warframe.com/images/FractalizedReset.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/fractalized-reset-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Fractalized Reset",
@@ -11029,7 +11173,14 @@
           "type": "Fractalized Reset"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Fallen",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Fractalized Reset"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -11053,12 +11204,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Fractalized Reset"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Fallen",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Fractalized Reset"
         }
       ],
@@ -11094,6 +11239,8 @@
     "imageName": "longbow-sharpshot-2f79489365.png",
     "imageUrl": "https://wiki.warframe.com/images/LongbowSharpshot.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/longbow-sharpshot-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Longbow Sharpshot",
@@ -11255,6 +11402,8 @@
     "imageName": "magus-aggress-599b53f147.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusAggress.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-aggress-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Aggress",
@@ -11416,6 +11565,8 @@
     "imageName": "magus-cadence-7dbb2a1f2a.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusCadence.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-cadence-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Cadence",
@@ -11500,8 +11651,7 @@
           "type": "Magus Cadence"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Instrument",
           "rarity": "Common",
@@ -11509,6 +11659,7 @@
           "type": "Magus Cadence"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -11541,6 +11692,8 @@
     "imageName": "magus-cloud-2394adcaaa.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusCloud.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-cloud-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Cloud",
@@ -11625,8 +11778,7 @@
           "type": "Magus Cloud"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Instrument",
           "rarity": "Common",
@@ -11634,6 +11786,7 @@
           "type": "Magus Cloud"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -11666,6 +11819,8 @@
     "imageName": "magus-destruct-08e1ff363b.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusDestruct.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-destruct-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Destruct",
@@ -11791,6 +11946,8 @@
     "imageName": "magus-elevate-3474bd78ef.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusElevate.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-elevate-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Elevate",
@@ -11875,8 +12032,7 @@
           "type": "Magus Elevate"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Architect",
           "rarity": "Common",
@@ -11884,6 +12040,7 @@
           "type": "Magus Elevate"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -11916,6 +12073,8 @@
     "imageName": "magus-glitch-997ff49280.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusGlitch.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-glitch-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Glitch",
@@ -12041,6 +12200,8 @@
     "imageName": "magus-lockdown-01607af649.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusLockdown.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-lockdown-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Lockdown",
@@ -12166,6 +12327,8 @@
     "imageName": "magus-melt-e46021d807.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusMelt.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-melt-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Melt",
@@ -12291,6 +12454,8 @@
     "imageName": "magus-nourish-265f9bd2f1.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusNourish.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-nourish-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Nourish",
@@ -12375,8 +12540,7 @@
           "type": "Magus Nourish"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Architect",
           "rarity": "Common",
@@ -12384,6 +12548,7 @@
           "type": "Magus Nourish"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -12416,6 +12581,8 @@
     "imageName": "magus-repair-3a7cc4cae0.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusRepair.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-repair-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Repair",
@@ -12541,6 +12708,8 @@
     "imageName": "magus-replenish-bf78f13e66.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusReplenish.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-replenish-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Replenish",
@@ -12625,8 +12794,7 @@
           "type": "Magus Replenish"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Instrument",
           "rarity": "Common",
@@ -12634,6 +12802,7 @@
           "type": "Magus Replenish"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -12666,6 +12835,8 @@
     "imageName": "magus-revert-2b81eb1a01.png",
     "imageUrl": "https://wiki.warframe.com/images/MagusRevert.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/magus-revert-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Magus Revert",
@@ -12791,6 +12962,8 @@
     "imageName": "melee-afflictions-f2e95ca30e.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeAfflictions.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-afflictions-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Afflictions",
@@ -12928,6 +13101,8 @@
     "imageName": "melee-animosity-cf53447bfa.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeAnimosity.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-animosity-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Animosity",
@@ -13077,6 +13252,8 @@
     "imageName": "melee-crescendo-5f0063724f.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeCrescendo.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-crescendo-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Crescendo",
@@ -13179,17 +13356,16 @@
           "type": "Melee Crescendo"
         }
       ],
-      "vendor": [
-        {
-          "location": "Entrati Netracell Coffer (Level 0 - 100)",
-          "rarity": "Uncommon",
-          "chance": 0.1,
-          "type": "Melee Crescendo"
-        }
-      ],
+      "vendor": [],
       "missions": [
         {
           "location": "Deep Archimedea Silver Rewards",
+          "rarity": "Uncommon",
+          "chance": 0.1,
+          "type": "Melee Crescendo"
+        },
+        {
+          "location": "Entrati Netracell Coffer (Level 0 - 100)",
           "rarity": "Uncommon",
           "chance": 0.1,
           "type": "Melee Crescendo"
@@ -13239,6 +13415,8 @@
     "imageName": "melee-doughty-188a6c9c38.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeDoughty.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-doughty-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Doughty",
@@ -13424,6 +13602,8 @@
     "imageName": "melee-duplicate-219c55980e.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeDuplicate.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-duplicate-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Duplicate",
@@ -13526,17 +13706,16 @@
           "type": "Melee Duplicate"
         }
       ],
-      "vendor": [
-        {
-          "location": "Entrati Netracell Coffer (Level 0 - 100)",
-          "rarity": "Uncommon",
-          "chance": 0.1,
-          "type": "Melee Duplicate"
-        }
-      ],
+      "vendor": [],
       "missions": [
         {
           "location": "Deep Archimedea Silver Rewards",
+          "rarity": "Uncommon",
+          "chance": 0.1,
+          "type": "Melee Duplicate"
+        },
+        {
+          "location": "Entrati Netracell Coffer (Level 0 - 100)",
           "rarity": "Uncommon",
           "chance": 0.1,
           "type": "Melee Duplicate"
@@ -13586,6 +13765,8 @@
     "imageName": "melee-exposure-a13bf693f8.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeExposure.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-exposure-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Exposure",
@@ -13735,6 +13916,8 @@
     "imageName": "melee-fortification-1702a058a6.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeFortification.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-fortification-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Fortification",
@@ -13884,6 +14067,8 @@
     "imageName": "melee-influence-dc07407ecc.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeInfluence.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-influence-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Influence",
@@ -14033,6 +14218,8 @@
     "imageName": "melee-retaliation-9655d02208.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeRetaliation.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-retaliation-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Retaliation",
@@ -14182,6 +14369,8 @@
     "imageName": "melee-vortex-ad74d9a929.png",
     "imageUrl": "https://wiki.warframe.com/images/MeleeVortex.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/melee-vortex-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Melee Vortex",
@@ -14331,6 +14520,8 @@
     "imageName": "molt-augmented-3b9cebae64.png",
     "imageUrl": "https://wiki.warframe.com/images/MoltAugmented.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/molt-augmented-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Molt Augmented",
@@ -14445,7 +14636,14 @@
           "type": "Molt Augmented"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Angel",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Molt Augmented"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -14469,12 +14667,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Molt Augmented"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Angel",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Molt Augmented"
         }
       ],
@@ -14510,6 +14702,8 @@
     "imageName": "molt-efficiency-81c94ec1d6.png",
     "imageUrl": "https://wiki.warframe.com/images/MoltEfficiency.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/molt-efficiency-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Molt Efficiency",
@@ -14624,7 +14818,14 @@
           "type": "Molt Efficiency"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Guardian",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Molt Efficiency"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -14648,12 +14849,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Molt Efficiency"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Guardian",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Molt Efficiency"
         }
       ],
@@ -14689,6 +14884,8 @@
     "imageName": "molt-reconstruct-edd3e70f75.png",
     "imageUrl": "https://wiki.warframe.com/images/MoltReconstruct.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/molt-reconstruct-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Molt Reconstruct",
@@ -14803,7 +15000,14 @@
           "type": "Molt Reconstruct"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Seraph",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Molt Reconstruct"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -14827,12 +15031,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Molt Reconstruct"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Seraph",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Molt Reconstruct"
         }
       ],
@@ -14868,6 +15066,8 @@
     "imageName": "molt-vigor-974a163cac.png",
     "imageUrl": "https://wiki.warframe.com/images/MoltVigor.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/molt-vigor-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Molt Vigor",
@@ -14982,7 +15182,14 @@
           "type": "Molt Vigor"
         }
       ],
-      "vendor": [],
+      "vendor": [
+        {
+          "location": "The Holdfasts (Cavalero), Fallen",
+          "rarity": "Common",
+          "chance": 1,
+          "type": "Molt Vigor"
+        }
+      ],
       "missions": [
         {
           "location": "Thrax Centurion",
@@ -15006,12 +15213,6 @@
           "location": "Void Angel",
           "rarity": "Rare",
           "chance": 0.0167,
-          "type": "Molt Vigor"
-        },
-        {
-          "location": "The Holdfasts (Cavalero), Fallen",
-          "rarity": "Common",
-          "chance": 1,
           "type": "Molt Vigor"
         }
       ],
@@ -15047,6 +15248,8 @@
     "imageName": "pax-bolt-8f7c075480.png",
     "imageUrl": "https://wiki.warframe.com/images/PaxBolt.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/pax-bolt-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Pax Bolt",
@@ -15138,6 +15341,8 @@
     "imageName": "pax-charge-e14f8b15ac.png",
     "imageUrl": "https://wiki.warframe.com/images/PaxCharge.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/pax-charge-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Pax Charge",
@@ -15229,6 +15434,8 @@
     "imageName": "pax-seeker-c48e8010c9.png",
     "imageUrl": "https://wiki.warframe.com/images/PaxSeeker.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/pax-seeker-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Pax Seeker",
@@ -15293,8 +15500,7 @@
           "type": "Pax Seeker"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "Solaris United (Rude Zuud), Old Mate",
           "rarity": "Common",
@@ -15302,6 +15508,7 @@
           "type": "Pax Seeker"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -15334,6 +15541,8 @@
     "imageName": "pax-soar-6569822dab.png",
     "imageUrl": "https://wiki.warframe.com/images/PaxSoar.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/pax-soar-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Pax Soar",
@@ -15441,6 +15650,8 @@
     "imageName": "primary-blight-03ff4cb099.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryBlight.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-blight-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Blight",
@@ -15626,6 +15837,8 @@
     "imageName": "primary-crux-a66207fdfd.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryCrux.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-crux-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Crux",
@@ -15811,6 +16024,8 @@
     "imageName": "primary-deadhead-5993a40301.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryDeadhead.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-deadhead-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Deadhead",
@@ -16000,6 +16215,8 @@
     "imageName": "primary-dexterity-9705f431ea.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryDexterity.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-dexterity-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Dexterity",
@@ -16187,6 +16404,8 @@
     "imageName": "primary-exhilarate-75235142a1.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryExhilarate.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-exhilarate-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Exhilarate",
@@ -16348,6 +16567,8 @@
     "imageName": "primary-frostbite-c6e5377d60.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryFrostbite.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-frostbite-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Frostbite",
@@ -16473,6 +16694,8 @@
     "imageName": "primary-merciless-aec18df76a.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryMerciless.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-merciless-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Merciless",
@@ -16660,6 +16883,8 @@
     "imageName": "primary-obstruct-58f6ca8beb.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryObstruct.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-obstruct-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Obstruct",
@@ -16821,6 +17046,8 @@
     "imageName": "primary-plated-round-734177dc2a.png",
     "imageUrl": "https://wiki.warframe.com/images/PrimaryPlatedRound.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/primary-plated-round-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Primary Plated Round",
@@ -16946,6 +17173,8 @@
     "imageName": "residual-boils-fc013616af.png",
     "imageUrl": "https://wiki.warframe.com/images/ResidualBoils.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/residual-boils-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Residual Boils",
@@ -17183,6 +17412,8 @@
     "imageName": "residual-malodor-7f9b19b80c.png",
     "imageUrl": "https://wiki.warframe.com/images/ResidualMalodor.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/residual-malodor-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Residual Malodor",
@@ -17420,6 +17651,8 @@
     "imageName": "residual-shock-7716292586.png",
     "imageUrl": "https://wiki.warframe.com/images/ResidualShock.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/residual-shock-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Residual Shock",
@@ -17657,6 +17890,8 @@
     "imageName": "residual-viremia-90b79be06b.png",
     "imageUrl": "https://wiki.warframe.com/images/ResidualViremia.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/residual-viremia-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Residual Viremia",
@@ -17894,6 +18129,8 @@
     "imageName": "secondary-deadhead-b7ca4709e8.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryDeadhead.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-deadhead-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Deadhead",
@@ -18083,6 +18320,8 @@
     "imageName": "secondary-dexterity-b6a67c2c29.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryDexterity.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-dexterity-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Dexterity",
@@ -18270,6 +18509,8 @@
     "imageName": "secondary-encumber-fa6b2690b9.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryEncumber.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-encumber-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Encumber",
@@ -18395,6 +18636,8 @@
     "imageName": "secondary-enervate-4355e3b990.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryEnervate.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-enervate-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Enervate",
@@ -18580,6 +18823,8 @@
     "imageName": "secondary-fortifier-c87086651a.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryFortifier.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-fortifier-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Fortifier",
@@ -18729,6 +18974,8 @@
     "imageName": "secondary-kinship-06c1006a92.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryKinship.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-kinship-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Kinship",
@@ -18854,6 +19101,8 @@
     "imageName": "secondary-merciless-1715e4c78c.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryMerciless.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-merciless-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Merciless",
@@ -19041,6 +19290,8 @@
     "imageName": "secondary-outburst-efcc102230.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryOutburst.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-outburst-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Outburst",
@@ -19226,6 +19477,8 @@
     "imageName": "secondary-shiver-687a4dc036.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondaryShiver.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-shiver-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Shiver",
@@ -19387,6 +19640,8 @@
     "imageName": "secondary-surge-9fef6964d4.png",
     "imageUrl": "https://wiki.warframe.com/images/SecondarySurge.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/secondary-surge-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Secondary Surge",
@@ -19524,6 +19779,8 @@
     "imageName": "shotgun-vendetta-73055eada2.png",
     "imageUrl": "https://wiki.warframe.com/images/ShotgunVendetta.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/shotgun-vendetta-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Shotgun Vendetta",
@@ -19685,6 +19942,8 @@
     "imageName": "theorem-contagion-743c5fe883.png",
     "imageUrl": "https://wiki.warframe.com/images/TheoremContagion.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/theorem-contagion-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Theorem Contagion",
@@ -20128,6 +20387,8 @@
     "imageName": "theorem-demulcent-dd778aa2b0.png",
     "imageUrl": "https://wiki.warframe.com/images/TheoremDemulcent.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/theorem-demulcent-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Theorem Demulcent",
@@ -20391,6 +20652,8 @@
     "imageName": "theorem-infection-78a12968eb.png",
     "imageUrl": "https://wiki.warframe.com/images/TheoremInfection.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/theorem-infection-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Theorem Infection",
@@ -20654,6 +20917,8 @@
     "imageName": "virtuos-forge-4cda16e8a4.png",
     "imageUrl": "https://wiki.warframe.com/images/VirtuosForge.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/virtuos-forge-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Virtuos Forge",
@@ -20759,6 +21024,8 @@
     "imageName": "virtuos-fury-020b8e3873.png",
     "imageUrl": "https://wiki.warframe.com/images/VirtuosFury.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/virtuos-fury-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Virtuos Fury",
@@ -20823,8 +21090,7 @@
           "type": "Virtuos Fury"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Adherent",
           "rarity": "Common",
@@ -20832,6 +21098,7 @@
           "type": "Virtuos Fury"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -20864,6 +21131,8 @@
     "imageName": "virtuos-ghost-7873577085.png",
     "imageUrl": "https://wiki.warframe.com/images/VirtuosGhost.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/virtuos-ghost-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Virtuos Ghost",
@@ -20928,8 +21197,7 @@
           "type": "Virtuos Ghost"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Architect",
           "rarity": "Common",
@@ -20937,6 +21205,7 @@
           "type": "Virtuos Ghost"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -20969,6 +21238,8 @@
     "imageName": "virtuos-shadow-2981df6026.png",
     "imageUrl": "https://wiki.warframe.com/images/VirtuosShadow.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/virtuos-shadow-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Virtuos Shadow",
@@ -21033,8 +21304,7 @@
           "type": "Virtuos Shadow"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Architect",
           "rarity": "Common",
@@ -21042,6 +21312,7 @@
           "type": "Virtuos Shadow"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -21074,6 +21345,8 @@
     "imageName": "virtuos-strike-18ed8199a5.png",
     "imageUrl": "https://wiki.warframe.com/images/VirtuosStrike.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/virtuos-strike-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Virtuos Strike",
@@ -21138,8 +21411,7 @@
           "type": "Virtuos Strike"
         }
       ],
-      "vendor": [],
-      "missions": [
+      "vendor": [
         {
           "location": "The Quills, Instrument",
           "rarity": "Common",
@@ -21147,6 +21419,7 @@
           "type": "Virtuos Strike"
         }
       ],
+      "missions": [],
       "count": 1,
       "status": "source_data_available"
     },
@@ -21179,6 +21452,8 @@
     "imageName": "virtuos-trojan-07ab808d70.png",
     "imageUrl": "https://wiki.warframe.com/images/VirtuosTrojan.png",
     "wikiThumbnail": null,
+    "cardImageEn": "/images/arcanes/virtuos-trojan-en.webp",
+    "cardImageFr": null,
     "translations": {
       "en": {
         "name": "Virtuos Trojan",

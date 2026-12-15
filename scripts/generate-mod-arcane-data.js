@@ -29,6 +29,23 @@ const CANCELLED_ARCANE_NAMES = new Set([
   "Arcane Temperance",
 ]);
 
+const MOD_VENDOR_PATTERN =
+  /Standing|Baro|Cetus|Entrati|Perrin|Red Veil|Steel Meridian|Arbiters|Cephalon|Hex|Syndicate/i;
+const ARCANE_VENDOR_PATTERN =
+  /Standing|Baro|Perrin Sequence|Red Veil|Steel Meridian|Arbiters of Hexis|Cephalon Suda|New Loka|Hex|Syndicate|Cavalero|Hok|The Quills|Onkko|Rude Zuud|Ostron|Solaris United|The Holdfasts/i;
+
+function getArcaneCardImage(name, language) {
+  const slug = name
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  const filename = `${slug}-${language}.webp`;
+  const filePath = path.join(root, "public", "images", "arcanes", filename);
+  return fs.existsSync(filePath) ? `/images/arcanes/${filename}` : null;
+}
+
 function normalizeItem(item) {
   const drops = (item.drops || []).map((drop) => ({
     location: drop.location,
@@ -52,6 +69,9 @@ function normalizeItem(item) {
     : item.wikiaThumbnail || item.imageName
       ? `https://cdn.warframestat.us/img/${item.imageName}`
       : null;
+  const vendorPattern = item.category === "Arcanes"
+    ? ARCANE_VENDOR_PATTERN
+    : MOD_VENDOR_PATTERN;
   let imageUrl = officialImageUrl;
   if (item.category === "Mods") {
     if (item.name === "Serration") {
@@ -87,6 +107,12 @@ function normalizeItem(item) {
     imageName: item.imageName || null,
     imageUrl,
     wikiThumbnail: item.wikiaThumbnail || null,
+    ...(item.category === "Arcanes"
+      ? {
+          cardImageEn: getArcaneCardImage(item.name, "en"),
+          cardImageFr: getArcaneCardImage(item.name, "fr"),
+        }
+      : {}),
     translations: {
       en: {
         name: item.name,
@@ -108,14 +134,10 @@ function normalizeItem(item) {
     acquisition: {
       drops,
       vendor: drops.filter((drop) =>
-        /Standing|Baro|Cetus|Entrati|Perrin|Red Veil|Steel Meridian|Arbiters|Cephalon|Hex|Syndicate/i.test(
-          `${drop.location} ${drop.type}`,
-        ),
+        vendorPattern.test(`${drop.location} ${drop.type}`),
       ),
       missions: drops.filter((drop) =>
-        !/Standing|Baro|Cetus|Entrati|Perrin|Red Veil|Steel Meridian|Arbiters|Cephalon|Hex|Syndicate/i.test(
-          `${drop.location} ${drop.type}`,
-        ),
+        !vendorPattern.test(`${drop.location} ${drop.type}`),
       ),
       count: drops.length,
       status:
@@ -162,7 +184,10 @@ function build(category) {
   return items;
 }
 
-const mods = build("Mods");
+const arcaneOnly = process.argv.includes("--arcanes-only");
+const mods = arcaneOnly
+  ? JSON.parse(fs.readFileSync(path.join(outputDir, "mods.json"), "utf8"))
+  : build("Mods");
 const arcanes = build("Arcanes");
 const previousManifestPath = path.join(outputDir, "manifest.json");
 const previousManifest = fs.existsSync(previousManifestPath)

@@ -375,7 +375,9 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
     duplicateCounts[`${displayName(item)}\u001f${item.type || ""}`] || 1;
 
   const cardAvailable = (item) => {
-    if (catalog.id === "arcanes") return Boolean(item.cardImageEn);
+    if (catalog.id === "arcanes") {
+      return Boolean(language === "fr" ? item.cardImageFr : item.cardImageEn);
+    }
     return language === "fr" ? Boolean(item.cardImageFr) : Boolean(item.cardImageEn);
   };
 
@@ -417,8 +419,9 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
       ? "catalog-card-image warframe-portrait"
       : "catalog-card-image";
     if (catalog.id === "arcanes") {
-      return item.cardImageEn
-        ? <img className={imageClass} src={item.cardImageEn} alt="" loading="lazy" />
+      const card = language === "fr" ? item.cardImageFr : item.cardImageEn;
+      return card
+        ? <img className={imageClass} src={card} alt="" loading="lazy" />
         : <span className="catalog-card-missing">—</span>;
     }
     if (catalog.id !== "mods") {
@@ -597,7 +600,7 @@ function ItemDetail({ item, kind, language, onBack }) {
   const frCard = item.cardImageFr || null;
 
   function RealCard({ locale, expanded = false }) {
-    const card = kind === "arcane" ? enCard : locale === "fr" ? frCard : enCard;
+    const card = locale === "fr" ? frCard : enCard;
     if (!card) {
       return (
         <div className={`real-card-missing ${expanded ? "lightbox" : ""}`}>
@@ -894,8 +897,8 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
             return (
               <div className="arsenal-slot arcane" key={`arcane-${index}`}>
                 <div className="arcane-art">
-                  {arcane?.cardImageEn
-                    ? <img src={arcane.cardImageEn} alt={arcane.name} loading="lazy" />
+                  {(language === "fr" ? arcane?.cardImageFr : arcane?.cardImageEn)
+                    ? <img src={language === "fr" ? arcane.cardImageFr : arcane.cardImageEn} alt={arcane.name} loading="lazy" />
                     : <span className="arcane-placeholder">—</span>}
                 </div>
                 <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
