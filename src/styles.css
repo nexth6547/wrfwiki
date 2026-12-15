@@ -349,19 +349,33 @@ body { font-size: 15px; }
   font-size: 24px; line-height: 1;
 }
 .item-detail-layout { grid-template-columns: minmax(0, 1fr) 320px; }
-.rank-stats {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
-  align-items: stretch;
-  gap: 10px;
-}
+.rank-stats { display: grid; gap: 10px; }
+.rank-stats-accordion { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+.rank-stats-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); }
 .rank-row {
-  min-width: 0; display: grid; align-content: start; gap: 8px;
-  border: 1px solid #252b30; background: #101418; padding: 14px;
+  min-width: 0; overflow: hidden; border: 1px solid #252b30; background: #101418;
 }
-.rank-row > span { color: #ca9463; font-size: 11px; }
-.rank-row p { margin: 0 0 4px; color: #aab3b6; font-size: 12px; line-height: 1.55; overflow-wrap: anywhere; }
-.rank-row p:last-child { margin-bottom: 0; }
+.rank-row-static { display: grid; align-content: start; gap: 8px; padding: 14px; }
+.rank-row-static > span { color: #ca9463; font-size: 11px; }
+.rank-row-static .rank-detail { padding: 0; }
+.rank-row.is-open { border-color: #78583f; }
+.rank-toggle {
+  width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 11px 14px; border: 0; background: transparent; color: #ca9463;
+  font: inherit; font-size: 12px; text-align: left; cursor: pointer;
+}
+.rank-toggle:focus-visible { outline: 2px solid #ca9463; outline-offset: -3px; }
+.rank-chevron {
+  width: 8px; height: 8px; flex: 0 0 8px; border-right: 1px solid #ca9463;
+  border-bottom: 1px solid #ca9463; transform: rotate(45deg); transition: transform .16s ease;
+}
+.rank-row.is-open .rank-chevron { transform: rotate(225deg); }
+.rank-detail { display: grid; gap: 8px; padding: 0 14px 13px; }
+.rank-detail p {
+  margin: 0; color: #aab3b6; font-size: 12px; line-height: 1.6;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+.rank-stat-change { color: #e6a56d; font-weight: 700; }
 .item-properties { margin: 0; }
 .item-properties div { display: grid; grid-template-columns: 1fr auto; gap: 10px; border-bottom: 1px solid #20262a; padding: 8px 0; }
 .item-properties div:last-child { border-bottom: 0; }

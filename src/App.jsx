@@ -376,7 +376,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
 
   const cardAvailable = (item) => {
     if (catalog.id === "arcanes") {
-      return Boolean(language === "fr" ? item.cardImageFr : item.cardImageEn);
+      return Boolean(language === "fr" ? item.cardImageFr || item.cardImageEn : item.cardImageEn);
     }
     return language === "fr" ? Boolean(item.cardImageFr) : Boolean(item.cardImageEn);
   };
@@ -419,7 +419,9 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
       ? "catalog-card-image warframe-portrait"
       : "catalog-card-image";
     if (catalog.id === "arcanes") {
-      const card = language === "fr" ? item.cardImageFr : item.cardImageEn;
+      const card = language === "fr"
+        ? item.cardImageFr || item.cardImageEn
+        : item.cardImageEn;
       return card
         ? <img className={imageClass} src={card} alt="" loading="lazy" />
         : <span className="catalog-card-missing">—</span>;
@@ -585,19 +587,64 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
   );
 }
 
+function rankStatSegments(currentStat, previousStat) {
+  const tokenize = (stat) => stat.match(/\s+|[+-]?\d+(?:[.,]\d+)?%?|[^\s\d]+/gu) || [];
+  const currentTokens = tokenize(currentStat);
+  if (previousStat === undefined) {
+    return currentTokens.map((text) => ({ text, changed: false }));
+  }
+
+  const previousTokens = tokenize(previousStat);
+  const lengths = Array.from(
+    { length: currentTokens.length + 1 },
+    () => new Uint16Array(previousTokens.length + 1),
+  );
+
+  for (let currentIndex = currentTokens.length - 1; currentIndex >= 0; currentIndex -= 1) {
+    for (let previousIndex = previousTokens.length - 1; previousIndex >= 0; previousIndex -= 1) {
+      lengths[currentIndex][previousIndex] = currentTokens[currentIndex] === previousTokens[previousIndex]
+        ? lengths[currentIndex + 1][previousIndex + 1] + 1
+        : Math.max(lengths[currentIndex + 1][previousIndex], lengths[currentIndex][previousIndex + 1]);
+    }
+  }
+
+  const changedTokens = new Set();
+  let currentIndex = 0;
+  let previousIndex = 0;
+  while (currentIndex < currentTokens.length && previousIndex < previousTokens.length) {
+    if (currentTokens[currentIndex] === previousTokens[previousIndex]) {
+      currentIndex += 1;
+      previousIndex += 1;
+    } else if (lengths[currentIndex + 1][previousIndex] >= lengths[currentIndex][previousIndex + 1]) {
+      changedTokens.add(currentIndex);
+      currentIndex += 1;
+    } else {
+      previousIndex += 1;
+    }
+  }
+  while (currentIndex < currentTokens.length) {
+    changedTokens.add(currentIndex);
+    currentIndex += 1;
+  }
+
+  return currentTokens.map((text, index) => ({ text, changed: changedTokens.has(index) }));
+}
+
 function ItemDetail({ item, kind, language, onBack }) {
   const [imageExpanded, setImageExpanded] = useState(false);
+  const [openRank, setOpenRank] = useState(0);
   const enName = item.translations?.en?.name || item.name;
   const frName = item.translations?.fr?.name || enName;
   const enDescription = item.translations?.en?.description;
   const frDescription = item.translations?.fr?.description;
-  const maxRankStats = item.levelStats?.[item.levelStats.length - 1]?.stats || [];
   const displayedRankStats =
     language === "fr" && item.levelStatsFr?.length
       ? item.levelStatsFr
       : item.levelStats || [];
   const enCard = item.cardImageEn || null;
-  const frCard = item.cardImageFr || null;
+  const frCard = kind === "arcane"
+    ? item.cardImageFr || enCard
+    : item.cardImageFr || null;
   const isFrench = language === "fr";
   const rarityLabel = isFrench
     ? ({ Common: "Commun", Uncommon: "Peu commun", Rare: "Rare", Legendary: "Légendaire" }[item.rarity] || item.rarity)
@@ -622,7 +669,9 @@ function ItemDetail({ item, kind, language, onBack }) {
       <img
         className={expanded ? "real-card expanded" : "real-card"}
         src={card}
-        alt={`${locale.toUpperCase()} - ${locale === "fr" ? frName : enName}`}
+        alt={kind === "arcane"
+          ? (locale === "fr" ? frName : enName)
+          : `${locale.toUpperCase()} - ${locale === "fr" ? frName : enName}`}
       />
     );
   }
@@ -718,21 +767,56 @@ function ItemDetail({ item, kind, language, onBack }) {
             <div className="section-label">
               {language === "fr" ? "STATISTIQUES PAR RANG" : "STATS BY RANK"}
             </div>
-            <div className="rank-stats">
-              {displayedRankStats?.length ? displayedRankStats.map((rank, index) => (
-                <div className="rank-row" key={index}>
-                  <span>
-                    {index === displayedRankStats.length - 1
-                      ? "Max"
-                      : `${isFrench ? "Rang" : "Rank"} ${index}`}
-                  </span>
-                  <div>
-                    {(rank.stats || []).map((stat, statIndex) => (
-                      <p key={statIndex}>{stat}</p>
-                    ))}
-                  </div>
-                </div>
-              )) : <p className="empty-state">Aucune statistique détaillée n'est disponible.</p>}
+            <div className={`rank-stats ${kind === "arcane" ? "rank-stats-accordion" : "rank-stats-grid"}`}>
+              {displayedRankStats?.length ? displayedRankStats.map((rank, index) => {
+                const rankLabel = index === displayedRankStats.length - 1
+                  ? "Max"
+                  : `${isFrench ? "Rang" : "Rank"} ${index}`;
+
+                if (kind !== "arcane") {
+                  return (
+                    <div className="rank-row rank-row-static" key={index}>
+                      <span>{rankLabel}</span>
+                      <div className="rank-detail">
+                        {(rank.stats || []).map((stat, statIndex) => <p key={statIndex}>{stat}</p>)}
+                      </div>
+                    </div>
+                  );
+                }
+
+                return (
+                  <section className={`rank-row ${openRank === index ? "is-open" : ""}`} key={index}>
+                    <button
+                      className="rank-toggle"
+                      type="button"
+                      aria-expanded={openRank === index}
+                      aria-controls={openRank === index ? `rank-detail-${index}` : undefined}
+                      onClick={() => setOpenRank((current) => current === index ? null : index)}
+                    >
+                      <span>{rankLabel}</span>
+                      <span className="rank-chevron" aria-hidden="true" />
+                    </button>
+                    {openRank === index && (
+                      <div className="rank-detail" id={`rank-detail-${index}`}>
+                        {(rank.stats || []).map((stat, statIndex) => {
+                          const previousStat = index > 0
+                            ? displayedRankStats[index - 1]?.stats?.[statIndex]
+                            : undefined;
+                          return (
+                            <p key={statIndex}>
+                              {rankStatSegments(stat, previousStat).map((segment, segmentIndex) => (
+                                segment.changed
+                                  ? <strong className="rank-stat-change" key={segmentIndex}>{segment.text}</strong>
+                                  : segment.text
+                              ))}
+                            </p>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </section>
+                );
+              }) : <p className="empty-state">Aucune statistique détaillée n'est disponible.</p>}
             </div>
           </section>
         </article>
@@ -903,11 +987,14 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
             const arcane = arcaneName
               ? enrichedArcanes.find((item) => item.name === arcaneName)
               : null;
+            const arcaneCard = language === "fr"
+              ? arcane?.cardImageFr || arcane?.cardImageEn
+              : arcane?.cardImageEn;
             return (
               <div className="arsenal-slot arcane" key={`arcane-${index}`}>
                 <div className="arcane-art">
-                  {(language === "fr" ? arcane?.cardImageFr : arcane?.cardImageEn)
-                    ? <img src={language === "fr" ? arcane.cardImageFr : arcane.cardImageEn} alt={arcane.name} loading="lazy" />
+                  {arcaneCard
+                    ? <img src={arcaneCard} alt={arcane.name} loading="lazy" />
                     : <span className="arcane-placeholder">—</span>}
                 </div>
                 <strong>{arcane ? (language === "fr" ? arcane.nameFr || arcane.name : arcane.name) : "Arcane"}</strong>
