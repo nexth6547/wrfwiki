@@ -45,6 +45,14 @@ button { cursor: pointer; }
 .nav button:hover, .collection:hover { color: #edf0f2; background: #14181b; }
 .nav-icon { width: 18px; text-align: center; color: #e5944c; }
 .nav-count { margin-left: auto; color: #aeb4b7; font-size: 11px; }
+.nav-detail-group { min-width: 0; }
+.nav-detail-heading {
+  display: flex; align-items: center; gap: 8px; padding: 9px 10px 5px;
+  color: #7f898f; font-size: 13px;
+}
+.nav-detail-heading > span:first-child { min-width: 0; display: flex; align-items: center; }
+.nav-detail-links { display: grid; gap: 2px; padding-left: 12px; }
+.nav-detail-links button { padding: 8px 10px; font-size: 12px; }
 .sidebar-section { margin-top: 28px; }
 .sidebar-section p {
   margin: 0 10px 8px; color: #596269; font-size: 9px; letter-spacing: .18em;

@@ -123,7 +123,6 @@ function App() {
   const [catalogId, setCatalogId] = useState("warframes");
   const [language, setLanguage] = useState("fr");
   const [selectedDetail, setSelectedDetail] = useState(null);
-  const [selectedMesaVariant, setSelectedMesaVariant] = useState(mesa.variantsData[0].name);
 
   const activeCatalog = catalogs.find((catalog) => catalog.id === catalogId);
   const filteredItems = useMemo(() => {
@@ -146,8 +145,7 @@ function App() {
   }
 
   function openMesa(variantName = mesa.variantsData[0].name) {
-    setSelectedMesaVariant(variantName);
-    setSection("mesa");
+    setSection(variantName === mesa.variantsData[1].name ? "mesaPrime" : "mesa");
   }
 
   return (
@@ -167,10 +165,16 @@ function App() {
           <button className={section === "home" ? "active" : ""} onClick={() => setSection("home")}>
             <span className="nav-icon">⌂</span> {appText(language, "home")}
           </button>
-          <button className={section === "mesa" ? "active" : ""} onClick={() => setSection("mesa")}>
-            <span className="nav-icon">◇</span> {appText(language, "detail")}
-            <span className="nav-count">1</span>
-          </button>
+          <div className="nav-detail-group">
+            <div className="nav-detail-heading">
+              <span><span className="nav-icon">◇</span> {appText(language, "detail")}</span>
+              <span className="nav-count">2</span>
+            </div>
+            <div className="nav-detail-links">
+              <button className={section === "mesa" ? "active" : ""} onClick={() => openMesa("Mesa")}>Mesa</button>
+              <button className={section === "mesaPrime" ? "active" : ""} onClick={() => openMesa("Mesa Prime")}>Mesa Prime</button>
+            </div>
+          </div>
           <button className={section === "catalog" ? "active" : ""} onClick={() => openCatalog("warframes")}>
             <span className="nav-icon">▦</span> {appText(language, "catalog")}
           </button>
@@ -207,7 +211,8 @@ function App() {
             language={language}
           />
         )}
-        {section === "mesa" && <MesaDetail language={language} initialVariantName={selectedMesaVariant} />}
+        {section === "mesa" && <MesaDetail language={language} variantName="Mesa" />}
+        {section === "mesaPrime" && <MesaDetail language={language} variantName="Mesa Prime" />}
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
@@ -1146,12 +1151,10 @@ function SarynDetail({ language }) {
   );
 }
 
-function MesaDetail({ language, initialVariantName = "Mesa" }) {
+function MesaDetail({ language, variantName = "Mesa" }) {
   const base = mesa.variantsData[0];
   const prime = mesa.variantsData[1];
-  const [selectedVariantName, setSelectedVariantName] = useState(initialVariantName);
-  const selectedVariant = mesa.variantsData.find((variant) => variant.name === selectedVariantName) || base;
-  const comparisonVariant = selectedVariant.name === base.name ? prime : base;
+  const selectedVariant = mesa.variantsData.find((variant) => variant.name === variantName) || base;
   const maxBaseStats = {
     health: Math.max(base.base.health, prime.base.health),
     shield: Math.max(base.base.shield, prime.base.shield),
@@ -1234,30 +1237,33 @@ function MesaDetail({ language, initialVariantName = "Mesa" }) {
           <section className="content-section">
             <div className="section-label">ACQUISITION</div>
             <div className="acquisition-grid">
-              <div className="acquisition-card">
-                <span className="variant-label">MESA</span>
-                <h3>{language === "fr" ? "Assassinat & Circuit" : "Assassination & Circuit"}</h3>
-                <p>{language === "fr"
-                  ? `Plan principal : Acheter au Marché en jeu · ${mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("fr-FR")} crédits`
-                  : `Main blueprint: Purchase in the in-game Market · ${mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("en-US")} credits`}</p>
-                {mesa.acquisition.mesa.components.map((component) => (
-                  <div className="component-row" key={component.name}>
-                    <strong>{component.name}</strong>
-                    <span>{component.chance}</span>
-                  </div>
-                ))}
-                <small>{mesa.acquisition.mesa.questRequirementForBossKey} · {mesa.acquisition.mesa.bossKey}</small>
-              </div>
-              <div className="acquisition-card">
-                <span className="variant-label prime">MESA PRIME · {mesa.acquisition.mesaPrime.status}</span>
-                <h3>Relique du Néant</h3>
-                {mesa.acquisition.mesaPrime.components.map((component) => (
-                  <div className="relic-row" key={component.name}>
-                    <strong>{component.name}</strong>
-                    <span>{component.relics.slice(0, 4).join(" · ")}{component.relics.length > 4 ? " · +" : ""}</span>
-                  </div>
-                ))}
-              </div>
+              {selectedVariant.name === base.name ? (
+                <div className="acquisition-card">
+                  <span className="variant-label">MESA</span>
+                  <h3>{language === "fr" ? "Assassinat & Circuit" : "Assassination & Circuit"}</h3>
+                  <p>{language === "fr"
+                    ? `Plan principal : Acheter au Marché en jeu · ${mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("fr-FR")} crédits`
+                    : `Main blueprint: Purchase in the in-game Market · ${mesa.acquisition.mesa.mainBlueprint.costCredits.toLocaleString("en-US")} credits`}</p>
+                  {mesa.acquisition.mesa.components.map((component) => (
+                    <div className="component-row" key={component.name}>
+                      <strong>{component.name}</strong>
+                      <span>{component.chance}</span>
+                    </div>
+                  ))}
+                  <small>{mesa.acquisition.mesa.questRequirementForBossKey} · {mesa.acquisition.mesa.bossKey}</small>
+                </div>
+              ) : (
+                <div className="acquisition-card">
+                  <span className="variant-label prime">MESA PRIME · {mesa.acquisition.mesaPrime.status}</span>
+                  <h3>Relique du Néant</h3>
+                  {mesa.acquisition.mesaPrime.components.map((component) => (
+                    <div className="relic-row" key={component.name}>
+                      <strong>{component.name}</strong>
+                      <span>{component.relics.slice(0, 4).join(" · ")}{component.relics.length > 4 ? " · +" : ""}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
           </section>
         </article>
@@ -1265,19 +1271,6 @@ function MesaDetail({ language, initialVariantName = "Mesa" }) {
         <aside className="detail-aside">
           <section className="aside-card">
             <div className="aside-title">STATISTIQUES</div>
-            <div className="variant-tabs" role="group" aria-label="Variante de Mesa">
-              {mesa.variantsData.map((variant) => (
-                <button
-                  type="button"
-                  key={variant.name}
-                  className={selectedVariant.name === variant.name ? "active" : ""}
-                  aria-pressed={selectedVariant.name === variant.name}
-                  onClick={() => setSelectedVariantName(variant.name)}
-                >
-                  {variant.name}
-                </button>
-              ))}
-            </div>
             <StatBar
               label="Santé"
               value={selectedVariant.base.health}
@@ -1299,12 +1292,6 @@ function MesaDetail({ language, initialVariantName = "Mesa" }) {
               fill={selectedVariant.base.energy / maxBaseStats.energy * 100}
               accent
             />
-            <div className="variant-compare">
-              <span>{comparisonVariant.name}</span>
-              <b>{comparisonVariant.base.health - selectedVariant.base.health > 0 ? "+" : ""}{comparisonVariant.base.health - selectedVariant.base.health} santé</b>
-              <b>{comparisonVariant.base.armor - selectedVariant.base.armor > 0 ? "+" : ""}{comparisonVariant.base.armor - selectedVariant.base.armor} armure</b>
-              <b>{comparisonVariant.base.energy - selectedVariant.base.energy > 0 ? "+" : ""}{comparisonVariant.base.energy - selectedVariant.base.energy} énergie</b>
-            </div>
           </section>
 
           <section className="aside-card">
