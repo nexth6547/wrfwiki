@@ -123,6 +123,7 @@ function App() {
   const [catalogId, setCatalogId] = useState("warframes");
   const [language, setLanguage] = useState("fr");
   const [selectedDetail, setSelectedDetail] = useState(null);
+  const [selectedMesaVariant, setSelectedMesaVariant] = useState(mesa.variantsData[0].name);
 
   const activeCatalog = catalogs.find((catalog) => catalog.id === catalogId);
   const filteredItems = useMemo(() => {
@@ -142,6 +143,11 @@ function App() {
     setCatalogId(id);
     setQuery("");
     setSection("catalog");
+  }
+
+  function openMesa(variantName = mesa.variantsData[0].name) {
+    setSelectedMesaVariant(variantName);
+    setSection("mesa");
   }
 
   return (
@@ -196,19 +202,19 @@ function App() {
       <main>
         {section === "home" && (
           <Home
-            onOpenMesa={() => setSection("mesa")}
+            onOpenMesa={() => openMesa()}
             onOpenCatalog={openCatalog}
             language={language}
           />
         )}
-        {section === "mesa" && <MesaDetail language={language} />}
+        {section === "mesa" && <MesaDetail language={language} initialVariantName={selectedMesaVariant} />}
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
             items={activeCatalog.items}
             query={query}
             onQuery={setQuery}
-            onOpenMesa={catalogId === "warframes" ? () => setSection("mesa") : null}
+            onOpenMesa={catalogId === "warframes" ? openMesa : null}
             language={language}
             onOpenDetail={(item, kind) => {
               setSelectedDetail({ item, kind });
@@ -439,8 +445,8 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
   };
 
   const openItem = (item) => {
-    const isMesa = catalog.id === "warframes" && item.name === "Mesa";
-    if (isMesa) return onOpenMesa();
+    const isMesa = catalog.id === "warframes" && (item.name === "Mesa" || item.name === "Mesa Prime");
+    if (isMesa) return onOpenMesa(item.name);
     if (catalog.id === "warframes" && item.name === "Saryn") return setSection("saryn");
     if (catalog.id === "mods" || catalog.id === "arcanes") {
       return onOpenDetail(item, catalog.id === "arcanes" ? "arcane" : "mod");
@@ -545,7 +551,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
               <span>{enriched ? appText(language, "acquisition") : appText(language, "uniqueId")}</span>
             </div>
             {visibleItems.map((item) => {
-              const isMesa = catalog.id === "warframes" && item.name === "Mesa";
+              const isMesa = catalog.id === "warframes" && (item.name === "Mesa" || item.name === "Mesa Prime");
               return (
                 <button
                   className="table-row"
@@ -1140,10 +1146,10 @@ function SarynDetail({ language }) {
   );
 }
 
-function MesaDetail({ language }) {
+function MesaDetail({ language, initialVariantName = "Mesa" }) {
   const base = mesa.variantsData[0];
   const prime = mesa.variantsData[1];
-  const [selectedVariantName, setSelectedVariantName] = useState(base.name);
+  const [selectedVariantName, setSelectedVariantName] = useState(initialVariantName);
   const selectedVariant = mesa.variantsData.find((variant) => variant.name === selectedVariantName) || base;
   const comparisonVariant = selectedVariant.name === base.name ? prime : base;
   const maxBaseStats = {
