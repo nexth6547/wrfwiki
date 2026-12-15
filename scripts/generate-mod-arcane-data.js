@@ -33,15 +33,45 @@ const MOD_VENDOR_PATTERN =
   /Standing|Baro|Cetus|Entrati|Perrin|Red Veil|Steel Meridian|Arbiters|Cephalon|Hex|Syndicate/i;
 const ARCANE_VENDOR_PATTERN =
   /Standing|Baro|Perrin Sequence|Red Veil|Steel Meridian|Arbiters of Hexis|Cephalon Suda|New Loka|Hex|Syndicate|Cavalero|Hok|The Quills|Onkko|Rude Zuud|Ostron|Solaris United|The Holdfasts/i;
+const VERIFIED_MOD_FRENCH_CARD_FILES = new Map([
+  [
+    "/Lotus/Upgrades/Mods/Shotgun/Expert/WeaponFreezeDamageModExpert",
+    "etreinte-glaciale-accrue-fr.webp",
+  ],
+]);
 
-function getArcaneCardImage(name, language) {
-  const slug = name
-    .toLowerCase()
-    .normalize("NFD")
+function slug(value) {
+  return value
+    .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
-  const filename = `${slug}-${language}.webp`;
+}
+
+function getModCardImage(item, language) {
+  const id = slug(item.name);
+  const imagesDir = path.join(root, "public", "images");
+  const directories = language === "fr"
+    ? [path.join(imagesDir, "mods"), path.join(imagesDir, "mods-fr")]
+    : [path.join(imagesDir, "mods")];
+  const candidates = directories.flatMap((directory) =>
+    ["webp", "png"].map((extension) =>
+      path.join(directory, `${id}-${language}.${extension}`),
+    ),
+  );
+  const override = language === "fr" && VERIFIED_MOD_FRENCH_CARD_FILES.has(item.uniqueName)
+    ? path.join(imagesDir, "mods", VERIFIED_MOD_FRENCH_CARD_FILES.get(item.uniqueName))
+    : null;
+  const filePath = candidates.find((candidate) => fs.existsSync(candidate))
+    || (override && fs.existsSync(override) ? override : null);
+  return filePath
+    ? `/${path.relative(path.join(root, "public"), filePath).split(path.sep).join("/")}`
+    : null;
+}
+
+function getArcaneCardImage(name, language) {
+  const filename = `${slug(name)}-${language}.webp`;
   const filePath = path.join(root, "public", "images", "arcanes", filename);
   return fs.existsSync(filePath) ? `/images/arcanes/${filename}` : null;
 }
@@ -112,6 +142,11 @@ function normalizeItem(item) {
           cardImageEn: getArcaneCardImage(item.name, "en"),
           cardImageFr: getArcaneCardImage(item.name, "en"),
         }
+      : item.category === "Mods"
+        ? {
+            cardImageEn: getModCardImage(item, "en"),
+            cardImageFr: getModCardImage(item, "fr"),
+          }
       : {}),
     translations: {
       en: {
