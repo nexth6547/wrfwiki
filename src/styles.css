@@ -579,7 +579,7 @@ body { font-size: 15px; }
   align-content: center;
   row-gap: 0;
   padding: 18px 4px 4px;
-  overflow: hidden;
+  overflow: visible;
 }
 .arsenal-slot.aura img, .arsenal-slot.exilus img {
   width: 96px; height: 84px; max-width: 96%; max-height: 84px;
@@ -600,16 +600,27 @@ body { font-size: 15px; }
   align-content: center;
   row-gap: 2px;
   z-index: 0;
-  transform-origin: center;
   cursor: zoom-in;
-  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
 }
-.arsenal-slot.mod:hover {
+.arsenal-slot.mod, .arsenal-slot.aura, .arsenal-slot.exilus {
+  transition: box-shadow .18s ease, border-color .18s ease;
+}
+.arsenal-slot.mod img, .arsenal-slot.aura img, .arsenal-slot.exilus img {
+  position: relative;
+  z-index: 1;
+  transition: transform .18s ease, filter .18s ease;
+}
+.arsenal-slot.mod:hover, .arsenal-slot.aura:hover, .arsenal-slot.exilus:hover {
   z-index: 8;
-  transform: scale(1.35);
   border-color: #c68d5d;
   box-shadow: 0 12px 28px rgba(0,0,0,.72);
 }
+.arsenal-slot.mod:hover img, .arsenal-slot.aura:hover img, .arsenal-slot.exilus:hover img {
+  z-index: 2;
+  transform: scale(2.2);
+  filter: drop-shadow(0 5px 10px rgba(0,0,0,.8));
+}
+.arsenal-slot.aura, .arsenal-slot.exilus { cursor: zoom-in; }
 .arsenal-slot.mod img {
   width: 96px;
   height: 92px;
