@@ -10,6 +10,7 @@ import enrichedMods from "../data/enriched/mods.json";
 import enrichedArcanes from "../data/enriched/arcanes.json";
 import mesa from "../data/warframes/mesa.json";
 import saryn from "../data/warframes/saryn.json";
+import ash from "../data/warframes/ash.json";
 import abilityManifest from "../public/images/abilities-manifest.json";
 import catalogImageManifest from "../public/images/catalog-images-manifest.json";
 import warframeTranslations from "../data/translations/warframes.json";
@@ -144,8 +145,14 @@ function App() {
     setSection("catalog");
   }
 
-  function openMesa(variantName = mesa.variantsData[0].name) {
-    setSection(variantName === mesa.variantsData[1].name ? "mesaPrime" : "mesa");
+  function openDetailedWarframe(name) {
+    const sections = {
+      Mesa: "mesa",
+      "Mesa Prime": "mesaPrime",
+      Ash: "ash",
+      "Ash Prime": "ashPrime",
+    };
+    if (sections[name]) setSection(sections[name]);
   }
 
   return (
@@ -171,8 +178,10 @@ function App() {
               <span className="nav-count">2</span>
             </div>
             <div className="nav-detail-links">
-              <button className={section === "mesa" ? "active" : ""} onClick={() => openMesa("Mesa")}>Mesa</button>
-              <button className={section === "mesaPrime" ? "active" : ""} onClick={() => openMesa("Mesa Prime")}>Mesa Prime</button>
+              <button className={section === "mesa" ? "active" : ""} onClick={() => openDetailedWarframe("Mesa")}>Mesa</button>
+              <button className={section === "mesaPrime" ? "active" : ""} onClick={() => openDetailedWarframe("Mesa Prime")}>Mesa Prime</button>
+              <button className={section === "ash" ? "active" : ""} onClick={() => openDetailedWarframe("Ash")}>Ash</button>
+              <button className={section === "ashPrime" ? "active" : ""} onClick={() => openDetailedWarframe("Ash Prime")}>Ash Prime</button>
             </div>
           </div>
           <button className={section === "catalog" ? "active" : ""} onClick={() => openCatalog("warframes")}>
@@ -206,20 +215,22 @@ function App() {
       <main>
         {section === "home" && (
           <Home
-            onOpenMesa={() => openMesa()}
+            onOpenMesa={() => openDetailedWarframe("Mesa")}
             onOpenCatalog={openCatalog}
             language={language}
           />
         )}
         {section === "mesa" && <MesaDetail language={language} variantName="Mesa" />}
         {section === "mesaPrime" && <MesaDetail language={language} variantName="Mesa Prime" />}
+        {section === "ash" && <AshDetail language={language} variantName="Ash" />}
+        {section === "ashPrime" && <AshDetail language={language} variantName="Ash Prime" />}
         {section === "catalog" && (
           <Catalog
             catalog={activeCatalog}
             items={activeCatalog.items}
             query={query}
             onQuery={setQuery}
-            onOpenMesa={catalogId === "warframes" ? openMesa : null}
+            onOpenWarframeDetail={catalogId === "warframes" ? openDetailedWarframe : null}
             language={language}
             onOpenDetail={(item, kind) => {
               setSelectedDetail({ item, kind });
@@ -317,7 +328,7 @@ function Home({ onOpenMesa, onOpenCatalog, language }) {
   );
 }
 
-function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenDetail }) {
+function Catalog({ catalog, items, query, onQuery, onOpenWarframeDetail, language, onOpenDetail }) {
   const enriched = catalog.id === "mods"
     ? enrichedMods
     : catalog.id === "arcanes"
@@ -450,8 +461,9 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
   };
 
   const openItem = (item) => {
-    const isMesa = catalog.id === "warframes" && (item.name === "Mesa" || item.name === "Mesa Prime");
-    if (isMesa) return onOpenMesa(item.name);
+    const hasDetailedPage = catalog.id === "warframes"
+      && ["Mesa", "Mesa Prime", "Ash", "Ash Prime"].includes(item.name);
+    if (hasDetailedPage) return onOpenWarframeDetail(item.name);
     if (catalog.id === "warframes" && item.name === "Saryn") return setSection("saryn");
     if (catalog.id === "mods" || catalog.id === "arcanes") {
       return onOpenDetail(item, catalog.id === "arcanes" ? "arcane" : "mod");
@@ -556,7 +568,8 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
               <span>{enriched ? appText(language, "acquisition") : appText(language, "uniqueId")}</span>
             </div>
             {visibleItems.map((item) => {
-              const isMesa = catalog.id === "warframes" && (item.name === "Mesa" || item.name === "Mesa Prime");
+              const hasDetailedPage = catalog.id === "warframes"
+                && ["Mesa", "Mesa Prime", "Ash", "Ash Prime"].includes(item.name);
               return (
                 <button
                   className="table-row"
@@ -581,7 +594,7 @@ function Catalog({ catalog, items, query, onQuery, onOpenMesa, language, onOpenD
                       <code>{item.uniqueName}</code>
                     </>
                   )}
-                  {isMesa && <b className="mesa-badge">Fiche</b>}
+                  {hasDetailedPage && <b className="mesa-badge">Fiche</b>}
                 </button>
               );
             })}
@@ -927,12 +940,18 @@ function WarframeArsenal({ frameName, language, recommendedModNames = [], recomm
   const capacity = baseCapacity + auraBonus + exilusBonus;
   const remaining = capacity - used;
 
-  const auraMod = frameName === "Mesa"
+  const isMesa = frameName.startsWith("Mesa");
+  const isAsh = frameName.startsWith("Ash");
+  const auraMod = isMesa
     ? enrichedMods.find((item) => item.name === "Growing Power")
-    : enrichedMods.find((item) => item.name === "Pistol Amp");
-  const exilusMod = frameName === "Mesa"
+    : isAsh
+      ? enrichedMods.find((item) => item.name === "Steel Charge")
+      : enrichedMods.find((item) => item.name === "Pistol Amp");
+  const exilusMod = isMesa
     ? enrichedMods.find((item) => item.name === "Mesa's Waltz")
-    : enrichedMods.find((item) => item.name === "Cunning Drift");
+    : isAsh
+      ? enrichedMods.find((item) => item.name === "Power Drift")
+      : enrichedMods.find((item) => item.name === "Cunning Drift");
 
   const renderMod = (mod, index) => {
     if (!mod) {
@@ -1160,6 +1179,7 @@ function MesaDetail({ language, variantName = "Mesa" }) {
     shield: Math.max(base.base.shield, prime.base.shield),
     armor: Math.max(base.base.armor, prime.base.armor),
     energy: Math.max(base.base.energy, prime.base.energy),
+    sprintSpeed: Math.max(base.base.sprintSpeed, prime.base.sprintSpeed),
   };
   const selectedBuild = mesa.builds.variants?.[selectedVariant.name] || mesa.builds.general;
   const portrait = selectedVariant.name === prime.name
@@ -1326,6 +1346,179 @@ function MesaDetail({ language, variantName = "Mesa" }) {
         language={language}
         recommendedModNames={selectedBuild.recommendedMods || []}
         recommendedArcanes={mesa.arcanes?.warframe?.map((arcane) => arcane.name).slice(0, 2) || []}
+      />
+    </div>
+  );
+}
+
+function AshDetail({ language, variantName = "Ash" }) {
+  const base = ash.variantsData[0];
+  const prime = ash.variantsData[1];
+  const variant = ash.variantsData.find((entry) => entry.name === variantName) || base;
+  const isPrime = variant.name === prime.name;
+  const isFrench = language === "fr";
+  const localized = ash.localized?.[language] || ash.localized.en;
+  const build = ash.builds.variants?.[variant.name] || ash.builds.general;
+  const portrait = isPrime ? "/images/warframes/ash-prime.webp" : "/images/warframes/ash.webp";
+  const maxBaseStats = {
+    health: Math.max(base.base.health, prime.base.health),
+    shield: Math.max(base.base.shield, prime.base.shield),
+    armor: Math.max(base.base.armor, prime.base.armor),
+    energy: Math.max(base.base.energy, prime.base.energy),
+  };
+  const statNames = isFrench
+    ? { Strength: "Puissance", Duration: "Durée", Range: "Portée", Efficiency: "Efficacité" }
+    : {};
+  const acquisition = isPrime ? ash.acquisition.ashPrime : ash.acquisition.ash;
+
+  return (
+    <div className="page detail-page">
+      <header className="topbar">
+        <div className="crumb"><span>Warframes</span><b>/</b><strong>{variant.name}</strong></div>
+        <span className="phase verified-phase">✓ {isFrench ? "Fiche détaillée" : "Detailed record"}</span>
+      </header>
+
+      <section className="detail-hero">
+        <div className="detail-identity">
+          <span className="kicker">WARFRAME · STEALTH · FINISHER</span>
+          <h1>{variant.name}</h1>
+          <p>{localized.description}</p>
+          <div className="role-tags">
+            {(localized.role || ash.role).map((role) => <span key={role}>{role}</span>)}
+          </div>
+        </div>
+        <div className="detail-sigil"><img src={portrait} alt={variant.name} /></div>
+      </section>
+
+      <div className="detail-layout">
+        <article className="detail-main">
+          <section className="content-section">
+            <div className="section-label">{isFrench ? "PASSIF" : "PASSIVE"}</div>
+            <div className="passive-card">
+              <div className="ability-number">A</div>
+              <div>
+                <h3>{isFrench ? ash.passive.nameFr : ash.passive.name}</h3>
+                <p>{isFrench ? ash.passive.descriptionFr : ash.passive.description}</p>
+              </div>
+            </div>
+          </section>
+
+          <section className="content-section">
+            <div className="section-label">{isFrench ? "CAPACITÉS" : "ABILITIES"}</div>
+            <div className="abilities">
+              {ash.abilities.map((ability) => {
+                const icon = abilityManifest.warframes?.[variant.name]?.find((entry) =>
+                  entry.name === ability.name,
+                )?.localImage;
+                const details = [
+                  [isFrench ? "Énergie" : "Energy", isFrench ? ability.energyFr || ability.energy : ability.energy],
+                  [isFrench ? "Puissance" : "Strength", isFrench ? ability.strengthFr || ability.strength : ability.strength],
+                  [isFrench ? "Durée" : "Duration", isFrench ? ability.durationFr || ability.duration : ability.duration],
+                  [isFrench ? "Portée" : "Range", isFrench ? ability.rangeFr || ability.range : ability.range],
+                ].filter(([, value]) => value);
+                const notes = isFrench ? ability.notesFr : ability.notes;
+                return (
+                  <div className="ability-card" key={ability.name}>
+                    {icon
+                      ? <img className="ability-icon" src={icon} alt="" />
+                      : <span className="ability-number">{ability.type}</span>}
+                    <div>
+                      <h3>{isFrench ? ability.nameFr : ability.name}</h3>
+                      <p>{isFrench ? ability.descriptionFr : ability.description}</p>
+                      <div className="ability-stats">
+                        {details.map(([label, value]) => <span key={label}><b>{label}</b> {value}</span>)}
+                      </div>
+                      {notes?.map((note) => <small key={note}>{note}</small>)}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+
+          <section className="content-section">
+            <div className="section-label">{isFrench ? "OBTENTION" : "ACQUISITION"}</div>
+            <div className="acquisition-grid">
+              {!isPrime ? (
+                <div className="acquisition-card">
+                  <span className="variant-label">ASH</span>
+                  <h3>{isFrench ? "Schéma et composants" : "Blueprint and components"}</h3>
+                  <p>{isFrench ? acquisition.mainBlueprint.methodFr : acquisition.mainBlueprint.method} · {acquisition.mainBlueprint.costCredits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "Credits"}</p>
+                  {acquisition.components.map((component) => (
+                    <div key={component.name}>
+                      <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
+                      {component.drops.map((drop) => (
+                        <div className="relic-row" key={drop.location}>
+                          <strong>{drop.location}</strong>
+                          <span>{drop.rarity} · {(drop.chance * 100).toLocaleString(isFrench ? "fr-FR" : "en-US", { maximumFractionDigits: 2 })}%</span>
+                        </div>
+                      ))}
+                    </div>
+                  ))}
+                  <small>{isFrench ? "Construction" : "Crafting"}: {acquisition.crafting.credits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "credits"} · {acquisition.crafting.orokinCells} Orokin Cell · {isFrench ? "72 heures" : acquisition.crafting.buildTime}</small>
+                </div>
+              ) : (
+                <div className="acquisition-card">
+                  <span className="variant-label prime">ASH PRIME · {isFrench ? acquisition.statusFr : acquisition.status}</span>
+                  <h3>{isFrench ? "Accès et reliques" : "Access and relics"}</h3>
+                  <p>{isFrench ? acquisition.methodFr : acquisition.method}</p>
+                  {acquisition.components.map((component) => (
+                    <div key={component.name}>
+                      <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
+                      <p className="prime-relic-list">{component.relics.join(" · ")}</p>
+                    </div>
+                  ))}
+                  <small>{isFrench ? "Reliques répertoriées par WFCD; l'accès actuel passe par Perita." : "WFCD-listed relics; current access is through Perita."}</small>
+                </div>
+              )}
+            </div>
+          </section>
+        </article>
+
+        <aside className="detail-aside">
+          <section className="aside-card">
+            <div className="aside-title">{isFrench ? "STATISTIQUES" : "STATISTICS"}</div>
+            <StatBar label={isFrench ? "Santé" : "Health"} value={variant.base.health} fill={variant.base.health / maxBaseStats.health * 100} />
+            <StatBar label={isFrench ? "Boucliers" : "Shields"} value={variant.base.shield} fill={variant.base.shield / maxBaseStats.shield * 100} />
+            <StatBar label={isFrench ? "Armure" : "Armor"} value={variant.base.armor} fill={variant.base.armor / maxBaseStats.armor * 100} />
+            <StatBar label={isFrench ? "Énergie" : "Energy"} value={variant.base.energy} fill={variant.base.energy / maxBaseStats.energy * 100} accent />
+            <StatBar label={isFrench ? "Vitesse" : "Sprint speed"} value={variant.base.sprintSpeed} fill={variant.base.sprintSpeed / maxBaseStats.sprintSpeed * 100} />
+            <div className="variant-compare">
+              <span>{isFrench ? "Polarités" : "Polarities"}</span>
+              <b>{variant.polarities.join(" · ")}</b>
+            </div>
+          </section>
+
+          <section className="aside-card">
+            <div className="aside-title">{isFrench ? "PRIORITÉ DES STATS" : "STAT PRIORITY"}</div>
+            {ash.statPriority.map((priority, index) => (
+              <div className="priority-row" key={priority.stat}>
+                <span>{priority.rank}</span>
+                <div>
+                  <strong>{statNames[priority.stat] || priority.stat}</strong>
+                  <p>{isFrench ? localized.statPriority[index].replace(/^[^:]+:\s*/, "") : priority.reason}</p>
+                </div>
+              </div>
+            ))}
+          </section>
+
+          <section className="aside-card">
+            <div className="aside-title">{isFrench ? "BUILD PROPOSÉ" : "SUGGESTED BUILD"}</div>
+            <p>{isFrench ? ash.builds.general.summaryFr : ash.builds.general.summary}</p>
+            <div className="tag-list">
+              {ash.arcanes.warframe.slice(0, 2).map((arcane) => (
+                <span key={arcane.name}>{isFrench ? arcane.nameFr : arcane.name}</span>
+              ))}
+            </div>
+          </section>
+        </aside>
+      </div>
+
+      <WarframeArsenal
+        frameName={variant.name}
+        language={language}
+        recommendedModNames={build.recommendedMods || []}
+        recommendedArcanes={ash.arcanes.warframe.slice(0, 2).map((arcane) => arcane.name)}
       />
     </div>
   );

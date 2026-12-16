@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 1,
+  "id": "ash",
+  "name": "Ash",
+  "variants": [
+    "Ash",
+    "Ash Prime"
+  ],
+  "category": "Warframe",
+  "role": [
+    "Stealth",
+    "Finisher",
+    "Slash damage"
+  ],
+  "localized": {
+    "fr": {
+      "name": "Ash",
+      "description": "Ash est un assassin furtif qui marque des cibles à distance, les élimine avec ses clones et exploite les effets Tranchants.",
+      "role": [
+        "Furtivité",
+        "Exécutions",
+        "Dégâts Tranchants"
+      ],
+      "passiveName": "Tranchant prolongé",
+      "passiveDescription": "Les effets de statut Tranchant infligés par Ash et ses armes infligent 25 % de dégâts supplémentaires et durent 50 % plus longtemps.",
+      "statPriority": [
+        "Puissance : augmente les dégâts de Shuriken et de Tempête de lames.",
+        "Durée : prolonge l'invisibilité d'Écran de fumée.",
+        "Portée : élargit la sélection des cibles de Tempête de lames et la portée de Téléportation.",
+        "Efficacité : réduit le coût des pouvoirs, surtout lors du marquage de plusieurs ennemis."
+      ],
+      "buildSummary": "Build Tempête de lames : Puissance et Durée, avec assez d'Efficacité pour enchaîner les marques. Longue Tempête soutient le compteur de combo; la mêlée complète les éliminations.",
+      "focusSchools": [
+        "Naramon",
+        "Madurai"
+      ]
+    },
+    "en": {
+      "name": "Ash",
+      "description": "Ash is a stealth assassin who marks targets at range, eliminates them with shadow clones, and amplifies Slash effects.",
+      "role": [
+        "Stealth",
+        "Finisher",
+        "Slash damage"
+      ],
+      "passiveName": "Extended Slash",
+      "passiveDescription": "Slash status effects inflicted by Ash and his weapons deal 25% more damage and last 50% longer.",
+      "statPriority": [
+        "Strength: increases Shuriken and Blade Storm damage.",
+        "Duration: extends Smoke Screen invisibility.",
+        "Range: expands Blade Storm target selection and Teleport reach.",
+        "Efficiency: lowers ability costs, especially when marking several enemies."
+      ],
+      "buildSummary": "Blade Storm build: prioritize Strength and Duration, with enough Efficiency to chain marks. Rising Storm supports combo uptime; melee completes the setup.",
+      "focusSchools": [
+        "Naramon",
+        "Madurai"
+      ]
+    }
+  },
+  "description": "Ash is a stealth-focused assassin. He disables nearby enemies with Smoke Screen, reaches targets with Teleport, and sends shadow clones to execute marked groups with Blade Storm.",
+  "strengths": [
+    "Strong finisher and Slash damage",
+    "Smoke Screen provides on-demand invisibility and a brief crowd-control effect",
+    "Blade Storm can mark and attack multiple distant enemies",
+    "Teleport reaches targets and performs empowered finishers",
+    "Ash Prime has higher shields, armor and sprint speed"
+  ],
+  "weaknesses": [
+    "Blade Storm consumes energy for each target marked",
+    "Smoke Screen invisibility has limited base duration",
+    "Teleport requires a valid target and line of sight",
+    "Blade Storm marking is limited by its target range",
+    "The Blade Storm build benefits from a suitable melee setup and combo management"
+  ],
+  "acquisition": {
+    "ash": {
+      "mainBlueprint": {
+        "method": "Purchase the blueprint from the in-game Market",
+        "methodFr": "Acheter le schéma au Marché en jeu",
+        "costCredits": 35000
+      },
+      "components": [
+        {
+          "name": "Chassis",
+          "nameFr": "Châssis",
+          "drops": [
+            { "location": "Pluto/Profit Margin (Skirmish)", "chance": 0.0482, "rarity": "Rare" },
+            { "location": "Pluto/Seven Sirens (Skirmish)", "chance": 0.0482, "rarity": "Rare" },
+            { "location": "Pluto/Fenton's Field (Skirmish), Rotation A", "chance": 0.1333, "rarity": "Uncommon" },
+            { "location": "Pluto/Obol Crossing (Skirmish), Rotation A", "chance": 0.1333, "rarity": "Uncommon" }
+          ]
+        },
+        {
+          "name": "Neuroptics",
+          "nameFr": "Neuroptiques",
+          "drops": [
+            { "location": "Neptune/Nu-Gua Mines (Skirmish)", "chance": 0.0471, "rarity": "Rare" },
+            { "location": "Neptune/Sovereign Grasp (Skirmish)", "chance": 0.0471, "rarity": "Rare" },
+            { "location": "Neptune/Arva Vector (Skirmish), Rotation A", "chance": 0.125, "rarity": "Uncommon" },
+            { "location": "Neptune/Enkidu Ice Drifts (Skirmish), Rotation A", "chance": 0.125, "rarity": "Uncommon" }
+          ]
+        },
+        {
+          "name": "Systems",
+          "nameFr": "Systèmes",
+          "drops": [
+            { "location": "Venus/Beacon Shield Ring (Skirmish)", "chance": 0.0488, "rarity": "Rare" },
+            { "location": "Venus/Bifrost Echo (Skirmish)", "chance": 0.0488, "rarity": "Rare" },
+            { "location": "Venus/Falling Glory (Skirmish), Rotation A", "chance": 0.1333, "rarity": "Uncommon" },
+            { "location": "Venus/Luckless Expanse (Skirmish), Rotation A", "chance": 0.1333, "rarity": "Uncommon" }
+          ]
+        }
+      ],
+      "crafting": {
+        "credits": 25000,
+        "orokinCells": 1,
+        "buildTime": "72 hours"
+      }
+    },
+    "ashPrime": {
+      "status": "Available through Prime Legends",
+      "statusFr": "Disponible via Prime Legends",
+      "method": "Prime Legends vendor Perita; prime parts can also be traded",
+      "methodFr": "Comptoir Prime Legends de Perita; les pièces Prime peuvent aussi être échangées",
+      "permanentlyUnvaultedAt": "2026-12-09",
+      "components": [
+        { "name": "Blueprint", "nameFr": "Schéma", "relics": ["Axi I3", "Lith S3", "Lith V7", "Meso C1", "Meso S3"] },
+        { "name": "Chassis", "nameFr": "Châssis", "relics": ["Axi B1", "Axi K12", "Lith V8", "Meso V2", "Neo N4"] },
+        { "name": "Neuroptics", "nameFr": "Neuroptiques", "relics": ["Axi N2", "Meso N2", "Meso P12", "Meso V4", "Neo A4", "Neo N3", "Neo V4"] },
+        { "name": "Systems", "nameFr": "Systèmes", "relics": ["Axi A7", "Axi N1", "Neo A10", "Neo N5"] }
+      ],
+      "crafting": {
+        "credits": 25000,
+        "orokinCells": 5,
+        "buildTime": "72 hours"
+      }
+    }
+  },
+  "statPriority": [
+    {
+      "rank": 1,
+      "stat": "Strength",
+      "reason": "Increases Shuriken damage and Blade Storm's finisher damage."
+    },
+    {
+      "rank": 2,
+      "stat": "Duration",
+      "reason": "Extends Smoke Screen's invisibility and helps keep the build's ability rotation comfortable."
+    },
+    {
+      "rank": 3,
+      "stat": "Range",
+      "reason": "Improves Teleport reach and the distance at which Blade Storm can mark targets."
+    },
+    {
+      "rank": 4,
+      "stat": "Efficiency",
+      "reason": "Reduces the per-target energy cost of Blade Storm and the cost of frequent casts."
+    }
+  ],
+  "passive": {
+    "name": "Extended Slash",
+    "nameFr": "Tranchant prolongé",
+    "description": "Slash status effects inflicted by Ash and his weapons deal 25% more damage and last 50% longer.",
+    "descriptionFr": "Les effets de statut Tranchant infligés par Ash et ses armes infligent 25 % de dégâts supplémentaires et durent 50 % plus longtemps.",
+    "verified": true
+  },
+  "abilities": [
+    {
+      "name": "Shuriken",
+      "nameFr": "Shuriken",
+      "type": "1",
+      "description": "Throws homing shuriken that deal Slash damage, inflict a guaranteed Slash status, and can pin enemies to surfaces.",
+      "descriptionFr": "Lance des shurikens qui poursuivent les ennemis, infligent des dégâts Tranchants et peuvent les clouer aux surfaces.",
+      "energy": "25",
+      "strength": "150 / 375 / 525 / 750 Slash damage per shuriken; 2 / 3 / 4 / 5 shuriken",
+      "strengthFr": "150 / 375 / 525 / 750 dégâts Tranchants par shuriken; 2 / 3 / 4 / 5 shurikens",
+      "range": "6 m nearby target radius; up to 60 m target acquisition",
+      "rangeFr": "Rayon de ciblage proche de 6 m; acquisition jusqu'à 60 m",
+      "notes": [
+        "Shuriken can home in on enemies without direct line of sight.",
+        "Each hit guarantees a Slash proc."
+      ],
+      "notesFr": [
+        "Les shurikens peuvent poursuivre une cible sans ligne de vue directe.",
+        "Chaque impact garantit un effet de statut Tranchant."
+      ]
+    },
+    {
+      "name": "Smoke Screen",
+      "nameFr": "Écran de fumée",
+      "type": "2",
+      "description": "Drops a smoke bomb that staggers nearby enemies and makes Ash and his companion invisible.",
+      "descriptionFr": "Lance une bombe fumigène qui déstabilise les ennemis proches et rend Ash ainsi que son compagnon invisibles.",
+      "energy": "35",
+      "duration": "3 / 6 / 9 / 12 s",
+      "durationFr": "3 / 6 / 9 / 12 s",
+      "range": "10 m stagger radius",
+      "rangeFr": "Rayon de déstabilisation de 10 m",
+      "notes": [
+        "While invisible, Blade Storm's mark cost is reduced by half."
+      ],
+      "notesFr": [
+        "Pendant l'invisibilité, le coût de marquage de Tempête de lames est réduit de moitié."
+      ]
+    },
+    {
+      "name": "Teleport",
+      "nameFr": "Téléportation",
+      "type": "3",
+      "description": "Teleports Ash to a valid target and performs an empowered finisher against an enemy; a lethal finisher refunds half the ability cost.",
+      "descriptionFr": "Téléporte Ash vers une cible valide et exécute un finisher renforcé contre un ennemi; une élimination rembourse la moitié du coût du pouvoir.",
+      "energy": "25",
+      "strength": "125% / 150% / 175% / 200% finisher damage bonus",
+      "strengthFr": "Bonus de dégâts de finisher de 125 % / 150 % / 175 % / 200 %",
+      "range": "20 / 45 / 45 / 60 m",
+      "rangeFr": "20 / 45 / 45 / 60 m",
+      "notes": [
+        "Teleport can target enemies, allies, rescue targets, and certain objects.",
+        "Teleporting to a Blade Storm-marked enemy costs no energy."
+      ],
+      "notesFr": [
+        "Téléportation peut cibler des ennemis, des alliés, des cibles de sauvetage et certains objets.",
+        "Se téléporter sur un ennemi marqué par Tempête de lames ne coûte pas d'énergie."
+      ]
+    },
+    {
+      "name": "Blade Storm",
+      "nameFr": "Tempête de lames",
+      "type": "4",
+      "description": "Marks enemies in Ash's field of view, then sends two shadow clones to perform Slash-inflicting finishers on every marked target.",
+      "descriptionFr": "Marque les ennemis dans le champ de vision d'Ash, puis envoie deux clones effectuer des finishers Tranchants sur chaque cible marquée.",
+      "energy": "12 per mark; 6 per mark while invisible",
+      "energyFr": "12 par marque; 6 par marque pendant l'invisibilité",
+      "strength": "562 / 750 / 1125 / 1500 finisher damage per hit",
+      "strengthFr": "562 / 750 / 1125 / 1500 dégâts de finisher par impact",
+      "range": "50 m target marking range",
+      "rangeFr": "Portée de marquage de 50 m",
+      "notes": [
+        "Blade Storm's mark cost is reduced while Ash is invisible.",
+        "Rising Storm adds combo counter and combo duration on Blade Storm hits."
+      ],
+      "notesFr": [
+        "Le coût de marquage diminue quand Ash est invisible.",
+        "Longue Tempête augmente le compteur et la durée du combo lors des impacts de Tempête de lames."
+      ]
+    }
+  ],
+  "builds": {
+    "general": {
+      "name": "Blade Storm / melee",
+      "nameFr": "Tempête de lames / mêlée",
+      "summary": "A Strength and Duration setup with moderate Range and enough Efficiency to mark groups repeatedly.",
+      "summaryFr": "Une configuration Puissance et Durée, avec une Portée correcte et assez d'Efficacité pour marquer des groupes à répétition.",
+      "recommendedMods": [
+        "Umbral Intensify",
+        "Transient Fortitude",
+        "Primed Continuity",
+        "Streamline",
+        "Stretch",
+        "Primed Flow",
+        "Rising Storm",
+        "Rolling Guard"
+      ],
+      "notes": [
+        "Rising Storm is the Ash-specific augment in this setup.",
+        "Blade Storm deals finisher damage; a melee weapon with a strong combo and finisher setup complements it.",
+        "Seeking Shuriken is an alternative augment when armor stripping is the priority."
+      ],
+      "notesFr": [
+        "Longue Tempête est l'augmentation spécifique à Ash dans cette configuration.",
+        "Tempête de lames inflige des dégâts de finisher; une arme de mêlée configurée pour le combo et les finishers la complète.",
+        "Shuriken Chercheur est une augmentation alternative si la priorité est la réduction d'armure."
+      ]
+    },
+    "variants": {
+      "Ash": {
+        "recommendedMods": [
+          "Umbral Intensify",
+          "Transient Fortitude",
+          "Primed Continuity",
+          "Streamline",
+          "Stretch",
+          "Primed Flow",
+          "Rising Storm",
+          "Rolling Guard"
+        ]
+      },
+      "Ash Prime": {
+        "recommendedMods": [
+          "Umbral Intensify",
+          "Transient Fortitude",
+          "Primed Continuity",
+          "Streamline",
+          "Stretch",
+          "Primed Flow",
+          "Rising Storm",
+          "Rolling Guard"
+        ]
+      }
+    }
+  },
+  "arcanes": {
+    "warframe": [
+      {
+        "name": "Arcane Trickery",
+        "nameFr": "Arcane Rusé",
+        "role": "Finisher-triggered invisibility",
+        "roleFr": "Invisibilité déclenchée par les finishers",
+        "recommendation": "Recommended"
+      },
+      {
+        "name": "Molt Augmented",
+        "nameFr": "Mue Renforcée",
+        "role": "Ability Strength scaling",
+        "roleFr": "Montée en Puissance",
+        "recommendation": "Recommended"
+      },
+      {
+        "name": "Arcane Energize",
+        "nameFr": "Arcane Énergétique",
+        "role": "Energy sustain",
+        "roleFr": "Soutien d'Énergie",
+        "recommendation": "Alternative"
+      }
+    ],
+    "operator": [
+      "Naramon for melee combo support",
+      "Madurai for offensive bonuses"
+    ],
+    "operatorFr": [
+      "Naramon pour soutenir le combo de mêlée",
+      "Madurai pour les bonus offensifs"
+    ]
+  },
+  "synergies": {
+    "focusSchool": [
+      "Naramon",
+      "Madurai"
+    ],
+    "helminth": [
+      "Use an armor strip over Shuriken when the build has an alternative source of armor reduction.",
+      "Teleport can activate finisher-focused effects."
+    ],
+    "helminthFr": [
+      "Remplacez Shuriken par une réduction d'armure si le build dispose déjà d'une autre source pour cela.",
+      "Téléportation peut déclencher les effets liés aux finishers."
+    ]
+  },
+  "variantsData": [
+    {
+      "name": "Ash",
+      "rank30": {
+        "health": 555,
+        "shield": 370,
+        "armor": 105,
+        "energy": 150
+      },
+      "base": {
+        "health": 455,
+        "shield": 270,
+        "armor": 105,
+        "energy": 100,
+        "startingEnergy": 50,
+        "sprintSpeed": 1.15
+      },
+      "auraPolarity": "Madurai",
+      "polarities": [
+        "Madurai",
+        "Madurai"
+      ],
+      "exilusPolarity": null,
+      "releaseDate": "2012-10-25"
+    },
+    {
+      "name": "Ash Prime",
+      "rank30": {
+        "health": 555,
+        "shield": 465,
+        "armor": 185,
+        "energy": 150
+      },
+      "base": {
+        "health": 455,
+        "shield": 365,
+        "armor": 185,
+        "energy": 100,
+        "startingEnergy": 50,
+        "sprintSpeed": 1.2
+      },
+      "auraPolarity": "Madurai",
+      "polarities": [
+        "Naramon",
+        "Madurai",
+        "Madurai"
+      ],
+      "exilusPolarity": null,
+      "releaseDate": "2015-07-07",
+      "permanentlyUnvaultedAt": "Prime Legends via Perita · 2026-12-09"
+    }
+  ],
+  "exaltedWeapon": null,
+  "sources": [
+    {
+      "name": "Official Warframe Wiki - Ash abilities",
+      "url": "https://wiki.warframe.com/w/Ash/Abilities",
+      "usedFor": "Passive and ability descriptions, values, mechanics"
+    },
+    {
+      "name": "Official Warframe Wiki - Ash Prime",
+      "url": "https://wiki.warframe.com/w/Ash/Prime",
+      "usedFor": "Prime release, current Prime Legends availability, comparative stats and polarities"
+    },
+    {
+      "name": "WFCD warframe-items",
+      "url": "https://www.npmjs.com/package/warframe-items",
+      "usedFor": "Base stats, Ash component drop locations and Prime relic component data"
+    }
+  ],
+  "reviewStatus": "draft",
+  "verifiedAt": "2026-12-15"
+}
