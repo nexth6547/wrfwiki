@@ -104,6 +104,73 @@ const catalogs = [
   { id: "arcanes", label: "Arcanes", items: arcanes, count: manifest.counts.arcanes },
 ];
 
+const acquisitionMissionNamesFr = {
+  skirmish: "Escarmouche",
+  exterminate: "Extermination",
+  capture: "Capture",
+  rescue: "Sauvetage",
+  sabotage: "Sabotage",
+  defense: "Défense",
+  "mobile defense": "Défense mobile",
+  survival: "Survie",
+  spy: "Espionnage",
+  interception: "Interception",
+  excavation: "Excavation",
+  disruption: "Perturbation",
+  defection: "Défection",
+  assassination: "Assassinat",
+  hijack: "Détournement",
+  "infested salvage": "Récupération infestée",
+  arena: "Arène",
+  volatile: "Volatilité",
+};
+
+const acquisitionPlanetNamesFr = {
+  mercury: "Mercure",
+  venus: "Vénus",
+  earth: "Terre",
+  mars: "Mars",
+  phobos: "Phobos",
+  deimos: "Déimos",
+  ceres: "Cérès",
+  jupiter: "Jupiter",
+  europa: "Europe",
+  saturn: "Saturne",
+  uranus: "Uranus",
+  neptune: "Neptune",
+  pluto: "Pluton",
+  eris: "Éris",
+  sedna: "Sedna",
+  lua: "Lua",
+  void: "Néant",
+};
+
+function formatAcquisitionLocation(location, language) {
+  const normalized = location.replace(
+    /\bRot(?:ation)?\.?\s+([A-C])\b/gi,
+    (_, rotation) => `Rotation ${rotation.toUpperCase()}`,
+  );
+  if (language !== "fr") return normalized;
+
+  return normalized
+    .replace(/^([^/]+)\//, (_, planet) => `${acquisitionPlanetNamesFr[planet.toLowerCase()] || planet}/`)
+    .replace(/\(([^)]+)\)/g, (_, mission) =>
+      `(${acquisitionMissionNamesFr[mission.trim().toLowerCase().replace(/\s+/g, " ")] || mission.trim()})`,
+    );
+}
+
+function formatAcquisitionRarity(rarity, language) {
+  if (language !== "fr" || !rarity) return rarity;
+  return ({
+    common: "Commun",
+    uncommon: "Peu commun",
+    rare: "Rare",
+    "ultra rare": "Très rare",
+    "very rare": "Très rare",
+    legendary: "Légendaire",
+  })[rarity.toLowerCase()] || rarity;
+}
+
 function StatBar({ label, value, fill = value, accent = false }) {
   return (
     <div className="stat-bar">
@@ -676,9 +743,7 @@ function ItemDetail({ item, kind, language, onBack }) {
     ? item.cardImageFr || enCard
     : item.cardImageFr || null;
   const isFrench = language === "fr";
-  const rarityLabel = isFrench
-    ? ({ Common: "Commun", Uncommon: "Peu commun", Rare: "Rare", Legendary: "Légendaire" }[item.rarity] || item.rarity)
-    : item.rarity;
+  const rarityLabel = formatAcquisitionRarity(item.rarity, language);
   const acquisitionDrops = item.acquisition?.drops || [];
 
   function RealCard({ locale, expanded = false }) {
@@ -1376,6 +1441,10 @@ function AshDetail({ language, variantName = "Ash" }) {
     ? { Strength: "Puissance", Duration: "Durée", Range: "Portée", Efficiency: "Efficacité" }
     : {};
   const acquisition = isPrime ? ash.acquisition.ashPrime : ash.acquisition.ash;
+  const orokinCellCount = ash.acquisition.ash.crafting.orokinCells;
+  const orokinCellName = isFrench
+    ? orokinCellCount === 1 ? "Cellule Orokin" : "Cellules Orokin"
+    : orokinCellCount === 1 ? "Orokin Cell" : "Orokin Cells";
 
   return (
     <div className="page detail-page">
@@ -1456,14 +1525,16 @@ function AshDetail({ language, variantName = "Ash" }) {
                         <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
                         {component.drops.map((drop) => (
                           <div className="relic-row" key={drop.location}>
-                            <strong>{drop.location}</strong>
-                            <span>{drop.rarity} · {(drop.chance * 100).toLocaleString(isFrench ? "fr-FR" : "en-US", { maximumFractionDigits: 2 })}%</span>
+                            <strong>{formatAcquisitionLocation(drop.location, language)}</strong>
+                            <span>{formatAcquisitionRarity(drop.rarity, language)} · {(drop.chance * 100).toLocaleString(isFrench ? "fr-FR" : "en-US", { maximumFractionDigits: 2 })}%</span>
                           </div>
                         ))}
                       </div>
                     ))}
                   </div>
-                  <small>{isFrench ? "Construction" : "Crafting"}: {acquisition.crafting.credits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "credits"} · {acquisition.crafting.orokinCells} Orokin Cell · {isFrench ? "72 heures" : acquisition.crafting.buildTime}</small>
+                  <small>
+                    {isFrench ? "Construction" : "Crafting"}: {acquisition.crafting.credits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "credits"} · {acquisition.crafting.orokinCells} {orokinCellName} · {isFrench ? "72 heures" : acquisition.crafting.buildTime}
+                  </small>
                 </div>
               ) : (
                 <div className="acquisition-card acquisition-card--wide">
