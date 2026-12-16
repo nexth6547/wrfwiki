@@ -1442,6 +1442,47 @@ function AshDetail({ language, variantName = "Ash" }) {
             </div>
           </section>
 
+          <section className="content-section acquisition-section-wide">
+            <div className="section-label">{isFrench ? "OBTENTION" : "ACQUISITION"}</div>
+            <div className="acquisition-grid">
+              {!isPrime ? (
+                <div className="acquisition-card acquisition-card--wide">
+                  <span className="variant-label">ASH</span>
+                  <h3>{isFrench ? "Schéma et composants" : "Blueprint and components"}</h3>
+                  <p>{isFrench ? acquisition.mainBlueprint.methodFr : acquisition.mainBlueprint.method} · {acquisition.mainBlueprint.costCredits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "Credits"}</p>
+                  <div className="acquisition-components">
+                    {acquisition.components.map((component) => (
+                      <div className="acquisition-component" key={component.name}>
+                        <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
+                        {component.drops.map((drop) => (
+                          <div className="relic-row" key={drop.location}>
+                            <strong>{drop.location}</strong>
+                            <span>{drop.rarity} · {(drop.chance * 100).toLocaleString(isFrench ? "fr-FR" : "en-US", { maximumFractionDigits: 2 })}%</span>
+                          </div>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                  <small>{isFrench ? "Construction" : "Crafting"}: {acquisition.crafting.credits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "credits"} · {acquisition.crafting.orokinCells} Orokin Cell · {isFrench ? "72 heures" : acquisition.crafting.buildTime}</small>
+                </div>
+              ) : (
+                <div className="acquisition-card acquisition-card--wide">
+                  <span className="variant-label prime">ASH PRIME · {isFrench ? acquisition.statusFr : acquisition.status}</span>
+                  <h3>{isFrench ? "Accès et reliques" : "Access and relics"}</h3>
+                  <p>{isFrench ? acquisition.methodFr : acquisition.method}</p>
+                  <div className="acquisition-components">
+                    {acquisition.components.map((component) => (
+                      <div className="acquisition-component" key={component.name}>
+                        <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
+                        <p className="prime-relic-list">{component.relics.join(" · ")}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <small>{isFrench ? "Reliques répertoriées par WFCD; l'accès actuel passe par Perita." : "WFCD-listed relics; current access is through Perita."}</small>
+                </div>
+              )}
+            </div>
+          </section>
         </article>
 
         <aside className="detail-aside">
@@ -1482,48 +1523,6 @@ function AshDetail({ language, variantName = "Ash" }) {
           </section>
         </aside>
       </div>
-
-      <section className="content-section acquisition-section-wide">
-        <div className="section-label">{isFrench ? "OBTENTION" : "ACQUISITION"}</div>
-        <div className="acquisition-grid">
-          {!isPrime ? (
-            <div className="acquisition-card acquisition-card--wide">
-              <span className="variant-label">ASH</span>
-              <h3>{isFrench ? "Schéma et composants" : "Blueprint and components"}</h3>
-              <p>{isFrench ? acquisition.mainBlueprint.methodFr : acquisition.mainBlueprint.method} · {acquisition.mainBlueprint.costCredits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "Credits"}</p>
-              <div className="acquisition-components">
-                {acquisition.components.map((component) => (
-                  <div className="acquisition-component" key={component.name}>
-                    <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
-                    {component.drops.map((drop) => (
-                      <div className="relic-row" key={drop.location}>
-                        <strong>{drop.location}</strong>
-                        <span>{drop.rarity} · {(drop.chance * 100).toLocaleString(isFrench ? "fr-FR" : "en-US", { maximumFractionDigits: 2 })}%</span>
-                      </div>
-                    ))}
-                  </div>
-                ))}
-              </div>
-              <small>{isFrench ? "Construction" : "Crafting"}: {acquisition.crafting.credits.toLocaleString(isFrench ? "fr-FR" : "en-US")} {isFrench ? "crédits" : "credits"} · {acquisition.crafting.orokinCells} Orokin Cell · {isFrench ? "72 heures" : acquisition.crafting.buildTime}</small>
-            </div>
-          ) : (
-            <div className="acquisition-card acquisition-card--wide">
-              <span className="variant-label prime">ASH PRIME · {isFrench ? acquisition.statusFr : acquisition.status}</span>
-              <h3>{isFrench ? "Accès et reliques" : "Access and relics"}</h3>
-              <p>{isFrench ? acquisition.methodFr : acquisition.method}</p>
-              <div className="acquisition-components">
-                {acquisition.components.map((component) => (
-                  <div className="acquisition-component" key={component.name}>
-                    <div className="component-row"><strong>{isFrench ? component.nameFr : component.name}</strong></div>
-                    <p className="prime-relic-list">{component.relics.join(" · ")}</p>
-                  </div>
-                ))}
-              </div>
-              <small>{isFrench ? "Reliques répertoriées par WFCD; l'accès actuel passe par Perita." : "WFCD-listed relics; current access is through Perita."}</small>
-            </div>
-          )}
-        </div>
-      </section>
 
       <WarframeArsenal
         frameName={variant.name}
