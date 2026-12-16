@@ -270,10 +270,6 @@ function Home({ onOpenMesa, onOpenCatalog, language }) {
 
       <section className="hero">
         <div className="hero-grid" />
-        <div className="hero-banner">
-          <span>WARFRAME</span>
-          <strong>TAU</strong>
-        </div>
         <div className="hero-copy">
           <span className="eyebrow">{appText(language, "encyclopedia")}</span>
           <h1>{language === "both" ? (
@@ -283,10 +279,12 @@ function Home({ onOpenMesa, onOpenCatalog, language }) {
           )}</h1>
           <p>{appText(language, "heroText")}</p>
         </div>
-        <div className="hero-orb">
-          <div className="orb-ring ring-one" />
-          <div className="orb-ring ring-two" />
-          <div className="orb-core">M</div>
+        <div className="hero-art">
+          <img
+            src="/images/hero/warframe-tau-keyart.webp"
+            alt="Illustration officielle de Warframe : Tau"
+            fetchPriority="high"
+          />
         </div>
       </section>
 
